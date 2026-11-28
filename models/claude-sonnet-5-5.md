@@ -1,6 +1,6 @@
 # Claude Sonnet 5.5
 
-10 rows in The Deploy Log from 8 companies name Claude Sonnet 5.5. Every one carries a publisher's date, from September 28, 2026 to October 9, 2026.
+11 rows in The Deploy Log from 9 companies name Claude Sonnet 5.5. Every one carries a publisher's date, from September 28, 2026 to November 27, 2026.
 
 The same rows are on [the Claude Sonnet 5.5 page of the record](https://deployedbyai.com/log/model/f866b108c73a/claude-sonnet-5-5/?k=repo).
 
@@ -18,6 +18,13 @@ A company is listed when one of its rows names the model, and each row says what
 | [OpenRouter](../companies/openrouter.md) | 2026-09-28 | 1 |
 | [Vercel](../companies/vercel.md) | 2026-09-28 | 1 |
 | [Google Cloud](../companies/google-cloud.md) | 2026-10-08 | 1 |
+| [Lovable](../companies/lovable.md) | 2026-11-27 | 1 |
+
+## November 2026
+
+| Date | Company | Row | What shipped | Source |
+|---|---|---|---|---|
+| 2026-11-27 | [Lovable](../companies/lovable.md) | [Claude Sonnet 5.5 / GPT-Live 1.1](https://deployedbyai.com/log/3dbe1d9aab4b/claude-sonnet-5-5-gpt-live-1-1/?k=repo) | Lovable apps can now use Claude Sonnet 5.5 (anthropic/claude-sonnet-5-5) and GPT-Live 1.1 (openai/gpt-live-1.1) for live voice conversations. | [Lovable, Claude Sonnet 5.5 / GPT-Live 1.1](https://docs.lovable.dev/changelog#nov-27-2026) |
 
 ## October 2026
 

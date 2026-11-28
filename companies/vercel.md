@@ -1,6 +1,6 @@
 # Vercel in The Deploy Log
 
-341 rows in The Deploy Log are filed under Vercel. 142 carry a publisher's date, from September 18, 2025 to November 24, 2026, and 199 are placed by their edition.
+343 rows in The Deploy Log are filed under Vercel. 142 carry a publisher's date, from September 18, 2025 to November 24, 2026, and 201 are placed by their edition.
 
 The same rows are on [the Vercel page of the record](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/?k=repo).
 
@@ -223,10 +223,12 @@ The same rows are on [the Vercel page of the record](https://deployedbyai.com/lo
 
 ## Placed by their edition
 
-199 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
+201 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
 
 | Edition | Row | What shipped | Source |
 |---|---|---|---|
+| Edition 62, 2026-11-28 | [Secure Compute PrivateLink](https://deployedbyai.com/log/4ab824683f23/secure-compute-privatelink/?k=repo) | Secure Compute networks include one AWS PrivateLink endpoint, with additional endpoints at <span>$</span>30 per month each and PrivateLink data transfer at <span>$</span>0.04 per GB. | [Vercel, AWS PrivateLink endpoints are now available on Secure Compute](https://vercel.com/changelog/aws-privatelink-endpoints-are-now-available-on-secure-compute) |
+| Edition 62, 2026-11-28 | [Vercel Drives CLI](https://deployedbyai.com/log/b6d987820e6e/vercel-drives-cli/?k=repo) | Vercel Drives now have vercel drives CLI commands, TypeScript and Python SDKs, a REST API at /v1/drives, and Drive-specific permissions on Hobby, Pro, and Enterprise plans. | [Vercel, Vercel Drives adds CLI commands and standalone SDKs](https://vercel.com/changelog/vercel-drives-adds-cli-commands-and-standalone-sdks) |
 | Edition 61, 2026-11-21 | [Priority Projects](https://deployedbyai.com/log/e5df70e66cde/priority-projects/?k=repo) | Priority Projects are in public beta for Pro and Enterprise teams at $200 per project per month, raising Pro custom rules from 40 to 100 and IP blocks from 40 to 100. | [Vercel, Priority Projects are now in public beta](https://vercel.com/changelog/priority-projects-now-in-public-beta) |
 | Edition 61, 2026-11-21 | [Vercel billing CLI](https://deployedbyai.com/log/52aa79e2d0a3/vercel-billing-cli/?k=repo) | Vercel CLI now groups billing commands under vercel billing, covering overview, invoice list, inspect, download and upcoming charges, with invoice details in CLI 65.17.0 and later. | [Vercel, Vercel billing CLI is now available](https://vercel.com/changelog/vercel-billing-cli-is-now-available) |
 | Edition 60, 2026-11-14 | [Build cache size limit](https://deployedbyai.com/log/7d36ad4da61a/build-cache-size-limit/?k=repo) | The build cache size limit on all Vercel build machines has been increased to 5 GB, allowing projects to save more installed dependencies and framework files for reuse between deployments. | [Vercel, Build cache size limit on Vercel increased to 5 GB](https://vercel.com/changelog/build-cache-size-limit-on-vercel-increased-to-five-gb) |

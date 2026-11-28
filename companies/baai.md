@@ -1,6 +1,6 @@
 # BAAI in The Deploy Log
 
-3 rows in The Deploy Log are filed under BAAI. Every one carries a publisher's date, from October 25, 2026 to November 26, 2026.
+5 rows in The Deploy Log are filed under BAAI. Every one carries a publisher's date, from October 25, 2026 to November 26, 2026.
 
 The same rows are on [the BAAI page of the record](https://deployedbyai.com/log/company/8f9e26f345b3/baai/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the BAAI page of the record](https://deployedbyai.com/log/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-11-26 | [Innata-0-ACWM](https://deployedbyai.com/log/a6a2ad585f08/innata-0-acwm/?k=repo) | A 15.75B-parameter action-conditioned world model predicting video from a 736x544 image and robot actions, released as EMA weights in seven safetensors shards. | [BAAI, Innata-0-ACWM](https://huggingface.co/BAAI/Innata-0-ACWM) |
+| 2026-11-26 | [Innata-0-Understanding](https://deployedbyai.com/log/3ba87d82dca1/innata-0-understanding/?k=repo) | An 8.77B-parameter vision-language model answering questions about images and videos, released as Apache-2.0 weights in four safetensors shards with inference code. | [BAAI, Innata-0-Understanding](https://huggingface.co/BAAI/Innata-0-Understanding) |
 | 2026-11-26 | [Innata-0-WAM-RoboCasa365](https://deployedbyai.com/log/df1d6d014cd4/innata-0-wam-robocasa365/?k=repo) | Step 29000 EMA weights for the command-only policy with Control12 actions, a three-tower world action model for RoboCasa365, on Hugging Face. | [BAAI, Innata-0-WAM-RoboCasa365](https://huggingface.co/BAAI/Innata-0-WAM-RoboCasa365) |
 | 2026-11-26 | [Innata-0-WAM-RoboDojo](https://deployedbyai.com/log/37a8937064bb/innata-0-wam-robodojo/?k=repo) | Step 24000 EMA weights for the H5 policy with Joint14 actions, a three-tower world action model for RoboDojo-Sim, on Hugging Face. | [BAAI, Innata-0-WAM-RoboDojo](https://huggingface.co/BAAI/Innata-0-WAM-RoboDojo) |
 

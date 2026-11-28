@@ -1,6 +1,6 @@
 # Google in The Deploy Log
 
-89 rows in The Deploy Log are filed under Google. 80 carry a publisher's date, from September 23, 2026 to November 24, 2026, and 9 are placed by their edition.
+91 rows in The Deploy Log are filed under Google. 80 carry a publisher's date, from September 23, 2026 to November 24, 2026, and 11 are placed by their edition.
 
 The same rows are on [the Google page of the record](https://deployedbyai.com/log/company/4b181d6cc893/google/?k=repo).
 
@@ -101,10 +101,12 @@ The same rows are on [the Google page of the record](https://deployedbyai.com/lo
 
 ## Placed by their edition
 
-9 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
+11 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
 
 | Edition | Row | What shipped | Source |
 |---|---|---|---|
+| Edition 62, 2026-11-28 | [Google Photos updates](https://deployedbyai.com/log/983598ce38a5/google-photos-updates/?k=repo) | Google Photos adds 12 new Remix templates, shared album filters by people or pets, face carousel taps, pinned Collections, and a Fujifilm print store. | [Google, Organize and share your holiday memories with these five updates in Google Photos.](https://blog.google/products-and-platforms/products/photos/google-photo-tools-holiday-season-2026/) |
+| Edition 62, 2026-11-28 | [Search Personal Intelligence](https://deployedbyai.com/log/aa4410938030/search-personal-intelligence/?k=repo) | Google Wallet joins Personal Intelligence in AI Mode, with Drive and the Gemini app following in the coming weeks. These apps join Gmail, Calendar, and Photos in delivering tailored responses with your personal context. | [Google, A more tailored Google Search that's uniquely yours](https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/) |
 | Edition 60, 2026-11-14 | [Intelligent Eyewear](https://deployedbyai.com/log/4c0d7d5ba6e1/intelligent-eyewear/?k=repo) | Pre-orders begin for Intelligent Eyewear collections from Gentle Monster and Warby Parker, with Gentle Monster starting at <span>$</span>449 and Warby Parker starting at <span>$</span>395, available in stores and online on December 10. | [Google, See our intelligent eyewear lineup and pre-order your pair](https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/) |
 | Edition 58, 2026-10-31 | [Google Fitbit Edge](https://deployedbyai.com/log/ea079bc054d4/google-fitbit-edge/?k=repo) | Google Fitbit Edge is on shelves now with the largest, brightest tracker display and a new screen design, physical side buttons, and a wrist-contoured shape with accessories. | [Google, Google Fitbit Edge: On shelves now](https://blog.google/products-and-platforms/devices/fitbit/google-fitbit-edge-on-shelves-now/) |
 | Edition 56, 2026-10-17 | [Android Earthquake Alerts](https://deployedbyai.com/log/38761b10a38c/android-earthquake-alerts/?k=repo) | Android Earthquake Alerts has expanded from 98 countries and regions to more than 200, after sending over one billion alerts since 2021. | [Google, Android earthquake alerts now available in more than 200 regions](https://blog.google/products-and-platforms/platforms/android/android-earthquake-alerts-expansion-2026/) |

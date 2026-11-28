@@ -13,16 +13,16 @@ The record lists its model pages on [its model index](https://deployedbyai.com/l
 | [GPT-6.2 Astra](gpt-6-2-astra.md) | 10 | 10 | [page](https://deployedbyai.com/log/model/dab7b4288a18/gpt-6-2-astra/?k=repo) |
 | [GPT-6.2 Sol](gpt-6-2-sol.md) | 10 | 10 | [page](https://deployedbyai.com/log/model/7988486ea6ec/gpt-6-2-sol/?k=repo) |
 | [Claude Haiku 5.5](claude-haiku-5-5.md) | 11 | 9 | [page](https://deployedbyai.com/log/model/0b47278aeb76/claude-haiku-5-5/?k=repo) |
+| [Claude Sonnet 5.5](claude-sonnet-5-5.md) | 11 | 9 | [page](https://deployedbyai.com/log/model/f866b108c73a/claude-sonnet-5-5/?k=repo) |
 | [GPT-6.1](gpt-6-1.md) | 10 | 9 | [page](https://deployedbyai.com/log/model/cc1fc49df374/gpt-6-1/?k=repo) |
-| [Claude Sonnet 5.5](claude-sonnet-5-5.md) | 10 | 8 | [page](https://deployedbyai.com/log/model/f866b108c73a/claude-sonnet-5-5/?k=repo) |
 | [Gemini 4 Hydrogen](gemini-4-hydrogen.md) | 10 | 8 | [page](https://deployedbyai.com/log/model/574998c1c9df/gemini-4-hydrogen/?k=repo) |
 | [Gemini 4 Neon](gemini-4-neon.md) | 9 | 8 | [page](https://deployedbyai.com/log/model/4d688e3a3ec1/gemini-4-neon/?k=repo) |
 | [GPT-6.1 Terra](gpt-6-1-terra.md) | 9 | 8 | [page](https://deployedbyai.com/log/model/8ceb74094866/gpt-6-1-terra/?k=repo) |
 | [GPT-6.1 Sol](gpt-6-1-sol.md) | 8 | 7 | [page](https://deployedbyai.com/log/model/93e8b53bdb07/gpt-6-1-sol/?k=repo) |
 | [Muse Spark Open](muse-spark-open.md) | 8 | 7 | [page](https://deployedbyai.com/log/model/cf8d39ffbef8/muse-spark-open/?k=repo) |
+| [Nano Banana 2.1](nano-banana-2-1.md) | 7 | 7 | [page](https://deployedbyai.com/log/model/f81c9a91e7d0/nano-banana-2-1/?k=repo) |
 | [Kimi K3.1](kimi-k3-1.md) | 10 | 6 | [page](https://deployedbyai.com/log/model/ee78bb2e64c3/kimi-k3-1/?k=repo) |
 | [Claude Opus 5.5](claude-opus-5-5.md) | 8 | 6 | [page](https://deployedbyai.com/log/model/2ad9765b2b79/claude-opus-5-5/?k=repo) |
-| [Nano Banana 2.1](nano-banana-2-1.md) | 6 | 6 | [page](https://deployedbyai.com/log/model/f81c9a91e7d0/nano-banana-2-1/?k=repo) |
 | [Nemotron 3.5 Super VL](nemotron-3-5-super-vl.md) | 6 | 6 | [page](https://deployedbyai.com/log/model/6ab574eda2e8/nemotron-3-5-super-vl/?k=repo) |
 | [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md) | 7 | 5 | [page](https://deployedbyai.com/log/model/2a4b7fb26960/deepseek-v4-1-flash/?k=repo) |
 | [Mistral Large 4](mistral-large-4.md) | 7 | 5 | [page](https://deployedbyai.com/log/model/5f2749c5e6a7/mistral-large-4/?k=repo) |
@@ -39,6 +39,7 @@ The record lists its model pages on [its model index](https://deployedbyai.com/l
 | [GPT-6 Sol](gpt-6-sol.md) | 3 | 3 | [page](https://deployedbyai.com/log/model/bb62baad3c2d/gpt-6-sol/?k=repo) |
 | [Hy4](hy4.md) | 3 | 3 | [page](https://deployedbyai.com/log/model/a18c34e127fa/hy4/?k=repo) |
 | [Hy4-flash](hy4-flash.md) | 3 | 3 | [page](https://deployedbyai.com/log/model/ebb977e53649/hy4-flash/?k=repo) |
+| [Inkling 2 Mini](inkling-2-mini.md) | 3 | 3 | [page](https://deployedbyai.com/log/model/09accfa087ee/inkling-2-mini/?k=repo) |
 | [Kimi K3](kimi-k3.md) | 3 | 3 | [page](https://deployedbyai.com/log/model/aabd1a8a869c/kimi-k3/?k=repo) |
 | [MiniMax M3.1](minimax-m3-1.md) | 3 | 3 | [page](https://deployedbyai.com/log/model/a8102f0295b7/minimax-m3-1/?k=repo) |
 | [GPT-5.6](gpt-5-6.md) | 6 | 2 | [page](https://deployedbyai.com/log/model/51091689d3e4/gpt-5-6/?k=repo) |
@@ -60,7 +61,6 @@ The record lists its model pages on [its model index](https://deployedbyai.com/l
 | [GPT-5.1 Codex Max](gpt-5-1-codex-max.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/006dbb210ba1/gpt-5-1-codex-max/?k=repo) |
 | [GPT-6 Astra](gpt-6-astra.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/482de1f0f4b1/gpt-6-astra/?k=repo) |
 | [Grok 4.6](grok-4-6.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/e4d4500ffc4f/grok-4-6/?k=repo) |
-| [Inkling 2 Mini](inkling-2-mini.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/09accfa087ee/inkling-2-mini/?k=repo) |
 | [MiniMax M2.5](minimax-m2-5.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/5bea07317137/minimax-m2-5/?k=repo) |
 | [Muse Ember](muse-ember.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/5445ce070625/muse-ember/?k=repo) |
 | [Muse Wonder](muse-wonder.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/8bcaef523a9b/muse-wonder/?k=repo) |

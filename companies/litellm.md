@@ -1,6 +1,6 @@
 # LiteLLM in The Deploy Log
 
-49 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to November 26, 2026.
+50 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to November 27, 2026.
 
 The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/log/company/e6e88af05f6d/litellm/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-11-27 | [LiteLLM 1.108.20 LTS](https://deployedbyai.com/log/c9fbd0598b9f/litellm-1-108-20-lts/?k=repo) | LiteLLM 1.108.20 LTS ships 7 PRs with 3 fixes: Anthropic non-string tool\_call\_id handling, Responses API stream usage billing, and GET /audit 500s. | [LiteLLM, LiteLLM 1.108.20 LTS](https://github.com/BerriAI/litellm/releases/tag/v1.108.20) |
 | 2026-11-26 | [LiteLLM v1.108.19](https://deployedbyai.com/log/92ca3c09e78c/litellm-v1-108-19/?k=repo) | LiteLLM v1.108.19 ships streaming, Anthropic, Azure, Gemini and Perplexity fixes plus Volcengine Ark Seedream image generation, editing and pricing. | [LiteLLM, LiteLLM v1.108.19](https://github.com/BerriAI/litellm/releases/tag/v1.108.19) |
 | 2026-11-25 | [LiteLLM v1.108.18](https://deployedbyai.com/log/0a9468c36964/litellm-v1-108-18/?k=repo) | LiteLLM v1.108.18 ships LTS-branch fixes and backports, including ElevenLabs scribe\_v2\_realtime transcription, Meta Muse models on Vertex AI, and Z.ai reasoning\_effort support. | [LiteLLM, LiteLLM v1.108.18](https://github.com/BerriAI/litellm/releases/tag/v1.108.18) |
 | 2026-11-25 | [LiteLLM v1.111.0](https://deployedbyai.com/log/ff9b1e38790b/litellm-v1-111-0/?k=repo) | LiteLLM v1.111.0 adds claude-fable-5-2 on Anthropic, Azure AI and Vertex AI plus GovCloud Bedrock cost rows, OpenSearch index pass-through and auth access groups. | [LiteLLM, LiteLLM v1.111.0](https://github.com/BerriAI/litellm/releases/tag/v1.111.0) |

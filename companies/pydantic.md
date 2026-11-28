@@ -1,6 +1,6 @@
 # Pydantic in The Deploy Log
 
-27 rows in The Deploy Log are filed under Pydantic. Every one carries a publisher's date, from September 25, 2026 to November 26, 2026.
+28 rows in The Deploy Log are filed under Pydantic. Every one carries a publisher's date, from September 25, 2026 to November 27, 2026.
 
 The same rows are on [the Pydantic page of the record](https://deployedbyai.com/log/company/49425b50f21d/pydantic/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Pydantic page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-11-27 | [Pydantic AI v2.77.0](https://deployedbyai.com/log/2c56451dfccb/pydantic-ai-v2-77-0/?k=repo) | Pydantic AI v2.77.0 adds SQLite, Postgres and MongoDB ConversationStore backends, cross-provider thinking summaries, and a compact\_history() hook with compaction stream events. | [Pydantic, Pydantic AI v2.77.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0) |
 | 2026-11-26 | [Pydantic AI v2.76.0](https://deployedbyai.com/log/b1a3f73813a2/pydantic-ai-v2-76-0/?k=repo) | Pydantic AI v2.76.0 adds mid-session tool updates for realtime sessions, DeprecatedModelWarning for gemini-2.5-pro and gemini-2.5-flash, and /computer-use desktop sandboxes in Pax. | [Pydantic, Pydantic AI v2.76.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.76.0) |
 | 2026-11-25 | [Pydantic AI v2.75.0](https://deployedbyai.com/log/9a87eab58cd6/pydantic-ai-v2-75-0/?k=repo) | Pydantic AI v2.75.0 raises ModelEmptyResponseError and ModelInvalidResponseError so FallbackModel falls back, and resolves Pax permissions approvals through a token-taking handler. | [Pydantic, Pydantic AI v2.75.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.75.0) |
 | 2026-11-24 | [Pydantic AI v2.72.0](https://deployedbyai.com/log/22c99bdfde26/pydantic-ai-v2-72-0/?k=repo) | Pydantic AI v2.72.0 adds DeprecatedModelWarning, Agent.override capabilities, RealtimeSession.append\_voice\_instructions for GPT-Live, and raises the openai floor to 3.50.0. | [Pydantic, Pydantic AI v2.72.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.72.0) |
