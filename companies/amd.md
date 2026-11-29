@@ -1,6 +1,6 @@
 # AMD in The Deploy Log
 
-7 rows in The Deploy Log are filed under AMD. Every one carries a publisher's date, from October 5, 2026 to November 17, 2026.
+8 rows in The Deploy Log are filed under AMD. Every one carries a publisher's date, from October 5, 2026 to November 29, 2026.
 
 The same rows are on [the AMD page of the record](https://deployedbyai.com/log/company/d916c9b502ed/amd/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the AMD page of the record](https://deployedbyai.com/log/c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-11-29 | [GAIA v0.27.0](https://deployedbyai.com/log/1eaf5da9839a/gaia-v0-27-0/?k=repo) | GAIA v0.27.0 adds gaiacpp, a native agent binary for Windows, Linux and macOS, defaults PCs with 16 GB or less to Qwen3.5-2B, and adds an encrypted credential vault. | [AMD, GAIA v0.27.0](https://github.com/amd/gaia/releases/tag/v0.27.0) |
 | 2026-11-17 | [GAIA v0.26.0](https://deployedbyai.com/log/3b3db5baf69f/gaia-v0-26-0/?k=repo) | GAIA v0.26.0 ships faster first replies, Gmail and calendar tools, long recording analysis, Discord messaging, and a gaia-cli terminal UI. | [AMD, GAIA v0.26.0](https://github.com/amd/gaia/releases/tag/v0.26.0) |
 | 2026-11-12 | [AMD Life Science 26.08](https://deployedbyai.com/log/aae7c97e9df8/amd-life-science-26-08/?k=repo) | AMD Life Science 26.08 delivers a GPU-accelerated medical imaging stack on AMD Instinct GPUs with hipCIM, MONAI, and MONAILabel. | [AMD, AMD Life Science 26.08](https://rocm.blogs.amd.com/artificial-intelligence/rocm-ls-2608/README.html) |
 | 2026-11-10 | [6th Gen AMD EPYC SP7 Processors](https://deployedbyai.com/log/8d418a523a20/6th-gen-amd-epyc-sp7-processors/?k=repo) | 6th Gen AMD EPYC SP7 server processors are generally available and shipping from leading server OEMs and ODMs. | [AMD, 6th Gen AMD EPYC SP7 Processors](https://ir.amd.com/news-events/press-releases/detail/1305/amd-showcases-6th-gen-amd-epyc-processors-to-lead-next-era-of-ai-and-enterprise-computing) |

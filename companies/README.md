@@ -68,11 +68,11 @@ Of the 167 companies the record files a row under, 114 have a page there, and ea
 | [GitLab](gitlab.md) | 9 | 9 | 2026-10-02 | 2026-11-25 | [page](https://deployedbyai.com/log/company/3f8bdd05fc0e/gitlab/?k=repo) |
 | [Meta](meta.md) | 9 | 8 | 2026-10-09 | 2026-11-26 | [page](https://deployedbyai.com/log/company/50c5556ca53b/meta/?k=repo) |
 | [vLLM](vllm.md) | 9 | 7 | 2026-09-22 | 2026-11-22 | [page](https://deployedbyai.com/log/company/c69431b9c427/vllm/?k=repo) |
+| [AMD](amd.md) | 8 | 8 | 2026-10-05 | 2026-11-29 | [page](https://deployedbyai.com/log/company/d916c9b502ed/amd/?k=repo) |
 | [LiveKit](livekit.md) | 8 | 8 | 2026-10-01 | 2026-11-25 | [page](https://deployedbyai.com/log/company/1586f3da8be9/livekit/?k=repo) |
 | [Neon](neon.md) | 8 | 8 | 2026-10-02 | 2026-11-27 | [page](https://deployedbyai.com/log/company/010df784046c/neon/?k=repo) |
 | [SAP](sap.md) | 8 | 8 | 2026-10-07 | 2026-11-03 | [page](https://deployedbyai.com/log/company/91948941b16c/sap/?k=repo) |
 | [Sentry](sentry.md) | 8 | 8 | 2026-09-29 | 2026-11-20 | [page](https://deployedbyai.com/log/company/da9aabd85ea4/sentry/?k=repo) |
-| [AMD](amd.md) | 7 | 7 | 2026-10-05 | 2026-11-17 | [page](https://deployedbyai.com/log/company/d916c9b502ed/amd/?k=repo) |
 | [CoreWeave](coreweave.md) | 7 | 7 | 2026-10-01 | 2026-11-10 | [page](https://deployedbyai.com/log/company/2b7c4e611a04/coreweave/?k=repo) |
 | [MLX-VLM](mlx-vlm.md) | 7 | 7 | 2026-09-28 | 2026-11-23 | [page](https://deployedbyai.com/log/company/3d4b8352ba97/mlx-vlm/?k=repo) |
 | [Prime Intellect](prime-intellect.md) | 7 | 7 | 2026-10-04 | 2026-10-15 | [page](https://deployedbyai.com/log/company/92993448e2f8/prime-intellect/?k=repo) |
