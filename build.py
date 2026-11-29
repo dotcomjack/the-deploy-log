@@ -196,6 +196,21 @@ def listed(r):
     return r.get("published_date") or r.get("edition_date")
 
 
+def row_day(r):
+    """The day the record files a row under, its rowDay (dcj-newsletter src/publisher/day.ts), by which the record's
+    week and month pages list it: a wire row's publisher's date; a row an edition carried, that edition's date, even
+    where the row keeps its publisher's date too; with neither, the New York day the row entered the record. On
+    2026-11-28 edition 62 carried Inkling 2 Mini on Ollama, published 2026-11-21, and the record's week of 23 November
+    lists it, so a week or a month here files rows by this day and never by listed()."""
+    if not r.get("kind"):
+        sys.exit(f"row {r.get('row_key')} carries no kind, so the day the record files it under cannot be read")
+    if r["kind"] == "backfill" and r.get("published_date"):
+        return r["published_date"][:10]
+    if r.get("edition_date"):
+        return r["edition_date"][:10]
+    return added_et(r).date().isoformat()
+
+
 def iso_week(day):
     y, w, _ = datetime.date.fromisoformat(day).isocalendar()
     return f"{y}-W{w:02d}"
@@ -478,6 +493,10 @@ def validate(d, today):
         sys.exit("data.json has no rows")
     if not all(re.fullmatch(r"\d{4}-\d{2}-\d{2}", listed(r) or "") for r in rows):
         sys.exit("a row has no ISO date")
+    # The README says a row is filed by its edition's date where an edition carried it and otherwise by its
+    # publisher's: a row filed by the day it entered the record instead would make that sentence untrue.
+    if any(row_day(r) not in (r.get("edition_date"), r.get("published_date")) for r in rows):
+        sys.exit("a row is filed by the day it entered the record, which the README's rule does not say")
     if not all(r.get("source_url") and r.get("record_url") for r in rows):
         sys.exit("a row has no source_url or record_url")
     # An edition that carries a wire row keeps the publisher's date on it (8 rows in edition 57, 2026-10-24); it is
@@ -617,6 +636,16 @@ def placed_line(n, where=""):
             f"that carried them, which is not the day they shipped.")
 
 
+def carried_line(n):
+    """What stands over a week's table of rows an edition of that week carried with a publisher's date in another
+    week: the week lists them by the edition, as the record's own week page does, and both dates are in the row."""
+    if n == 1:
+        return ("1 row carries a publisher's date in another week and is listed in this week by the date of the "
+                "edition that carried it.")
+    return (f"{num(n)} rows carry a publisher's date in another week and are listed in this week by the date of the "
+            f"edition that carried them.")
+
+
 def ahead_line(n, page=False):
     """How many rows carry a publisher's date that has not come: over their table on a page, or in the README's
     paragraph about the record, where it is left out when there is none."""
@@ -745,7 +774,7 @@ def reconcile(out, rows, cfile, today, mfile=None):
             sys.exit(f"{path} is not a page under weeks/, companies/ or models/")
     own = {f"companies/{f}": [r for r in rows if r["company"] == c] for c, f in cfile.items()}
     own.update({f"models/{f}": [r for r in rows if i in (r.get("models") or [])] for i, f in (mfile or {}).items()})
-    own.update({p: [r for r in rows if iso_week(listed(r)) == p[6:-3]]
+    own.update({p: [r for r in rows if iso_week(row_day(r)) == p[6:-3]]
                 for p in out if p.startswith("weeks/") and p != "weeks/README.md"})
     late = sorted({r["published_date"] for r in rows if ahead(r, today)})
     for path, text in out.items():
@@ -798,7 +827,7 @@ def pages(rows, locs, companies, today, models=None):
     under the record's own words for it, undated."""
     models = models or {}
     by_company = Counter(r["company"] for r in rows)
-    by_week = Counter(iso_week(listed(r)) for r in rows)
+    by_week = Counter(iso_week(row_day(r)) for r in rows)
     by_model = Counter(i for r in rows for i in dict.fromkeys(r.get("models") or []))
     cfile = company_files(companies, by_company)
     # A model whose name carries a dash has no page here, as a company's does not: its heading would carry it.
@@ -806,7 +835,7 @@ def pages(rows, locs, companies, today, models=None):
                           ("model", "models"))
     nameable = lambda r: not any(d in r["company"] for d in DASHES)
     # Zero padded, so this is oldest first. A week with no row whose company can be named has no opening to print.
-    weeks = sorted(w for w in {iso_week(listed(r)) for r in rows if nameable(r)} if f"{BASE}week/{w}/" in locs)
+    weeks = sorted(w for w in {iso_week(row_day(r)) for r in rows if nameable(r)} if f"{BASE}week/{w}/" in locs)
     newest = lambda day: -datetime.date.fromisoformat(day).toordinal()
     by_name = lambda r: (r["company"].casefold(), r["company"], r["subject"], r["row_key"])
     firm = lambda r: (plink(r["company"], f"../companies/{cfile[r['company']]}") if r["company"] in cfile
@@ -827,10 +856,14 @@ def pages(rows, locs, companies, today, models=None):
 
     for i, wk in enumerate(weeks):
         monday, sunday = week_days(wk)
-        every = [r for r in rows if iso_week(listed(r)) == wk]
+        every = [r for r in rows if iso_week(row_day(r)) == wk]
         mine = [r for r in every if nameable(r)]
         more = [r["row_key"] for r in every if not nameable(r)]
         dated, late, placed, left = parts(mine)
+        # A row an edition of this week carried keeps its publisher's date, which may fall in another week: it is
+        # listed here, where the record's week page lists it, beside both dates and under no day of another week.
+        other = [r for r in dated if iso_week(r["published_date"]) != wk]
+        dated = [r for r in dated if iso_week(r["published_date"]) == wk]
         same = "The same rows are on " + plink("this week's page of the record", keyed(f"{BASE}week/{wk}/")) + "."
         # The nearest week with a page here, which is not always the week next to this one.
         for label, near in (("Before it", weeks[i - 1:i]), ("After it", weeks[i + 1:i + 2])):
@@ -849,6 +882,11 @@ def pages(rows, locs, companies, today, models=None):
         if late:
             text += ["## Undated until its day", "", ahead_line(len(late), True), ""] + table(
                 ("Company",) + ROW, [f"| {firm(r)} | {cells(r)} |" for r in sorted(late, key=by_name)])
+        if other:
+            other.sort(key=lambda r: (newest(r["edition_date"]), newest(r["published_date"])) + by_name(r))
+            text += ["## Published in another week", "", carried_line(len(other)), ""] + table(
+                ("Edition", "Published", "Company") + ROW,
+                [f"| {edition(r)} | {r['published_date']} | {firm(r)} | {cells(r)} |" for r in other])
         if placed:
             placed.sort(key=lambda r: (newest(r["edition_date"]),) + by_name(r))
             text += ["## Placed by their edition", "", placed_line(len(placed), " in this week"), ""] + table(
@@ -908,7 +946,7 @@ def pages(rows, locs, companies, today, models=None):
         out[f"models/{file}"] = "\n".join(text)
 
     if weeks:
-        pub_week = Counter(iso_week(r["published_date"]) for r in rows if r.get("published_date"))
+        pub_week = Counter(iso_week(row_day(r)) for r in rows if r.get("published_date"))
         lines = []
         for wk in reversed(weeks):
             monday, sunday = week_days(wk)
@@ -974,7 +1012,8 @@ def selftest_pages():
     in a cell, an opening at a count of one, a link, a file name, a sum, or a file left behind."""
     def row(n, company, subject, pub=None, ed=None, shipped=None, source="Src", url=None):
         key = f"{n:012x}"
-        return {"row_key": key, "company": company, "subject": subject, "published_date": pub,
+        return {"row_key": key, "kind": "backfill" if ed is None else "edition_row", "company": company,
+                "subject": subject, "published_date": pub,
                 "what_shipped": f"{subject} shipped." if shipped is None else shipped, "source": source,
                 "edition_n": ed and ed[0], "edition_date": ed and ed[1], "source_url": f"http://example.com/{n}",
                 "record_url": url or f"{BASE}{key}/x/?k=data"}
@@ -1203,6 +1242,17 @@ def selftest_pages():
     except SystemExit as e:
         return checks + [("the pages build from rows dated ahead and reconcile", False, str(e.code))]
     l45, lalpha, w46 = late["weeks/2026-W45.md"], late["companies/alpha.md"], only["weeks/2026-W46.md"]
+    # 2026-11-28: edition 62 carried Inkling 2 Mini on Ollama, published 2026-11-21 (W47), and the record's own week of
+    # 23 November lists it (rowDay). Filed by its publisher's date here, it sat one week early: weeks/2026-W47.md held
+    # 487 rows under "The same rows are on this week's page of the record", which held 486.
+    carried_rows = [row(31, "Alpha", "Alpha wire", "2026-11-03"),
+                    row(32, "Beta", "Beta carried", "2026-10-28", ed=(59, "2026-11-07"))]
+    try:
+        carried = pages(carried_rows, {BASE, f"{BASE}week/2026-W44/", f"{BASE}week/2026-W45/"}, hubs_,
+                        datetime.date(2026, 11, 8))[0]
+    except SystemExit as e:
+        return checks + [("the pages build from a row an edition carried from an earlier week", False, str(e.code))]
+    c45 = carried.get("weeks/2026-W45.md", "")
     one_ahead = ("1 row carries a publisher's date that has not yet come in New York. The record prints no date for "
                  "it until that day, and neither does this page.")
     unprinted = lambda text: "2026-11-05" not in text and "November 5, 2026" not in text
@@ -1236,6 +1286,22 @@ def selftest_pages():
          and f"| [2026-W45](2026-W45.md) (in progress) | 2026-11-02 to 2026-11-08 | 4 | 3 | [page]({BASE}week/"
              f"2026-W45/?k=repo) |" in late["weeks/README.md"].split("\n"),
          [s for s in late["companies/README.md"].split("\n") if s.startswith("| [Alpha]")]),
+        ("a row an edition carried is filed in its edition's week, as the record's week page files it (rowDay), "
+         "under no day heading of another week, beside its edition and its publisher's date",
+         "weeks/2026-W44.md" not in carried and heads(c45) == ["Tuesday, November 3, 2026", "Published in another week"]
+         and "1 row carries a publisher's date in another week and is listed in this week by the date of the edition "
+             "that carried it." in c45.split("\n")
+         and any(s.startswith("| Edition 59, 2026-11-07 | 2026-10-28 | [Beta](../companies/") and "[Beta carried]("
+                 f"{rec(32)})" in s for s in c45.split("\n"))
+         and c45.split("\n")[2].startswith("2 rows are listed for November 2 to 8, 2026 in The Deploy Log, from 2 "
+                                            "companies.")
+         and f"| [2026-W45](2026-W45.md) (in progress) | 2026-11-02 to 2026-11-08 | 2 | 2 | [page]({BASE}week/"
+             f"2026-W45/?k=repo) |" in carried.get("weeks/README.md", "").split("\n"),
+         (sorted(carried), heads(c45), c45.split("\n")[2:3])),
+        ("a row with no kind stops the build: the day the record files it under cannot be read without it",
+         stops(lambda: row_day({"row_key": "x", "published_date": "2026-11-03", "edition_date": None}))
+         == "row x carries no kind, so the day the record files it under cannot be read",
+         "did not stop"),
         ("a week whose only row is dated ahead still gets its page, with no day heading",
          heads(w46) == ["Undated until its day"] and one_ahead in w46.split("\n")
          and w46.split("\n")[2] == "1 row is listed for November 9 to 15, 2026 in The Deploy Log, from 1 company. "
@@ -1629,7 +1695,7 @@ def readme(d, served, today, paged, locs, lanes, companies, names, tools, releas
     url = d["url"]
     pub = [r for r in rows if r.get("published_date")]
     # A day that has not come in New York is printed nowhere: the range and the newest week end on one that has.
-    days = sorted(listed(r) for r in rows if not ahead(r, today))
+    days = sorted(row_day(r) for r in rows if not ahead(r, today))
     undated = ahead_line(sum(1 for r in rows if ahead(r, today)))
     by_company = Counter(r["company"] for r in rows)
     hub = lambda u: u if u in locs else None
@@ -1639,7 +1705,7 @@ def readme(d, served, today, paged, locs, lanes, companies, names, tools, releas
     open_week = monday <= today <= sunday
 
     wk = iso_week(monday.isoformat())
-    week_rows = [r for r in rows if iso_week(listed(r)) == wk]
+    week_rows = [r for r in rows if iso_week(row_day(r)) == wk]
     week_pub = sum(1 for r in week_rows if r.get("published_date"))
     wc = Counter(r["company"] for r in week_rows)
     title = f"What shipped in AI, week of {long_date(monday)}"
@@ -1652,8 +1718,8 @@ def readme(d, served, today, paged, locs, lanes, companies, names, tools, releas
     record = ["## The record", "",
            f"The record holds {num(total)} rows, {num(len(pub))} with a publisher's date, "
            f"{num(total - len(pub))} placed by their edition, from {num(len(by_company))} companies. "
-           f"Rows are listed from {long_date(days[0])} to {long_date(days[-1])}, each by its publisher's date "
-           f"or, where the record carries none, its edition's date. {undated + ' ' if undated else ''}The newest row "
+           f"Rows are listed from {long_date(days[0])} to {long_date(days[-1])}, each by the date of the edition that "
+           f"carried it or, where no edition did, its publisher's date. {undated + ' ' if undated else ''}The newest row "
            f"entered the record on "
            f"{long_date(max(added_et(r) for r in rows).date())} (ET). Every row carries `source_url`, the "
            f"publisher's own page, and `record_url`, its page in the record at {url}", ""]
@@ -1729,12 +1795,13 @@ def readme(d, served, today, paged, locs, lanes, companies, names, tools, releas
         out.append(f"| {link(c, companies.get(c))} | {num(by_company[c])} | {num(len(ds))} | {first} | {last} |")
     out.append("")
 
-    by_week = Counter(iso_week(listed(r)) for r in rows)
-    pub_week = Counter(iso_week(r["published_date"]) for r in pub)
+    by_week = Counter(iso_week(row_day(r)) for r in rows)
+    pub_week = Counter(iso_week(row_day(r)) for r in pub)
     weeks = [monday - datetime.timedelta(weeks=i) for i in range(8)]
     out += ["## Rows per week, the 8 newest ISO weeks", "",
-            "A row counts in the Monday to Sunday week of its listed date: its publisher's date, or its "
-            "edition's date where the record carries none. The newest week is the one holding the newest listed date.",
+            "A row counts in the Monday to Sunday week of its listed date: the date of the edition that carried it, "
+            "or its publisher's date where no edition did, as the record's own week pages count it. The newest week "
+            "is the one holding the newest listed date.",
             "",
             "| Week | Monday to Sunday | Rows | With a publisher's date | Placed by their edition |",
             "|---|---|---:|---:|---:|"]
@@ -1746,8 +1813,8 @@ def readme(d, served, today, paged, locs, lanes, companies, names, tools, releas
                    f"{num(by_week[w] - pub_week[w])} |")
     out.append("")
 
-    by_month = Counter(listed(r)[:7] for r in rows)
-    month_pub = Counter(r["published_date"][:7] for r in pub)
+    by_month = Counter(row_day(r)[:7] for r in rows)
+    month_pub = Counter(row_day(r)[:7] for r in pub)
     out += ["## Rows per month", "", "A row counts in the month of its listed date, as above.", "",
             "| Month | Rows | With a publisher's date | Placed by their edition |", "|---|---:|---:|---:|"]
     for m in sorted(by_month, reverse=True):
