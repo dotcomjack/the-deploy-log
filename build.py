@@ -494,9 +494,10 @@ def validate(d, today):
     if not all(re.fullmatch(r"\d{4}-\d{2}-\d{2}", listed(r) or "") for r in rows):
         sys.exit("a row has no ISO date")
     # The README says a row is filed by its edition's date where an edition carried it and otherwise by its
-    # publisher's: a row filed by the day it entered the record instead would make that sentence untrue.
-    if any(row_day(r) not in (r.get("edition_date"), r.get("published_date")) for r in rows):
-        sys.exit("a row is filed by the day it entered the record, which the README's rule does not say")
+    # publisher's: a row rowDay files by another day (the day it entered the record, or a wire row's publisher's
+    # date beside an edition it also carried) would make that sentence untrue, so it stops the build.
+    if any(row_day(r) != (r.get("edition_date") or r.get("published_date")) for r in rows):
+        sys.exit("a row is filed by a day other than the README's rule names: its edition's date, else its publisher's")
     if not all(r.get("source_url") and r.get("record_url") for r in rows):
         sys.exit("a row has no source_url or record_url")
     # An edition that carries a wire row keeps the publisher's date on it (8 rows in edition 57, 2026-10-24); it is
@@ -1232,6 +1233,11 @@ def selftest_pages():
         ("2026-11-05", "Undated until its day"), ("2026-11-04", "Published Wednesday 4 Nov 2026"),
         ("2026-11-05", "Published Thursday 5 Nov 2026"), ("2026-11-04", "Undated until its day"))]
     refused = "a date_label does not match the row's date"
+    # A wire row (kind backfill) that also carried an edition is filed by its publisher's date (rowDay), so the README's
+    # "by the date of the edition that carried it" would be untrue of it: refused, never printed (review P3, 2026-11-29).
+    both = labelled(("2026-11-04", "Published Wednesday 4 Nov 2026"))
+    both["rows"][0].update(edition_n=59, edition_date="2026-11-07")
+    filed_by = stops(lambda: validate(both, today))
     late_rows = [row(11, "Alpha", "Alpha come", "2026-11-03"), row(12, "Alpha", "Alpha late", "2026-11-05"),
                  row(13, "Alpha", "Alpha placed", ed=(59, "2026-11-07")), row(14, "Beta", "Beta come", "2026-11-04"),
                  row(15, "Alpha", "Alpha older", "2026-10-13")]
@@ -1298,6 +1304,9 @@ def selftest_pages():
          and f"| [2026-W45](2026-W45.md) (in progress) | 2026-11-02 to 2026-11-08 | 2 | 2 | [page]({BASE}week/"
              f"2026-W45/?k=repo) |" in carried.get("weeks/README.md", "").split("\n"),
          (sorted(carried), heads(c45), c45.split("\n")[2:3])),
+        ("a row filed by a day other than its edition's, else its publisher's, stops the build: the README names that "
+         "rule", filed_by == "a row is filed by a day other than the README's rule names: its edition's date, else its "
+         "publisher's", filed_by),
         ("a row with no kind stops the build: the day the record files it under cannot be read without it",
          stops(lambda: row_day({"row_key": "x", "published_date": "2026-11-03", "edition_date": None}))
          == "row x carries no kind, so the day the record files it under cannot be read",
