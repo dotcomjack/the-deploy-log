@@ -1,6 +1,6 @@
 # The Deploy Log, company by company
 
-Of the 167 companies the record files a row under, 113 have a page there, and each is listed here, by rows, then by name. The rows of the others are in `data.csv`.
+Of the 167 companies the record files a row under, 114 have a page there, and each is listed here, by rows, then by name. The rows of the others are in `data.csv`.
 
 | Company | Rows | With a publisher's date | First | Latest | In the record |
 |---|---:|---:|---|---|---|
@@ -8,7 +8,7 @@ Of the 167 companies the record files a row under, 113 have a page there, and ea
 | [Vercel](vercel.md) | 343 | 142 | 2025-09-18 | 2026-11-24 | [page](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/?k=repo) |
 | [Amazon Web Services](amazon-web-services.md) | 322 | 313 | 2026-09-16 | 2026-11-27 | [page](https://deployedbyai.com/log/company/7bfc964582ce/amazon-web-services/?k=repo) |
 | [Anthropic](anthropic.md) | 273 | 228 | 2025-10-16 | 2026-11-25 | [page](https://deployedbyai.com/log/company/38efbad8cd2a/anthropic/?k=repo) |
-| [LangChain](langchain.md) | 142 | 141 | 2026-09-20 | 2026-11-26 | [page](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo) |
+| [LangChain](langchain.md) | 144 | 143 | 2026-09-20 | 2026-11-28 | [page](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo) |
 | [GitHub](github.md) | 134 | 121 | 2026-09-17 | 2026-11-27 | [page](https://deployedbyai.com/log/company/057e2e5f0d0b/github/?k=repo) |
 | [Hugging Face](hugging-face.md) | 113 | 63 | 2025-09-17 | 2026-11-26 | [page](https://deployedbyai.com/log/company/45f89a539985/hugging-face/?k=repo) |
 | [Databricks](databricks.md) | 105 | 105 | 2026-09-22 | 2026-11-26 | [page](https://deployedbyai.com/log/company/9def70023d9f/databricks/?k=repo) |
@@ -18,9 +18,9 @@ Of the 167 companies the record files a row under, 113 have a page there, and ea
 | [NVIDIA](nvidia.md) | 62 | 56 | 2026-08-20 | 2026-11-24 | [page](https://deployedbyai.com/log/company/c0c1c2efa10a/nvidia/?k=repo) |
 | [Google Workspace](google-workspace.md) | 60 | 45 | 2026-08-28 | 2026-11-24 | [page](https://deployedbyai.com/log/company/d690a81815c8/google-workspace/?k=repo) |
 | [OpenRouter](openrouter.md) | 53 | 53 | 2026-09-25 | 2026-11-26 | [page](https://deployedbyai.com/log/company/2cc19bb941af/openrouter/?k=repo) |
+| [LiteLLM](litellm.md) | 52 | 52 | 2026-09-22 | 2026-11-28 | [page](https://deployedbyai.com/log/company/e6e88af05f6d/litellm/?k=repo) |
 | [Microsoft](microsoft.md) | 52 | 50 | 2026-09-28 | 2026-11-24 | [page](https://deployedbyai.com/log/company/28257922d62c/microsoft/?k=repo) |
 | [Qwen](qwen.md) | 52 | 52 | 2026-09-29 | 2026-11-28 | [page](https://deployedbyai.com/log/company/abb905e81511/qwen/?k=repo) |
-| [LiteLLM](litellm.md) | 50 | 50 | 2026-09-22 | 2026-11-27 | [page](https://deployedbyai.com/log/company/e6e88af05f6d/litellm/?k=repo) |
 | [Microsoft Azure](microsoft-azure.md) | 48 | 48 | 2026-09-21 | 2026-11-24 | [page](https://deployedbyai.com/log/company/1d25b33b529f/microsoft-azure/?k=repo) |
 | [Mistral](mistral.md) | 40 | 28 | 2026-03-31 | 2026-11-24 | [page](https://deployedbyai.com/log/company/72d07fed89b4/mistral/?k=repo) |
 | [Langfuse](langfuse.md) | 38 | 38 | 2026-09-25 | 2026-11-26 | [page](https://deployedbyai.com/log/company/52628f607201/langfuse/?k=repo) |
@@ -106,6 +106,7 @@ Of the 167 companies the record files a row under, 113 have a page there, and ea
 | [Arize](arize.md) | 3 | 3 | 2026-09-28 | 2026-11-02 | [page](https://deployedbyai.com/log/company/b282770ef521/arize/?k=repo) |
 | [ByteDance Seed](bytedance-seed.md) | 3 | 3 | 2026-11-05 | 2026-11-06 | [page](https://deployedbyai.com/log/company/3452c4b2a6e3/bytedance-seed/?k=repo) |
 | [Datadog](datadog.md) | 3 | 3 | 2026-11-02 | 2026-11-20 | [page](https://deployedbyai.com/log/company/4125f9a2dbe3/datadog/?k=repo) |
+| [DeepSpeed](deepspeed.md) | 3 | 3 | 2026-11-12 | 2026-11-28 | [page](https://deployedbyai.com/log/company/3f95602a862b/deepspeed/?k=repo) |
 | [Diffusers](diffusers.md) | 3 | 3 | 2026-10-06 | 2026-11-12 | [page](https://deployedbyai.com/log/company/be06e6d88d80/diffusers/?k=repo) |
 | [Microsoft Research](microsoft-research.md) | 3 | 1 | 2026-07-08 | 2026-07-08 | [page](https://deployedbyai.com/log/company/82b2d5074bf0/microsoft-research/?k=repo) |
 | [MLflow](mlflow.md) | 3 | 3 | 2026-10-07 | 2026-10-21 | [page](https://deployedbyai.com/log/company/c2fe27b9863b/mlflow/?k=repo) |

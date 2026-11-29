@@ -1,6 +1,6 @@
 # LangChain in The Deploy Log
 
-142 rows in The Deploy Log are filed under LangChain. 141 carry a publisher's date, from September 20, 2026 to November 26, 2026, and 1 is placed by its edition.
+144 rows in The Deploy Log are filed under LangChain. 143 carry a publisher's date, from September 20, 2026 to November 28, 2026, and 1 is placed by its edition.
 
 The same rows are on [the LangChain page of the record](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the LangChain page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-11-28 | [deepagents 0.7.43](https://deployedbyai.com/log/cfecc9c4b7cd/deepagents-0-7-43/?k=repo) | deepagents 0.7.43 fixing filesystem permission rules to match dotfiles and preserving HTML comment syntax inside Markdown code in memory files. | [LangChain, deepagents 0.7.43](https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.43) |
+| 2026-11-28 | [deepagents-code 0.2.16](https://deployedbyai.com/log/f423184c1af6/deepagents-code-0-2-16/?k=repo) | deepagents-code 0.2.16 hardening fetch\_url against SSRF bypasses, binding MCP approvals to interpolated launch values, and showing resolved variable values in MCP approval prompts. | [LangChain, deepagents-code 0.2.16](https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.16) |
 | 2026-11-26 | [deepagents 0.7.42](https://deployedbyai.com/log/26c9ae44194d/deepagents-0-7-42/?k=repo) | deepagents 0.7.42 fixes glob to propagate interrupts and parent commands, replaces lone surrogates with U+FFFD, and raises five dependency minimums. | [LangChain, deepagents 0.7.42](https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.42) |
 | 2026-11-26 | [deepagents-code](https://deployedbyai.com/log/194e6b8ae965/deepagents-code/?k=repo) | deepagents-code 0.2.15 fixes partial cost totals in the status bar, refreshes the price catalog per turn, and upgrades genai-prices to 0.2. | [LangChain, deepagents-code](https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.15) |
 | 2026-11-25 | [langchain-anthropic 1.7.13](https://deployedbyai.com/log/1c1daf44d091/langchain-anthropic-1-7-13/?k=repo) | langchain-anthropic 1.7.13 accepts custom HTTP and SDK clients and refreshes model profile data. | [LangChain, langchain-anthropic 1.7.13](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.7.13) |

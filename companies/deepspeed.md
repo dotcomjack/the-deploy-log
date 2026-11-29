@@ -1,0 +1,13 @@
+# DeepSpeed in The Deploy Log
+
+3 rows in The Deploy Log are filed under DeepSpeed. Every one carries a publisher's date, from November 12, 2026 to November 28, 2026.
+
+The same rows are on [the DeepSpeed page of the record](https://deployedbyai.com/log/company/3f95602a862b/deepspeed/?k=repo).
+
+## November 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-11-28 | [DeepSpeed v0.20.2](https://deployedbyai.com/log/49a50c1e5bb1/deepspeed-v0-20-2/?k=repo) | DeepSpeed v0.20.2 with FP8/INT8 quantized training for nn.Linear and AutoEP experts, GIL release during native CPU Adam updates, and AutoEP routing replay. | [DeepSpeed, DeepSpeed v0.20.2](https://github.com/deepspeedai/DeepSpeed/releases/tag/v0.20.2) |
+| 2026-11-24 | [DeepSpeed v0.20.1](https://deployedbyai.com/log/26c43fa57dae/deepspeed-v0-20-1/?k=repo) | DeepSpeed v0.20.1 patch release with fused CPU Adam, one-shot P2P custom all-reduce for TP=2 inference, fused RMSNorm multi-row programs, and ZeRO-3 gradient fixes. | [DeepSpeed, DeepSpeed v0.20.1](https://github.com/deepspeedai/DeepSpeed/releases/tag/v0.20.1) |
+| 2026-11-12 | [DeepSpeed v0.20.0](https://deployedbyai.com/log/7bd7e718dc16/deepspeed-v0-20-0/?k=repo) | DeepSpeed v0.20.0 released with ZeRO, AutoTP, AutoEP, Hybrid Engine, and checkpointing updates. | [DeepSpeed, DeepSpeed v0.20.0](https://github.com/deepspeedai/DeepSpeed/releases/tag/v0.20.0) |

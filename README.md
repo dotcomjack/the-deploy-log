@@ -4,7 +4,7 @@ Every deployment deployedbyai has carried. Every item sourced to the publisher's
 
 ## [What shipped in AI, week of November 23, 2026](https://deployedbyai.com/log/week/2026-W48/)
 
-247 rows are listed for November 23 to 29, 2026 in The Deploy Log, from 71 companies. Amazon Web Services shipped the most, 33 rows, then Anthropic with 19. 239 carry a publisher's date and 8 are placed by their edition. The week runs to Sunday, November 29, 2026, and was still in progress when this file was built on November 28, 2026 (ET).
+252 rows are listed for November 23 to 29, 2026 in The Deploy Log, from 71 companies. Amazon Web Services shipped the most, 33 rows, then Anthropic with 19. 244 carry a publisher's date and 8 are placed by their edition. The week runs to Sunday, November 29, 2026, and was still in progress when this file was built on November 28, 2026 (ET).
 
 Every row of this week, with its source: [weeks/2026-W48.md](weeks/2026-W48.md). The record [week by week](weeks/README.md), [company by company](companies/README.md) and [model by model](models/README.md).
 
@@ -31,7 +31,7 @@ Two GET endpoints return the whole record, every row in one response. A row's fi
 | Method | URL | Content-Type | Returns |
 |---|---|---|---|
 | GET | https://deployedbyai.com/log/data.json | `application/json; charset=utf-8` | One JSON object, with the keys below |
-| GET | https://deployedbyai.com/log/data.csv | `text/csv; charset=utf-8` | The 3,614 rows as CSV, under a header line of the field names |
+| GET | https://deployedbyai.com/log/data.csv | `text/csv; charset=utf-8` | The 3,619 rows as CSV, under a header line of the field names |
 
 - Auth: none. A GET that carries no key, token or cookie answers 200.
 - HTTPS: yes.
@@ -49,10 +49,10 @@ Two GET endpoints return the whole record, every row in one response. A row's fi
 | `license` | object | Keys `name`, `url`, `attribution` |
 | `fields` | array | The 17 field names, in the order of `data.csv`'s header |
 | `dictionary` | array | 17 objects, a `name` and a `description` per field: the [Data dictionary](#data-dictionary) |
-| `count` | number | 3,614, the number of objects in `rows` |
-| `rows` | array | 3,614 objects, one per row, each keyed by the names in `fields`, in that order |
+| `count` | number | 3,619, the number of objects in `rows` |
+| `rows` | array | 3,619 objects, one per row, each keyed by the names in `fields`, in that order |
 
-Example: the first object in `rows`, as `data.json` served it when this file was built on November 28, 2026 (ET). A string longer than 160 characters is cut here and ends in `...`:
+Example: the first object in `rows` whose publisher's date has come in New York, as `data.json` served it when this file was built on November 28, 2026 (ET). A string longer than 160 characters is cut here and ends in `...`:
 
 ```json
 {
@@ -131,17 +131,17 @@ The response, as the server answered it when this file was built on November 28,
 
 ## The record
 
-The record holds 3,614 rows, 3,039 with a publisher's date, 575 placed by their edition, from 167 companies. Rows are listed from September 17, 2025 to November 28, 2026, each by its publisher's date or, where the record carries none, its edition's date. The newest row entered the record on November 28, 2026 (ET). Every row carries `source_url`, the publisher's own page, and `record_url`, its page in the record at https://deployedbyai.com/log/
+The record holds 3,619 rows, 3,044 with a publisher's date, 575 placed by their edition, from 167 companies. Rows are listed from September 17, 2025 to November 28, 2026, each by its publisher's date or, where the record carries none, its edition's date. 1 row carries a publisher's date that has not yet come in New York, and is listed from that day. The newest row entered the record on November 28, 2026 (ET). Every row carries `source_url`, the publisher's own page, and `record_url`, its page in the record at https://deployedbyai.com/log/
 
 ## Indexes
 
 - [The Deploy Log](https://deployedbyai.com/log/)
-- [Companies](https://deployedbyai.com/log/company/): 113 pages listed in the record's sitemap
+- [Companies](https://deployedbyai.com/log/company/): 114 pages listed in the record's sitemap
 - [Models](https://deployedbyai.com/log/model/): 62 pages listed in the record's sitemap
 - [Platforms](https://deployedbyai.com/log/platform/): 8 pages listed in the record's sitemap
 - [Week by week](https://deployedbyai.com/log/week/): 62 pages listed in the record's sitemap
 - [Month by month](https://deployedbyai.com/log/month/): 15 pages listed in the record's sitemap
-- [AI tools, version by version](https://deployedbyai.com/log/product/): 158 pages listed in the record's sitemap
+- [AI tools, version by version](https://deployedbyai.com/log/product/): 159 pages listed in the record's sitemap
 - [AI coding tools](https://deployedbyai.com/log/ai-coding-tools/)
 - [AI news today](https://deployedbyai.com/log/today/)
 - [LLM inference engines](https://deployedbyai.com/log/llm-inference-engines/)
@@ -164,15 +164,15 @@ Each row is filed in one of 5 lanes, except an edition's lead, which is filed in
 
 | Lane | Rows | With a publisher's date | Placed by their edition |
 |---|---:|---:|---:|
-| [Tools and products](https://deployedbyai.com/log/lane/tools_products/) | 2,800 | 2,546 | 254 |
+| [Tools and products](https://deployedbyai.com/log/lane/tools_products/) | 2,805 | 2,551 | 254 |
 | [Models and APIs](https://deployedbyai.com/log/lane/models_apis/) | 535 | 388 | 147 |
 | [Robotics, hardware and chips](https://deployedbyai.com/log/lane/robotics_hardware_chips/) | 57 | 42 | 15 |
 | [Breakthroughs](https://deployedbyai.com/log/lane/breakthroughs/) | 47 | 25 | 22 |
 | [Funding and acquisitions](https://deployedbyai.com/log/lane/funding_acquisitions/) | 32 | 32 | 0 |
 | Leads (filed in no lane) | 143 | 6 | 137 |
-| Total | 3,614 | 3,039 | 575 |
+| Total | 3,619 | 3,044 | 575 |
 
-## The 16 companies with the most rows
+## The 17 companies with the most rows
 
 Ordered by rows, then by name. First and latest are the earliest and newest publisher's date among the company's rows; a row placed by its edition carries no publisher's date in the record and is not in them.
 
@@ -182,7 +182,7 @@ Ordered by rows, then by name. First and latest are the earliest and newest publ
 | [Vercel](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/) | 343 | 142 | 2025-09-18 | 2026-11-24 |
 | [Amazon Web Services](https://deployedbyai.com/log/company/7bfc964582ce/amazon-web-services/) | 322 | 313 | 2026-09-16 | 2026-11-27 |
 | [Anthropic](https://deployedbyai.com/log/company/38efbad8cd2a/anthropic/) | 273 | 228 | 2025-10-16 | 2026-11-25 |
-| [LangChain](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/) | 142 | 141 | 2026-09-20 | 2026-11-26 |
+| [LangChain](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/) | 144 | 143 | 2026-09-20 | 2026-11-28 |
 | [GitHub](https://deployedbyai.com/log/company/057e2e5f0d0b/github/) | 134 | 121 | 2026-09-17 | 2026-11-27 |
 | [Hugging Face](https://deployedbyai.com/log/company/45f89a539985/hugging-face/) | 113 | 63 | 2025-09-17 | 2026-11-26 |
 | [Databricks](https://deployedbyai.com/log/company/9def70023d9f/databricks/) | 105 | 105 | 2026-09-22 | 2026-11-26 |
@@ -192,6 +192,7 @@ Ordered by rows, then by name. First and latest are the earliest and newest publ
 | [NVIDIA](https://deployedbyai.com/log/company/c0c1c2efa10a/nvidia/) | 62 | 56 | 2026-08-20 | 2026-11-24 |
 | [Google Workspace](https://deployedbyai.com/log/company/d690a81815c8/google-workspace/) | 60 | 45 | 2026-08-28 | 2026-11-24 |
 | [OpenRouter](https://deployedbyai.com/log/company/2cc19bb941af/openrouter/) | 53 | 53 | 2026-09-25 | 2026-11-26 |
+| [LiteLLM](https://deployedbyai.com/log/company/e6e88af05f6d/litellm/) | 52 | 52 | 2026-09-22 | 2026-11-28 |
 | [Microsoft](https://deployedbyai.com/log/company/28257922d62c/microsoft/) | 52 | 50 | 2026-09-28 | 2026-11-24 |
 | [Qwen](https://deployedbyai.com/log/company/abb905e81511/qwen/) | 52 | 52 | 2026-09-29 | 2026-11-28 |
 
@@ -201,7 +202,7 @@ A row counts in the Monday to Sunday week of its listed date: its publisher's da
 
 | Week | Monday to Sunday | Rows | With a publisher's date | Placed by their edition |
 |---|---|---:|---:|---:|
-| [2026-W48](https://deployedbyai.com/log/week/2026-W48/) (in progress) | 2026-11-23 to 2026-11-29 | 247 | 239 | 8 |
+| [2026-W48](https://deployedbyai.com/log/week/2026-W48/) (in progress) | 2026-11-23 to 2026-11-29 | 252 | 244 | 8 |
 | [2026-W47](https://deployedbyai.com/log/week/2026-W47/) | 2026-11-16 to 2026-11-22 | 487 | 479 | 8 |
 | [2026-W46](https://deployedbyai.com/log/week/2026-W46/) | 2026-11-09 to 2026-11-15 | 361 | 355 | 6 |
 | [2026-W45](https://deployedbyai.com/log/week/2026-W45/) | 2026-11-02 to 2026-11-08 | 267 | 262 | 5 |
@@ -216,7 +217,7 @@ A row counts in the month of its listed date, as above.
 
 | Month | Rows | With a publisher's date | Placed by their edition |
 |---|---:|---:|---:|
-| [November 2026](https://deployedbyai.com/log/month/2026-11/) | 1,368 | 1,341 | 27 |
+| [November 2026](https://deployedbyai.com/log/month/2026-11/) | 1,373 | 1,346 | 27 |
 | [October 2026](https://deployedbyai.com/log/month/2026-10/) | 1,262 | 1,199 | 63 |
 | [September 2026](https://deployedbyai.com/log/month/2026-09/) | 373 | 325 | 48 |
 | [August 2026](https://deployedbyai.com/log/month/2026-08/) | 60 | 18 | 42 |
@@ -231,7 +232,7 @@ A row counts in the month of its listed date, as above.
 | [November 2025](https://deployedbyai.com/log/month/2025-11/) | 68 | 14 | 54 |
 | [October 2025](https://deployedbyai.com/log/month/2025-10/) | 49 | 19 | 30 |
 | [September 2025](https://deployedbyai.com/log/month/2025-09/) | 21 | 8 | 13 |
-| Total | 3,614 | 3,039 | 575 |
+| Total | 3,619 | 3,044 | 575 |
 
 ## The 10 rows added most recently
 
@@ -239,16 +240,16 @@ Added is the day the row entered the record, on Eastern Time, not the day the th
 
 | Added (ET) | Company | Row | Source |
 |---|---|---|---|
+| 2026-11-28 | [LiteLLM](https://deployedbyai.com/log/company/e6e88af05f6d/litellm/) | [LiteLLM v1.111.1](https://deployedbyai.com/log/d8101a1b379f/litellm-v1-111-1/?k=data) | [LiteLLM, LiteLLM v1.111.1](https://github.com/BerriAI/litellm/releases/tag/v1.111.1) |
+| 2026-11-28 | [LangChain](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/) | [deepagents 0.7.43](https://deployedbyai.com/log/cfecc9c4b7cd/deepagents-0-7-43/?k=data) | [LangChain, deepagents 0.7.43](https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.43) |
+| 2026-11-28 | [LangChain](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/) | [deepagents-code 0.2.16](https://deployedbyai.com/log/f423184c1af6/deepagents-code-0-2-16/?k=data) | [LangChain, deepagents-code 0.2.16](https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.16) |
+| 2026-11-28 | [DeepSpeed](https://deployedbyai.com/log/company/3f95602a862b/deepspeed/) | [DeepSpeed v0.20.2](https://deployedbyai.com/log/49a50c1e5bb1/deepspeed-v0-20-2/?k=data) | [DeepSpeed, DeepSpeed v0.20.2](https://github.com/deepspeedai/DeepSpeed/releases/tag/v0.20.2) |
+| 2026-11-28 | [LiteLLM](https://deployedbyai.com/log/company/e6e88af05f6d/litellm/) | [LiteLLM v1.108.21](https://deployedbyai.com/log/09b6cf9f80ff/litellm-v1-108-21/?k=data) | [LiteLLM, LiteLLM v1.108.21](https://github.com/BerriAI/litellm/releases/tag/v1.108.21) |
 | 2026-11-28 | [Qwen](https://deployedbyai.com/log/company/abb905e81511/qwen/) | [Qwen Code Desktop v0.29.0](https://deployedbyai.com/log/55d80545e038/qwen-code-desktop-v0-29-0/?k=data) | [Qwen, Qwen Code Desktop v0.29.0](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.0) |
 | 2026-11-28 | [Google Workspace](https://deployedbyai.com/log/company/d690a81815c8/google-workspace/) | [Workspace MCP servers](https://deployedbyai.com/log/cbb574f60091/workspace-mcp-servers/?k=data) | [Google Workspace, Simplifying agent access while keeping organizations in control: MCP servers, CLI, standardized usage tiers, and admin policies](https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html) |
 | 2026-11-28 | [Amazon Web Services](https://deployedbyai.com/log/company/7bfc964582ce/amazon-web-services/) | [Bedrock Trusted Access API](https://deployedbyai.com/log/c9b79503c4ae/bedrock-trusted-access-api/?k=data) | [Amazon Web Services, Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models](https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/) |
 | 2026-11-28 | [Vercel](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/) | [Vercel Drives CLI](https://deployedbyai.com/log/b6d987820e6e/vercel-drives-cli/?k=data) | [Vercel, Vercel Drives adds CLI commands and standalone SDKs](https://vercel.com/changelog/vercel-drives-adds-cli-commands-and-standalone-sdks) |
 | 2026-11-28 | [Google](https://deployedbyai.com/log/company/4b181d6cc893/google/) | [Search Personal Intelligence](https://deployedbyai.com/log/aa4410938030/search-personal-intelligence/?k=data) | [Google, A more tailored Google Search that's uniquely yours](https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/) |
-| 2026-11-28 | [Google](https://deployedbyai.com/log/company/4b181d6cc893/google/) | [Google Photos updates](https://deployedbyai.com/log/983598ce38a5/google-photos-updates/?k=data) | [Google, Organize and share your holiday memories with these five updates in Google Photos.](https://blog.google/products-and-platforms/products/photos/google-photo-tools-holiday-season-2026/) |
-| 2026-11-28 | [Google Workspace](https://deployedbyai.com/log/company/d690a81815c8/google-workspace/) | [Meet 1080p video](https://deployedbyai.com/log/90aa9c76fabf/meet-1080p-video/?k=data) | [Google Workspace, Google Meet on the web now supports sending 1080p video for all users, enabled by default](https://workspaceupdates.googleblog.com/2026/11/google-meet-on-web-now-supports-sending-1080p-video-for-all-users-enabled-by-default.html) |
-| 2026-11-28 | [Vercel](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/) | [Secure Compute PrivateLink](https://deployedbyai.com/log/4ab824683f23/secure-compute-privatelink/?k=data) | [Vercel, AWS PrivateLink endpoints are now available on Secure Compute](https://vercel.com/changelog/aws-privatelink-endpoints-are-now-available-on-secure-compute) |
-| 2026-11-28 | [Allen Institute for AI](https://deployedbyai.com/log/company/0094e3ea82f8/allen-institute-for-ai/) | [RoboTrack](https://deployedbyai.com/log/1d7c2140dede/robotrack/?k=data) | [Allen Institute for AI, RoboTrack: Point tracking for real-world robotic manipulation](https://allenai.org/blog/robotrack) |
-| 2026-11-28 | [Qwen](https://deployedbyai.com/log/company/abb905e81511/qwen/) | [Qwen Code TypeScript SDK](https://deployedbyai.com/log/7d289e8c5302/qwen-code-typescript-sdk/?k=data) | [Qwen, Qwen Code TypeScript SDK](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.40) |
 
 ## Files
 
@@ -267,23 +268,23 @@ Each field, in the order of `data.csv`'s header, with the number of rows where i
 
 | Field | Rows with a value | What it holds |
 |---|---:|---|
-| `row_key` | 3,614 | The row's key: 12 lowercase hexadecimal characters, drawn at random when the row enters the record and kept for the life of the row. |
-| `company` | 3,614 | The name of the company the row is filed under, as its company page names it. |
-| `subject` | 3,614 | What the row is about, in a few words: the heading of the row's own page. |
-| `what_shipped` | 3,614 | The row's one sentence on what shipped, as its own page prints it. |
-| `lane` | 3,471 | The lane the row is filed in: Models and APIs; Tools and products; Robotics, hardware and chips; Breakthroughs; Funding and acquisitions. Null for an edition's lead, which is filed in no lane. |
+| `row_key` | 3,619 | The row's key: 12 lowercase hexadecimal characters, drawn at random when the row enters the record and kept for the life of the row. |
+| `company` | 3,619 | The name of the company the row is filed under, as its company page names it. |
+| `subject` | 3,619 | What the row is about, in a few words: the heading of the row's own page. |
+| `what_shipped` | 3,619 | The row's one sentence on what shipped, as its own page prints it. |
+| `lane` | 3,476 | The lane the row is filed in: Models and APIs; Tools and products; Robotics, hardware and chips; Breakthroughs; Funding and acquisitions. Null for an edition's lead, which is filed in no lane. |
 | `edition_n` | 615 | The number of the edition that carried the row. Null for a row no edition has carried. |
 | `edition_date` | 615 | The date of the edition that carried the row, as YYYY-MM-DD. Null for a row no edition has carried. |
-| `published_date` | 3,039 | The date the publisher's own page gives, as YYYY-MM-DD, kept when an edition later carries the row. Null where the row has none, as on a row that entered the record with an edition, which is dated by its edition. |
-| `date_label` | 3,614 | The row's date in words: Published and the publisher's date on a row no edition has carried; otherwise Edition, the edition's number, a comma and the edition's date. A row whose publisher's date has not yet come in New York carries, in place of that date, the words its own page prints for it until that day. |
-| `source` | 3,614 | The source the row cites, in words: the publisher and its page, as the row's source line prints it. |
-| `source_url` | 3,614 | The URL of the publisher's own page the row is sourced to. |
-| `record_url` | 3,614 | The row's own page on The Deploy Log, with ?k=data, the key that marks a visit as coming from this file. |
-| `added_at` | 3,614 | When the row entered the record, an ISO 8601 timestamp in UTC. It is not the day the thing shipped. |
+| `published_date` | 3,044 | The date the publisher's own page gives, as YYYY-MM-DD, kept when an edition later carries the row. Null where the row has none, as on a row that entered the record with an edition, which is dated by its edition. |
+| `date_label` | 3,619 | The row's date in words: Published and the publisher's date on a row no edition has carried; otherwise Edition, the edition's number, a comma and the edition's date. A row whose publisher's date has not yet come in New York carries, in place of that date, the words its own page prints for it until that day. |
+| `source` | 3,619 | The source the row cites, in words: the publisher and its page, as the row's source line prints it. |
+| `source_url` | 3,619 | The URL of the publisher's own page the row is sourced to. |
+| `record_url` | 3,619 | The row's own page on The Deploy Log, with ?k=data, the key that marks a visit as coming from this file. |
+| `added_at` | 3,619 | When the row entered the record, an ISO 8601 timestamp in UTC. It is not the day the thing shipped. |
 | `models` | 332 | The ids of the AI models the row's subject names, read by the matcher the model pages use, in the order the subject names them: each is the 12 lowercase hexadecimal characters of the model's page, the page at /log/model/ followed by that id. A model has a page only when rows from 2 or more companies name it; one below that still carries its id here, and the week and month pages count it among the models seen for the first time. Empty when the subject names none. In the CSV, the ids joined by semicolons. |
 | `platforms` | 564 | The ids of the platforms the row's subject or what_shipped names (the subject alone for MCP servers), or whose own source is a model's page on the platform whose file list held weight files when last read (read when the row is admitted and again every day), read by the matcher the platform pages use, in the order of the record's list of platforms: each is the 12 lowercase hexadecimal characters of the platform's page, the page at /log/platform/ followed by that id. A platform has a page only when 10 or more rows from 2 or more companies name it, 10 or more of them from companies other than its owners, except Google AI Studio, Microsoft Foundry and Google Antigravity, where their owners' rows count too; one below that still carries its id here. A row that names a platform did not necessarily ship on it. Empty when the row names none. In the CSV, the ids joined by semicolons. |
-| `updated` | 3,614 | When the row was last written, an ISO 8601 timestamp in UTC: the instant it entered the record, or the instant it was last written again, as when an edition that carries it enters the record. Null where the record holds only a day for it. Each page that lists rows gives, as the day it last changed, New York's day of the newest of these among its rows; a row's own page gives that day or the day the row is dated, whichever is later. It is not the day the thing shipped. |
-| `kind` | 3,614 | How the row entered the record: backfill, a release read from the publisher's own page and dated by the publisher's date; edition_lead or edition_row, an item a Saturday edition carried, dated by the edition, including a publisher's row an edition later carried, which keeps its published_date. |
+| `updated` | 3,619 | When the row was last written, an ISO 8601 timestamp in UTC: the instant it entered the record, or the instant it was last written again, as when an edition that carries it enters the record. Null where the record holds only a day for it. Each page that lists rows gives, as the day it last changed, New York's day of the newest of these among its rows; a row's own page gives that day or the day the row is dated, whichever is later. It is not the day the thing shipped. |
+| `kind` | 3,619 | How the row entered the record: backfill, a release read from the publisher's own page and dated by the publisher's date; edition_lead or edition_row, an item a Saturday edition carried, dated by the edition, including a publisher's row an edition later carried, which keeps its published_date. |
 
 ## Cite this
 

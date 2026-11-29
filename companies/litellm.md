@@ -1,6 +1,6 @@
 # LiteLLM in The Deploy Log
 
-50 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to November 27, 2026.
+52 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to November 28, 2026. 1 of those dates has not yet come in New York.
 
 The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/log/company/e6e88af05f6d/litellm/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-11-28 | [LiteLLM v1.108.21](https://deployedbyai.com/log/09b6cf9f80ff/litellm-v1-108-21/?k=repo) | LiteLLM v1.108.21 on the LTS branch, stopping spend-log rows for requests that fail authentication, with a signed Docker image. | [LiteLLM, LiteLLM v1.108.21](https://github.com/BerriAI/litellm/releases/tag/v1.108.21) |
 | 2026-11-27 | [LiteLLM 1.108.20 LTS](https://deployedbyai.com/log/c9fbd0598b9f/litellm-1-108-20-lts/?k=repo) | LiteLLM 1.108.20 LTS ships 7 PRs with 3 fixes: Anthropic non-string tool\_call\_id handling, Responses API stream usage billing, and GET /audit 500s. | [LiteLLM, LiteLLM 1.108.20 LTS](https://github.com/BerriAI/litellm/releases/tag/v1.108.20) |
 | 2026-11-26 | [LiteLLM v1.108.19](https://deployedbyai.com/log/92ca3c09e78c/litellm-v1-108-19/?k=repo) | LiteLLM v1.108.19 ships streaming, Anthropic, Azure, Gemini and Perplexity fixes plus Volcengine Ark Seedream image generation, editing and pricing. | [LiteLLM, LiteLLM v1.108.19](https://github.com/BerriAI/litellm/releases/tag/v1.108.19) |
 | 2026-11-25 | [LiteLLM v1.108.18](https://deployedbyai.com/log/0a9468c36964/litellm-v1-108-18/?k=repo) | LiteLLM v1.108.18 ships LTS-branch fixes and backports, including ElevenLabs scribe\_v2\_realtime transcription, Meta Muse models on Vertex AI, and Z.ai reasoning\_effort support. | [LiteLLM, LiteLLM v1.108.18](https://github.com/BerriAI/litellm/releases/tag/v1.108.18) |
@@ -68,3 +69,11 @@ The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/l
 | 2026-09-23 | [LiteLLM v1.102.1](https://deployedbyai.com/log/bcfa7e4ee358/litellm-v1-102-1/?k=repo) | LiteLLM v1.102.1 released with 4148 commits since previous release. | [LiteLLM, LiteLLM v1.102.1](https://github.com/BerriAI/litellm/releases/tag/v1.102.1) |
 | 2026-09-23 | [LiteLLM v1.99.3](https://deployedbyai.com/log/167b18e0bf01/litellm-v1-99-3/?k=repo) | LiteLLM released version 1.99.3. | [LiteLLM, LiteLLM v1.99.3](https://github.com/BerriAI/litellm/releases/tag/v1.99.3) |
 | 2026-09-22 | [LiteLLM v1.102.0](https://deployedbyai.com/log/fb9e045036ab/litellm-v1-102-0/?k=repo) | LiteLLM v1.102.0 tagged with no numbered change listed. | [LiteLLM, LiteLLM v1.102.0](https://github.com/BerriAI/litellm/releases/tag/v1.102.0) |
+
+## Undated until its day
+
+1 row carries a publisher's date that has not yet come in New York. The record prints no date for it until that day, and neither does this page.
+
+| Row | What shipped | Source |
+|---|---|---|
+| [LiteLLM v1.111.1](https://deployedbyai.com/log/d8101a1b379f/litellm-v1-111-1/?k=repo) | LiteLLM v1.111.1 stops the proxy writing spend-log rows for requests that fail authentication, released as a Docker image and package. | [LiteLLM, LiteLLM v1.111.1](https://github.com/BerriAI/litellm/releases/tag/v1.111.1) |
