@@ -18,7 +18,7 @@ Of the 167 companies the record files a row under, 114 have a page there, and ea
 | [NVIDIA](nvidia.md) | 62 | 56 | 2026-08-20 | 2026-11-24 | [page](https://deployedbyai.com/log/company/c0c1c2efa10a/nvidia/?k=repo) |
 | [Google Workspace](google-workspace.md) | 60 | 45 | 2026-08-28 | 2026-11-24 | [page](https://deployedbyai.com/log/company/d690a81815c8/google-workspace/?k=repo) |
 | [OpenRouter](openrouter.md) | 53 | 53 | 2026-09-25 | 2026-11-26 | [page](https://deployedbyai.com/log/company/2cc19bb941af/openrouter/?k=repo) |
-| [LiteLLM](litellm.md) | 52 | 52 | 2026-09-22 | 2026-11-28 | [page](https://deployedbyai.com/log/company/e6e88af05f6d/litellm/?k=repo) |
+| [LiteLLM](litellm.md) | 52 | 52 | 2026-09-22 | 2026-11-29 | [page](https://deployedbyai.com/log/company/e6e88af05f6d/litellm/?k=repo) |
 | [Microsoft](microsoft.md) | 52 | 50 | 2026-09-28 | 2026-11-24 | [page](https://deployedbyai.com/log/company/28257922d62c/microsoft/?k=repo) |
 | [Qwen](qwen.md) | 52 | 52 | 2026-09-29 | 2026-11-28 | [page](https://deployedbyai.com/log/company/abb905e81511/qwen/?k=repo) |
 | [Microsoft Azure](microsoft-azure.md) | 48 | 48 | 2026-09-21 | 2026-11-24 | [page](https://deployedbyai.com/log/company/1d25b33b529f/microsoft-azure/?k=repo) |
@@ -83,6 +83,7 @@ Of the 167 companies the record files a row under, 114 have a page there, and ea
 | [deepset](deepset.md) | 6 | 6 | 2026-10-01 | 2026-11-10 | [page](https://deployedbyai.com/log/company/e37233297afe/deepset/?k=repo) |
 | [Weaviate](weaviate.md) | 6 | 6 | 2026-10-28 | 2026-11-23 | [page](https://deployedbyai.com/log/company/d55d3deea995/weaviate/?k=repo) |
 | [Zed](zed.md) | 6 | 3 | 2026-11-18 | 2026-11-25 | [page](https://deployedbyai.com/log/company/0a5dec84a039/zed/?k=repo) |
+| [Agenta](agenta.md) | 5 | 5 | 2026-11-18 | 2026-11-29 | [page](https://deployedbyai.com/log/company/98739d9246ae/agenta/?k=repo) |
 | [Amazon](amazon.md) | 5 | 5 | 2026-10-08 | 2026-11-04 | [page](https://deployedbyai.com/log/company/971dcd92d7ff/amazon/?k=repo) |
 | [BAAI](baai.md) | 5 | 5 | 2026-10-25 | 2026-11-26 | [page](https://deployedbyai.com/log/company/8f9e26f345b3/baai/?k=repo) |
 | [Docling](docling.md) | 5 | 5 | 2026-11-19 | 2026-11-26 | [page](https://deployedbyai.com/log/company/efa988105744/docling/?k=repo) |
@@ -92,7 +93,6 @@ Of the 167 companies the record files a row under, 114 have a page there, and ea
 | [Milvus](milvus.md) | 5 | 5 | 2026-09-28 | 2026-11-23 | [page](https://deployedbyai.com/log/company/5d86d7e2a8a8/milvus/?k=repo) |
 | [Twilio](twilio.md) | 5 | 5 | 2026-10-05 | 2026-11-18 | [page](https://deployedbyai.com/log/company/021668fb8d05/twilio/?k=repo) |
 | [Zep](zep.md) | 5 | 5 | 2026-10-14 | 2026-11-24 | [page](https://deployedbyai.com/log/company/578c7d7112c3/zep/?k=repo) |
-| [Agenta](agenta.md) | 4 | 4 | 2026-11-18 | 2026-11-23 | [page](https://deployedbyai.com/log/company/98739d9246ae/agenta/?k=repo) |
 | [Baseten](baseten.md) | 4 | 4 | 2026-10-02 | 2026-10-16 | [page](https://deployedbyai.com/log/company/7b20ec93ec55/baseten/?k=repo) |
 | [CopilotKit](copilotkit.md) | 4 | 4 | 2026-11-17 | 2026-11-23 | [page](https://deployedbyai.com/log/company/a8c76e2769ad/copilotkit/?k=repo) |
 | [IBM](ibm.md) | 4 | 4 | 2026-10-06 | 2026-11-04 | [page](https://deployedbyai.com/log/company/6551f113f1d3/ibm/?k=repo) |
