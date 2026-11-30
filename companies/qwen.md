@@ -1,6 +1,6 @@
 # Qwen in The Deploy Log
 
-52 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to November 28, 2026.
+54 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to November 29, 2026.
 
 The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/company/abb905e81511/qwen/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-11-29 | [Qwen Code Desktop v0.29.1](https://deployedbyai.com/log/226841886b22/qwen-code-desktop-v0-29-1/?k=repo) | Desktop v0.29.1 adds managed-agent harness session claims, shared resident workspaces, touch-friendly slash-command and sidebar controls, and verify-pr and autofix-pr features. | [Qwen, Qwen Code Desktop v0.29.1](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.1) |
+| 2026-11-29 | [qwen-code v0.29.1](https://deployedbyai.com/log/4428240366c1/qwen-code-v0-29-1/?k=repo) | qwen-code v0.29.1 adds Hosted Harness work-poll session claiming, shared external Workspace reuse, a worktree.root setting defaulting to .qwen/worktrees, and touch-friendly Web Shell controls. | [Qwen, qwen-code v0.29.1](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1) |
 | 2026-11-28 | [Qwen Code Desktop v0.29.0](https://deployedbyai.com/log/55d80545e038/qwen-code-desktop-v0-29-0/?k=repo) | Qwen Code Desktop v0.29.0 ships managed-agent background observation, Kimi K3 reasoning defaults, ui.state cards, and headless sessions on the event-bus kernel by default. | [Qwen, Qwen Code Desktop v0.29.0](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.0) |
 | 2026-11-28 | [Qwen Code TypeScript SDK](https://deployedbyai.com/log/7d289e8c5302/qwen-code-typescript-sdk/?k=repo) | SDK TypeScript v0.1.40 released, bundling CLI version 0.29.0 built from the same branch/ref as the SDK. | [Qwen, Qwen Code TypeScript SDK](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.40) |
 | 2026-11-28 | [qwen-code v0.29.0](https://deployedbyai.com/log/fdd6f58475b3/qwen-code-v0-29-0/?k=repo) | qwen-code v0.29.0 adds Hosted Harness recovery of interrupted Turns after Broker failover, workspace memory persisting across task worktrees, and auto-fetched model candidates in /auth. | [Qwen, qwen-code v0.29.0](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0) |
