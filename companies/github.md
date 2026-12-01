@@ -1,8 +1,14 @@
 # GitHub in The Deploy Log
 
-136 rows in The Deploy Log are filed under GitHub. 123 carry a publisher's date, from September 17, 2026 to November 30, 2026, and 13 are placed by their edition.
+137 rows in The Deploy Log are filed under GitHub. 124 carry a publisher's date, from September 17, 2026 to December 1, 2026, and 13 are placed by their edition.
 
 The same rows are on [the GitHub page of the record](https://deployedbyai.com/log/company/057e2e5f0d0b/github/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-01 | [Copilot CLI 1.0.118](https://deployedbyai.com/log/8caa3dbc8141/copilot-cli-1-0-118/?k=repo) | Copilot CLI v1.0.118 folds tool-call runs into one transcript row, adds an SDK option to exclude session-owned extensions, and adds COPILOT\_ALLOW\_PROCESS\_SPAWN=0 to block child processes. | [GitHub, Copilot CLI 1.0.118](https://github.com/github/copilot-cli/releases/tag/v1.0.118) |
 
 ## November 2026
 

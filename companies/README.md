@@ -9,7 +9,7 @@ Of the 167 companies the record files a row under, 116 have a page there, and ea
 | [Amazon Web Services](amazon-web-services.md) | 335 | 326 | 2026-09-16 | 2026-12-01 | [page](https://deployedbyai.com/log/company/7bfc964582ce/amazon-web-services/?k=repo) |
 | [Anthropic](anthropic.md) | 282 | 237 | 2025-10-16 | 2026-11-30 | [page](https://deployedbyai.com/log/company/38efbad8cd2a/anthropic/?k=repo) |
 | [LangChain](langchain.md) | 144 | 143 | 2026-09-20 | 2026-11-28 | [page](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo) |
-| [GitHub](github.md) | 136 | 123 | 2026-09-17 | 2026-11-30 | [page](https://deployedbyai.com/log/company/057e2e5f0d0b/github/?k=repo) |
+| [GitHub](github.md) | 137 | 124 | 2026-09-17 | 2026-12-01 | [page](https://deployedbyai.com/log/company/057e2e5f0d0b/github/?k=repo) |
 | [Hugging Face](hugging-face.md) | 113 | 63 | 2025-09-17 | 2026-11-26 | [page](https://deployedbyai.com/log/company/45f89a539985/hugging-face/?k=repo) |
 | [Databricks](databricks.md) | 105 | 105 | 2026-09-22 | 2026-11-26 | [page](https://deployedbyai.com/log/company/9def70023d9f/databricks/?k=repo) |
 | [Google Cloud](google-cloud.md) | 100 | 100 | 2026-09-17 | 2026-11-30 | [page](https://deployedbyai.com/log/company/0cea73712411/google-cloud/?k=repo) |
