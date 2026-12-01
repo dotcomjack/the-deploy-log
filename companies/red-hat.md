@@ -1,6 +1,6 @@
 # Red Hat in The Deploy Log
 
-12 rows in The Deploy Log are filed under Red Hat. Every one carries a publisher's date, from October 8, 2026 to November 16, 2026.
+14 rows in The Deploy Log are filed under Red Hat. Every one carries a publisher's date, from October 8, 2026 to November 30, 2026.
 
 The same rows are on [the Red Hat page of the record](https://deployedbyai.com/log/company/f3385ce24af8/red-hat/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Red Hat page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-11-30 | [Red Hat Day 0 for Vera Rubin](https://deployedbyai.com/log/3bc91c198f86/red-hat-day-0-for-vera-rubin/?k=repo) | Red Hat ships Day 0 support for NVIDIA Vera Rubin in RHEL for NVIDIA, OpenShift for NVIDIA and Red Hat AI Inference with vLLM and llm-d. | [Red Hat, Red Hat Day 0 for Vera Rubin](https://www.redhat.com/en/blog/red-hat-delivers-day-0-support-nvidia-vera-rubin-platform) |
+| 2026-11-30 | [amazon.ai 2.0 collection](https://deployedbyai.com/log/e749bf30f789/amazon-ai-2-0-collection/?k=repo) | Version 2.0 of the Red Hat Ansible Certified Content Collection for amazon.ai ships 34 module plugins automating Amazon Bedrock AgentCore and Amazon SageMaker AI resources. | [Red Hat, amazon.ai 2.0 collection](https://www.redhat.com/en/blog/bringing-ai-operations-your-automation-practice-amazonai-20) |
 | 2026-11-16 | [OpenShift Service Mesh 3.5](https://deployedbyai.com/log/53976a3d88ef/openshift-service-mesh-3-5/?k=repo) | OpenShift Service Mesh 3.5 is generally available with Istio 1.31, Kiali 2.33, and the Kubernetes MCP server. | [Red Hat, OpenShift Service Mesh 3.5](https://www.redhat.com/en/blog/introducing-red-hat-openshift-service-mesh-35) |
 | 2026-11-12 | [OpenShift Lightspeed 2](https://deployedbyai.com/log/5bdbcfb9bd75/openshift-lightspeed-2/?k=repo) | OpenShift Lightspeed 2 adds live cluster troubleshooting chat and autonomous investigation in an isolated pod. | [Red Hat, OpenShift Lightspeed 2](https://www.redhat.com/en/blog/whats-new-red-hat-openshift-lightspeed-2) |
 | 2026-11-11 | [ACM 5.0 MCP Server](https://deployedbyai.com/log/fca22f458c2b/acm-5-0-mcp-server/?k=repo) | Red Hat Advanced Cluster Management 5.0 makes the Model Context Protocol server for Search available as a technical preview. | [Red Hat, ACM 5.0 MCP Server](https://www.redhat.com/en/blog/red-hat-advanced-cluster-management-kubernetes-5) |

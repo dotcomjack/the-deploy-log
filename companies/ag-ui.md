@@ -1,0 +1,18 @@
+# AG-UI in The Deploy Log
+
+3 rows in The Deploy Log are filed under AG-UI. Every one carries a publisher's date, from November 21, 2026 to December 1, 2026.
+
+The same rows are on [the AG-UI page of the record](https://deployedbyai.com/log/company/fe8541e540cc/ag-ui/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-01 | [AG-UI ADK run guidance](https://deployedbyai.com/log/abd6e4de93bc/ag-ui-adk-run-guidance/?k=repo) | ag\_ui\_adk 0.15.0 adds OpenBot run guidance v1 for standalone Python ADK agents, giving authorized callers role and tool guidance on each model request, enabled by default in the FastAPI example. | [AG-UI, AG-UI ADK run guidance](https://github.com/ag-ui-protocol/ag-ui/releases/tag/release%2F2026-12-01) |
+
+## November 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-11-27 | [AG-UI adapters 2.1.0 / 0.1.0](https://deployedbyai.com/log/65c2770d1e71/ag-ui-adapters-2-1-0-0-1-0/?k=repo) | @ag-ui/mastra 2.1.0 and ag-ui-langgraph 0.1.0 add per-run guidance and capability discovery, with run guidance on by default for in-process agents. | [AG-UI, AG-UI adapters 2.1.0 / 0.1.0](https://github.com/ag-ui-protocol/ag-ui/releases/tag/release%2F2026-11-27) |
+| 2026-11-21 | [AG-UI release 2026-11-21](https://deployedbyai.com/log/efa6957dc032/ag-ui-release-2026-11-21/?k=repo) | Published @ag-ui/langgraph 0.0.47, ag-ui-langgraph 0.0.48, ag-ui-openai-agents 0.2.0 and ag\_ui\_adk 0.14.0, adding a durability agent option and closing an auth bypass. | [AG-UI, AG-UI release 2026-11-21](https://github.com/ag-ui-protocol/ag-ui/releases/tag/release%2F2026-11-21) |

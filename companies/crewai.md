@@ -1,6 +1,6 @@
 # CrewAI in The Deploy Log
 
-14 rows in The Deploy Log are filed under CrewAI. Every one carries a publisher's date, from September 28, 2026 to November 24, 2026.
+16 rows in The Deploy Log are filed under CrewAI. Every one carries a publisher's date, from September 28, 2026 to November 30, 2026.
 
 The same rows are on [the CrewAI page of the record](https://deployedbyai.com/log/company/ba61ca23a00b/crewai/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the CrewAI page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-11-30 | [CrewAI 1.15.46](https://deployedbyai.com/log/f1e9fbe127ef/crewai-1-15-46/?k=repo) | CrewAI 1.15.46 adds Jev Choice decision tool, crewai login with refresh token, Flow.install\_persistence and typed state for conversational agents. | [CrewAI, CrewAI 1.15.46](https://github.com/crewAIInc/crewAI/releases/tag/1.15.46) |
+| 2026-11-30 | [CrewAI 1.15.47](https://deployedbyai.com/log/80a6e50e2359/crewai-1-15-47/?k=repo) | CrewAI 1.15.47 updates the litellm model catalog and refreshes the documentation snapshot and changelog. | [CrewAI, CrewAI 1.15.47](https://github.com/crewAIInc/crewAI/releases/tag/1.15.47) |
 | 2026-11-24 | [CrewAI 1.15.45](https://deployedbyai.com/log/9ea6c863f2f9/crewai-1-15-45/?k=repo) | CrewAI 1.15.45 adds saving HTML or markdown output as a PDF artifact, bumps e2b for Python 3.11+, and fixes server auth and streaming bugs. | [CrewAI, CrewAI 1.15.45](https://github.com/crewAIInc/crewAI/releases/tag/1.15.45) |
 | 2026-11-19 | [CrewAI 1.15.43](https://deployedbyai.com/log/9681c878f3b1/crewai-1-15-43/?k=repo) | CrewAI 1.15.43 fixes detection of multimodal support for Claude 5. | [CrewAI, CrewAI 1.15.43](https://github.com/crewAIInc/crewAI/releases/tag/1.15.43) |
 | 2026-11-19 | [CrewAI 1.15.44](https://deployedbyai.com/log/ae6df01ef9b6/crewai-1-15-44/?k=repo) | CrewAI 1.15.44 adds versioned, shareable artifacts and multiple bug fixes. | [CrewAI, CrewAI 1.15.44](https://github.com/crewAIInc/crewAI/releases/tag/1.15.44) |

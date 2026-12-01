@@ -1,6 +1,6 @@
 # Amazon in The Deploy Log
 
-5 rows in The Deploy Log are filed under Amazon. Every one carries a publisher's date, from October 8, 2026 to November 4, 2026.
+6 rows in The Deploy Log are filed under Amazon. Every one carries a publisher's date, from October 8, 2026 to November 30, 2026.
 
 The same rows are on [the Amazon page of the record](https://deployedbyai.com/log/company/971dcd92d7ff/amazon/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Amazon page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-11-30 | [Amazon Connect Customer AI](https://deployedbyai.com/log/67dfa5b32587/amazon-connect-customer-ai/?k=repo) | Amazon Connect Customer adds predictive insights, resolutions, manager assist, and per-AI-agent evaluation to handle complex support cases. | [Amazon, Amazon Connect Customer AI](https://www.aboutamazon.com/news/aws/amazon-connect-new-agentic-ai-capabilities?utm_source=rss) |
 | 2026-11-04 | [Shop Direct Merchant Workspace](https://deployedbyai.com/log/dfc6d43832f1/shop-direct-merchant-workspace/?k=repo) | Amazon launches a free self-service portal with a direct AI connector from merchant stores to Alexa for Shopping and Amazon. | [Amazon, Shop Direct Merchant Workspace](https://www.aboutamazon.com/news/retail/amazon-shop-direct-merchant-workspace?utm_source=rss) |
 
 ## October 2026

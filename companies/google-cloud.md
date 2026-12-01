@@ -1,6 +1,6 @@
 # Google Cloud in The Deploy Log
 
-99 rows in The Deploy Log are filed under Google Cloud. Every one carries a publisher's date, from September 17, 2026 to November 26, 2026.
+100 rows in The Deploy Log are filed under Google Cloud. Every one carries a publisher's date, from September 17, 2026 to November 30, 2026.
 
 The same rows are on [the Google Cloud page of the record](https://deployedbyai.com/log/company/0cea73712411/google-cloud/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Google Cloud page of the record](https://deployedbyai.
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-11-30 | [Antigravity CLI in Workbench](https://deployedbyai.com/log/baf6c17f103e/antigravity-cli-in-workbench/?k=repo) | The Antigravity CLI is generally available in Agent Platform Workbench instances using Debian 12 (workbench-instances-2603) or later images, and is on by default for new instances. | [Google Cloud, Antigravity CLI in Workbench](https://docs.cloud.google.com/release-notes#November_30_2026) |
 | 2026-11-26 | [Managed Airflow upgrade check](https://deployedbyai.com/log/283cfe99ff4a/managed-airflow-upgrade-check/?k=repo) | Managed Airflow now offers an upgrade check in the Google Cloud console that asks Managed Airflow Agent what changes DAGs require for a selected Airflow build or image version. | [Google Cloud, Managed Airflow upgrade check](https://docs.cloud.google.com/release-notes#November_26_2026) |
 | 2026-11-24 | [BigQuery ML TVFs and embeddinggemma](https://deployedbyai.com/log/5eb0821aa404/bigquery-ml-tvfs-and-embeddinggemma/?k=repo) | BigQuery's ML.TREND, ML.SEASONALITY, ML.DETECT\_CHANGE\_POINTS and ML.CORRELATION table-valued functions and the embeddinggemma-300m text embedding model in AI.EMBED and AI.SIMILARITY are generally available. | [Google Cloud, BigQuery ML TVFs and embeddinggemma](https://docs.cloud.google.com/release-notes#November_24_2026) |
 | 2026-11-24 | [embeddinggemma-300m in BigQuery](https://deployedbyai.com/log/82bc19aed7d2/embeddinggemma-300m-in-bigquery/?k=repo) | The built-in text embedding model embeddinggemma-300m in BigQuery's AI.EMBED and AI.SIMILARITY functions is generally available. | [Google Cloud, embeddinggemma-300m in BigQuery](https://docs.cloud.google.com/bigquery/docs/release-notes#November_24_2026) |

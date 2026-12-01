@@ -1,6 +1,6 @@
 # Ollama in The Deploy Log
 
-16 rows in The Deploy Log are filed under Ollama. 9 carry a publisher's date, from September 22, 2026 to November 21, 2026, and 7 are placed by their edition.
+17 rows in The Deploy Log are filed under Ollama. 10 carry a publisher's date, from September 22, 2026 to November 27, 2026, and 7 are placed by their edition.
 
 The same rows are on [the Ollama page of the record](https://deployedbyai.com/log/company/f5b7c084312d/ollama/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Ollama page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-11-27 | [Ollama v0.40.19](https://deployedbyai.com/log/ae3ab18562cc/ollama-v0-40-19/?k=repo) | Ollama v0.40.19 ships faster short histories, draft proposals and conversation snapshots in inkling2, compact Engram history buffers in mlxrunner, and a llama-server bump. | [Ollama, Ollama v0.40.19](https://github.com/ollama/ollama/releases/tag/v0.40.19) |
 | 2026-11-21 | [Inkling 2 Mini on Ollama](https://deployedbyai.com/log/df361cdce361/inkling-2-mini-on-ollama/?k=repo) | Ollama v0.40.17 ships Inkling 2 Mini, a 26B parameter model with 5.4B active that fits on a Mac at about 20GB and scores 79.2% on SWE-Bench Verified. | [Ollama, v0.40.17](https://github.com/ollama/ollama/releases/tag/v0.40.17) |
 | 2026-11-09 | [Ollama v0.40.16](https://deployedbyai.com/log/7a16dcaf3b2e/ollama-v0-40-16/?k=repo) | Ollama v0.40.16 adds Ripple Preview model support and reduces Qwen3.8 Flash memory use by about 27 GiB on Apple silicon. | [Ollama, Ollama v0.40.16](https://github.com/ollama/ollama/releases/tag/v0.40.16) |
 | 2026-11-05 | [MiMo V2.6](https://deployedbyai.com/log/48d10d444544/mimo-v2-6/?k=repo) | Ollama v0.40.15 adds support for Xiaomi MiMo's mimo-v2.6, a 9B model built for code and agent workflows. | [Ollama, v0.40.15](https://github.com/ollama/ollama/releases/tag/v0.40.15) |

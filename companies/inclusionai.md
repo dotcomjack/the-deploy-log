@@ -1,13 +1,20 @@
 # inclusionAI in The Deploy Log
 
-15 rows in The Deploy Log are filed under inclusionAI. Every one carries a publisher's date, from October 13, 2026 to November 25, 2026.
+17 rows in The Deploy Log are filed under inclusionAI. Every one carries a publisher's date, from October 13, 2026 to December 1, 2026.
 
 The same rows are on [the inclusionAI page of the record](https://deployedbyai.com/log/company/0bf2ab34cf07/inclusionai/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-01 | [SingVL\_S1\_27B](https://deployedbyai.com/log/7ce0340d7b35/singvl-s1-27b/?k=repo) | SingVL\_S1\_27B, a 27B multimodal decision model built on Qwen3.5-27B that scores candidate labels over text or up to four images, is released with a downloadable inference adapter. | [inclusionAI, SingVL\_S1\_27B](https://huggingface.co/inclusionAI/SingVL_S1_27B) |
 
 ## November 2026
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-11-30 | [ZwZ2-27B-Qwen3.8](https://deployedbyai.com/log/adaa31f54933/zwz2-27b-qwen3-8/?k=repo) | ZwZ2-27B-Qwen3.8, a Qwen3.8-27B-based vision model trained on about 20K examples with GRPO, is released with weights and a chat template. | [inclusionAI, ZwZ2-27B-Qwen3.8](https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8) |
 | 2026-11-25 | [Ming-Image-0.2-Design](https://deployedbyai.com/log/6c26d16c3005/ming-image-0-2-design/?k=repo) | Ming-Image-0.2-Design is open-sourced on Hugging Face and ModelScope with improved composition, lighting and text rendering, default 2048x2048 output, and vLLM-Omni serving recipes. | [inclusionAI, Ming-Image-0.2-Design](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) |
 | 2026-11-23 | [Ling-3.2-air](https://deployedbyai.com/log/77e707058084/ling-3-2-air/?k=repo) | Ling-3.2-air, a 124B total / 5.5B active hybrid-linear MoE multimodal model, released open-weight with 256K context and day-0 SGLang support. | [inclusionAI, Ling-3.2-air](https://huggingface.co/inclusionAI/Ling-3.2-air) |
 | 2026-11-20 | [LingSante-Pulse-1.0](https://deployedbyai.com/log/c86a3247596b/lingsante-pulse-1-0/?k=repo) | A 16.7M-parameter MIT-licensed physiological signal encoder returning CLS and patch-mean features at 256 dimensions per channel, with a separate inference-code package. | [inclusionAI, LingSante-Pulse-1.0](https://huggingface.co/inclusionAI/LingSante-Pulse-1.0) |

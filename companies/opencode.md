@@ -1,6 +1,6 @@
 # OpenCode in The Deploy Log
 
-4 rows in The Deploy Log are filed under OpenCode. Every one carries a publisher's date, from November 17, 2026 to November 26, 2026.
+5 rows in The Deploy Log are filed under OpenCode. Every one carries a publisher's date, from November 17, 2026 to November 29, 2026.
 
 The same rows are on [the OpenCode page of the record](https://deployedbyai.com/log/company/61be19f0a9f0/opencode/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the OpenCode page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-11-29 | [OpenCode v2.4.3](https://deployedbyai.com/log/cb7ae6ce9520/opencode-v2-4-3/?k=repo) | OpenCode 2.4.3 adds desktop automations, per-version MCP skill approval prompts, 11 new themes, and agent() and llm() with JSON Schema output in Code Mode behind the codemode\_agents flag. | [OpenCode, OpenCode v2.4.3](https://github.com/anomalyco/opencode/releases/tag/v2.4.3) |
 | 2026-11-26 | [OpenCode v2.4.2](https://deployedbyai.com/log/4773ab83d260/opencode-v2-4-2/?k=repo) | OpenCode v2.4.2 adds a GPT-6.2 system prompt, moves generate\_image and generate\_video into Code Mode to save about 700 tokens per request, and fixes MCP server sign-in. | [OpenCode, OpenCode v2.4.2](https://github.com/anomalyco/opencode/releases/tag/v2.4.2) |
 | 2026-11-23 | [OpenCode v2.4.0](https://deployedbyai.com/log/27a8dc448bb8/opencode-v2-4-0/?k=repo) | OpenCode v2.4.0 adds automations on timers, cron or MCP server events, a generate\_video tool, a built-in desktop browser and plugin auto-updates. | [OpenCode, OpenCode v2.4.0](https://github.com/anomalyco/opencode/releases/tag/v2.4.0) |
 | 2026-11-18 | [OpenCode v2.3.1](https://deployedbyai.com/log/4a0156a9a4b1/opencode-v2-3-1/?k=repo) | OpenCode v2.3.1 adds background compaction, timed-out shell commands that keep running, and GPT 6.2 Sol and Astra with ChatGPT sign-in. | [OpenCode, OpenCode v2.3.1](https://github.com/anomalyco/opencode/releases/tag/v2.3.1) |

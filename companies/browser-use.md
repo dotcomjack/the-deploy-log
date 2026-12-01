@@ -1,6 +1,6 @@
 # Browser Use in The Deploy Log
 
-11 rows in The Deploy Log are filed under Browser Use. Every one carries a publisher's date, from October 15, 2026 to November 26, 2026.
+12 rows in The Deploy Log are filed under Browser Use. Every one carries a publisher's date, from October 15, 2026 to November 30, 2026.
 
 The same rows are on [the Browser Use page of the record](https://deployedbyai.com/log/company/2dcdec0423ec/browser-use/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Browser Use page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-11-30 | [browser-use 1.0.10](https://deployedbyai.com/log/8815ef8a086d/browser-use-1-0-10/?k=repo) | browser-use 1.0.10 pins pillow==13.0.0 (was 12.3.0) to fix open Pillow advisories and moves browser-harness to 0.1.13.1 with the same pin and no source change. | [Browser Use, browser-use 1.0.10](https://github.com/browser-use/browser-use/releases/tag/1.0.10) |
 | 2026-11-26 | [browser-use 1.0.9](https://deployedbyai.com/log/ff49d94cd5da/browser-use-1-0-9/?k=repo) | browser-use 1.0.9 adds rotate\_proxy() for cloud browsers with country-matched exits and fixes Claude prompt caching across OpenRouter and Bedrock routes. | [Browser Use, browser-use 1.0.9](https://github.com/browser-use/browser-use/releases/tag/1.0.9) |
 | 2026-11-22 | [browser-use 1.0.8](https://deployedbyai.com/log/ecc7613b896f/browser-use-1-0-8/?k=repo) | browser-use 1.0.8 ships device-code approval for headless runs, cached judge verdicts, DeepSeek/Qwen thinking-mode retry, and reserves 16,384 output tokens on gateway calls. | [Browser Use, browser-use 1.0.8](https://github.com/browser-use/browser-use/releases/tag/1.0.8) |
 | 2026-11-20 | [browser-use 1.0.7](https://deployedbyai.com/log/01f1822f8b94/browser-use-1-0-7/?k=repo) | browser-use 1.0.7 makes MCP browser\_exec calls reply within 50 s with partial output instead of timing out at 60 s, installable via pip. | [Browser Use, browser-use 1.0.7](https://github.com/browser-use/browser-use/releases/tag/1.0.7) |

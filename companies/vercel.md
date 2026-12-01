@@ -1,6 +1,6 @@
 # Vercel in The Deploy Log
 
-343 rows in The Deploy Log are filed under Vercel. 142 carry a publisher's date, from September 18, 2025 to November 24, 2026, and 201 are placed by their edition.
+347 rows in The Deploy Log are filed under Vercel. 146 carry a publisher's date, from September 18, 2025 to November 30, 2026, and 201 are placed by their edition.
 
 The same rows are on [the Vercel page of the record](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/?k=repo).
 
@@ -8,6 +8,10 @@ The same rows are on [the Vercel page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-11-30 | [Step 5 on AI Gateway](https://deployedbyai.com/log/73c02b3e583d/step-5-on-ai-gateway/?k=repo) | StepFun's Step 5 is available on AI Gateway as stepfun/step-5, with video input alongside text and images and a 1M token context window. | [Vercel, Step 5 on AI Gateway](https://vercel.com/changelog/step-5-now-available-on-ai-gateway) |
+| 2026-11-30 | [Vercel Connect AWS connector](https://deployedbyai.com/log/f80c0506e622/vercel-connect-aws-connector/?k=repo) | Vercel Connect's managed AWS connector exchanges OIDC identity for temporary AWS STS credentials scoped to IAM roles, up to 100 roles per connector, with SNS event forwarding. | [Vercel, Vercel Connect AWS connector](https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector) |
+| 2026-11-30 | [Vercel Sandbox lifecycle webhooks](https://deployedbyai.com/log/646ba1bbaf36/vercel-sandbox-lifecycle-webhooks/?k=repo) | Vercel Sandbox sends webhooks on sandbox.session.started, sandbox.session.expiring and sandbox.session.stopped, with expiring firing 1 minute before timeout. | [Vercel, Vercel Sandbox lifecycle webhooks](https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks) |
+| 2026-11-30 | [Vercel Sandbox screen-relay](https://deployedbyai.com/log/0422ce708daf/vercel-sandbox-screen-relay/?k=repo) | screen-relay, an open-source Vercel Labs tool, streams a Vercel Sandbox desktop to the browser for viewing or agent control, via Sandbox CLI 4.12.0 or later. | [Vercel, Vercel Sandbox screen-relay](https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser) |
 | 2026-11-24 | [Inkling 2 Mini on AI Gateway](https://deployedbyai.com/log/f9d5f09c0572/inkling-2-mini-on-ai-gateway/?k=repo) | Thinking Machines' Inkling 2 Mini, a 26.4B-parameter multimodal reasoning model with a 1M-token context window, is now available on AI Gateway as thinkingmachines/inkling-2-mini. | [Vercel, Inkling 2 Mini on AI Gateway](https://vercel.com/changelog/inkling-2-mini-now-available-on-ai-gateway) |
 | 2026-11-24 | [Vercel MCP AI Gateway tools](https://deployedbyai.com/log/c35cd78f9ddc/vercel-mcp-ai-gateway-tools/?k=repo) | Vercel MCP now lets agents create and manage AI Gateway virtual models, routing rules and team, project and member spending budgets. | [Vercel, Vercel MCP AI Gateway tools](https://vercel.com/changelog/agents-can-now-manage-ai-gateway-through-vercel-mcp) |
 | 2026-11-23 | [AI Gateway canary ZDR audits](https://deployedbyai.com/log/8a66765c7ce3/ai-gateway-canary-zdr-audits/?k=repo) | AI Gateway runs canary audits that send prompts containing unique URLs through the inference path and record any request to a canary URL, identifying provider, model and run. | [Vercel, AI Gateway canary ZDR audits](https://vercel.com/changelog/ai-gateway-now-runs-canary-zdr-audits) |
