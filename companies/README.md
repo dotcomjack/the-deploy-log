@@ -9,7 +9,7 @@ Of the 168 companies the record files a row under, 116 have a page there, and ea
 | [Amazon Web Services](amazon-web-services.md) | 345 | 336 | 2026-09-16 | 2026-12-01 | [page](https://deployedbyai.com/log/company/7bfc964582ce/amazon-web-services/?k=repo) |
 | [Anthropic](anthropic.md) | 290 | 245 | 2025-10-16 | 2026-12-01 | [page](https://deployedbyai.com/log/company/38efbad8cd2a/anthropic/?k=repo) |
 | [LangChain](langchain.md) | 147 | 146 | 2026-09-20 | 2026-12-01 | [page](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo) |
-| [GitHub](github.md) | 138 | 125 | 2026-09-17 | 2026-12-01 | [page](https://deployedbyai.com/log/company/057e2e5f0d0b/github/?k=repo) |
+| [GitHub](github.md) | 139 | 126 | 2026-09-17 | 2026-12-02 | [page](https://deployedbyai.com/log/company/057e2e5f0d0b/github/?k=repo) |
 | [Hugging Face](hugging-face.md) | 114 | 64 | 2025-09-17 | 2026-12-01 | [page](https://deployedbyai.com/log/company/45f89a539985/hugging-face/?k=repo) |
 | [Databricks](databricks.md) | 106 | 106 | 2026-09-22 | 2026-12-01 | [page](https://deployedbyai.com/log/company/9def70023d9f/databricks/?k=repo) |
 | [Google Cloud](google-cloud.md) | 102 | 102 | 2026-09-17 | 2026-12-01 | [page](https://deployedbyai.com/log/company/0cea73712411/google-cloud/?k=repo) |
@@ -72,6 +72,7 @@ Of the 168 companies the record files a row under, 116 have a page there, and ea
 | [LiveKit](livekit.md) | 8 | 8 | 2026-10-01 | 2026-11-25 | [page](https://deployedbyai.com/log/company/1586f3da8be9/livekit/?k=repo) |
 | [MLX-VLM](mlx-vlm.md) | 8 | 8 | 2026-09-28 | 2026-12-01 | [page](https://deployedbyai.com/log/company/3d4b8352ba97/mlx-vlm/?k=repo) |
 | [Neon](neon.md) | 8 | 8 | 2026-10-02 | 2026-11-27 | [page](https://deployedbyai.com/log/company/010df784046c/neon/?k=repo) |
+| [Raycast](raycast.md) | 8 | 8 | 2026-09-25 | 2026-12-02 | [page](https://deployedbyai.com/log/company/44e0db819832/raycast/?k=repo) |
 | [SAP](sap.md) | 8 | 8 | 2026-10-07 | 2026-11-03 | [page](https://deployedbyai.com/log/company/91948941b16c/sap/?k=repo) |
 | [Sentry](sentry.md) | 8 | 8 | 2026-09-29 | 2026-11-20 | [page](https://deployedbyai.com/log/company/da9aabd85ea4/sentry/?k=repo) |
 | [Amazon](amazon.md) | 7 | 7 | 2026-10-08 | 2026-12-01 | [page](https://deployedbyai.com/log/company/971dcd92d7ff/amazon/?k=repo) |
@@ -80,7 +81,6 @@ Of the 168 companies the record files a row under, 116 have a page there, and ea
 | [Docling](docling.md) | 7 | 7 | 2026-11-19 | 2026-12-02 | [page](https://deployedbyai.com/log/company/efa988105744/docling/?k=repo) |
 | [Prime Intellect](prime-intellect.md) | 7 | 7 | 2026-10-04 | 2026-10-15 | [page](https://deployedbyai.com/log/company/92993448e2f8/prime-intellect/?k=repo) |
 | [Ray](ray.md) | 7 | 7 | 2026-10-02 | 2026-11-23 | [page](https://deployedbyai.com/log/company/d4a327ffd86a/ray/?k=repo) |
-| [Raycast](raycast.md) | 7 | 7 | 2026-09-25 | 2026-11-25 | [page](https://deployedbyai.com/log/company/44e0db819832/raycast/?k=repo) |
 | [Agenta](agenta.md) | 6 | 6 | 2026-11-18 | 2026-12-01 | [page](https://deployedbyai.com/log/company/98739d9246ae/agenta/?k=repo) |
 | [BAAI](baai.md) | 6 | 6 | 2026-10-25 | 2026-11-30 | [page](https://deployedbyai.com/log/company/8f9e26f345b3/baai/?k=repo) |
 | [Charm](charm.md) | 6 | 6 | 2026-10-08 | 2026-11-26 | [page](https://deployedbyai.com/log/company/8c7fbb398e28/charm/?k=repo) |
