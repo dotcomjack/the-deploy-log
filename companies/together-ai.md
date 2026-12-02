@@ -1,8 +1,14 @@
 # Together AI in The Deploy Log
 
-15 rows in The Deploy Log are filed under Together AI. Every one carries a publisher's date, from September 29, 2026 to November 25, 2026.
+16 rows in The Deploy Log are filed under Together AI. Every one carries a publisher's date, from September 29, 2026 to December 1, 2026.
 
 The same rows are on [the Together AI page of the record](https://deployedbyai.com/log/company/e4dcca255aac/together-ai/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-01 | [Together Python SDK and CLI](https://deployedbyai.com/log/d9f6cd03c0ee/together-python-sdk-and-cli/?k=repo) | Together Python SDK and CLI 3.6.0 adds tg endpoints update --detach to remove a deployment from an A/B test or shadow experiment without starting a rollout. | [Together AI, Together Python SDK and CLI](https://docs.together.ai/docs/changelog#december-1-2026) |
 
 ## November 2026
 

@@ -1,8 +1,15 @@
 # LiteLLM in The Deploy Log
 
-52 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to November 29, 2026.
+54 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to December 2, 2026.
 
 The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/log/company/e6e88af05f6d/litellm/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-02 | [LiteLLM 1.108.22 LTS](https://deployedbyai.com/log/9b88973eac04/litellm-1-108-22-lts/?k=repo) | LiteLLM 1.108.22 LTS ships 15 PRs, adding OpenAI prompt\_cache\_key and cache breakpoints and fixing Bedrock, Vertex, MCP and cost-tracking bugs. | [LiteLLM, LiteLLM 1.108.22 LTS](https://github.com/BerriAI/litellm/releases/tag/v1.108.22) |
+| 2026-12-01 | [LiteLLM v1.112.0](https://deployedbyai.com/log/630459ede3bc/litellm-v1-112-0/?k=repo) | LiteLLM v1.112.0 adds a control plane with JWT auth, RBAC, dataplane registry, audit sinks and a --control-plane flag, plus cost-map rows and proxy fixes. | [LiteLLM, LiteLLM v1.112.0](https://github.com/BerriAI/litellm/releases/tag/v1.112.0) |
 
 ## November 2026
 

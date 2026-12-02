@@ -1,8 +1,14 @@
 # Microsoft Azure in The Deploy Log
 
-48 rows in The Deploy Log are filed under Microsoft Azure. Every one carries a publisher's date, from September 21, 2026 to November 24, 2026.
+49 rows in The Deploy Log are filed under Microsoft Azure. Every one carries a publisher's date, from September 21, 2026 to December 1, 2026.
 
 The same rows are on [the Microsoft Azure page of the record](https://deployedbyai.com/log/company/1d25b33b529f/microsoft-azure/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-01 | [Azure AI Projects 2.10.0 Python](https://deployedbyai.com/log/c67cf6ed8587/azure-ai-projects-2-10-0-python/?k=repo) | AI Projects 2.10.0 for Python adds optional soundscapes for Voice Agents, input-transcript profanity filtering, and Azure Speech streaming transcription for cascaded text-model conversations. | [Microsoft Azure, Azure AI Projects 2.10.0 Python](https://devblogs.microsoft.com/azure-sdk/azure-sdk-release-november-2026/) |
 
 ## November 2026
 

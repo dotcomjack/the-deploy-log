@@ -1,8 +1,16 @@
 # NVIDIA in The Deploy Log
 
-62 rows in The Deploy Log are filed under NVIDIA. 56 carry a publisher's date, from August 20, 2026 to November 24, 2026, and 6 are placed by their edition.
+65 rows in The Deploy Log are filed under NVIDIA. 59 carry a publisher's date, from August 20, 2026 to December 1, 2026, and 6 are placed by their edition.
 
 The same rows are on [the NVIDIA page of the record](https://deployedbyai.com/log/company/c0c1c2efa10a/nvidia/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-01 | [NVIDIA Space Computing](https://deployedbyai.com/log/b73815bc7d2f/nvidia-space-computing/?k=repo) | NVIDIA Space Computing pairs Kyber Galaxy orbital racks, up to 3.6 exaflops NVFP4 inference per satellite, with the open GeoNeMo geospatial agent toolkit and cuGeo/cuRF libraries on GitHub. | [NVIDIA, NVIDIA Space Computing](https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/) |
+| 2026-12-01 | [NVIDIA Vera Rubin and Groq 3 LPX](https://deployedbyai.com/log/d952573fedfd/nvidia-vera-rubin-and-groq-3-lpx/?k=repo) | NVIDIA said Vera Rubin ships over 1,000 racks a month to every hyperscaler, Groq 3 LPX is now shipping, and Kyber Galaxy with SpaceX launches in 2027. | [NVIDIA, NVIDIA Vera Rubin and Groq 3 LPX](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/) |
+| 2026-12-01 | [Vera Rubin on EC2 P7](https://deployedbyai.com/log/03d4fa51d6da/vera-rubin-on-ec2-p7/?k=repo) | Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are generally available, delivering 2.3x and 2.6x the GPU compute of the prior P6e-GB300 and P6-B300 generations. | [NVIDIA, Vera Rubin on EC2 P7](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/) |
 
 ## November 2026
 

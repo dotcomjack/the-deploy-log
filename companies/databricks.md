@@ -1,8 +1,14 @@
 # Databricks in The Deploy Log
 
-105 rows in The Deploy Log are filed under Databricks. Every one carries a publisher's date, from September 22, 2026 to November 26, 2026.
+106 rows in The Deploy Log are filed under Databricks. Every one carries a publisher's date, from September 22, 2026 to December 1, 2026.
 
 The same rows are on [the Databricks page of the record](https://deployedbyai.com/log/company/9def70023d9f/databricks/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-01 | [Databricks Marketplace skills](https://deployedbyai.com/log/cac250cc85c6/databricks-marketplace-skills/?k=repo) | Skills are now an asset type on Databricks Marketplace, installable into Unity Catalog and usable in Genie Code, Claude Code and other agents, with NVIDIA the first provider. | [Databricks, Databricks Marketplace skills](https://www.databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills) |
 
 ## November 2026
 

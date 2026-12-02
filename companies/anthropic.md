@@ -1,8 +1,21 @@
 # Anthropic in The Deploy Log
 
-282 rows in The Deploy Log are filed under Anthropic. 237 carry a publisher's date, from October 16, 2025 to November 30, 2026, and 45 are placed by their edition.
+290 rows in The Deploy Log are filed under Anthropic. 245 carry a publisher's date, from October 16, 2025 to December 1, 2026, and 45 are placed by their edition.
 
 The same rows are on [the Anthropic page of the record](https://deployedbyai.com/log/company/38efbad8cd2a/anthropic/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-01 | [Anthropic Bedrock SDK 1.2.0](https://deployedbyai.com/log/eec742540682/anthropic-bedrock-sdk-1-2-0/?k=repo) | Adds support for Claude Managed Agents on Amazon Bedrock to the TypeScript Bedrock SDK. | [Anthropic, Anthropic Bedrock SDK 1.2.0](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.2.0) |
+| 2026-12-01 | [Anthropic Go SDK 2.17.0](https://deployedbyai.com/log/c1376f7f99c8/anthropic-go-sdk-2-17-0/?k=repo) | Adds Claude Managed Agents on Amazon Bedrock, MaxConcurrentCalls on the session tool runner, and renames beta union fields that kept a stray s. | [Anthropic, Anthropic Go SDK 2.17.0](https://github.com/anthropics/anthropic-sdk-go/releases/tag/v2.17.0) |
+| 2026-12-01 | [Anthropic TypeScript SDK 1.16.0](https://deployedbyai.com/log/3e7c6c3a9b6b/anthropic-typescript-sdk-1-16-0/?k=repo) | Adds support for Claude Managed Agents on Amazon Bedrock, maxConcurrentCalls on the session tool runner, and a 295-second bash command timeout. | [Anthropic, Anthropic TypeScript SDK 1.16.0](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.16.0) |
+| 2026-12-01 | [Claude Code v2.1.334](https://deployedbyai.com/log/6d7f316a451f/claude-code-v2-1-334/?k=repo) | Claude Code v2.1.334 adds a /model search box for lists over 25 models, gateway config checking, and cacheWrite5m/cacheWrite1h pricing keys. | [Anthropic, Claude Code v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334) |
+| 2026-12-01 | [anthropic-sdk-java v3.16.0](https://deployedbyai.com/log/ca42ffbb9533/anthropic-sdk-java-v3-16-0/?k=repo) | Version 3.16.0 of the Anthropic Java SDK adds support for Claude Managed Agents on Amazon Bedrock and a storage\_not\_ready error code. | [Anthropic, anthropic-sdk-java v3.16.0](https://github.com/anthropics/anthropic-sdk-java/releases/tag/v3.16.0) |
+| 2026-12-01 | [anthropic-sdk-php v1.16.0](https://deployedbyai.com/log/23e7c4617e26/anthropic-sdk-php-v1-16-0/?k=repo) | Version 1.16.0 of the Anthropic PHP SDK adds support for Claude Managed Agents on Amazon Bedrock and a storage\_not\_ready error code. | [Anthropic, anthropic-sdk-php v1.16.0](https://github.com/anthropics/anthropic-sdk-php/releases/tag/v1.16.0) |
+| 2026-12-01 | [anthropic-sdk-python v2.16.0](https://deployedbyai.com/log/56344b7e2e5d/anthropic-sdk-python-v2-16-0/?k=repo) | anthropic-sdk-python v2.16.0 adds Claude Managed Agents on Amazon Bedrock, a max\_concurrent\_calls option for the session tool runner, and a 295-second bash command limit. | [Anthropic, anthropic-sdk-python v2.16.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0) |
+| 2026-12-01 | [anthropic-sdk-ruby v2.16.0](https://deployedbyai.com/log/bf7ced63705d/anthropic-sdk-ruby-v2-16-0/?k=repo) | Version 2.16.0 of the Anthropic Ruby SDK adds support for Claude Managed Agents on Amazon Bedrock and faster decoding of large streaming events. | [Anthropic, anthropic-sdk-ruby v2.16.0](https://github.com/anthropics/anthropic-sdk-ruby/releases/tag/v2.16.0) |
 
 ## November 2026
 

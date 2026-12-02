@@ -1,12 +1,12 @@
 # The Deploy Log, model by model
 
-Of the 126 models the record's rows name, 61 have a page there, and each is listed here, by companies, then by rows, then by name. The rows of the others are in `data.csv`.
+Of the 127 models the record's rows name, 62 have a page there, and each is listed here, by companies, then by rows, then by name. The rows of the others are in `data.csv`.
 
 The record lists its model pages on [its model index](https://deployedbyai.com/log/model/?k=repo).
 
 | Model | Rows | Companies | In the record |
 |---|---:|---:|---|
-| [Gemini 4](gemini-4.md) | 42 | 13 | [page](https://deployedbyai.com/log/model/4dd7bce95daa/gemini-4/?k=repo) |
+| [Gemini 4](gemini-4.md) | 43 | 14 | [page](https://deployedbyai.com/log/model/4dd7bce95daa/gemini-4/?k=repo) |
 | [Claude Fable 5.2](claude-fable-5-2.md) | 14 | 12 | [page](https://deployedbyai.com/log/model/5ab775ff4586/claude-fable-5-2/?k=repo) |
 | [Gemini 4 Argon](gemini-4-argon.md) | 12 | 11 | [page](https://deployedbyai.com/log/model/7411d53bc8f6/gemini-4-argon/?k=repo) |
 | [Gemini 4 Carbon](gemini-4-carbon.md) | 11 | 10 | [page](https://deployedbyai.com/log/model/855d92c216b5/gemini-4-carbon/?k=repo) |
@@ -58,6 +58,7 @@ The record lists its model pages on [its model index](https://deployedbyai.com/l
 | [Gemini 3.1 Pro](gemini-3-1-pro.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/ed58247a6944/gemini-3-1-pro/?k=repo) |
 | [Gemini 3.6 Flash](gemini-3-6-flash.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/80adb9e81925/gemini-3-6-flash/?k=repo) |
 | [GLM 5.3 FlashX](glm-5-3-flashx.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/06a359325fd5/glm-5-3-flashx/?k=repo) |
+| [GLM 5.4](glm-5-4.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/c8ee92ea3fa1/glm-5-4/?k=repo) |
 | [GPT-5.1 Codex Max](gpt-5-1-codex-max.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/006dbb210ba1/gpt-5-1-codex-max/?k=repo) |
 | [GPT-6 Astra](gpt-6-astra.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/482de1f0f4b1/gpt-6-astra/?k=repo) |
 | [Grok 4.6](grok-4-6.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/e4d4500ffc4f/grok-4-6/?k=repo) |

@@ -1,6 +1,6 @@
 # Gemini 4
 
-42 rows in The Deploy Log from 13 companies name Gemini 4. Every one carries a publisher's date, from October 13, 2026 to November 25, 2026.
+43 rows in The Deploy Log from 14 companies name Gemini 4. Every one carries a publisher's date, from October 13, 2026 to December 2, 2026.
 
 The same rows are on [the Gemini 4 page of the record](https://deployedbyai.com/log/model/4dd7bce95daa/gemini-4/?k=repo).
 
@@ -23,6 +23,13 @@ A company is listed when one of its rows names the model, and each row says what
 | [Neon](../companies/neon.md) | 2026-10-30 | 1 |
 | [Google DeepMind](../companies/google-deepmind.md) | 2026-11-10 | 1 |
 | [OpenRouter](../companies/openrouter.md) | 2026-11-10 | 3 |
+| [Lovable](../companies/lovable.md) | 2026-12-02 | 1 |
+
+## December 2026
+
+| Date | Company | Row | What shipped | Source |
+|---|---|---|---|---|
+| 2026-12-02 | [Lovable](../companies/lovable.md) | [Gemini 4 on Lovable](https://deployedbyai.com/log/0c68f1efa31e/gemini-4-on-lovable/?k=repo) | Lovable apps can now use Gemini 4 Neon, Carbon and Hydrogen for AI features, with Neon and Carbon at premium price and Hydrogen at lower cost. | [Lovable, Gemini 4 on Lovable](https://docs.lovable.dev/changelog#nov-28-2026) |
 
 ## November 2026
 

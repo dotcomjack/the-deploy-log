@@ -1,6 +1,6 @@
 # GitHub in The Deploy Log
 
-137 rows in The Deploy Log are filed under GitHub. 124 carry a publisher's date, from September 17, 2026 to December 1, 2026, and 13 are placed by their edition.
+138 rows in The Deploy Log are filed under GitHub. 125 carry a publisher's date, from September 17, 2026 to December 1, 2026, and 13 are placed by their edition.
 
 The same rows are on [the GitHub page of the record](https://deployedbyai.com/log/company/057e2e5f0d0b/github/?k=repo).
 
@@ -15,6 +15,7 @@ The same rows are on [the GitHub page of the record](https://deployedbyai.com/lo
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2026-11-30 | [Copilot code review tiers](https://deployedbyai.com/log/77523b059724/copilot-code-review-tiers/?k=repo) | Copilot code review's Lite and Balanced tiers were rebuilt around multiple independent AI reviewers, and a new Max tier launched for high-stakes pull requests. | [GitHub, Copilot code review tiers](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/) |
+| 2026-11-30 | [Copilot for JetBrains](https://deployedbyai.com/log/a5fa016c98c0/copilot-for-jetbrains/?k=repo) | Copilot for JetBrains adds scheduled automated tasks in preview, Microsoft Foundry and Azure OpenAI model options, and a generally available built-in MCP server integration in IDEs 2026.1 and later. | [GitHub, Copilot for JetBrains](https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/) |
 | 2026-11-30 | [Copilot for JetBrains update](https://deployedbyai.com/log/6320dbbbc509/copilot-for-jetbrains-update/?k=repo) | Copilot for JetBrains adds scheduled automation in preview, Microsoft Foundry and Azure OpenAI model options with thinking effort, and makes the built-in JetBrains MCP server integration generally available. | [GitHub, Copilot for JetBrains update](https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains) |
 | 2026-11-27 | [Copilot CLI v1.0.117](https://deployedbyai.com/log/7d6cc8538076/copilot-cli-v1-0-117/?k=repo) | Copilot CLI v1.0.117 adds sandbox.userPolicy.network.extraCaCertificates for TLS-intercepting proxies, explicit tool exposure for custom agents, and MCP approval and search fixes. | [GitHub, Copilot CLI v1.0.117](https://github.com/github/copilot-cli/releases/tag/v1.0.117) |
 | 2026-11-25 | [Copilot CLI 1.0.116](https://deployedbyai.com/log/1e7c582b3eec/copilot-cli-1-0-116/?k=repo) | Copilot CLI 1.0.116 adds an env setting for every process Copilot starts, MCP endpoint conflict warnings, and context size selection in ACP editors. | [GitHub, Copilot CLI 1.0.116](https://github.com/github/copilot-cli/releases/tag/v1.0.116) |

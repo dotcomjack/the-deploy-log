@@ -1,8 +1,14 @@
 # ElevenLabs in The Deploy Log
 
-10 rows in The Deploy Log are filed under ElevenLabs. Every one carries a publisher's date, from September 28, 2026 to November 24, 2026.
+11 rows in The Deploy Log are filed under ElevenLabs. Every one carries a publisher's date, from September 28, 2026 to December 1, 2026.
 
 The same rows are on [the ElevenLabs page of the record](https://deployedbyai.com/log/company/e208273cd56a/elevenlabs/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-01 | [elevenlabs-python v2.81.0](https://deployedbyai.com/log/b8e92bab567e/elevenlabs-python-v2-81-0/?k=repo) | elevenlabs-python v2.81.0 makes conversations single-use and replaces the microphone stream on audio restart, plus an SDK regeneration. | [ElevenLabs, elevenlabs-python v2.81.0](https://github.com/elevenlabs/elevenlabs-python/releases/tag/v2.81.0) |
 
 ## November 2026
 

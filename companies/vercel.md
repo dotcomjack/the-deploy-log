@@ -1,8 +1,17 @@
 # Vercel in The Deploy Log
 
-347 rows in The Deploy Log are filed under Vercel. 146 carry a publisher's date, from September 18, 2025 to November 30, 2026, and 201 are placed by their edition.
+351 rows in The Deploy Log are filed under Vercel. 150 carry a publisher's date, from September 18, 2025 to December 1, 2026, and 201 are placed by their edition.
 
 The same rows are on [the Vercel page of the record](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-01 | [AI Gateway BYOK fallback](https://deployedbyai.com/log/c6300818663d/ai-gateway-byok-fallback/?k=repo) | BYOK teams on AI Gateway can disable fallback to Vercel keys so failed requests retry only on their own keys, at $0.20 per 1,000 successful requests. | [Vercel, AI Gateway BYOK fallback](https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback) |
+| 2026-12-01 | [Ergo 1.0 on AI Gateway](https://deployedbyai.com/log/543c98833087/ergo-1-0-on-ai-gateway/?k=repo) | Amazon's Ergo 1.0, an open-weight mixture-of-experts reasoning model with 1.1T total parameters, 55B active and a 1M-token context, is available on AI Gateway via Bedrock. | [Vercel, Ergo 1.0 on AI Gateway](https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway) |
+| 2026-12-01 | [GLM 5.4 on AI Gateway](https://deployedbyai.com/log/64af912e2718/glm-5-4-on-ai-gateway/?k=repo) | GLM 5.4 from Z.ai is available on AI Gateway as zai/glm-5.4, with a 1M-token context window, image input, tool calling, structured outputs, and prompt caching. | [Vercel, GLM 5.4 on AI Gateway](https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway) |
+| 2026-12-01 | [Vercel Security Review Deep Scans](https://deployedbyai.com/log/b1b6563a0253/vercel-security-review-deep-scans/?k=repo) | Vercel Security Review now runs Deep Scans that snapshot the default branch, partition runnable code, and review each partition with parallel agents, with cost estimated before starting. | [Vercel, Vercel Security Review Deep Scans](https://vercel.com/changelog/vercel-security-deep-scans) |
 
 ## November 2026
 

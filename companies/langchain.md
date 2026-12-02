@@ -1,8 +1,16 @@
 # LangChain in The Deploy Log
 
-144 rows in The Deploy Log are filed under LangChain. 143 carry a publisher's date, from September 20, 2026 to November 28, 2026, and 1 is placed by its edition.
+147 rows in The Deploy Log are filed under LangChain. 146 carry a publisher's date, from September 20, 2026 to December 1, 2026, and 1 is placed by its edition.
 
 The same rows are on [the LangChain page of the record](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-01 | [LangGraph 1.2.25](https://deployedbyai.com/log/13bf51f16b4c/langgraph-1-2-25/?k=repo) | LangGraph 1.2.25 fixes add\_messages write and StateGraph input message ids, streams tool events with stream\_mode="tools", and adds "tools" to the public StreamMode type. | [LangChain, LangGraph 1.2.25](https://github.com/langchain-ai/langgraph/releases/tag/1.2.25) |
+| 2026-12-01 | [deepagents 0.7.44](https://deployedbyai.com/log/35cfe4a3a741/deepagents-0-7-44/?k=repo) | deepagents 0.7.44 offloads media from all tools and data: URLs, raises the default read\_file limit to 1,000 lines, and bumps langsmith to &gt;=0.16.3. | [LangChain, deepagents 0.7.44](https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.44) |
+| 2026-12-01 | [langgraph-cli 0.4.45](https://deployedbyai.com/log/69d8999e71ab/langgraph-cli-0-4-45/?k=repo) | langgraph-cli 0.4.45 accepts unchanged create-only flags when updating an Agent Server. | [LangChain, langgraph-cli 0.4.45](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.45) |
 
 ## November 2026
 

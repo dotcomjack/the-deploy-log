@@ -1,8 +1,14 @@
 # ComfyUI in The Deploy Log
 
-9 rows in The Deploy Log are filed under ComfyUI. Every one carries a publisher's date, from September 21, 2026 to November 18, 2026.
+10 rows in The Deploy Log are filed under ComfyUI. Every one carries a publisher's date, from September 21, 2026 to December 2, 2026.
 
 The same rows are on [the ComfyUI page of the record](https://deployedbyai.com/log/company/597f01076d59/comfyui/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-02 | [ComfyUI v0.47.0](https://deployedbyai.com/log/7784874fd3dc/comfyui-v0-47-0/?k=repo) | ComfyUI v0.47.0 adds partner nodes including Ideogram 4.6, Kling 4.0 4K and HDR output, Gemini Decision nodes, and a HeyGen Voice 1.0 Instant Clone text-to-speech node. | [ComfyUI, ComfyUI v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0) |
 
 ## November 2026
 

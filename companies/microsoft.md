@@ -1,8 +1,14 @@
 # Microsoft in The Deploy Log
 
-52 rows in The Deploy Log are filed under Microsoft. 50 carry a publisher's date, from September 28, 2026 to November 24, 2026, and 2 are placed by their edition.
+53 rows in The Deploy Log are filed under Microsoft. 51 carry a publisher's date, from September 28, 2026 to December 1, 2026, and 2 are placed by their edition.
 
 The same rows are on [the Microsoft page of the record](https://deployedbyai.com/log/company/28257922d62c/microsoft/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-01 | [Agent Framework Durable Extension](https://deployedbyai.com/log/064015c20a30/agent-framework-durable-extension/?k=repo) | The Durable Task extension for Microsoft Agent Framework reached general availability in .NET (Microsoft.Agents.AI.DurableTask, Microsoft.Agents.AI.Hosting.AzureFunctions) and Python (agent-framework-durabletask, agent-framework-azurefunctions). | [Microsoft, Agent Framework Durable Extension](https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga/) |
 
 ## November 2026
 

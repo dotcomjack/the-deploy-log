@@ -1,8 +1,14 @@
 # Ultralytics in The Deploy Log
 
-36 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to November 30, 2026.
+37 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 1, 2026.
 
 The same rows are on [the Ultralytics page of the record](https://deployedbyai.com/log/company/cc7ab7c8cefb/ultralytics/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-01 | [Ultralytics v8.4.225](https://deployedbyai.com/log/5f4d24569dcc/ultralytics-v8-4-225/?k=repo) | AutoBatch stops probing larger batch sizes once one exceeds GPU memory, and ExecuTorch adds FP16 export for XNNPACK. | [Ultralytics, Ultralytics v8.4.225](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.225) |
 
 ## November 2026
 

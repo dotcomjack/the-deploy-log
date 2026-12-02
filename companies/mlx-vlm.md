@@ -1,8 +1,14 @@
 # MLX-VLM in The Deploy Log
 
-7 rows in The Deploy Log are filed under MLX-VLM. Every one carries a publisher's date, from September 28, 2026 to November 23, 2026.
+8 rows in The Deploy Log are filed under MLX-VLM. Every one carries a publisher's date, from September 28, 2026 to December 1, 2026.
 
 The same rows are on [the MLX-VLM page of the record](https://deployedbyai.com/log/company/3d4b8352ba97/mlx-vlm/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-01 | [MLX-VLM v0.8.2](https://deployedbyai.com/log/d181c2ed95c2/mlx-vlm-v0-8-2/?k=repo) | MLX-VLM v0.8.2 adds Granite Docling, Mistral multimodal embed encoders, Qwen-Audio-3.1-Jev-Tiny, Omoikane, and many model and server fixes. | [MLX-VLM, MLX-VLM v0.8.2](https://github.com/Neywa-Labs/mlx-vlm/releases/tag/v0.8.2) |
 
 ## November 2026
 

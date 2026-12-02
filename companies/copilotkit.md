@@ -1,8 +1,14 @@
 # CopilotKit in The Deploy Log
 
-4 rows in The Deploy Log are filed under CopilotKit. Every one carries a publisher's date, from November 17, 2026 to November 23, 2026.
+5 rows in The Deploy Log are filed under CopilotKit. Every one carries a publisher's date, from November 17, 2026 to December 1, 2026.
 
 The same rows are on [the CopilotKit page of the record](https://deployedbyai.com/log/company/a8c76e2769ad/copilotkit/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-01 | [CopilotKit 1.91.0](https://deployedbyai.com/log/61a6f15590b1/copilotkit-1-91-0/?k=repo) | CopilotKit v1.91.0 adds opt-in WebMCP exposure for frontend tools, pagination for thread message reads, and fixes reconnection and metadata-preservation bugs. | [CopilotKit, CopilotKit 1.91.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.91.0) |
 
 ## November 2026
 

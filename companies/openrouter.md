@@ -1,8 +1,15 @@
 # OpenRouter in The Deploy Log
 
-54 rows in The Deploy Log are filed under OpenRouter. Every one carries a publisher's date, from September 25, 2026 to November 30, 2026.
+56 rows in The Deploy Log are filed under OpenRouter. Every one carries a publisher's date, from September 25, 2026 to December 2, 2026.
 
 The same rows are on [the OpenRouter page of the record](https://deployedbyai.com/log/company/2cc19bb941af/openrouter/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-02 | [Z.ai GLM 5.4](https://deployedbyai.com/log/a80daff2325e/z-ai-glm-5-4/?k=repo) | GLM 5.4, Z.ai's first flagship with native vision and Loop Transformer architecture, is available on OpenRouter at <span>$</span>0.40/<span>$</span>2.464 per 1M tokens with 1.0M context. | [OpenRouter, Z.ai GLM 5.4](https://openrouter.ai/z-ai/glm-5.4) |
+| 2026-12-01 | [Amazon Ergo 1.0](https://deployedbyai.com/log/757509649cef/amazon-ergo-1-0/?k=repo) | Amazon Ergo 1.0, a 1.1T-parameter mixture-of-experts agentic reasoning model with 55B active parameters and 1M context, is available on OpenRouter at <span>$</span>1/<span>$</span>3 per 1M tokens via Amazon Bedrock. | [OpenRouter, Amazon Ergo 1.0](https://openrouter.ai/amazon/ergo-1.0) |
 
 ## November 2026
 

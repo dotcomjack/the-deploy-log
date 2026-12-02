@@ -1,8 +1,18 @@
 # Gradio in The Deploy Log
 
-14 rows in The Deploy Log are filed under Gradio. Every one carries a publisher's date, from October 8, 2026 to November 12, 2026.
+19 rows in The Deploy Log are filed under Gradio. Every one carries a publisher's date, from October 8, 2026 to December 1, 2026.
 
 The same rows are on [the Gradio page of the record](https://deployedbyai.com/log/company/263d01028438/gradio/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-01 | [Gradio 6.33.0](https://deployedbyai.com/log/864b5c174f6b/gradio-6-33-0/?k=repo) | Gradio 6.33.0 adds an embedded inference token to workflow, trusted\_origins handling for cross-site requests, and file-access checks for apps mounted with mount\_gradio\_app. | [Gradio, Gradio 6.33.0](https://github.com/gradio-app/gradio/releases/tag/gradio%406.33.0) |
+| 2026-12-01 | [Gradio client 2.9.0](https://deployedbyai.com/log/9178f665a4ad/gradio-client-2-9-0/?k=repo) | Gradio client 2.9.0 adds an embedded inference token for workflows and redacts the password field in run history. | [Gradio, Gradio client 2.9.0](https://github.com/gradio-app/gradio/releases/tag/%40gradio%2Fclient%402.9.0) |
+| 2026-12-01 | [image 0.28.7](https://deployedbyai.com/log/c576e5974990/image-0-28-7/?k=repo) | image 0.28.7 fixes dropping an image onto an existing Image clearing it instead of replacing it, and updates the client and upload dependencies. | [Gradio, image 0.28.7](https://github.com/gradio-app/gradio/releases/tag/%40gradio%2Fimage%400.28.7) |
+| 2026-12-01 | [upload 0.19.2](https://deployedbyai.com/log/beb13aba07e5/upload-0-19-2/?k=repo) | upload 0.19.2 fixes dropping an image onto an existing Image clearing it instead of replacing it, and updates the client dependency to 2.9.0. | [Gradio, upload 0.19.2](https://github.com/gradio-app/gradio/releases/tag/%40gradio%2Fupload%400.19.2) |
+| 2026-12-01 | [workflowcanvas 0.16.0](https://deployedbyai.com/log/001f8769e451/workflowcanvas-0-16-0/?k=repo) | workflowcanvas 0.16.0 improves responsiveness, adds an embedded inference token, uses theme fonts and weights, and handles max context length exceeding the canvas token limit. | [Gradio, workflowcanvas 0.16.0](https://github.com/gradio-app/gradio/releases/tag/%40gradio%2Fworkflowcanvas%400.16.0) |
 
 ## November 2026
 

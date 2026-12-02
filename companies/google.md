@@ -1,8 +1,14 @@
 # Google in The Deploy Log
 
-92 rows in The Deploy Log are filed under Google. 81 carry a publisher's date, from September 23, 2026 to November 30, 2026, and 11 are placed by their edition.
+93 rows in The Deploy Log are filed under Google. 82 carry a publisher's date, from September 23, 2026 to December 2, 2026, and 11 are placed by their edition.
 
 The same rows are on [the Google page of the record](https://deployedbyai.com/log/company/4b181d6cc893/google/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-02 | [gemini-cli v0.72.0](https://deployedbyai.com/log/b3bb7d4182db/gemini-cli-v0-72-0/?k=repo) | gemini-cli v0.72.0 ships fixes for nested .gitignore negations, Windows home-relative path expansion, session resume order, and bearer token authentication in the a2a-server. | [Google, gemini-cli v0.72.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0) |
 
 ## November 2026
 

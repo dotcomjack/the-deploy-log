@@ -1,8 +1,14 @@
 # Salesforce in The Deploy Log
 
-3 rows in The Deploy Log are filed under Salesforce. Every one carries a publisher's date, from October 27, 2026 to November 20, 2026.
+4 rows in The Deploy Log are filed under Salesforce. Every one carries a publisher's date, from October 27, 2026 to December 1, 2026.
 
 The same rows are on [the Salesforce page of the record](https://deployedbyai.com/log/company/abcc8887570a/salesforce/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-01 | [Salesforce nonprofit agents](https://deployedbyai.com/log/251e5354a2ba/salesforce-nonprofit-agents/?k=repo) | Three prebuilt agents for Nonprofit Cloud: Donor Engagement, Donor Support, and Applicant and Grantee Support, available out of the box. | [Salesforce, Salesforce nonprofit agents](https://www.salesforce.com/news/stories/nonprofit-fundraising-agents/) |
 
 ## November 2026
 

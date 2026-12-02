@@ -1,8 +1,14 @@
 # Roboflow in The Deploy Log
 
-16 rows in The Deploy Log are filed under Roboflow. Every one carries a publisher's date, from October 2, 2026 to November 26, 2026.
+17 rows in The Deploy Log are filed under Roboflow. Every one carries a publisher's date, from October 2, 2026 to December 1, 2026.
 
 The same rows are on [the Roboflow page of the record](https://deployedbyai.com/log/company/80d681b2d1d5/roboflow/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-01 | [Roboflow Inference v1.9.1](https://deployedbyai.com/log/da94e4b01658/roboflow-inference-v1-9-1/?k=repo) | Inference v1.9.1 adds Rate Limiter v2, new Stabilize Detections, Detections Merge and Time in Zone blocks, an Ubuntu 24.04 CUDA 12.6.3 GPU image, and rfdetr-atto/femto/pico aliases. | [Roboflow, Roboflow Inference v1.9.1](https://github.com/roboflow/inference/releases/tag/v1.9.1) |
 
 ## November 2026
 

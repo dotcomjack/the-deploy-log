@@ -1,8 +1,14 @@
 # GitLab in The Deploy Log
 
-9 rows in The Deploy Log are filed under GitLab. Every one carries a publisher's date, from October 2, 2026 to November 25, 2026.
+10 rows in The Deploy Log are filed under GitLab. Every one carries a publisher's date, from October 2, 2026 to December 1, 2026.
 
 The same rows are on [the GitLab page of the record](https://deployedbyai.com/log/company/3f8bdd05fc0e/gitlab/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-01 | [GitLab Q3 FY2027 results](https://deployedbyai.com/log/738d62c0acc9/gitlab-q3-fy2027-results/?k=repo) | GitLab reported Q3 FY2027 revenue of <span>$</span>293.6 million, over <span>$</span>160 million paid CRR, and GitLab Orbit generally available with Credits. | [GitLab, GitLab Q3 FY2027 results](https://www.sec.gov/Archives/edgar/data/1653482/000162828026076476/gitlab-ex99120261031fy27.htm) |
 
 ## November 2026
 

@@ -1,8 +1,14 @@
 # Qwen in The Deploy Log
 
-54 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to November 29, 2026.
+55 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 2, 2026.
 
 The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/company/abb905e81511/qwen/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-02 | [qwen-code v0.29.2](https://deployedbyai.com/log/2684a13b8fe7/qwen-code-v0-29-2/?k=repo) | qwen-code v0.29.2 adds a read-only Session Skills API, per-model thinking defaults, concurrent PreToolUse hooks cutting a six-read fixture from 1,897.54 ms to 385.31 ms, and Arabic support. | [Qwen, qwen-code v0.29.2](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2) |
 
 ## November 2026
 

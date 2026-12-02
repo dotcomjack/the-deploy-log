@@ -1,8 +1,14 @@
 # Hugging Face in The Deploy Log
 
-113 rows in The Deploy Log are filed under Hugging Face. 63 carry a publisher's date, from September 17, 2025 to November 26, 2026, and 50 are placed by their edition.
+114 rows in The Deploy Log are filed under Hugging Face. 64 carry a publisher's date, from September 17, 2025 to December 1, 2026, and 50 are placed by their edition.
 
 The same rows are on [the Hugging Face page of the record](https://deployedbyai.com/log/company/45f89a539985/hugging-face/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-01 | [Transformers v5.25.0](https://deployedbyai.com/log/49798081200f/transformers-v5-25-0/?k=repo) | Transformers v5.25.0 adds support for Ergo (1.1T-parameter MoE, 1M-token context), Kolibri 1.1, MiniCPM5-15B-A2.5B, PI0.5 and Param2Moe. | [Hugging Face, Transformers v5.25.0](https://github.com/huggingface/transformers/releases/tag/v5.25.0) |
 
 ## November 2026
 

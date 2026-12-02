@@ -1,8 +1,15 @@
 # Google DeepMind in The Deploy Log
 
-37 rows in The Deploy Log are filed under Google DeepMind. 11 carry a publisher's date, from October 25, 2025 to November 10, 2026, and 26 are placed by their edition.
+39 rows in The Deploy Log are filed under Google DeepMind. 13 carry a publisher's date, from October 25, 2025 to December 1, 2026, and 26 are placed by their edition.
 
 The same rows are on [the Google DeepMind page of the record](https://deployedbyai.com/log/company/c98c3052b742/google-deepmind/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-01 | [Antigravity Scientific Literature](https://deployedbyai.com/log/a13c9b02a606/antigravity-scientific-literature/?k=repo) | Dataset Curator and Citation Checker customizations are now available in the Scientific Literature plugin for Antigravity, with a Paper Finder skill for retrieving open-access PDFs and supplements. | [Google DeepMind, Antigravity Scientific Literature](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) |
+| 2026-12-01 | [MuJoCo 4.1.0](https://deployedbyai.com/log/873ec97e8501/mujoco-4-1-0/?k=repo) | MuJoCo 4.1.0 ships portable SIMD kernels and vectorized solvers, averaging about 1.4x faster CPU stepping on x86-64 and ARM64. | [Google DeepMind, MuJoCo 4.1.0](https://github.com/google-deepmind/mujoco/releases/tag/4.1.0) |
 
 ## November 2026
 
