@@ -1,8 +1,14 @@
 # AMD in The Deploy Log
 
-8 rows in The Deploy Log are filed under AMD. Every one carries a publisher's date, from October 5, 2026 to November 29, 2026.
+9 rows in The Deploy Log are filed under AMD. Every one carries a publisher's date, from October 5, 2026 to December 2, 2026.
 
 The same rows are on [the AMD page of the record](https://deployedbyai.com/log/company/d916c9b502ed/amd/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-02 | [GAIA v0.27.1](https://deployedbyai.com/log/3ea59d13c97c/gaia-v0-27-1/?k=repo) | GAIA v0.27.1 adds Light, Balanced and Full modes sized to PC memory, a Local or Cloud run mode, a usage panel and MCP tools loaded per turn. | [AMD, GAIA v0.27.1](https://github.com/amd/gaia/releases/tag/v0.27.1) |
 
 ## November 2026
 

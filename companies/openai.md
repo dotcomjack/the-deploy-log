@@ -1,6 +1,6 @@
 # OpenAI in The Deploy Log
 
-388 rows in The Deploy Log are filed under OpenAI. 278 carry a publisher's date, from September 25, 2025 to December 2, 2026, and 110 are placed by their edition.
+393 rows in The Deploy Log are filed under OpenAI. 283 carry a publisher's date, from September 25, 2025 to December 3, 2026, and 110 are placed by their edition.
 
 The same rows are on [the OpenAI page of the record](https://deployedbyai.com/log/company/8e31fcb84155/openai/?k=repo).
 
@@ -8,6 +8,11 @@ The same rows are on [the OpenAI page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-03 | [openai-go v4.1.0](https://deployedbyai.com/log/a740df336474/openai-go-v4-1-0/?k=repo) | openai-go 4.1.0 adds API support for monthly spend limits on project API keys and preserves Go v4 compatibility. | [OpenAI, openai-go v4.1.0](https://github.com/openai/openai-go/releases/tag/v4.1.0) |
+| 2026-12-03 | [openai-java v4.117.0](https://deployedbyai.com/log/c7be289e16f0/openai-java-v4-117-0/?k=repo) | openai-java 4.117.0 adds monthly spend limits on project API keys, a Realtime noise-reduction toggle, and accepts explicit null in nested structured output schemas. | [OpenAI, openai-java v4.117.0](https://github.com/openai/openai-java/releases/tag/v4.117.0) |
+| 2026-12-03 | [openai-node v7.69.0](https://deployedbyai.com/log/c7f78da49641/openai-node-v7-69-0/?k=repo) | openai-node 7.69.0 adds API support for monthly spend limits on project API keys. | [OpenAI, openai-node v7.69.0](https://github.com/openai/openai-node/releases/tag/v7.69.0) |
+| 2026-12-03 | [openai-python v3.63.0](https://deployedbyai.com/log/b034141a95b6/openai-python-v3-63-0/?k=repo) | openai-python 3.63.0 adds API support for monthly spend limits on project API keys. | [OpenAI, openai-python v3.63.0](https://github.com/openai/openai-python/releases/tag/v3.63.0) |
+| 2026-12-03 | [openai-ruby v1.5.0](https://deployedbyai.com/log/9c36e98a2b29/openai-ruby-v1-5-0/?k=repo) | openai-ruby 1.5.0 lets Realtime sessions disable noise reduction and supports monthly spend limits on project API keys. | [OpenAI, openai-ruby v1.5.0](https://github.com/openai/openai-ruby/releases/tag/v1.5.0) |
 | 2026-12-02 | [Codex CLI 0.173.0](https://deployedbyai.com/log/9af38ad2e327/codex-cli-0-173-0/?k=repo) | Codex CLI 0.173.0 shares MCP connections by default, lets PreToolUse hooks block tools on failure, and adds custom status line alignment. | [OpenAI, Codex CLI 0.173.0](https://github.com/openai/codex/releases/tag/rust-v0.173.0) |
 | 2026-12-02 | [openai-node 7.68.0](https://deployedbyai.com/log/2437be776d64/openai-node-7-68-0/?k=repo) | openai-node 7.68.0 allows disabling noise reduction in Realtime sessions and accepts URL citations in streamed function arguments. | [OpenAI, openai-node 7.68.0](https://github.com/openai/openai-node/releases/tag/v7.68.0) |
 | 2026-12-02 | [openai-python 3.62.2](https://deployedbyai.com/log/57b189635aa0/openai-python-3-62-2/?k=repo) | openai-python 3.62.2 fixes the realtime extra to support websockets 17. | [OpenAI, openai-python 3.62.2](https://github.com/openai/openai-python/releases/tag/v3.62.2) |

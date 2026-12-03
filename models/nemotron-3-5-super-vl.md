@@ -1,6 +1,6 @@
 # Nemotron 3.5 Super VL
 
-6 rows in The Deploy Log from 6 companies name Nemotron 3.5 Super VL. 5 carry a publisher's date, from October 15, 2026 to November 9, 2026, and 1 is placed by its edition.
+7 rows in The Deploy Log from 7 companies name Nemotron 3.5 Super VL. 6 carry a publisher's date, from October 15, 2026 to December 2, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Nemotron 3.5 Super VL page of the record](https://deployedbyai.com/log/model/6ab574eda2e8/nemotron-3-5-super-vl/?k=repo).
 
@@ -15,7 +15,14 @@ A company is listed when one of its rows names the model, and each row says what
 | [OpenRouter](../companies/openrouter.md) | 2026-10-15 | 1 |
 | [Oracle](../companies/oracle.md) | 2026-10-20 | 1 |
 | [Amazon Web Services](../companies/amazon-web-services.md) | 2026-11-09 | 1 |
+| [Together AI](../companies/together-ai.md) | 2026-12-02 | 1 |
 | [NVIDIA](../companies/nvidia.md) | Edition 56, 2026-10-17 | 1 |
+
+## December 2026
+
+| Date | Company | Row | What shipped | Source |
+|---|---|---|---|---|
+| 2026-12-02 | [Together AI](../companies/together-ai.md) | [Nemotron 3.5 Super VL fine-tuning](https://deployedbyai.com/log/890115fea9b6/nemotron-3-5-super-vl-fine-tuning/?k=repo) | Together AI now supports fine-tuning nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B on image and text data. | [Together AI, Nemotron 3.5 Super VL fine-tuning](https://docs.together.ai/docs/changelog#december-2-2026) |
 
 ## November 2026
 

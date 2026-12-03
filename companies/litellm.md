@@ -1,6 +1,6 @@
 # LiteLLM in The Deploy Log
 
-54 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to December 2, 2026.
+56 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to December 2, 2026.
 
 The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/log/company/e6e88af05f6d/litellm/?k=repo).
 
@@ -9,6 +9,8 @@ The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/l
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2026-12-02 | [LiteLLM 1.108.22 LTS](https://deployedbyai.com/log/9b88973eac04/litellm-1-108-22-lts/?k=repo) | LiteLLM 1.108.22 LTS ships 15 PRs, adding OpenAI prompt\_cache\_key and cache breakpoints and fixing Bedrock, Vertex, MCP and cost-tracking bugs. | [LiteLLM, LiteLLM 1.108.22 LTS](https://github.com/BerriAI/litellm/releases/tag/v1.108.22) |
+| 2026-12-02 | [LiteLLM 1.108.23 LTS](https://deployedbyai.com/log/4296c8abd345/litellm-1-108-23-lts/?k=repo) | LiteLLM 1.108.23 LTS adds Gnani Timbre text to speech (gnani/timbre-v3.0, gnani/timbre-v2.5) on /v1/audio/speech and fixes streamed /v1/messages first-byte latency and MCP OAuth refresh. | [LiteLLM, LiteLLM 1.108.23 LTS](https://github.com/BerriAI/litellm/releases/tag/v1.108.23) |
+| 2026-12-02 | [LiteLLM v1.112.1](https://deployedbyai.com/log/999d2034d885/litellm-v1-112-1/?k=repo) | LiteLLM v1.112.1 fixes MCP OAuth users getting stuck after concurrent token refreshes, provider outages or a dead refresh grant. | [LiteLLM, LiteLLM v1.112.1](https://github.com/BerriAI/litellm/releases/tag/v1.112.1) |
 | 2026-12-01 | [LiteLLM v1.112.0](https://deployedbyai.com/log/630459ede3bc/litellm-v1-112-0/?k=repo) | LiteLLM v1.112.0 adds a control plane with JWT auth, RBAC, dataplane registry, audit sinks and a --control-plane flag, plus cost-map rows and proxy fixes. | [LiteLLM, LiteLLM v1.112.0](https://github.com/BerriAI/litellm/releases/tag/v1.112.0) |
 
 ## November 2026

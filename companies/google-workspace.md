@@ -1,8 +1,14 @@
 # Google Workspace in The Deploy Log
 
-60 rows in The Deploy Log are filed under Google Workspace. 45 carry a publisher's date, from August 28, 2026 to November 24, 2026, and 15 are placed by their edition.
+61 rows in The Deploy Log are filed under Google Workspace. 46 carry a publisher's date, from August 28, 2026 to December 2, 2026, and 15 are placed by their edition.
 
 The same rows are on [the Google Workspace page of the record](https://deployedbyai.com/log/company/d690a81815c8/google-workspace/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-02 | [Google Meet Capturing badge](https://deployedbyai.com/log/d7c5e07b5320/google-meet-capturing-badge/?k=repo) | Google Meet on the web consolidates recording, transcription, and Take notes for me indicators into one Capturing badge with a hover activity tray, rolling out December 2, 2026. | [Google Workspace, Google Meet Capturing badge](http://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html) |
 
 ## November 2026
 

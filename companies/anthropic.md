@@ -1,6 +1,6 @@
 # Anthropic in The Deploy Log
 
-290 rows in The Deploy Log are filed under Anthropic. 245 carry a publisher's date, from October 16, 2025 to December 1, 2026, and 45 are placed by their edition.
+292 rows in The Deploy Log are filed under Anthropic. 247 carry a publisher's date, from October 16, 2025 to December 3, 2026, and 45 are placed by their edition.
 
 The same rows are on [the Anthropic page of the record](https://deployedbyai.com/log/company/38efbad8cd2a/anthropic/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Anthropic page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-03 | [Claude Agent SDK TS 0.3.335](https://deployedbyai.com/log/7b44fd7e8320/claude-agent-sdk-ts-0-3-335/?k=repo) | Claude Agent SDK TypeScript v0.3.335 adds the Interrupt hook event and InterruptHookInput type, plus utilization\_precise in get\_usage rate-limit windows. | [Anthropic, Claude Agent SDK TS 0.3.335](https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.335) |
+| 2026-12-03 | [Claude Code v2.1.335](https://deployedbyai.com/log/c5e4a4adb60e/claude-code-v2-1-335/?k=repo) | Claude Code v2.1.335 adds claude mcp add --web for remote MCP servers on paid plans, tab completion for slash commands, and /claude-api harness-audit. | [Anthropic, Claude Code v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) |
 | 2026-12-01 | [Anthropic Bedrock SDK 1.2.0](https://deployedbyai.com/log/eec742540682/anthropic-bedrock-sdk-1-2-0/?k=repo) | Adds support for Claude Managed Agents on Amazon Bedrock to the TypeScript Bedrock SDK. | [Anthropic, Anthropic Bedrock SDK 1.2.0](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.2.0) |
 | 2026-12-01 | [Anthropic Go SDK 2.17.0](https://deployedbyai.com/log/c1376f7f99c8/anthropic-go-sdk-2-17-0/?k=repo) | Adds Claude Managed Agents on Amazon Bedrock, MaxConcurrentCalls on the session tool runner, and renames beta union fields that kept a stray s. | [Anthropic, Anthropic Go SDK 2.17.0](https://github.com/anthropics/anthropic-sdk-go/releases/tag/v2.17.0) |
 | 2026-12-01 | [Anthropic TypeScript SDK 1.16.0](https://deployedbyai.com/log/3e7c6c3a9b6b/anthropic-typescript-sdk-1-16-0/?k=repo) | Adds support for Claude Managed Agents on Amazon Bedrock, maxConcurrentCalls on the session tool runner, and a 295-second bash command timeout. | [Anthropic, Anthropic TypeScript SDK 1.16.0](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.16.0) |

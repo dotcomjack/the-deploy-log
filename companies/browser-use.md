@@ -1,8 +1,14 @@
 # Browser Use in The Deploy Log
 
-12 rows in The Deploy Log are filed under Browser Use. Every one carries a publisher's date, from October 15, 2026 to November 30, 2026.
+13 rows in The Deploy Log are filed under Browser Use. Every one carries a publisher's date, from October 15, 2026 to December 2, 2026.
 
 The same rows are on [the Browser Use page of the record](https://deployedbyai.com/log/company/2dcdec0423ec/browser-use/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-02 | [browser-use 1.0.11](https://deployedbyai.com/log/38904a3303e9/browser-use-1-0-11/?k=repo) | browser-use 1.0.11 upgrades to browser-harness 0.1.14, adding captcha events and handling in the CLI and MCP, with --mcp mapped to browser\_exec. | [Browser Use, browser-use 1.0.11](https://github.com/browser-use/browser-use/releases/tag/1.0.11) |
 
 ## November 2026
 

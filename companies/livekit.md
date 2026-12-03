@@ -1,8 +1,14 @@
 # LiveKit in The Deploy Log
 
-8 rows in The Deploy Log are filed under LiveKit. Every one carries a publisher's date, from October 1, 2026 to November 25, 2026.
+9 rows in The Deploy Log are filed under LiveKit. Every one carries a publisher's date, from October 1, 2026 to December 2, 2026.
 
 The same rows are on [the LiveKit page of the record](https://deployedbyai.com/log/company/1586f3da8be9/livekit/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-02 | [livekit-agents 1.9.1](https://deployedbyai.com/log/8d8b5859058e/livekit-agents-1-9-1/?k=repo) | livekit-agents 1.9.1 adds a first\_token\_timeout for LLM fallbacks, audio-based decision models, and new providers including Finesse, Hume, Zoom AI, Fish Audio and Murf. | [LiveKit, livekit-agents 1.9.1](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.1) |
 
 ## November 2026
 

@@ -1,6 +1,6 @@
 # GLM 5.4
 
-2 rows in The Deploy Log from 2 companies name GLM 5.4. Every one carries a publisher's date, from December 1, 2026 to December 2, 2026.
+3 rows in The Deploy Log from 3 companies name GLM 5.4. Every one carries a publisher's date, from December 1, 2026 to December 2, 2026.
 
 The same rows are on [the GLM 5.4 page of the record](https://deployedbyai.com/log/model/c8ee92ea3fa1/glm-5-4/?k=repo).
 
@@ -11,11 +11,13 @@ A company is listed when one of its rows names the model, and each row says what
 | Company | First listed | Rows |
 |---|---|---:|
 | [Vercel](../companies/vercel.md) | 2026-12-01 | 1 |
+| [Mistral](../companies/mistral.md) | 2026-12-02 | 1 |
 | [OpenRouter](../companies/openrouter.md) | 2026-12-02 | 1 |
 
 ## December 2026
 
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
+| 2026-12-02 | [Mistral](../companies/mistral.md) | [GLM-5.4 on Mistral Cloud](https://deployedbyai.com/log/9e9985a876c0/glm-5-4-on-mistral-cloud/?k=repo) | GLM-5.4 is available on Mistral Cloud EU endpoints at <span>$</span>1.4 per million input and <span>$</span>4.4 output tokens, with 1M context and 128K output. | [Mistral, GLM-5.4 on Mistral Cloud](https://mistral.ai/news/glm-5-4/) |
 | 2026-12-02 | [OpenRouter](../companies/openrouter.md) | [Z.ai GLM 5.4](https://deployedbyai.com/log/a80daff2325e/z-ai-glm-5-4/?k=repo) | GLM 5.4, Z.ai's first flagship with native vision and Loop Transformer architecture, is available on OpenRouter at <span>$</span>0.40/<span>$</span>2.464 per 1M tokens with 1.0M context. | [OpenRouter, Z.ai GLM 5.4](https://openrouter.ai/z-ai/glm-5.4) |
 | 2026-12-01 | [Vercel](../companies/vercel.md) | [GLM 5.4 on AI Gateway](https://deployedbyai.com/log/64af912e2718/glm-5-4-on-ai-gateway/?k=repo) | GLM 5.4 from Z.ai is available on AI Gateway as zai/glm-5.4, with a 1M-token context window, image input, tool calling, structured outputs, and prompt caching. | [Vercel, GLM 5.4 on AI Gateway](https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway) |

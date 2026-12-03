@@ -1,8 +1,14 @@
 # Mistral in The Deploy Log
 
-40 rows in The Deploy Log are filed under Mistral. 28 carry a publisher's date, from March 31, 2026 to November 24, 2026, and 12 are placed by their edition.
+41 rows in The Deploy Log are filed under Mistral. 29 carry a publisher's date, from March 31, 2026 to December 2, 2026, and 12 are placed by their edition.
 
 The same rows are on [the Mistral page of the record](https://deployedbyai.com/log/company/72d07fed89b4/mistral/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-02 | [GLM-5.4 on Mistral Cloud](https://deployedbyai.com/log/9e9985a876c0/glm-5-4-on-mistral-cloud/?k=repo) | GLM-5.4 is available on Mistral Cloud EU endpoints at <span>$</span>1.4 per million input and <span>$</span>4.4 output tokens, with 1M context and 128K output. | [Mistral, GLM-5.4 on Mistral Cloud](https://mistral.ai/news/glm-5-4/) |
 
 ## November 2026
 

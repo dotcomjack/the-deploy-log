@@ -1,6 +1,6 @@
 # Vercel in The Deploy Log
 
-351 rows in The Deploy Log are filed under Vercel. 150 carry a publisher's date, from September 18, 2025 to December 1, 2026, and 201 are placed by their edition.
+356 rows in The Deploy Log are filed under Vercel. 155 carry a publisher's date, from September 18, 2025 to December 2, 2026, and 201 are placed by their edition.
 
 The same rows are on [the Vercel page of the record](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/?k=repo).
 
@@ -8,9 +8,14 @@ The same rows are on [the Vercel page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-02 | [Fish Audio S3 Pro on AI Gateway](https://deployedbyai.com/log/5f0ca065729d/fish-audio-s3-pro-on-ai-gateway/?k=repo) | Fish Audio's S3 Pro text-to-speech and Transcribe 2 Pro speech-to-text models are on AI Gateway, free through December 31, 2026. | [Vercel, Fish Audio S3 Pro on AI Gateway](https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free) |
+| 2026-12-02 | [Flint v1.1 on AI Gateway](https://deployedbyai.com/log/699d5b547123/flint-v1-1-on-ai-gateway/?k=repo) | Recursive's Flint v1.1, a 39.8B-parameter mixture-of-experts coding model with a 262K-token context window, is now available free on AI Gateway as recursive/flint-v1.1. | [Vercel, Flint v1.1 on AI Gateway](https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free) |
+| 2026-12-02 | [SubQ Savant 1.4](https://deployedbyai.com/log/bb7fad3aa3c7/subq-savant-1-4/?k=repo) | SubQ Savant 1.4, a long-context reasoning model with a 4M-token context window accepting images and PDFs, is available on AI Gateway as subquadratic/subq-savant-1.4. | [Vercel, SubQ Savant 1.4](https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway) |
+| 2026-12-02 | [Vercel MCP AI Gateway tools](https://deployedbyai.com/log/260d2d2d989e/vercel-mcp-ai-gateway-tools/?k=repo) | Vercel MCP adds four tools to run AI Gateway text, image, decision and extraction models from an agent, authenticated with existing Vercel MCP sign-in. | [Vercel, Vercel MCP AI Gateway tools](https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models) |
 | 2026-12-01 | [AI Gateway BYOK fallback](https://deployedbyai.com/log/c6300818663d/ai-gateway-byok-fallback/?k=repo) | BYOK teams on AI Gateway can disable fallback to Vercel keys so failed requests retry only on their own keys, at $0.20 per 1,000 successful requests. | [Vercel, AI Gateway BYOK fallback](https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback) |
 | 2026-12-01 | [Ergo 1.0 on AI Gateway](https://deployedbyai.com/log/543c98833087/ergo-1-0-on-ai-gateway/?k=repo) | Amazon's Ergo 1.0, an open-weight mixture-of-experts reasoning model with 1.1T total parameters, 55B active and a 1M-token context, is available on AI Gateway via Bedrock. | [Vercel, Ergo 1.0 on AI Gateway](https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway) |
 | 2026-12-01 | [GLM 5.4 on AI Gateway](https://deployedbyai.com/log/64af912e2718/glm-5-4-on-ai-gateway/?k=repo) | GLM 5.4 from Z.ai is available on AI Gateway as zai/glm-5.4, with a 1M-token context window, image input, tool calling, structured outputs, and prompt caching. | [Vercel, GLM 5.4 on AI Gateway](https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway) |
+| 2026-12-01 | [Vercel MCP Claude EMA](https://deployedbyai.com/log/d4129b69e55c/vercel-mcp-claude-ema/?k=repo) | Vercel MCP supports Claude auto-connect via Claude-issued Enterprise-managed Authentication, letting an admin connect Vercel once for an entire Claude organization. | [Vercel, Vercel MCP Claude EMA](https://vercel.com/changelog/claude-issued-enterprise-managed-auth-for-vercel-mcp) |
 | 2026-12-01 | [Vercel Security Review Deep Scans](https://deployedbyai.com/log/b1b6563a0253/vercel-security-review-deep-scans/?k=repo) | Vercel Security Review now runs Deep Scans that snapshot the default branch, partition runnable code, and review each partition with parallel agents, with cost estimated before starting. | [Vercel, Vercel Security Review Deep Scans](https://vercel.com/changelog/vercel-security-deep-scans) |
 
 ## November 2026

@@ -1,8 +1,15 @@
 # Cognition in The Deploy Log
 
-15 rows in The Deploy Log are filed under Cognition. Every one carries a publisher's date, from September 28, 2026 to November 19, 2026.
+17 rows in The Deploy Log are filed under Cognition. Every one carries a publisher's date, from September 28, 2026 to December 2, 2026.
 
 The same rows are on [the Cognition page of the record](https://deployedbyai.com/log/company/a3079d818e00/cognition/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-02 | [Devin GPU Cloud VMs](https://deployedbyai.com/log/821b47c8a88a/devin-gpu-cloud-vms/?k=repo) | GPU support for Devin's Cloud VMs, giving each session its own NVIDIA T4 via PCI passthrough, with more GPU support rolling out soon. | [Cognition, Devin GPU Cloud VMs](https://devin.ai/blog/devin-gets-a-gpu) |
+| 2026-12-02 | [Devin in AWS Transform](https://deployedbyai.com/log/46095c020b38/devin-in-aws-transform/?k=repo) | Devin sessions can now be started from the AWS Transform job chat, with the orchestrator running on Amazon Bedrock AgentCore Runtime in the customer's AWS account. | [Cognition, Devin in AWS Transform](https://devin.ai/blog/devin-in-aws-transform) |
 
 ## November 2026
 

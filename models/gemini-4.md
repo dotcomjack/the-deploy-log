@@ -1,6 +1,6 @@
 # Gemini 4
 
-43 rows in The Deploy Log from 14 companies name Gemini 4. Every one carries a publisher's date, from October 13, 2026 to December 2, 2026.
+44 rows in The Deploy Log from 14 companies name Gemini 4. Every one carries a publisher's date, from October 13, 2026 to December 2, 2026.
 
 The same rows are on [the Gemini 4 page of the record](https://deployedbyai.com/log/model/4dd7bce95daa/gemini-4/?k=repo).
 
@@ -15,7 +15,7 @@ A company is listed when one of its rows names the model, and each row says what
 | [Figma](../companies/figma.md) | 2026-10-13 | 1 |
 | [GitHub](../companies/github.md) | 2026-10-13 | 5 |
 | [Google](../companies/google.md) | 2026-10-13 | 5 |
-| [Google Cloud](../companies/google-cloud.md) | 2026-10-13 | 5 |
+| [Google Cloud](../companies/google-cloud.md) | 2026-10-13 | 6 |
 | [Netlify](../companies/netlify.md) | 2026-10-13 | 4 |
 | [Vercel](../companies/vercel.md) | 2026-10-13 | 4 |
 | [GitLab](../companies/gitlab.md) | 2026-10-14 | 2 |
@@ -29,6 +29,7 @@ A company is listed when one of its rows names the model, and each row says what
 
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
+| 2026-12-02 | [Google Cloud](../companies/google-cloud.md) | [Gemini 4 in AlphaEvolve](https://deployedbyai.com/log/443f91649135/gemini-4-in-alphaevolve/?k=repo) | Gemini 4 Carbon and Gemini 4 Neon are available in AlphaEvolve, per the Gemini Enterprise release notes. | [Google Cloud, Gemini 4 in AlphaEvolve](https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_02_2026) |
 | 2026-12-02 | [Lovable](../companies/lovable.md) | [Gemini 4 on Lovable](https://deployedbyai.com/log/0c68f1efa31e/gemini-4-on-lovable/?k=repo) | Lovable apps can now use Gemini 4 Neon, Carbon and Hydrogen for AI features, with Neon and Carbon at premium price and Hydrogen at lower cost. | [Lovable, Gemini 4 on Lovable](https://docs.lovable.dev/changelog#nov-28-2026) |
 
 ## November 2026

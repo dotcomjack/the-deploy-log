@@ -1,8 +1,14 @@
 # OpenCode in The Deploy Log
 
-5 rows in The Deploy Log are filed under OpenCode. Every one carries a publisher's date, from November 17, 2026 to November 29, 2026.
+6 rows in The Deploy Log are filed under OpenCode. Every one carries a publisher's date, from November 17, 2026 to December 3, 2026.
 
 The same rows are on [the OpenCode page of the record](https://deployedbyai.com/log/company/61be19f0a9f0/opencode/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-03 | [OpenCode v2.4.4](https://deployedbyai.com/log/958c60eca6a4/opencode-v2-4-4/?k=repo) | OpenCode v2.4.4 lets session.http.request plugin hooks set event.response to answer model HTTP requests, and adds opencode://session/&lt;id&gt; deep links. | [OpenCode, OpenCode v2.4.4](https://github.com/anomalyco/opencode/releases/tag/v2.4.4) |
 
 ## November 2026
 

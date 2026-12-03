@@ -1,8 +1,14 @@
 # Cloudflare in The Deploy Log
 
-83 rows in The Deploy Log are filed under Cloudflare. 74 carry a publisher's date, from August 13, 2026 to November 25, 2026, and 9 are placed by their edition.
+84 rows in The Deploy Log are filed under Cloudflare. 75 carry a publisher's date, from August 13, 2026 to December 2, 2026, and 9 are placed by their edition.
 
 The same rows are on [the Cloudflare page of the record](https://deployedbyai.com/log/company/a248aed96312/cloudflare/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-02 | [AI Gateway multi-provider routing](https://deployedbyai.com/log/2584d8036c6e/ai-gateway-multi-provider-routing/?k=repo) | AI Gateway now routes a model request to any provider serving that model, with provider-order and price-sort headers; on by default for new gateways from December 9, 2026. | [Cloudflare, AI Gateway multi-provider routing](https://developers.cloudflare.com/changelog/post/2026-12-02-multi-provider-routing/) |
 
 ## November 2026
 

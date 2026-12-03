@@ -1,6 +1,6 @@
 # Ultralytics in The Deploy Log
 
-37 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 1, 2026.
+38 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 2, 2026.
 
 The same rows are on [the Ultralytics page of the record](https://deployedbyai.com/log/company/cc7ab7c8cefb/ultralytics/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Ultralytics page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-02 | [Ultralytics 8.4.226](https://deployedbyai.com/log/ba08bdf377e8/ultralytics-8-4-226/?k=repo) | Ultralytics 8.4.226 speeds up box and keypoint scaling 30-60% with in-place tensor views and adds FP16 Qualcomm QNN export on supported Snapdragon targets. | [Ultralytics, Ultralytics 8.4.226](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.226) |
 | 2026-12-01 | [Ultralytics v8.4.225](https://deployedbyai.com/log/5f4d24569dcc/ultralytics-v8-4-225/?k=repo) | AutoBatch stops probing larger batch sizes once one exceeds GPU memory, and ExecuTorch adds FP16 export for XNNPACK. | [Ultralytics, Ultralytics v8.4.225](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.225) |
 
 ## November 2026

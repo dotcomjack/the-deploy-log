@@ -1,6 +1,6 @@
 # NVIDIA in The Deploy Log
 
-65 rows in The Deploy Log are filed under NVIDIA. 59 carry a publisher's date, from August 20, 2026 to December 1, 2026, and 6 are placed by their edition.
+67 rows in The Deploy Log are filed under NVIDIA. 61 carry a publisher's date, from August 20, 2026 to December 2, 2026, and 6 are placed by their edition.
 
 The same rows are on [the NVIDIA page of the record](https://deployedbyai.com/log/company/c0c1c2efa10a/nvidia/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the NVIDIA page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-02 | [asenavln-4b](https://deployedbyai.com/log/cd750e5a8fcb/asenavln-4b/?k=repo) | NVIDIA released asenavln-4b, a vision-language navigation model fine-tuned from Qwen3-VL-4B-Instruct that predicts metric waypoints, with inference code in the ASENA repository. | [NVIDIA, asenavln-4b](https://huggingface.co/nvidia/asenavln-4b) |
 | 2026-12-01 | [NVIDIA Space Computing](https://deployedbyai.com/log/b73815bc7d2f/nvidia-space-computing/?k=repo) | NVIDIA Space Computing pairs Kyber Galaxy orbital racks, up to 3.6 exaflops NVFP4 inference per satellite, with the open GeoNeMo geospatial agent toolkit and cuGeo/cuRF libraries on GitHub. | [NVIDIA, NVIDIA Space Computing](https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/) |
 | 2026-12-01 | [NVIDIA Vera Rubin and Groq 3 LPX](https://deployedbyai.com/log/d952573fedfd/nvidia-vera-rubin-and-groq-3-lpx/?k=repo) | NVIDIA said Vera Rubin ships over 1,000 racks a month to every hyperscaler, Groq 3 LPX is now shipping, and Kyber Galaxy with SpaceX launches in 2027. | [NVIDIA, NVIDIA Vera Rubin and Groq 3 LPX](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/) |
 | 2026-12-01 | [Vera Rubin on EC2 P7](https://deployedbyai.com/log/03d4fa51d6da/vera-rubin-on-ec2-p7/?k=repo) | Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are generally available, delivering 2.3x and 2.6x the GPU compute of the prior P6e-GB300 and P6-B300 generations. | [NVIDIA, Vera Rubin on EC2 P7](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/) |
@@ -16,6 +17,7 @@ The same rows are on [the NVIDIA page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-11-30 | [Alpamayo2-Edge-Robotics](https://deployedbyai.com/log/768679ec8047/alpamayo2-edge-robotics/?k=repo) | NVIDIA released Alpamayo 2 Edge for Robotics, a 2.6B-parameter vision-language-action model predicting eight waypoints from camera frames and a goal, with weights and PyTorch inference code. | [NVIDIA, Alpamayo2-Edge-Robotics](https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics) |
 | 2026-11-24 | [Dynamo v1.7.0](https://deployedbyai.com/log/bfc895d976b2/dynamo-v1-7-0/?k=repo) | Dynamo v1.7.0 ships cross-pool Global Router routing, Planner batch scheduling and live retuning, deadline-ordered Router queues, and engine updates to SGLang v0.5.23, TensorRT-LLM v1.4.0rc2 and vLLM v0.33.0. | [NVIDIA, Dynamo v1.7.0](https://github.com/ai-dynamo/dynamo/releases/tag/v1.7.0) |
 | 2026-11-24 | [NVIDIA In-Game Inferencing SDK 1.8](https://deployedbyai.com/log/5a7ef5f94c49/nvidia-in-game-inferencing-sdk-1-8/?k=repo) | NVIDIA In-Game Inferencing SDK 1.8 adds RTX Spark support, updated llama.cpp and whisper.cpp backends, Parakeet speech recognition through whisper.cpp, and Vulkan priority API integration. | [NVIDIA, NVIDIA In-Game Inferencing SDK 1.8](https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools/) |
 | 2026-11-23 | [Jensen Huang reinstated CEO](https://deployedbyai.com/log/f976f8e58727/jensen-huang-reinstated-ceo/?k=repo) | NVIDIA's board unanimously reinstated Jensen Huang as President, CEO and board member effective immediately, with Colette Kress ending her interim CEO role. | [NVIDIA, Jensen Huang reinstated CEO](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director) |

@@ -1,8 +1,14 @@
 # Red Hat in The Deploy Log
 
-14 rows in The Deploy Log are filed under Red Hat. Every one carries a publisher's date, from October 8, 2026 to November 30, 2026.
+15 rows in The Deploy Log are filed under Red Hat. Every one carries a publisher's date, from October 8, 2026 to December 2, 2026.
 
 The same rows are on [the Red Hat page of the record](https://deployedbyai.com/log/company/f3385ce24af8/red-hat/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-02 | [Spectrum-X Ethernet on OpenShift](https://deployedbyai.com/log/942b35d34a6e/spectrum-x-ethernet-on-openshift/?k=repo) | Single-plane NVIDIA Spectrum-X Ethernet is generally available on Red Hat OpenShift 4.22, configured via the NVIDIA Network Operator and NIC configuration operator. | [Red Hat, Spectrum-X Ethernet on OpenShift](https://www.redhat.com/en/blog/empowering-ai-factories-nvidia-spectrum-x-ethernet-now-supported-red-hat-openshift) |
 
 ## November 2026
 

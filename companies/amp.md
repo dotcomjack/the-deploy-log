@@ -1,8 +1,14 @@
 # Amp in The Deploy Log
 
-9 rows in The Deploy Log are filed under Amp. Every one carries a publisher's date, from September 29, 2026 to November 12, 2026.
+10 rows in The Deploy Log are filed under Amp. Every one carries a publisher's date, from September 29, 2026 to December 2, 2026.
 
 The same rows are on [the Amp page of the record](https://deployedbyai.com/log/company/6da83e085d2b/amp/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-02 | [Amp Threads HTTP API](https://deployedbyai.com/log/19289c0a1122/amp-threads-http-api/?k=repo) | Amp's Threads HTTP API lets automated systems create orb threads, read agent responses and post follow-up messages, with scoped personal access tokens. | [Amp, Amp Threads HTTP API](https://ampcode.com/news/thread-creation-api) |
 
 ## November 2026
 

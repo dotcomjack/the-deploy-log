@@ -1,8 +1,14 @@
 # OpenHands in The Deploy Log
 
-20 rows in The Deploy Log are filed under OpenHands. Every one carries a publisher's date, from September 25, 2026 to November 29, 2026.
+21 rows in The Deploy Log are filed under OpenHands. Every one carries a publisher's date, from September 25, 2026 to December 2, 2026.
 
 The same rows are on [the OpenHands page of the record](https://deployedbyai.com/log/company/3073c3e8ba0d/openhands/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-02 | [OpenHands v1.48.0](https://deployedbyai.com/log/b31c4c482abc/openhands-v1-48-0/?k=repo) | OpenHands 1.48.0 adds secrets, MCPs and models during conversations, factory-based automation management, and organization-approved Apps on cloud backends. | [OpenHands, OpenHands v1.48.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.48.0) |
 
 ## November 2026
 

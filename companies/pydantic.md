@@ -1,8 +1,14 @@
 # Pydantic in The Deploy Log
 
-28 rows in The Deploy Log are filed under Pydantic. Every one carries a publisher's date, from September 25, 2026 to November 27, 2026.
+29 rows in The Deploy Log are filed under Pydantic. Every one carries a publisher's date, from September 25, 2026 to December 2, 2026.
 
 The same rows are on [the Pydantic page of the record](https://deployedbyai.com/log/company/49425b50f21d/pydantic/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-02 | [Pydantic AI v2.78.0](https://deployedbyai.com/log/b91b84609723/pydantic-ai-v2-78-0/?k=repo) | Pydantic AI v2.78.0 makes agent-graph waits durable on AWS Lambda, Absurd and pgtask, attaches capability-supplied workspaces before for\_run, and adds five input.\* settings. | [Pydantic, Pydantic AI v2.78.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0) |
 
 ## November 2026
 

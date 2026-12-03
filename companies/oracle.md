@@ -1,8 +1,14 @@
 # Oracle in The Deploy Log
 
-20 rows in The Deploy Log are filed under Oracle. Every one carries a publisher's date, from September 25, 2026 to November 30, 2026.
+21 rows in The Deploy Log are filed under Oracle. Every one carries a publisher's date, from September 25, 2026 to December 2, 2026.
 
 The same rows are on [the Oracle page of the record](https://deployedbyai.com/log/company/20d0d42a1ab9/oracle/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-02 | [OCI Generative AI watermarking](https://deployedbyai.com/log/abcca212ed2a/oci-generative-ai-watermarking/?k=repo) | OCI Generative AI automatically adds machine-readable watermarks to supported model text outputs, applied without new API parameters or customer action. | [Oracle, OCI Generative AI watermarking](https://docs.oracle.com/iaas/releasenotes/generative-ai/watermarking.htm) |
 
 ## November 2026
 

@@ -1,6 +1,6 @@
 # Google in The Deploy Log
 
-93 rows in The Deploy Log are filed under Google. 82 carry a publisher's date, from September 23, 2026 to December 2, 2026, and 11 are placed by their edition.
+96 rows in The Deploy Log are filed under Google. 85 carry a publisher's date, from September 23, 2026 to December 3, 2026, and 11 are placed by their edition.
 
 The same rows are on [the Google page of the record](https://deployedbyai.com/log/company/4b181d6cc893/google/?k=repo).
 
@@ -8,7 +8,10 @@ The same rows are on [the Google page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-03 | [googleapis/js-genai v3.7.0](https://deployedbyai.com/log/5f5725e3b150/googleapis-js-genai-v3-7-0/?k=repo) | js-genai 3.7.0 adds client.agents.templates and agents.update, stream\_function\_call\_arguments in GenerationConfig, SystemInputStep in the Interactions API, and text\_normalization in SpeechConfig. | [Google, googleapis/js-genai v3.7.0](https://github.com/googleapis/js-genai/releases/tag/v3.7.0) |
 | 2026-12-02 | [gemini-cli v0.72.0](https://deployedbyai.com/log/b3bb7d4182db/gemini-cli-v0-72-0/?k=repo) | gemini-cli v0.72.0 ships fixes for nested .gitignore negations, Windows home-relative path expansion, session resume order, and bearer token authentication in the a2a-server. | [Google, gemini-cli v0.72.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0) |
+| 2026-12-02 | [googleapis/java-genai v2.7.0](https://deployedbyai.com/log/29174395325e/googleapis-java-genai-v2-7-0/?k=repo) | Version 2.7.0 of the Java GenAI SDK adds agent templates, stream\_function\_call\_arguments to GenerationConfig, SystemInputStep, and server-side tool invocations on the Gemini Enterprise API. | [Google, googleapis/java-genai v2.7.0](https://github.com/googleapis/java-genai/releases/tag/v2.7.0) |
+| 2026-12-02 | [googleapis/python-genai v3.7.0](https://deployedbyai.com/log/1c30d08847e0/googleapis-python-genai-v3-7-0/?k=repo) | GenAI SDK v3.7.0 adds Agent Templates (client.agents.templates), server-side tool invocations, SystemInputStep, stream\_function\_call\_arguments and SpeechConfig text\_normalization. | [Google, googleapis/python-genai v3.7.0](https://github.com/googleapis/python-genai/releases/tag/v3.7.0) |
 
 ## November 2026
 

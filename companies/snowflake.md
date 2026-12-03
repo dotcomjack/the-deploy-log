@@ -1,8 +1,14 @@
 # Snowflake in The Deploy Log
 
-13 rows in The Deploy Log are filed under Snowflake. Every one carries a publisher's date, from October 2, 2026 to November 19, 2026.
+14 rows in The Deploy Log are filed under Snowflake. Every one carries a publisher's date, from October 2, 2026 to December 2, 2026.
 
 The same rows are on [the Snowflake page of the record](https://deployedbyai.com/log/company/2aea06ccb0d8/snowflake/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-02 | [Snowflake Q3 FY2027 results](https://deployedbyai.com/log/6442ee5cbc1f/snowflake-q3-fy2027-results/?k=repo) | Snowflake reported Q3 FY2027 product revenue of $1.68 billion, up 45% year-over-year, with CoWork in over 8,500 accounts and a multi-billion dollar Azure commitment. | [Snowflake, Snowflake Q3 FY2027 results](https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm) |
 
 ## November 2026
 

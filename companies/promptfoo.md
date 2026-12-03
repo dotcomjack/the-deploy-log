@@ -1,8 +1,14 @@
 # Promptfoo in The Deploy Log
 
-4 rows in The Deploy Log are filed under Promptfoo. Every one carries a publisher's date, from October 8, 2026 to November 18, 2026.
+5 rows in The Deploy Log are filed under Promptfoo. Every one carries a publisher's date, from October 8, 2026 to December 2, 2026.
 
 The same rows are on [the Promptfoo page of the record](https://deployedbyai.com/log/company/bf654b67c0f3/promptfoo/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-02 | [Promptfoo 0.127.0](https://deployedbyai.com/log/8033f55309ab/promptfoo-0-127-0/?k=repo) | Promptfoo 0.127.0 adds portable Bedrock Converse and Gemini config schemas, LiteLLM and Vertex Responses schema support, OpenAI on Google Cloud, and an AIUC-1 redteam preset. | [Promptfoo, Promptfoo 0.127.0](https://github.com/promptfoo/promptfoo/releases/tag/0.127.0) |
 
 ## November 2026
 

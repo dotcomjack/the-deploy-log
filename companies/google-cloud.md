@@ -1,6 +1,6 @@
 # Google Cloud in The Deploy Log
 
-102 rows in The Deploy Log are filed under Google Cloud. Every one carries a publisher's date, from September 17, 2026 to December 1, 2026.
+104 rows in The Deploy Log are filed under Google Cloud. Every one carries a publisher's date, from September 17, 2026 to December 2, 2026.
 
 The same rows are on [the Google Cloud page of the record](https://deployedbyai.com/log/company/0cea73712411/google-cloud/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Google Cloud page of the record](https://deployedbyai.
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-02 | [API Gateway agent skills](https://deployedbyai.com/log/6553cc4bcfc8/api-gateway-agent-skills/?k=repo) | Four API Gateway agent skills are available in the public google/skills repository, covering OpenAPI authoring, backend security and rate limiting, MCP server exposure (Preview), and troubleshooting. | [Google Cloud, API Gateway agent skills](https://docs.cloud.google.com/release-notes#December_02_2026) |
+| 2026-12-02 | [Gemini 4 in AlphaEvolve](https://deployedbyai.com/log/443f91649135/gemini-4-in-alphaevolve/?k=repo) | Gemini 4 Carbon and Gemini 4 Neon are available in AlphaEvolve, per the Gemini Enterprise release notes. | [Google Cloud, Gemini 4 in AlphaEvolve](https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_02_2026) |
 | 2026-12-01 | [BigQuery AI.AGG GA](https://deployedbyai.com/log/7b7d804900d7/bigquery-ai-agg-ga/?k=repo) | BigQuery AI.AGG() reached general availability with a new output\_schema parameter that returns model responses as structured fields, plus token-based cost controls. | [Google Cloud, BigQuery AI.AGG GA](https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/) |
 | 2026-12-01 | [Gemini Enterprise Datadog store](https://deployedbyai.com/log/ed0a38a7ae64/gemini-enterprise-datadog-store/?k=repo) | Gemini Enterprise added Datadog as a generally available third-party data store, alongside other GA connectors listed in the November 20, 2026 release notes. | [Google Cloud, Gemini Enterprise Datadog store](https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_01_2026) |
 

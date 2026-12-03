@@ -1,6 +1,6 @@
 # Agenta in The Deploy Log
 
-6 rows in The Deploy Log are filed under Agenta. Every one carries a publisher's date, from November 18, 2026 to December 1, 2026.
+7 rows in The Deploy Log are filed under Agenta. Every one carries a publisher's date, from November 18, 2026 to December 2, 2026.
 
 The same rows are on [the Agenta page of the record](https://deployedbyai.com/log/company/98739d9246ae/agenta/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Agenta page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-02 | [Agenta v0.133.0](https://deployedbyai.com/log/71ad4081d080/agenta-v0-133-0/?k=repo) | Agenta v0.133.0 adds shared drives for agents, makes the builder agent the default for new agents, and splits API keys into personal keys and service accounts. | [Agenta, Agenta v0.133.0](https://github.com/Agenta-AI/agenta/releases/tag/v0.133.0) |
 | 2026-12-01 | [Agenta v0.132.0](https://deployedbyai.com/log/e356961e3fe9/agenta-v0-132-0/?k=repo) | Agenta v0.132.0 redesigns evaluation results, annotation queues and traces, adds thumbs up/down agent rating, and drops the classic web service from self-hosted installs. | [Agenta, Agenta v0.132.0](https://github.com/Agenta-AI/agenta/releases/tag/v0.132.0) |
 
 ## November 2026
