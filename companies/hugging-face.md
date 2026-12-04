@@ -1,6 +1,6 @@
 # Hugging Face in The Deploy Log
 
-116 rows in The Deploy Log are filed under Hugging Face. 66 carry a publisher's date, from September 17, 2025 to December 2, 2026, and 50 are placed by their edition.
+117 rows in The Deploy Log are filed under Hugging Face. 67 carry a publisher's date, from September 17, 2025 to December 4, 2026, and 50 are placed by their edition.
 
 The same rows are on [the Hugging Face page of the record](https://deployedbyai.com/log/company/45f89a539985/hugging-face/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Hugging Face page of the record](https://deployedbyai.
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-04 | [Transformers v5.26.0](https://deployedbyai.com/log/9cc25dc8ad90/transformers-v5-26-0/?k=repo) | Transformers v5.26.0 adds Qwen4 and Qwen4 MoE causal and conditional generation classes, Ai2's Molmo3 vision-language family, WeatherNext 2, and the Liquid Codec speech codec. | [Hugging Face, Transformers v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) |
 | 2026-12-02 | [MolmoWeb 2](https://deployedbyai.com/log/af19678c5800/molmoweb-2/?k=repo) | Ai2 released MolmoWeb 2 visual web agent weights and training data in 4B, 7B and 27B sizes, plus data pipeline, training code and evaluation harness. | [Hugging Face, MolmoWeb 2](https://huggingface.co/blog/allenai/molmoweb2) |
 | 2026-12-02 | [transformers v5.25.1](https://deployedbyai.com/log/bd915d2806e8/transformers-v5-25-1/?k=repo) | Patch release v5.25.1 fixes tokenizer control-token sanitization in chat templates, Gemma 4 per-layer inputs under tensor parallelism, and kernel compatibility with mamba-ssm v6 and flash-attn4 v2. | [Hugging Face, transformers v5.25.1](https://github.com/huggingface/transformers/releases/tag/v5.25.1) |
 | 2026-12-01 | [Transformers v5.25.0](https://deployedbyai.com/log/49798081200f/transformers-v5-25-0/?k=repo) | Transformers v5.25.0 adds support for Ergo (1.1T-parameter MoE, 1M-token context), Kolibri 1.1, MiniCPM5-15B-A2.5B, PI0.5 and Param2Moe. | [Hugging Face, Transformers v5.25.0](https://github.com/huggingface/transformers/releases/tag/v5.25.0) |

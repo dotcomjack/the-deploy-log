@@ -1,6 +1,6 @@
 # GitHub in The Deploy Log
 
-141 rows in The Deploy Log are filed under GitHub. 128 carry a publisher's date, from September 17, 2026 to December 3, 2026, and 13 are placed by their edition.
+142 rows in The Deploy Log are filed under GitHub. 129 carry a publisher's date, from September 17, 2026 to December 4, 2026, and 13 are placed by their edition.
 
 The same rows are on [the GitHub page of the record](https://deployedbyai.com/log/company/057e2e5f0d0b/github/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the GitHub page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-04 | [Copilot server-to-server auth](https://deployedbyai.com/log/3775b3fbff0a/copilot-server-to-server-auth/?k=repo) | Server-to-server authentication for the GitHub Copilot SDK is generally available, letting services and agents use short-lived GitHub App installation tokens billed to the organization. | [GitHub, Copilot server-to-server auth](https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/) |
 | 2026-12-03 | [Copilot CLI 1.0.120](https://deployedbyai.com/log/d47982f46527/copilot-cli-1-0-120/?k=repo) | Copilot CLI 1.0.120 adds a repeatable --extension-preload flag for trusted Node.js modules, --blind model hiding, and per-repository extension approval. | [GitHub, Copilot CLI 1.0.120](https://github.com/github/copilot-cli/releases/tag/v1.0.120) |
 | 2026-12-02 | [AI credit usage token breakdown](https://deployedbyai.com/log/bf1889f86591/ai-credit-usage-token-breakdown/?k=repo) | The AI credit usage REST API endpoints for enterprises, organizations and users now return six raw per-model token counts, with data generally starting from usage on December 1, 2026. | [GitHub, AI credit usage token breakdown](https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/) |
 | 2026-12-02 | [Copilot CLI 1.0.119](https://deployedbyai.com/log/0ac10b6548fe/copilot-cli-1-0-119/?k=repo) | Copilot CLI v1.0.119 adds a Change session directory tool, automatic resume of saved local sessions, and plugin update reporting. | [GitHub, Copilot CLI 1.0.119](https://github.com/github/copilot-cli/releases/tag/v1.0.119) |

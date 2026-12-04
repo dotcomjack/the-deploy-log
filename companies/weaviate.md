@@ -1,8 +1,14 @@
 # Weaviate in The Deploy Log
 
-6 rows in The Deploy Log are filed under Weaviate. Every one carries a publisher's date, from October 28, 2026 to November 23, 2026.
+7 rows in The Deploy Log are filed under Weaviate. Every one carries a publisher's date, from October 28, 2026 to December 3, 2026.
 
 The same rows are on [the Weaviate page of the record](https://deployedbyai.com/log/company/d55d3deea995/weaviate/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-03 | [Weaviate v1.40.9](https://deployedbyai.com/log/626f0e1845b0/weaviate-v1-40-9/?k=repo) | Weaviate v1.40.9 ships fixes only, including module base URL validation, ref2vec centroid recomputation on reference changes, and MCP tool-call refusal for forbidden operational modes. | [Weaviate, Weaviate v1.40.9](https://github.com/weaviate/weaviate/releases/tag/v1.40.9) |
 
 ## November 2026
 

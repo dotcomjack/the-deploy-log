@@ -1,8 +1,14 @@
 # Twilio in The Deploy Log
 
-5 rows in The Deploy Log are filed under Twilio. Every one carries a publisher's date, from October 5, 2026 to November 18, 2026.
+6 rows in The Deploy Log are filed under Twilio. Every one carries a publisher's date, from October 5, 2026 to December 3, 2026.
 
 The same rows are on [the Twilio page of the record](https://deployedbyai.com/log/company/021668fb8d05/twilio/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-03 | [Twilio Agent Connect SDK 2.7.0](https://deployedbyai.com/log/b092c0114c9a/twilio-agent-connect-sdk-2-7-0/?k=repo) | Twilio Agent Connect SDKs for TypeScript and Python reached version 2.7.0 on December 3, 2026, logging only error message, error code and HTTP status on failed requests. | [Twilio, Twilio Agent Connect SDK 2.7.0](https://www.twilio.com/en-us/changelog/twilio-agent-connect-error-logging) |
 
 ## November 2026
 

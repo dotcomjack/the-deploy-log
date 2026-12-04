@@ -1,6 +1,6 @@
 # OpenAI in The Deploy Log
 
-393 rows in The Deploy Log are filed under OpenAI. 283 carry a publisher's date, from September 25, 2025 to December 3, 2026, and 110 are placed by their edition.
+394 rows in The Deploy Log are filed under OpenAI. 284 carry a publisher's date, from September 25, 2025 to December 4, 2026, and 110 are placed by their edition.
 
 The same rows are on [the OpenAI page of the record](https://deployedbyai.com/log/company/8e31fcb84155/openai/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the OpenAI page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-04 | [Codex CLI 0.174.0](https://deployedbyai.com/log/b8eba9c117f8/codex-cli-0-174-0/?k=repo) | Codex CLI 0.174.0 adds codex --cloud and resume --cloud, a dockable Agent Command Center task list, reasoning summary settings, and guided Vertex AI and custom gateway sign-in. | [OpenAI, Codex CLI 0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0) |
 | 2026-12-03 | [openai-go v4.1.0](https://deployedbyai.com/log/a740df336474/openai-go-v4-1-0/?k=repo) | openai-go 4.1.0 adds API support for monthly spend limits on project API keys and preserves Go v4 compatibility. | [OpenAI, openai-go v4.1.0](https://github.com/openai/openai-go/releases/tag/v4.1.0) |
 | 2026-12-03 | [openai-java v4.117.0](https://deployedbyai.com/log/c7be289e16f0/openai-java-v4-117-0/?k=repo) | openai-java 4.117.0 adds monthly spend limits on project API keys, a Realtime noise-reduction toggle, and accepts explicit null in nested structured output schemas. | [OpenAI, openai-java v4.117.0](https://github.com/openai/openai-java/releases/tag/v4.117.0) |
 | 2026-12-03 | [openai-node v7.69.0](https://deployedbyai.com/log/c7f78da49641/openai-node-v7-69-0/?k=repo) | openai-node 7.69.0 adds API support for monthly spend limits on project API keys. | [OpenAI, openai-node v7.69.0](https://github.com/openai/openai-node/releases/tag/v7.69.0) |

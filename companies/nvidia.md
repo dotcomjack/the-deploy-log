@@ -1,6 +1,6 @@
 # NVIDIA in The Deploy Log
 
-67 rows in The Deploy Log are filed under NVIDIA. 61 carry a publisher's date, from August 20, 2026 to December 2, 2026, and 6 are placed by their edition.
+68 rows in The Deploy Log are filed under NVIDIA. 62 carry a publisher's date, from August 20, 2026 to December 4, 2026, and 6 are placed by their edition.
 
 The same rows are on [the NVIDIA page of the record](https://deployedbyai.com/log/company/c0c1c2efa10a/nvidia/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the NVIDIA page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-04 | [Dynamo](https://deployedbyai.com/log/0cb4e9fd2bb0/dynamo/?k=repo) | Dynamo v1.7.1 patch release fixes frontend response framing, migration metrics and prefill rollout, and adds DYN\_LORA\_S3\_TLS\_INSECURE for S3 LoRA downloads. | [NVIDIA, Dynamo](https://github.com/ai-dynamo/dynamo/releases/tag/v1.7.1) |
 | 2026-12-02 | [asenavln-4b](https://deployedbyai.com/log/cd750e5a8fcb/asenavln-4b/?k=repo) | NVIDIA released asenavln-4b, a vision-language navigation model fine-tuned from Qwen3-VL-4B-Instruct that predicts metric waypoints, with inference code in the ASENA repository. | [NVIDIA, asenavln-4b](https://huggingface.co/nvidia/asenavln-4b) |
 | 2026-12-01 | [NVIDIA Space Computing](https://deployedbyai.com/log/b73815bc7d2f/nvidia-space-computing/?k=repo) | NVIDIA Space Computing pairs Kyber Galaxy orbital racks, up to 3.6 exaflops NVFP4 inference per satellite, with the open GeoNeMo geospatial agent toolkit and cuGeo/cuRF libraries on GitHub. | [NVIDIA, NVIDIA Space Computing](https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/) |
 | 2026-12-01 | [NVIDIA Vera Rubin and Groq 3 LPX](https://deployedbyai.com/log/d952573fedfd/nvidia-vera-rubin-and-groq-3-lpx/?k=repo) | NVIDIA said Vera Rubin ships over 1,000 racks a month to every hyperscaler, Groq 3 LPX is now shipping, and Kyber Galaxy with SpaceX launches in 2027. | [NVIDIA, NVIDIA Vera Rubin and Groq 3 LPX](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/) |
