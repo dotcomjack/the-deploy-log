@@ -1,6 +1,6 @@
 # CrewAI in The Deploy Log
 
-17 rows in The Deploy Log are filed under CrewAI. Every one carries a publisher's date, from September 28, 2026 to December 2, 2026.
+18 rows in The Deploy Log are filed under CrewAI. Every one carries a publisher's date, from September 28, 2026 to December 3, 2026.
 
 The same rows are on [the CrewAI page of the record](https://deployedbyai.com/log/company/ba61ca23a00b/crewai/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the CrewAI page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-03 | [CrewAI 1.15.49](https://deployedbyai.com/log/1a5739f33214/crewai-1-15-49/?k=repo) | CrewAI 1.15.49 fixes agent state-tool gating, BOM-prefixed XML parsing in RAG, and empty Exa content options, and resolves an agent's platform apps in one request. | [CrewAI, CrewAI 1.15.49](https://github.com/crewAIInc/crewAI/releases/tag/1.15.49) |
 | 2026-12-02 | [CrewAI 1.15.48](https://deployedbyai.com/log/95fee10c9a03/crewai-1-15-48/?k=repo) | CrewAI 1.15.48 keeps tool calls and results across conversational turns, pauses a turn for approval before listed tools run, lets load\_skill read reference files, and signs MCP HTTP requests. | [CrewAI, CrewAI 1.15.48](https://github.com/crewAIInc/crewAI/releases/tag/1.15.48) |
 
 ## November 2026

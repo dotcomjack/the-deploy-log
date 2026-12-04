@@ -1,6 +1,6 @@
 # CopilotKit in The Deploy Log
 
-5 rows in The Deploy Log are filed under CopilotKit. Every one carries a publisher's date, from November 17, 2026 to December 1, 2026.
+7 rows in The Deploy Log are filed under CopilotKit. Every one carries a publisher's date, from November 17, 2026 to December 3, 2026.
 
 The same rows are on [the CopilotKit page of the record](https://deployedbyai.com/log/company/a8c76e2769ad/copilotkit/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the CopilotKit page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-03 | [CopilotKit Svelte SDK](https://deployedbyai.com/log/104125dc8ca6/copilotkit-svelte-sdk/?k=repo) | First release of @copilotkit/svelte, a Svelte 5 integration for CopilotKit with prebuilt chat UI, frontend tools, tool-call rendering, human-in-the-loop and reactive agent/thread lifecycle, tested against @copilotkit/core 1.87.1. | [CopilotKit, CopilotKit Svelte SDK](https://github.com/CopilotKit/CopilotKit/releases/tag/svelte%2Fv0.1.0) |
+| 2026-12-03 | [CopilotKit Svelte SDK 0.1.1](https://deployedbyai.com/log/7e29c9dd4d90/copilotkit-svelte-sdk-0-1-1/?k=repo) | svelte/v0.1.1 fixes @copilotkit/svelte so it installs and runs from npm and makes CopilotChat share the app's agent. | [CopilotKit, CopilotKit Svelte SDK 0.1.1](https://github.com/CopilotKit/CopilotKit/releases/tag/svelte%2Fv0.1.1) |
 | 2026-12-01 | [CopilotKit 1.91.0](https://deployedbyai.com/log/61a6f15590b1/copilotkit-1-91-0/?k=repo) | CopilotKit v1.91.0 adds opt-in WebMCP exposure for frontend tools, pagination for thread message reads, and fixes reconnection and metadata-preservation bugs. | [CopilotKit, CopilotKit 1.91.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.91.0) |
 
 ## November 2026

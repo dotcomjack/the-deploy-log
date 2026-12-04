@@ -1,6 +1,6 @@
 # Databricks in The Deploy Log
 
-107 rows in The Deploy Log are filed under Databricks. Every one carries a publisher's date, from September 22, 2026 to December 2, 2026.
+109 rows in The Deploy Log are filed under Databricks. Every one carries a publisher's date, from September 22, 2026 to December 3, 2026.
 
 The same rows are on [the Databricks page of the record](https://deployedbyai.com/log/company/9def70023d9f/databricks/?k=repo).
 
@@ -8,7 +8,9 @@ The same rows are on [the Databricks page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-03 | [Copilot on Unity Gateway](https://deployedbyai.com/log/4bc9c5916af8/copilot-on-unity-gateway/?k=repo) | Unity Gateway now accepts a bring-your-own GitHub Copilot subscription and lets the Copilot app connect to governed models, MCP tools and skills. | [Databricks, Copilot on Unity Gateway](https://docs.databricks.com/aws/en/release-notes/product/2026/december#use-github-copilot-subscriptions-and-the-copilot-app-with-unity-gateway) |
 | 2026-12-02 | [1xRTX6000 on AI Runtime](https://deployedbyai.com/log/f7f86de39c4b/1xrtx6000-on-ai-runtime/?k=repo) | AI Runtime now supports the 1xRTX6000 accelerator, a single NVIDIA RTX PRO 6000 GPU with 96 GB of GPU memory, selectable in notebooks, workload YAML, and bundle tasks. | [Databricks, 1xRTX6000 on AI Runtime](https://docs.databricks.com/aws/en/release-notes/product/2026/december#rtx-pro-6000-gpus-are-generally-available-on-ai-runtime) |
+| 2026-12-02 | [Genie Agents subagents](https://deployedbyai.com/log/b5fc9c3c2181/genie-agents-subagents/?k=repo) | Genie Agents can now attach other Genie Agents as subagents, with the parent agent routing questions and returning subagent answers, tables and charts; admins enable it from Previews. | [Databricks, Genie Agents subagents](https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-agents-can-now-use-other-genie-agents-as-subagents-beta) |
 | 2026-12-01 | [Databricks Marketplace skills](https://deployedbyai.com/log/cac250cc85c6/databricks-marketplace-skills/?k=repo) | Skills are now an asset type on Databricks Marketplace, installable into Unity Catalog and usable in Genie Code, Claude Code and other agents, with NVIDIA the first provider. | [Databricks, Databricks Marketplace skills](https://www.databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills) |
 
 ## November 2026

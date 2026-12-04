@@ -1,8 +1,14 @@
 # Google Research in The Deploy Log
 
-34 rows in The Deploy Log are filed under Google Research. 21 carry a publisher's date, from October 16, 2025 to November 20, 2026, and 13 are placed by their edition.
+35 rows in The Deploy Log are filed under Google Research. 22 carry a publisher's date, from October 16, 2025 to December 3, 2026, and 13 are placed by their edition.
 
 The same rows are on [the Google Research page of the record](https://deployedbyai.com/log/company/de1f4bdca32b/google-research/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-03 | [MedGemma 2](https://deployedbyai.com/log/fb0cf34c3317/medgemma-2/?k=repo) | MedGemma 2, built on Gemma 4, is generally available as an open multimodal model in 26B MoE (4B active) and E4B sizes with native medical tool calling and grounding. | [Google Research, MedGemma 2](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/) |
 
 ## November 2026
 

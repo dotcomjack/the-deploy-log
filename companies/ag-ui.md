@@ -1,6 +1,6 @@
 # AG-UI in The Deploy Log
 
-3 rows in The Deploy Log are filed under AG-UI. Every one carries a publisher's date, from November 21, 2026 to December 1, 2026.
+4 rows in The Deploy Log are filed under AG-UI. Every one carries a publisher's date, from November 21, 2026 to December 3, 2026.
 
 The same rows are on [the AG-UI page of the record](https://deployedbyai.com/log/company/fe8541e540cc/ag-ui/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the AG-UI page of the record](https://deployedbyai.com/log
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-03 | [AG-UI cloudflare-agents](https://deployedbyai.com/log/6dddc8ebb816/ag-ui-cloudflare-agents/?k=repo) | @ag-ui/cloudflare-agents 0.2.0 adds approvalValues with run.approvalValue(toolCallId), one-at-a-time approval claiming, and records {} initial state; approvals with a value but no schema now return INVALID\_RESUME. | [AG-UI, AG-UI cloudflare-agents](https://github.com/ag-ui-protocol/ag-ui/releases/tag/release%2F2026-12-03) |
 | 2026-12-01 | [AG-UI ADK run guidance](https://deployedbyai.com/log/abd6e4de93bc/ag-ui-adk-run-guidance/?k=repo) | ag\_ui\_adk 0.15.0 adds OpenBot run guidance v1 for standalone Python ADK agents, giving authorized callers role and tool guidance on each model request, enabled by default in the FastAPI example. | [AG-UI, AG-UI ADK run guidance](https://github.com/ag-ui-protocol/ag-ui/releases/tag/release%2F2026-12-01) |
 
 ## November 2026

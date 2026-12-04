@@ -1,6 +1,6 @@
 # Vercel in The Deploy Log
 
-356 rows in The Deploy Log are filed under Vercel. 155 carry a publisher's date, from September 18, 2025 to December 2, 2026, and 201 are placed by their edition.
+359 rows in The Deploy Log are filed under Vercel. 158 carry a publisher's date, from September 18, 2025 to December 3, 2026, and 201 are placed by their edition.
 
 The same rows are on [the Vercel page of the record](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Vercel page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-03 | [AI SDK 7.1](https://deployedbyai.com/log/4f58c56852c7/ai-sdk-7-1/?k=repo) | AI SDK 7.1 ships five harness adapters, mid-turn steering, background text and image generation, streaming audio, async video generation, and WorkflowAgent durable runs. | [Vercel, AI SDK 7.1](https://vercel.com/blog/ai-sdk-7-1) |
+| 2026-12-03 | [MAI-Transcribe-2.5 on AI Gateway](https://deployedbyai.com/log/b74318041de7/mai-transcribe-2-5-on-ai-gateway/?k=repo) | MAI-Transcribe-2.5 from Microsoft AI is available on AI Gateway, processing an hour of audio in under six seconds across 65 languages with speaker diarization. | [Vercel, MAI-Transcribe-2.5 on AI Gateway](https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway) |
+| 2026-12-03 | [MiniMax M4 on AI Gateway](https://deployedbyai.com/log/53db181a5813/minimax-m4-on-ai-gateway/?k=repo) | MiniMax M4, a 3T-parameter open-weight multimodal reasoning model with a 1M-token context window and tool calling, is available on AI Gateway as minimax/minimax-m4. | [Vercel, MiniMax M4 on AI Gateway](https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway) |
 | 2026-12-02 | [Fish Audio S3 Pro on AI Gateway](https://deployedbyai.com/log/5f0ca065729d/fish-audio-s3-pro-on-ai-gateway/?k=repo) | Fish Audio's S3 Pro text-to-speech and Transcribe 2 Pro speech-to-text models are on AI Gateway, free through December 31, 2026. | [Vercel, Fish Audio S3 Pro on AI Gateway](https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free) |
 | 2026-12-02 | [Flint v1.1 on AI Gateway](https://deployedbyai.com/log/699d5b547123/flint-v1-1-on-ai-gateway/?k=repo) | Recursive's Flint v1.1, a 39.8B-parameter mixture-of-experts coding model with a 262K-token context window, is now available free on AI Gateway as recursive/flint-v1.1. | [Vercel, Flint v1.1 on AI Gateway](https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free) |
 | 2026-12-02 | [SubQ Savant 1.4](https://deployedbyai.com/log/bb7fad3aa3c7/subq-savant-1-4/?k=repo) | SubQ Savant 1.4, a long-context reasoning model with a 4M-token context window accepting images and PDFs, is available on AI Gateway as subquadratic/subq-savant-1.4. | [Vercel, SubQ Savant 1.4](https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway) |

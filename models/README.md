@@ -1,6 +1,6 @@
 # The Deploy Log, model by model
 
-Of the 127 models the record's rows name, 62 have a page there, and each is listed here, by companies, then by rows, then by name. The rows of the others are in `data.csv`.
+Of the 129 models the record's rows name, 63 have a page there, and each is listed here, by companies, then by rows, then by name. The rows of the others are in `data.csv`.
 
 The record lists its model pages on [its model index](https://deployedbyai.com/log/model/?k=repo).
 
@@ -63,6 +63,7 @@ The record lists its model pages on [its model index](https://deployedbyai.com/l
 | [GPT-6 Astra](gpt-6-astra.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/482de1f0f4b1/gpt-6-astra/?k=repo) |
 | [Grok 4.6](grok-4-6.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/e4d4500ffc4f/grok-4-6/?k=repo) |
 | [MiniMax M2.5](minimax-m2-5.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/5bea07317137/minimax-m2-5/?k=repo) |
+| [MiniMax M4](minimax-m4.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/898084cf1176/minimax-m4/?k=repo) |
 | [Muse Ember](muse-ember.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/5445ce070625/muse-ember/?k=repo) |
 | [Muse Wonder](muse-wonder.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/8bcaef523a9b/muse-wonder/?k=repo) |
 | [Nano Banana Pro](nano-banana-pro.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/1ad163ea6107/nano-banana-pro/?k=repo) |

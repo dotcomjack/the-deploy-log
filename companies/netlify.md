@@ -1,8 +1,14 @@
 # Netlify in The Deploy Log
 
-27 rows in The Deploy Log are filed under Netlify. Every one carries a publisher's date, from September 28, 2026 to November 23, 2026.
+28 rows in The Deploy Log are filed under Netlify. Every one carries a publisher's date, from September 28, 2026 to December 3, 2026.
 
 The same rows are on [the Netlify page of the record](https://deployedbyai.com/log/company/7adffd5ee2c8/netlify/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-03 | [Amazon Ergo in Agent Runners](https://deployedbyai.com/log/2e1026311e15/amazon-ergo-in-agent-runners/?k=repo) | Amazon Ergo, an open-weight reasoning model with a 1M-token context window and tool calling, is selectable in Netlify Agent Runners through OpenCode. | [Netlify, Amazon Ergo in Agent Runners](https://www.netlify.com/changelog/2026-12-03-amazon-ergo-agent-runners/) |
 
 ## November 2026
 

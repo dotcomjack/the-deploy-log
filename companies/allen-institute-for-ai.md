@@ -1,8 +1,14 @@
 # Allen Institute for AI in The Deploy Log
 
-12 rows in The Deploy Log are filed under Allen Institute for AI. 6 carry a publisher's date, from May 8, 2026 to November 30, 2026, and 6 are placed by their edition.
+13 rows in The Deploy Log are filed under Allen Institute for AI. 7 carry a publisher's date, from May 8, 2026 to December 2, 2026, and 6 are placed by their edition.
 
 The same rows are on [the Allen Institute for AI page of the record](https://deployedbyai.com/log/company/0094e3ea82f8/allen-institute-for-ai/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-02 | [MolmoWeb 2](https://deployedbyai.com/log/4e260747a970/molmoweb-2/?k=repo) | Ai2 released model weights, training data and code for three MolmoWeb 2 visual web agents, from 4B to 27B, with a demo. | [Allen Institute for AI, MolmoWeb 2](https://allenai.org/blog/molmoweb2) |
 
 ## November 2026
 

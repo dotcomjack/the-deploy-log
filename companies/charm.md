@@ -1,8 +1,14 @@
 # Charm in The Deploy Log
 
-6 rows in The Deploy Log are filed under Charm. Every one carries a publisher's date, from October 8, 2026 to November 26, 2026.
+7 rows in The Deploy Log are filed under Charm. Every one carries a publisher's date, from October 8, 2026 to December 3, 2026.
 
 The same rows are on [the Charm page of the record](https://deployedbyai.com/log/company/8c7fbb398e28/charm/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-03 | [Crush v0.105.0 plugins](https://deployedbyai.com/log/489cd8fbd37a/crush-v0-105-0-plugins/?k=repo) | Crush v0.105.0 adds Bash plugins that add providers and tools, installable from GitHub, plus background job tracking and cache warming. | [Charm, Crush v0.105.0 plugins](https://github.com/charmbracelet/crush/releases/tag/v0.105.0) |
 
 ## November 2026
 

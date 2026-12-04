@@ -11,6 +11,7 @@ source.
 import csv
 import datetime
 import html
+import http.client
 import io
 import json
 import os
@@ -310,6 +311,124 @@ def default_ua_refused():
         return e.code == 403 or None
     except (urllib.error.URLError, ConnectionError, TimeoutError):
         return None
+
+
+def answered(url, ok, accept=None, opener=urllib.request.urlopen):
+    """The body of one GET of a surface the README may leave out, when it answers 200 with a media type ok() takes,
+    else None, and why, on stderr. Its own request, as latest_release() makes, since get() stops the run on any
+    answer but 200; no retry and a short timeout, so a surface that hangs cannot run the refresh past its limit."""
+    req = urllib.request.Request(url, headers={"User-Agent": UA, **({"Accept": accept} if accept else {})})
+    try:
+        with opener(req, timeout=15) as r:
+            media = (r.headers.get("Content-Type") or "").split(";")[0].strip().lower()
+            if r.status == 200 and ok(media):
+                return r.read(5_000_000)  # capped: about 140 KB is the largest read live, on 2026-12-03
+            why = f"HTTP {r.status} with Content-Type {media or 'none'}"
+    except urllib.error.HTTPError as e:
+        why = f"HTTP {e.code}"
+    except (OSError, http.client.HTTPException) as e:  # a refused or reset connection, a TLS failure, a body cut short
+        why = " ".join(repr(e).split())
+    print(f"::warning::{url}" + (f" (Accept: {accept})" if accept else "")
+          + f" answered {why}, so the README leaves out what it says of it", file=sys.stderr)
+    return None
+
+
+def other_ways(opener=urllib.request.urlopen):
+    """The README's lines for the surfaces the record serves beside its data files and MCP server. A line is printed
+    only when this build fetched its surface, saw it answer 200 with the media type the line names, and found in the
+    body what the line says of it; one that did not is left out, named on stderr, and never stops the build. The
+    OpenAPI version is read off the document, and no number is typed. [] when none answered."""
+    site = re.match(r"https://[^/]+/", BASE).group(0)
+    as_json = lambda m: m == "application/json" or m.endswith("+json")
+    as_xml = lambda m: m in ("application/xml", "text/xml") or m.endswith("+xml")
+    plain = lambda m: m == "text/plain"
+    markdown = lambda m: m == "text/markdown"
+    fetched = lambda url, ok, accept=None: answered(url, ok, accept, opener)
+    text = lambda body: body.decode("utf-8", "replace")
+
+    def left(url, why):
+        print(f"::warning::{url} {why}, so the README leaves out what it says of it", file=sys.stderr)
+
+    def parsed(body):
+        try:
+            got = json.loads(body)
+        except ValueError:
+            return {}
+        return got if isinstance(got, dict) else {}
+
+    lines = []
+    url = BASE + "feed.xml"
+    body = fetched(url, as_xml)
+    if body is not None:
+        items = re.findall(r"<item\b.*?</item>", text(body), flags=re.S)
+        sourced = sum(1 for i in items if any("SOURCE &lt;a href=" in d for d in
+                                              re.findall(r"<description>(.*?)</description>", i, flags=re.S)))
+        if items and sourced == len(items):
+            lines.append(f"- `{url}`: every new row of The Deploy Log, each with its source, as RSS.")
+        else:
+            left(url, f"carries {sourced} of {len(items)} item(s) with a SOURCE link in its description")
+    url = BASE + "feed.json"
+    body = fetched(url, as_json)
+    if body is not None:
+        entries = parsed(body).get("items")
+        entries = entries if isinstance(entries, list) else []
+        linked = sum(1 for i in entries
+                     if isinstance(i, dict) and re.match(r"https?://", str(i.get("external_url") or "")))
+        if entries and linked == len(entries):
+            lines.append(f"- `{url}`: every new row of The Deploy Log, each with its source, as a JSON Feed.")
+        else:
+            left(url, f"carries {linked} of {len(entries)} item(s) with an http(s) external_url")
+    url = site + "openapi.json"
+    body = fetched(url, as_json)
+    if body is not None:
+        doc = parsed(body)
+        version, paths = doc.get("openapi"), doc.get("paths")
+        need = [BASE[len(site) - 1:] + p for p in ("data.json", "feed.json", "feed.xml", "status.json")]
+        missing = [p for p in need if not isinstance(paths, dict) or p not in paths]
+        if not (isinstance(version, str) and re.fullmatch(r"\d+(\.\d+)*", version)):
+            left(url, "names no OpenAPI version")
+        elif missing:
+            left(url, f"describes no {', '.join(missing)}")
+        else:
+            lines.append(f"- `{url}`: the data, the feeds and the status file, as an OpenAPI {version} document.")
+    url = site + "llms.txt"
+    body = fetched(url, plain)
+    index = text(body) if body is not None else ""
+    if body is not None:
+        if index.startswith("# ") and f"]({BASE}feed" in index and f"]({BASE}data" in index:
+            lines.append(f"- `{url}`: the site's index (llms.txt format): The Deploy Log's pages, feeds and files, "
+                         f"each linked.")
+        else:
+            left(url, f"does not open with a heading and link both {BASE}feed and {BASE}data")
+    url = site + "llms-full.txt"
+    body = fetched(url, plain)
+    if body is not None:
+        full = text(body)
+        first = index.splitlines()[0] if index.strip() else None
+        named = first is not None and first in full.splitlines()
+        mcp = f"]({BASE}mcp)" in full
+        rows = re.search(re.escape(BASE) + r"[0-9a-f]{12}/", full) is not None
+        if named and mcp and rows:
+            lines.append(f"- `{url}`: the site's index, the MCP server's description and rows of The Deploy Log, "
+                         f"in one file.")
+        else:
+            left(url, f"holds the index's first line: {named}, a link to {BASE}mcp: {mcp}, a row's link: {rows}")
+    if fetched(BASE + "status.json", as_json) is not None:
+        lines.append(f"- `{BASE}status.json`: the status file, how current the record is.")
+    url = BASE + "index.md"
+    if fetched(url, markdown) is not None:
+        asked = fetched(BASE, markdown, "text/markdown") is not None
+        listed = any(s.startswith("- Markdown:") and "index.md" in s for s in index.splitlines())
+        if index and not listed:
+            left(site + "llms.txt", "has no line starting '- Markdown:' that names index.md")
+        lines.append(f"- Markdown: `{url}` is the front page of The Deploy Log in Markdown"
+                     + (f", and `{BASE}` answers the same to a request whose Accept header puts `text/markdown` first"
+                        if asked else "") + "."
+                     + (" The site's `llms.txt` names the kinds of page that answer in Markdown." if listed else ""))
+    if not lines:
+        return []
+    return ["### Other ways to read it", "", "Each address here answered, with no key, when this file was built:", "",
+            *lines, ""]
 
 
 def check_tools(tools):
@@ -1581,6 +1700,167 @@ def selftest_models(row, stops, hubs_, locs, today):
     ]
 
 
+def selftest_ways():
+    """other_ways() against a site made here, no network: a surface that answers 200 with its media type and a body
+    holding what its line says gets its line, and one that answers 404, another status, another media type, nothing,
+    a body cut short, or a body missing what its line says gets none, is named on stderr, and leaves every other line
+    as it was."""
+    import contextlib
+    site = re.match(r"https://[^/]+/", BASE).group(0)
+    src = "&lt;p&gt;SOURCE &lt;a href=&quot;https://example.com/&quot;&gt;Example&lt;/a&gt;&lt;/p&gt;"
+    rss = lambda *descs: ("<rss><channel>" + "".join(f"<item><title>t</title><description>{d}</description></item>"
+                                                    for d in descs) + "</channel></rss>").encode()
+    feed = lambda *urls: json.dumps({"items": [{"id": str(n), **({"external_url": u} if u else {})}
+                                               for n, u in enumerate(urls)]}).encode()
+    paths = ["/log/data.json", "/log/data.csv", "/log/feed.json", "/log/feed.xml", "/log/status.json"]
+    api_doc = lambda ps, version="3.1.0": json.dumps({"openapi": version, "paths": {p: {} for p in ps}}).encode()
+    md_line = f"- Markdown: pages answer in Markdown, for example [x]({BASE}index.md)\n"
+    llms = lambda head="# deployedbyai", feeds=True, md=True: (
+        f"{head}\n\n- [Data, CSV]({BASE}data.csv)\n" + (f"- [Feed, RSS]({BASE}feed.xml)\n" if feeds else "")
+        + (md_line if md else "")).encode()
+    llms_full = lambda head="# deployedbyai", mcp=True, row=True: (
+        f"# deployedbyai: in one file\n\n{head}\n\n" + (f"- [MCP server]({BASE}mcp): tools\n" if mcp else "")
+        + (f"- [A row]({BASE}1a5739f33214/a-row/): it shipped\n" if row else "")).encode()
+    good = {(BASE + "feed.xml", None): (200, "application/rss+xml; charset=utf-8", rss(src, src)),
+            (BASE + "feed.json", None): (200, "application/feed+json; charset=utf-8",
+                                         feed("https://example.com/a", "http://example.com/b")),
+            (site + "openapi.json", None): (200, "application/json; charset=utf-8", api_doc(paths)),
+            (site + "llms.txt", None): (200, "text/plain; charset=utf-8", llms()),
+            (site + "llms-full.txt", None): (200, "text/plain; charset=utf-8", llms_full()),
+            (BASE + "status.json", None): (200, "application/json", b"{}"),
+            (BASE + "index.md", None): (200, "text/markdown; charset=utf-8", b"# x"),
+            (BASE, "text/markdown"): (200, "text/markdown; charset=utf-8", b"# x")}
+
+    class Answer:
+        def __init__(self, status, ctype, body, caps):
+            self.status, self.headers, self.body, self.caps = status, {"Content-Type": ctype}, body, caps
+
+        def read(self, amt=None):
+            self.caps.append(amt)
+            if isinstance(self.body, Exception):
+                raise self.body
+            return self.body
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *exc):
+            return False
+
+    def ways(over=None):
+        """(the lines, what went to stderr, each request's URL, Accept, User-Agent and timeout, each read's cap) for the
+        site above with some answers replaced, keyed by (URL, Accept): (status, Content-Type, body), or an exception
+        to raise. A request for anything else raises KeyError, so a surface asked for that is not here fails the
+        test."""
+        answers, sent, caps, err = {**good, **(over or {})}, [], [], io.StringIO()
+
+        def opener(req, timeout=None):
+            key = (req.full_url, req.get_header("Accept"))
+            sent.append((*key, req.get_header("User-agent"), timeout))
+            ans = answers[key]
+            if isinstance(ans, Exception):
+                raise ans
+            return Answer(*ans, caps)
+        with contextlib.redirect_stderr(err):
+            lines = other_ways(opener)
+        return lines, err.getvalue(), sent, caps
+
+    def but(key, body, status=200):
+        """The good answer at key with another body, or another status."""
+        return {key: (status, good[key][1], body)}
+
+    gone = lambda url: urllib.error.HTTPError(url, 404, "Not Found", {}, None)
+    full, quiet, asked, caps = ways()
+    bullets = [s for s in full if s.startswith("- ")]
+    without = lambda *urls: [s for s in full if not any(f"`{u}`" in s for u in urls)]
+    sentence = " The site's `llms.txt` names the kinds of page that answer in Markdown."
+    markdown = (f"- Markdown: `{BASE}index.md` is the front page of The Deploy Log in Markdown, and `{BASE}` answers "
+                f"the same to a request whose Accept header puts `text/markdown` first.{sentence}")
+    xml_k, json_k, api_k = (BASE + "feed.xml", None), (BASE + "feed.json", None), (site + "openapi.json", None)
+    llms_k, full_k = (site + "llms.txt", None), (site + "llms-full.txt", None)
+    s404, e404, _, _ = ways({(BASE + "status.json", None): gone(BASE + "status.json")})
+    s204, e204, _, _ = ways(but((BASE + "status.json", None), b"", 204))
+    html_api, e_html, _, _ = ways({api_k: (200, "text/html; charset=utf-8", b"<html>")})
+    json_rss, e_rss, _, _ = ways({xml_k: (200, "application/json", b"{}")})
+    no_ver, e_ver, _, _ = ways(but(api_k, json.dumps({"paths": {p: {} for p in paths}}).encode()))
+    no_path, e_path, _, _ = ways(but(api_k, api_doc([p for p in paths if p != "/log/feed.xml"])))
+    no_paths, e_paths, _, _ = ways(but(api_k, json.dumps({"openapi": "3.1.0"}).encode()))
+    bare_json, e_bare_json, _, _ = ways(but(json_k, feed("https://example.com/a", None)))
+    empty_json, e_empty_json, _, _ = ways(but(json_k, feed()))
+    bare_xml, e_bare_xml, _, _ = ways(but(xml_k, rss(src, "&lt;p&gt;no link&lt;/p&gt;")))
+    empty_xml, e_empty_xml, _, _ = ways(but(xml_k, rss()))
+    unheaded, e_unheaded, _, _ = ways({**but(llms_k, llms(head="deployedbyai")),
+                                       **but(full_k, llms_full(head="deployedbyai"))})
+    unfed, e_unfed, _, _ = ways(but(llms_k, llms(feeds=False)))
+    no_md_line, e_no_md_line, _, _ = ways(but(llms_k, llms(md=False)))
+    full_variants = [ways(but(full_k, llms_full(**k))) for k in ({"head": "# other"}, {"mcp": False}, {"row": False})]
+    no_neg, e_neg, _, _ = ways({(BASE, "text/markdown"): (200, "text/html; charset=utf-8", b"<html>")})
+    no_md, e_md, md_sent, _ = ways({(BASE + "index.md", None): gone(BASE + "index.md")})
+    cut, e_cut, _, _ = ways(but(json_k, http.client.IncompleteRead(b"{", 9)))
+    down = {k: urllib.error.URLError("no route") for k in good}
+    dark, e_dark, dark_sent, _ = ways(down)
+    return [
+        ("every surface that answers 200 with its media type and a body holding what its line says gets its line "
+         "(application/feed+json and application/rss+xml taken), each URL bare of ?k=, the OpenAPI version read off "
+         "the document, nothing on stderr, and every request carries the build's User-Agent",
+         full[:4] == ["### Other ways to read it", "", "Each address here answered, with no key, when this file was "
+                      "built:", ""] and full[-1] == "" and len(bullets) == 7 and len(full) == 12
+         and all(any(f"`{u}`" in s for s in bullets) for u, a in good if a is None)
+         and any("OpenAPI 3.1.0 document" in s for s in bullets) and bullets[-1] == markdown
+         and not any("?k=" in s or d in s for s in full for d in DASHES) and quiet == ""
+         and len(asked) == 8 and all(ua == UA and t == 15 for _, _, ua, t in asked), (full, quiet, asked)),
+        ("every body is read with a cap of 5,000,000 bytes, never whole", len(caps) == 8
+         and set(caps) == {5_000_000}, caps),
+        ("a surface that answers 404 gets no line, every other line stands, and stderr names it",
+         s404 == without(BASE + "status.json") and f"{BASE}status.json answered HTTP 404" in e404
+         and e404.count("::warning::") == 1, (s404, e404)),
+        ("a surface that answers 204 as a response, not as an error, gets no line, and stderr names it",
+         s204 == without(BASE + "status.json") and f"{BASE}status.json answered HTTP 204" in e204, (s204, e204)),
+        ("a JSON surface answering text/html, or the RSS feed answering JSON, gets no line, and stderr says why",
+         html_api == without(site + "openapi.json") and "openapi.json answered HTTP 200 with Content-Type text/html"
+         in e_html and json_rss == without(BASE + "feed.xml")
+         and "feed.xml answered HTTP 200 with Content-Type application/json" in e_rss, (html_api, e_html, json_rss)),
+        ("an OpenAPI address answering JSON that names no version gets no line, and stderr says so",
+         no_ver == without(site + "openapi.json") and "names no OpenAPI version" in e_ver, (no_ver, e_ver)),
+        ("an OpenAPI document that describes no /log/feed.xml, or no paths at all, gets no line, and stderr names "
+         "what is missing", no_path == without(site + "openapi.json") and "describes no /log/feed.xml" in e_path
+         and no_paths == without(site + "openapi.json") and "describes no /log/data.json, /log/feed.json" in e_paths,
+         (no_path, e_path, no_paths, e_paths)),
+        ("a JSON Feed with an item that has no external_url gets no line, and stderr counts it",
+         bare_json == without(BASE + "feed.json") and "carries 1 of 2 item(s) with an http(s) external_url"
+         in e_bare_json, (bare_json, e_bare_json)),
+        ("a JSON Feed with no item gets no line", empty_json == without(BASE + "feed.json")
+         and "carries 0 of 0 item(s)" in e_empty_json, (empty_json, e_empty_json)),
+        ("an RSS feed with an item whose description carries no SOURCE link gets no line, and stderr counts it",
+         bare_xml == without(BASE + "feed.xml") and "carries 1 of 2 item(s) with a SOURCE link" in e_bare_xml,
+         (bare_xml, e_bare_xml)),
+        ("an RSS feed with no item gets no line", empty_xml == without(BASE + "feed.xml")
+         and "carries 0 of 0 item(s)" in e_empty_xml, (empty_xml, e_empty_xml)),
+        ("an llms.txt that does not open with a heading, or links no feed, gets no line of its own, every other line "
+         "standing", unheaded == without(site + "llms.txt") and unfed == without(site + "llms.txt")
+         and "does not open with a heading" in e_unheaded and "does not open with a heading" in e_unfed,
+         (unheaded, unfed)),
+        ("an llms.txt with no Markdown line naming index.md drops only the sentence about it, and stderr says so",
+         no_md_line == [markdown[:-len(sentence)] if s == markdown else s for s in full]
+         and "has no line starting '- Markdown:' that names index.md" in e_no_md_line, (no_md_line, e_no_md_line)),
+        ("an llms-full.txt without the index's first line, a link to the MCP server or a row's link gets no line, "
+         "every other line standing", all(v[0] == without(site + "llms-full.txt") and "llms-full.txt holds" in v[1]
+                                          for v in full_variants), [v[:2] for v in full_variants]),
+        ("the record's front page answering HTML to Accept: text/markdown drops only the Accept clause",
+         no_neg == [f"- Markdown: `{BASE}index.md` is the front page of The Deploy Log in Markdown.{sentence}"
+                    if s == markdown else s for s in full]
+         and "(Accept: text/markdown) answered HTTP 200 with Content-Type text/html" in e_neg, (no_neg, e_neg)),
+        ("index.md answering 404 drops the Markdown line, and the Accept probe is not sent",
+         no_md == [s for s in full if not s.startswith("- Markdown:")] and len(md_sent) == 7
+         and "index.md answered HTTP 404" in e_md, (no_md, e_md)),
+        ("a body cut short mid read drops only its line, with one warning, and never stops the build",
+         cut == without(BASE + "feed.json") and e_cut.count("::warning::") == 1 and "IncompleteRead" in e_cut,
+         (cut, e_cut)),
+        ("a site that answers nothing gives no subsection, never stops the build, and names each surface on stderr",
+         dark == [] and e_dark.count("::warning::") == 7 and len(dark_sent) == 7, (dark, e_dark)),
+    ]
+
+
 def selftest():
     """Grammar at a count of one, read off the README of 2026-11-02 ('1 row are listed ... NVIDIA shipped the most,
     1 row. 1 carry a publisher's date'), and the engine's phrasing for a full week (log.ts companyLead)."""
@@ -1688,7 +1968,7 @@ def selftest():
         ("every company tied names them all with 'each'", tied == "A and B shipped 2 rows each.", tied),
         ("a second tier over three companies is counted, not named", many == "A shipped the most, 5 rows, then 4 companies with 1 each.", many),
         ("a tied top tier with a second tier names both with 'each'", top2 == "A and B shipped the most, 3 rows each, then C with 1.", top2),
-    ] + selftest_pages()
+    ] + selftest_pages() + selftest_ways()
     bad = [(name, got) for name, ok, got in checks if not ok]
     for name, got in bad:
         print(f"FAIL {name}: {got!r}")
@@ -1696,7 +1976,7 @@ def selftest():
     return 1 if bad else 0
 
 
-def readme(d, served, today, paged, locs, lanes, companies, names, tools, release, refused):
+def readme(d, served, today, paged, locs, lanes, companies, names, tools, release, refused, ways):
     validate(d, today)
     check_tools(tools)
     rows = d["rows"]
@@ -1772,6 +2052,7 @@ def readme(d, served, today, paged, locs, lanes, companies, names, tools, releas
                f"`structuredContent.items` and {many(cut_lines, 'more line', 'more lines')} of `content[0].text`:"
                if cut_items or cut_lines else ":"),
             "", "```json", json.dumps(shown, indent=2, ensure_ascii=False), "```", ""]
+    out += ways
     out += record
 
     out += indexes(locs, names)
@@ -1915,7 +2196,7 @@ def snapshot(site, models):
 
 
 def main():
-    site = hubs() + (mcp_tools(), latest_release(), default_ua_refused())
+    site = hubs() + (mcp_tools(), latest_release(), default_ua_refused(), other_ways())
     models = model_hubs(site[0])
     # A row can land between the two fetches; one fresh pair settles it.
     try:

@@ -1,6 +1,6 @@
 # Langfuse in The Deploy Log
 
-43 rows in The Deploy Log are filed under Langfuse. Every one carries a publisher's date, from September 25, 2026 to December 2, 2026.
+44 rows in The Deploy Log are filed under Langfuse. Every one carries a publisher's date, from September 25, 2026 to December 3, 2026.
 
 The same rows are on [the Langfuse page of the record](https://deployedbyai.com/log/company/52628f607201/langfuse/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Langfuse page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-03 | [Langfuse v4.93.0](https://deployedbyai.com/log/f90e2bee433b/langfuse-v4-93-0/?k=repo) | Langfuse v4.93.0 adds multi-query widgets, formulas and curated dashboards, group support for AI Gateway budgets and guardrails, and numeric metadata filters on every query view. | [Langfuse, Langfuse v4.93.0](https://github.com/langfuse/langfuse/releases/tag/v4.93.0) |
 | 2026-12-02 | [Langfuse v4.92.0](https://deployedbyai.com/log/474a18a64500/langfuse-v4-92-0/?k=repo) | Langfuse v4.92.0 adds SCIM groups and UI, AI gateway keyword-list guardrails for non-ASCII words, and eval and billing fixes. | [Langfuse, Langfuse v4.92.0](https://github.com/langfuse/langfuse/releases/tag/v4.92.0) |
 | 2026-12-02 | [langfuse-python v5.3.0](https://deployedbyai.com/log/2503114ab8e0/langfuse-python-v5-3-0/?k=repo) | Langfuse Python SDK v5.3.0 ships fixes for prompt retries, base\_url trailing slashes, OpenAI iterator arguments, and serializer internals, plus API spec updates. | [Langfuse, langfuse-python v5.3.0](https://github.com/langfuse/langfuse-python/releases/tag/v5.3.0) |
 | 2026-12-01 | [Langfuse v4.91.0](https://deployedbyai.com/log/d49c9d93e1c6/langfuse-v4-91-0/?k=repo) | Langfuse v4.91.0 adds Alibaba Cloud as an AI gateway provider, Microsoft Entra ID auth for Azure connections, and a cursor-paginated v3 prompts list endpoint. | [Langfuse, Langfuse v4.91.0](https://github.com/langfuse/langfuse/releases/tag/v4.91.0) |

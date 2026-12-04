@@ -1,6 +1,6 @@
 # LangChain in The Deploy Log
 
-147 rows in The Deploy Log are filed under LangChain. 146 carry a publisher's date, from September 20, 2026 to December 1, 2026, and 1 is placed by its edition.
+150 rows in The Deploy Log are filed under LangChain. 149 carry a publisher's date, from September 20, 2026 to December 3, 2026, and 1 is placed by its edition.
 
 The same rows are on [the LangChain page of the record](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the LangChain page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-03 | [langchain-anthropic 1.8.0](https://deployedbyai.com/log/e1df5c01f985/langchain-anthropic-1-8-0/?k=repo) | langchain-anthropic 1.8.0 adds AnthropicPauseTurnMiddleware to finish paused turns and replaces retiring Claude 4.5 models. | [LangChain, langchain-anthropic 1.8.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0) |
+| 2026-12-03 | [langchain-core 1.9.0](https://deployedbyai.com/log/5b87979fb265/langchain-core-1-9-0/?k=repo) | langchain-core 1.9.0 gives every BaseMessage an id by default, exposes prompt-cache policies in model profiles, and replaces retiring Claude 4.5 models. | [LangChain, langchain-core 1.9.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0) |
+| 2026-12-03 | [langchain-openai 1.8.6](https://deployedbyai.com/log/8bc01b3570bd/langchain-openai-1-8-6/?k=repo) | langchain-openai 1.8.6 keeps the structured output refusal check in the parser step and refreshes model profile data with prompt-cache policies. | [LangChain, langchain-openai 1.8.6](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6) |
 | 2026-12-01 | [LangGraph 1.2.25](https://deployedbyai.com/log/13bf51f16b4c/langgraph-1-2-25/?k=repo) | LangGraph 1.2.25 fixes add\_messages write and StateGraph input message ids, streams tool events with stream\_mode="tools", and adds "tools" to the public StreamMode type. | [LangChain, LangGraph 1.2.25](https://github.com/langchain-ai/langgraph/releases/tag/1.2.25) |
 | 2026-12-01 | [deepagents 0.7.44](https://deployedbyai.com/log/35cfe4a3a741/deepagents-0-7-44/?k=repo) | deepagents 0.7.44 offloads media from all tools and data: URLs, raises the default read\_file limit to 1,000 lines, and bumps langsmith to &gt;=0.16.3. | [LangChain, deepagents 0.7.44](https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.44) |
 | 2026-12-01 | [langgraph-cli 0.4.45](https://deployedbyai.com/log/69d8999e71ab/langgraph-cli-0-4-45/?k=repo) | langgraph-cli 0.4.45 accepts unchanged create-only flags when updating an Agent Server. | [LangChain, langgraph-cli 0.4.45](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.45) |

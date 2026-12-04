@@ -1,6 +1,6 @@
 # Google in The Deploy Log
 
-96 rows in The Deploy Log are filed under Google. 85 carry a publisher's date, from September 23, 2026 to December 3, 2026, and 11 are placed by their edition.
+100 rows in The Deploy Log are filed under Google. 89 carry a publisher's date, from September 23, 2026 to December 3, 2026, and 11 are placed by their edition. 1 of those dates has not yet come in New York.
 
 The same rows are on [the Google page of the record](https://deployedbyai.com/log/company/4b181d6cc893/google/?k=repo).
 
@@ -8,10 +8,13 @@ The same rows are on [the Google page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-03 | [Gemini API mid-conversation instructions](https://deployedbyai.com/log/d79c0a4c9ae9/gemini-api-mid-conversation-instructions/?k=repo) | Mid-conversation system instruction and tool changes are available in preview in the Gemini API through the Interactions API, keeping the prompt cache intact. | [Google, Gemini API mid-conversation instructions](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) |
+| 2026-12-03 | [google/adk-python v2.16.0](https://deployedbyai.com/log/432fdfba03e3/google-adk-python-v2-16-0/?k=repo) | ADK Python 2.16.0 adds GroundingPlugin, GridSearchAgentOptimizer, GeminiDecisionsClassifier, Markdown skill loading, google-genai 3.x support, and freezes Workflow.retry\_config. | [Google, google/adk-python v2.16.0](https://github.com/google/adk-python/releases/tag/v2.16.0) |
 | 2026-12-03 | [googleapis/js-genai v3.7.0](https://deployedbyai.com/log/5f5725e3b150/googleapis-js-genai-v3-7-0/?k=repo) | js-genai 3.7.0 adds client.agents.templates and agents.update, stream\_function\_call\_arguments in GenerationConfig, SystemInputStep in the Interactions API, and text\_normalization in SpeechConfig. | [Google, googleapis/js-genai v3.7.0](https://github.com/googleapis/js-genai/releases/tag/v3.7.0) |
 | 2026-12-02 | [gemini-cli v0.72.0](https://deployedbyai.com/log/b3bb7d4182db/gemini-cli-v0-72-0/?k=repo) | gemini-cli v0.72.0 ships fixes for nested .gitignore negations, Windows home-relative path expansion, session resume order, and bearer token authentication in the a2a-server. | [Google, gemini-cli v0.72.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0) |
 | 2026-12-02 | [googleapis/java-genai v2.7.0](https://deployedbyai.com/log/29174395325e/googleapis-java-genai-v2-7-0/?k=repo) | Version 2.7.0 of the Java GenAI SDK adds agent templates, stream\_function\_call\_arguments to GenerationConfig, SystemInputStep, and server-side tool invocations on the Gemini Enterprise API. | [Google, googleapis/java-genai v2.7.0](https://github.com/googleapis/java-genai/releases/tag/v2.7.0) |
 | 2026-12-02 | [googleapis/python-genai v3.7.0](https://deployedbyai.com/log/1c30d08847e0/googleapis-python-genai-v3-7-0/?k=repo) | GenAI SDK v3.7.0 adds Agent Templates (client.agents.templates), server-side tool invocations, SystemInputStep, stream\_function\_call\_arguments and SpeechConfig text\_normalization. | [Google, googleapis/python-genai v3.7.0](https://github.com/googleapis/python-genai/releases/tag/v3.7.0) |
+| 2026-12-01 | [MedGemma 2](https://deployedbyai.com/log/411b1a54a212/medgemma-2/?k=repo) | Google released MedGemma 2, an open model built on Gemma 4 and trained on expanded clinical knowledge, for developers to build offline clinical tools. | [Google, MedGemma 2](https://blog.google/innovation-and-ai/technology/health/medgemma-2/) |
 
 ## November 2026
 
@@ -108,6 +111,14 @@ The same rows are on [the Google page of the record](https://deployedbyai.com/lo
 | 2026-09-30 | [js-genai v2.25.0](https://deployedbyai.com/log/9616f0163eee/js-genai-v2-25-0/?k=repo) | Adds Gemini 3.8 Flash TTS and Gemini 3.8 Flash Lite TTS models to SDKs. | [Google, js-genai v2.25.0](https://github.com/googleapis/js-genai/releases/tag/v2.25.0) |
 | 2026-09-24 | [Android Studio BYOA](https://deployedbyai.com/log/853db9d924da/android-studio-byoa/?k=repo) | Android Studio Canary now supports Bring Your Own Agent with Claude Agent, OpenAI Codex, and Google Antigravity. | [Google, Android Studio BYOA](https://android-developers.googleblog.com/2026/09/build-your-way-use-any-ai-agent-in-android-studio.html) |
 | 2026-09-23 | [Gemini Connected Apps](https://deployedbyai.com/log/908486a914a8/gemini-connected-apps/?k=repo) | A new wave of Connected Apps is rolling out to Gemini. | [Google, Gemini Connected Apps](https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini/) |
+
+## Undated until its day
+
+1 row carries a publisher's date that has not yet come in New York. The record prints no date for it until that day, and neither does this page.
+
+| Row | What shipped | Source |
+|---|---|---|
+| [mcp-toolbox v1.19.0](https://deployedbyai.com/log/db99ed8f76d9/mcp-toolbox-v1-19-0/?k=repo) | mcp-toolbox 1.19.0 adds an automated triage workflow and fixes config, stdio, and database tool annotation defaults. | [Google, mcp-toolbox v1.19.0](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.19.0) |
 
 ## Placed by their edition
 
