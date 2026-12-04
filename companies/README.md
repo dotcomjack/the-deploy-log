@@ -1,6 +1,6 @@
 # The Deploy Log, company by company
 
-Of the 171 companies the record files a row under, 116 have a page there, and each is listed here, by rows, then by name. The rows of the others are in `data.csv`.
+Of the 171 companies the record files a row under, 117 have a page there, and each is listed here, by rows, then by name. The rows of the others are in `data.csv`.
 
 | Company | Rows | With a publisher's date | First | Latest | In the record |
 |---|---:|---:|---|---|---|
@@ -108,6 +108,7 @@ Of the 171 companies the record files a row under, 116 have a page there, and ea
 | [Supabase](supabase.md) | 4 | 4 | 2026-10-13 | 2026-10-26 | [page](https://deployedbyai.com/log/company/9ab23321c6a5/supabase/?k=repo) |
 | [A2A Project](a2a-project.md) | 3 | 3 | 2026-09-29 | 2026-11-30 | [page](https://deployedbyai.com/log/company/e709b68277eb/a2a-project/?k=repo) |
 | [Arize](arize.md) | 3 | 3 | 2026-09-28 | 2026-11-02 | [page](https://deployedbyai.com/log/company/b282770ef521/arize/?k=repo) |
+| [Black Forest Labs](black-forest-labs.md) | 3 | 3 | 2026-10-14 | 2026-12-04 | [page](https://deployedbyai.com/log/company/a1c955821fb2/black-forest-labs/?k=repo) |
 | [ByteDance Seed](bytedance-seed.md) | 3 | 3 | 2026-11-05 | 2026-11-06 | [page](https://deployedbyai.com/log/company/3452c4b2a6e3/bytedance-seed/?k=repo) |
 | [DeepSpeed](deepspeed.md) | 3 | 3 | 2026-11-12 | 2026-11-28 | [page](https://deployedbyai.com/log/company/3f95602a862b/deepspeed/?k=repo) |
 | [Diffusers](diffusers.md) | 3 | 3 | 2026-10-06 | 2026-11-12 | [page](https://deployedbyai.com/log/company/be06e6d88d80/diffusers/?k=repo) |
