@@ -352,18 +352,30 @@ def other_ways(opener=urllib.request.urlopen):
     def parsed(body):
         try:
             got = json.loads(body)
-        except ValueError:
+        except (ValueError, RecursionError):  # a body cut at the cap, bytes that are not UTF-8, or nesting too deep
             return {}
         return got if isinstance(got, dict) else {}
+
+    def headed(body):
+        """True when a Markdown body carries a level one heading line, so an empty 200 never counts."""
+        return any(s.startswith("# ") for s in text(body).splitlines())
 
     lines = []
     url = BASE + "feed.xml"
     body = fetched(url, as_xml)
     if body is not None:
-        items = re.findall(r"<item\b.*?</item>", text(body), flags=re.S)
-        sourced = sum(1 for i in items if any("SOURCE &lt;a href=" in d for d in
-                                              re.findall(r"<description>(.*?)</description>", i, flags=re.S)))
-        if items and sourced == len(items):
+        xml = text(body)
+        # Split on the closing tag, never a lazy match across the body, so a feed of opening tags with no closers costs
+        # one pass and not one per tag.
+        opened = len(re.findall(r"<item\b", xml))
+        items = [seg[seg.rfind("<item"):] for seg in xml.split("</item>")[:-1] if "<item" in seg]
+
+        def described(seg):
+            start = seg.find("<description>")
+            end = seg.find("</description>", start) if start >= 0 else -1
+            return end >= 0 and "SOURCE &lt;a href=" in seg[start:end]
+        sourced = sum(1 for seg in items if described(seg))
+        if items and len(items) == opened and sourced == len(items):
             lines.append(f"- `{url}`: every new row of The Deploy Log, each with its source, as RSS.")
         else:
             left(url, f"carries {sourced} of {len(items)} item(s) with a SOURCE link in its description")
@@ -395,11 +407,12 @@ def other_ways(opener=urllib.request.urlopen):
     body = fetched(url, plain)
     index = text(body) if body is not None else ""
     if body is not None:
-        if index.startswith("# ") and f"]({BASE}feed" in index and f"]({BASE}data" in index:
+        if (index.startswith("# ") and f"]({BASE})" in index and f"]({BASE}feed" in index
+                and f"]({BASE}data" in index):
             lines.append(f"- `{url}`: the site's index (llms.txt format): The Deploy Log's pages, feeds and files, "
                          f"each linked.")
         else:
-            left(url, f"does not open with a heading and link both {BASE}feed and {BASE}data")
+            left(url, f"does not open with a heading and link {BASE}, {BASE}feed and {BASE}data")
     url = site + "llms-full.txt"
     body = fetched(url, plain)
     if body is not None:
@@ -413,11 +426,21 @@ def other_ways(opener=urllib.request.urlopen):
                          f"in one file.")
         else:
             left(url, f"holds the index's first line: {named}, a link to {BASE}mcp: {mcp}, a row's link: {rows}")
-    if fetched(BASE + "status.json", as_json) is not None:
-        lines.append(f"- `{BASE}status.json`: the status file, how current the record is.")
+    url = BASE + "status.json"
+    body = fetched(url, as_json)
+    if body is not None:
+        newest = parsed(body).get("newest_row_at")
+        if isinstance(newest, str) and newest:
+            lines.append(f"- `{url}`: the status file, how current the record is.")
+        else:
+            left(url, "names no newest_row_at")
     url = BASE + "index.md"
-    if fetched(url, markdown) is not None:
-        asked = fetched(BASE, markdown, "text/markdown") is not None
+    body = fetched(url, markdown)
+    if body is not None and not headed(body):
+        left(url, "carries no Markdown heading line")
+    elif body is not None:
+        neg = fetched(BASE, markdown, "text/markdown")
+        asked = neg is not None and headed(neg)
         listed = any(s.startswith("- Markdown:") and "index.md" in s for s in index.splitlines())
         if index and not listed:
             left(site + "llms.txt", "has no line starting '- Markdown:' that names index.md")
@@ -1715,8 +1738,9 @@ def selftest_ways():
     paths = ["/log/data.json", "/log/data.csv", "/log/feed.json", "/log/feed.xml", "/log/status.json"]
     api_doc = lambda ps, version="3.1.0": json.dumps({"openapi": version, "paths": {p: {} for p in ps}}).encode()
     md_line = f"- Markdown: pages answer in Markdown, for example [x]({BASE}index.md)\n"
-    llms = lambda head="# deployedbyai", feeds=True, md=True: (
-        f"{head}\n\n- [Data, CSV]({BASE}data.csv)\n" + (f"- [Feed, RSS]({BASE}feed.xml)\n" if feeds else "")
+    llms = lambda head="# deployedbyai", feeds=True, md=True, front=True: (
+        f"{head}\n\n" + (f"- [The Deploy Log]({BASE}): every row\n" if front else "")
+        + f"- [Data, CSV]({BASE}data.csv)\n" + (f"- [Feed, RSS]({BASE}feed.xml)\n" if feeds else "")
         + (md_line if md else "")).encode()
     llms_full = lambda head="# deployedbyai", mcp=True, row=True: (
         f"# deployedbyai: in one file\n\n{head}\n\n" + (f"- [MCP server]({BASE}mcp): tools\n" if mcp else "")
@@ -1727,7 +1751,7 @@ def selftest_ways():
             (site + "openapi.json", None): (200, "application/json; charset=utf-8", api_doc(paths)),
             (site + "llms.txt", None): (200, "text/plain; charset=utf-8", llms()),
             (site + "llms-full.txt", None): (200, "text/plain; charset=utf-8", llms_full()),
-            (BASE + "status.json", None): (200, "application/json", b"{}"),
+            (BASE + "status.json", None): (200, "application/json", b'{"newest_row_at": "2026-12-03T00:00:00Z"}'),
             (BASE + "index.md", None): (200, "text/markdown; charset=utf-8", b"# x"),
             (BASE, "text/markdown"): (200, "text/markdown; charset=utf-8", b"# x")}
 
@@ -1797,6 +1821,13 @@ def selftest_ways():
     no_neg, e_neg, _, _ = ways({(BASE, "text/markdown"): (200, "text/html; charset=utf-8", b"<html>")})
     no_md, e_md, md_sent, _ = ways({(BASE + "index.md", None): gone(BASE + "index.md")})
     cut, e_cut, _, _ = ways(but(json_k, http.client.IncompleteRead(b"{", 9)))
+    status_k, md_k, neg_k = (BASE + "status.json", None), (BASE + "index.md", None), (BASE, "text/markdown")
+    unstamped, e_unstamped, _, _ = ways(but(status_k, b"{}"))
+    blank_md, e_blank_md, blank_sent, _ = ways(but(md_k, b""))
+    blank_neg, e_blank_neg, _, _ = ways(but(neg_k, b"---\ntitle: x\n---\n"))
+    frontless, e_frontless, _, _ = ways(but(llms_k, llms(front=False)))
+    unclosed, e_unclosed, _, _ = ways(but(xml_k, rss(src, src)[:-len(b"</channel></rss>")] + b"<item>" * 50000))
+    deep, e_deep, _, _ = ways(but(api_k, b"[" * 200000))
     down = {k: urllib.error.URLError("no route") for k in good}
     dark, e_dark, dark_sent, _ = ways(down)
     return [
@@ -1856,6 +1887,22 @@ def selftest_ways():
         ("a body cut short mid read drops only its line, with one warning, and never stops the build",
          cut == without(BASE + "feed.json") and e_cut.count("::warning::") == 1 and "IncompleteRead" in e_cut,
          (cut, e_cut)),
+        ("a status file naming no newest_row_at gets no line, and stderr says so",
+         unstamped == without(BASE + "status.json") and "names no newest_row_at" in e_unstamped,
+         (unstamped, e_unstamped)),
+        ("index.md answering 200 text/markdown with no heading line drops the Markdown line and sends no Accept probe",
+         blank_md == [s for s in full if not s.startswith("- Markdown:")] and len(blank_sent) == 7
+         and "carries no Markdown heading line" in e_blank_md, (blank_md, e_blank_md)),
+        ("the Accept probe answering text/markdown with no heading line drops only the Accept clause",
+         blank_neg == [f"- Markdown: `{BASE}index.md` is the front page of The Deploy Log in Markdown.{sentence}"
+                       if s == markdown else s for s in full], (blank_neg, e_blank_neg)),
+        ("an llms.txt that links no front page gets no line of its own, every other line standing",
+         frontless == without(site + "llms.txt") and "does not open with a heading" in e_frontless,
+         (frontless, e_frontless)),
+        ("an RSS feed with opening item tags that never close gets no line, in one pass, not one per tag",
+         unclosed == without(BASE + "feed.xml") and "feed.xml carries" in e_unclosed, (unclosed[:6], e_unclosed)),
+        ("an OpenAPI body nested past the parser's depth gets no line and never stops the build",
+         deep == without(site + "openapi.json") and "names no OpenAPI version" in e_deep, (deep, e_deep)),
         ("a site that answers nothing gives no subsection, never stops the build, and names each surface on stderr",
          dark == [] and e_dark.count("::warning::") == 7 and len(dark_sent) == 7, (dark, e_dark)),
     ]
