@@ -1,6 +1,6 @@
 # Lovable in The Deploy Log
 
-31 rows in The Deploy Log are filed under Lovable. Every one carries a publisher's date, from September 27, 2026 to December 2, 2026.
+32 rows in The Deploy Log are filed under Lovable. Every one carries a publisher's date, from September 27, 2026 to December 4, 2026.
 
 The same rows are on [the Lovable page of the record](https://deployedbyai.com/log/company/00260c69b4d7/lovable/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Lovable page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-04 | [Lovable Google Workspace add-on](https://deployedbyai.com/log/44733939b7d4/lovable-google-workspace-add-on/?k=repo) | The Lovable add-on for Google Workspace is installable from the Marketplace and builds a new Lovable project from the content of the Sheets, Docs, or Slides file you are in. | [Lovable, Lovable Google Workspace add-on](https://docs.lovable.dev/changelog#dec-3-2026) |
 | 2026-12-02 | [Gemini 4 on Lovable](https://deployedbyai.com/log/0c68f1efa31e/gemini-4-on-lovable/?k=repo) | Lovable apps can now use Gemini 4 Neon, Carbon and Hydrogen for AI features, with Neon and Carbon at premium price and Hydrogen at lower cost. | [Lovable, Gemini 4 on Lovable](https://docs.lovable.dev/changelog#nov-28-2026) |
 | 2026-12-02 | [Lovable Kustom connector](https://deployedbyai.com/log/72545930a2e3/lovable-kustom-connector/?k=repo) | Lovable apps can now connect to Kustom (formerly Klarna Checkout) for hosted checkout, refunds, cancellations and payouts, and Cal.com supports per-user access. | [Lovable, Lovable Kustom connector](https://docs.lovable.dev/changelog#dec-1-2026) |
 | 2026-12-02 | [Lovable automation credit limit](https://deployedbyai.com/log/e0c60c456b05/lovable-automation-credit-limit/?k=repo) | Users can set a monthly credit limit on an automation; when reached, Lovable skips its runs until the next month or the limit is raised. | [Lovable, Lovable automation credit limit](https://docs.lovable.dev/changelog#dec-2-2026) |

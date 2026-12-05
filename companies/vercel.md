@@ -1,6 +1,6 @@
 # Vercel in The Deploy Log
 
-360 rows in The Deploy Log are filed under Vercel. 159 carry a publisher's date, from September 18, 2025 to December 3, 2026, and 201 are placed by their edition.
+363 rows in The Deploy Log are filed under Vercel. 162 carry a publisher's date, from September 18, 2025 to December 4, 2026, and 201 are placed by their edition.
 
 The same rows are on [the Vercel page of the record](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Vercel page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-04 | [Tinsel Alpha on AI Gateway](https://deployedbyai.com/log/39440b249a1f/tinsel-alpha-on-ai-gateway/?k=repo) | Tinsel Alpha, a small model for coding subtasks and tool calling, is available free on AI Gateway as a stealth preview under the model name stealth/tinsel-alpha. | [Vercel, Tinsel Alpha on AI Gateway](https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway) |
+| 2026-12-04 | [Vercel Drives named snapshots](https://deployedbyai.com/log/b9637057867c/vercel-drives-named-snapshots/?k=repo) | Vercel Drives now supports named read-only snapshots that can be mounted in multiple sandboxes at once or forked into new writable drives, via CLI 68.3.0 and the SDKs. | [Vercel, Vercel Drives named snapshots](https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots) |
+| 2026-12-04 | [Vercel Sandbox arm64](https://deployedbyai.com/log/3c86589e7c00/vercel-sandbox-arm64/?k=repo) | Vercel Sandbox now supports arm64 container images in public beta in the iad1 region, with arm64 builds of the universal, node, python and ubuntu managed images. | [Vercel, Vercel Sandbox arm64](https://vercel.com/changelog/vercel-sandbox-now-supports-arm) |
 | 2026-12-03 | [AI SDK 7.1](https://deployedbyai.com/log/4f58c56852c7/ai-sdk-7-1/?k=repo) | AI SDK 7.1 ships five harness adapters, mid-turn steering, background text and image generation, streaming audio, async video generation, and WorkflowAgent durable runs. | [Vercel, AI SDK 7.1](https://vercel.com/blog/ai-sdk-7-1) |
 | 2026-12-03 | [MAI-Transcribe-2.5 on AI Gateway](https://deployedbyai.com/log/b74318041de7/mai-transcribe-2-5-on-ai-gateway/?k=repo) | MAI-Transcribe-2.5 from Microsoft AI is available on AI Gateway, processing an hour of audio in under six seconds across 65 languages with speaker diarization. | [Vercel, MAI-Transcribe-2.5 on AI Gateway](https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway) |
 | 2026-12-03 | [MiniMax M4 on AI Gateway](https://deployedbyai.com/log/53db181a5813/minimax-m4-on-ai-gateway/?k=repo) | MiniMax M4, a 3T-parameter open-weight multimodal reasoning model with a 1M-token context window and tool calling, is available on AI Gateway as minimax/minimax-m4. | [Vercel, MiniMax M4 on AI Gateway](https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway) |

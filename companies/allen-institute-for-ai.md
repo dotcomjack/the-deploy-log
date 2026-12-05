@@ -1,6 +1,6 @@
 # Allen Institute for AI in The Deploy Log
 
-13 rows in The Deploy Log are filed under Allen Institute for AI. 7 carry a publisher's date, from May 8, 2026 to December 2, 2026, and 6 are placed by their edition.
+14 rows in The Deploy Log are filed under Allen Institute for AI. 8 carry a publisher's date, from May 8, 2026 to December 2, 2026, and 6 are placed by their edition.
 
 The same rows are on [the Allen Institute for AI page of the record](https://deployedbyai.com/log/company/0094e3ea82f8/allen-institute-for-ai/?k=repo).
 
@@ -9,6 +9,7 @@ The same rows are on [the Allen Institute for AI page of the record](https://dep
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2026-12-02 | [MolmoWeb 2](https://deployedbyai.com/log/4e260747a970/molmoweb-2/?k=repo) | Ai2 released model weights, training data and code for three MolmoWeb 2 visual web agents, from 4B to 27B, with a demo. | [Allen Institute for AI, MolmoWeb 2](https://allenai.org/blog/molmoweb2) |
+| 2026-12-02 | [Vernier](https://deployedbyai.com/log/ec6aaf626d4d/vernier/?k=repo) | Six Vernier checkpoints (129M and 142M parameters) that downscale NOAA HRRR forecasts to 100 m temperature, dew point and wind maps for 1-48 hour lead times, with code and benchmark. | [Allen Institute for AI, Vernier](https://huggingface.co/allenai/vernier) |
 
 ## November 2026
 

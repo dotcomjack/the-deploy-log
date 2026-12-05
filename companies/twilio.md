@@ -1,6 +1,6 @@
 # Twilio in The Deploy Log
 
-6 rows in The Deploy Log are filed under Twilio. Every one carries a publisher's date, from October 5, 2026 to December 3, 2026.
+8 rows in The Deploy Log are filed under Twilio. Every one carries a publisher's date, from October 5, 2026 to December 4, 2026.
 
 The same rows are on [the Twilio page of the record](https://deployedbyai.com/log/company/021668fb8d05/twilio/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Twilio page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-04 | [Studio ConversationRelay widget](https://deployedbyai.com/log/e202f0328f79/studio-conversationrelay-widget/?k=repo) | The Studio Run ConversationRelay widget adds Application Reconnect with up to 500 buffered events replayed, Conversation Orchestrator configuration and Conversation ID linking, and Echo Prompt Filtering. | [Twilio, Studio ConversationRelay widget](https://www.twilio.com/en-us/changelog/studio-conversationrelay-widget-updates) |
+| 2026-12-03 | [Flex Conversation Memory profiles](https://deployedbyai.com/log/ad0bd385afbd/flex-conversation-memory-profiles/?k=repo) | Profiles in Flex enabled by Conversation Memory is in public beta, showing profile traits in Flex UI 2.19.0+ and via the Flex SDK 4.3.0 GetMemoryProfile action. | [Twilio, Flex Conversation Memory profiles](https://www.twilio.com/en-us/changelog/surface-customer-profile-traits-from-twilio-conversation-memory-) |
 | 2026-12-03 | [Twilio Agent Connect SDK 2.7.0](https://deployedbyai.com/log/b092c0114c9a/twilio-agent-connect-sdk-2-7-0/?k=repo) | Twilio Agent Connect SDKs for TypeScript and Python reached version 2.7.0 on December 3, 2026, logging only error message, error code and HTTP status on failed requests. | [Twilio, Twilio Agent Connect SDK 2.7.0](https://www.twilio.com/en-us/changelog/twilio-agent-connect-error-logging) |
 
 ## November 2026

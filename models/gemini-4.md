@@ -1,6 +1,6 @@
 # Gemini 4
 
-44 rows in The Deploy Log from 14 companies name Gemini 4. Every one carries a publisher's date, from October 13, 2026 to December 2, 2026.
+45 rows in The Deploy Log from 14 companies name Gemini 4. Every one carries a publisher's date, from October 13, 2026 to December 4, 2026.
 
 The same rows are on [the Gemini 4 page of the record](https://deployedbyai.com/log/model/4dd7bce95daa/gemini-4/?k=repo).
 
@@ -20,7 +20,7 @@ A company is listed when one of its rows names the model, and each row says what
 | [Vercel](../companies/vercel.md) | 2026-10-13 | 4 |
 | [GitLab](../companies/gitlab.md) | 2026-10-14 | 2 |
 | [Retool](../companies/retool.md) | 2026-10-19 | 3 |
-| [Neon](../companies/neon.md) | 2026-10-30 | 1 |
+| [Neon](../companies/neon.md) | 2026-10-30 | 2 |
 | [Google DeepMind](../companies/google-deepmind.md) | 2026-11-10 | 1 |
 | [OpenRouter](../companies/openrouter.md) | 2026-11-10 | 3 |
 | [Lovable](../companies/lovable.md) | 2026-12-02 | 1 |
@@ -29,6 +29,7 @@ A company is listed when one of its rows names the model, and each row says what
 
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
+| 2026-12-04 | [Neon](../companies/neon.md) | [Neon Durable Streams + Gemini 4](https://deployedbyai.com/log/6d4c87ef35f2/neon-durable-streams-gemini-4/?k=repo) | Neon shipped Durable Streams for resumable agent output, added Gemini 4 Neon and Gemini 4 Hydrogen (1M-token context) to its AI Gateway, and cut egress to $0.09/GB. | [Neon, Neon Durable Streams + Gemini 4](https://neon.com/docs/changelog/2026-12-04) |
 | 2026-12-02 | [Google Cloud](../companies/google-cloud.md) | [Gemini 4 in AlphaEvolve](https://deployedbyai.com/log/443f91649135/gemini-4-in-alphaevolve/?k=repo) | Gemini 4 Carbon and Gemini 4 Neon are available in AlphaEvolve, per the Gemini Enterprise release notes. | [Google Cloud, Gemini 4 in AlphaEvolve](https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_02_2026) |
 | 2026-12-02 | [Lovable](../companies/lovable.md) | [Gemini 4 on Lovable](https://deployedbyai.com/log/0c68f1efa31e/gemini-4-on-lovable/?k=repo) | Lovable apps can now use Gemini 4 Neon, Carbon and Hydrogen for AI features, with Neon and Carbon at premium price and Hydrogen at lower cost. | [Lovable, Gemini 4 on Lovable](https://docs.lovable.dev/changelog#nov-28-2026) |
 

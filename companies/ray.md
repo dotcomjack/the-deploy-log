@@ -1,8 +1,14 @@
 # Ray in The Deploy Log
 
-7 rows in The Deploy Log are filed under Ray. Every one carries a publisher's date, from October 2, 2026 to November 23, 2026.
+8 rows in The Deploy Log are filed under Ray. Every one carries a publisher's date, from October 2, 2026 to December 5, 2026.
 
 The same rows are on [the Ray page of the record](https://deployedbyai.com/log/company/d4a327ffd86a/ray/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-05 | [Ray 2.61.0](https://deployedbyai.com/log/fec48d3519aa/ray-2-61-0/?k=repo) | Ray 2.61.0 turns token authentication on by default for every cluster, adds experimental Ray Data lineage reconstruction and DataSource V2 ORC, text and MCAP readers. | [Ray, Ray 2.61.0](https://github.com/ray-project/ray/releases/tag/ray-2.61.0) |
 
 ## November 2026
 

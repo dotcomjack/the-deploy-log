@@ -1,6 +1,6 @@
 # Cloudflare in The Deploy Log
 
-84 rows in The Deploy Log are filed under Cloudflare. 75 carry a publisher's date, from August 13, 2026 to December 2, 2026, and 9 are placed by their edition.
+90 rows in The Deploy Log are filed under Cloudflare. 81 carry a publisher's date, from August 13, 2026 to December 4, 2026, and 9 are placed by their edition.
 
 The same rows are on [the Cloudflare page of the record](https://deployedbyai.com/log/company/a248aed96312/cloudflare/?k=repo).
 
@@ -8,6 +8,12 @@ The same rows are on [the Cloudflare page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-04 | [AI Gateway policies](https://deployedbyai.com/log/86f9b346fb69/ai-gateway-policies/?k=repo) | AI Gateway policies let admins allow, block, or cap spend per identity and model, with caps resetting hourly to monthly, replacing the now-deprecated spend limits. | [Cloudflare, AI Gateway policies](https://developers.cloudflare.com/changelog/post/2026-12-04-policies/) |
+| 2026-12-04 | [Cloudflare Agents SDK 0.35.0](https://deployedbyai.com/log/e0c6df0afb1e/cloudflare-agents-sdk-0-35-0/?k=repo) | agents@0.35.0 replaces AiSdkHarness with experimental ThinkHarness, renames tasks state fields, raises SQLite row size to 8 MB, and requires upgrading agents, ai-chat and think together. | [Cloudflare, Cloudflare Agents SDK 0.35.0](https://github.com/cloudflare/agents/releases/tag/agents%400.35.0) |
+| 2026-12-04 | [Kitesurf WebMCP updates](https://deployedbyai.com/log/c373030eaaf3/kitesurf-webmcp-updates/?k=repo) | Kitesurf added WebMCP tool events and waitForToolsUntil(), spec-compliant custom element upgrades, CSS filter and backdrop-filter rendering, and now passes 1,574,685 of 1,739,334 Web Platform Tests. | [Cloudflare, Kitesurf WebMCP updates](https://developers.cloudflare.com/changelog/post/2026-12-04-kitesurf-updates/) |
+| 2026-12-04 | [ai-chat 0.12.4](https://deployedbyai.com/log/685e433ab8c7/ai-chat-0-12-4/?k=repo) | ai-chat 0.12.4 recovers cut-off turns under their request id, retries rate-limit and overflow errors without classifyChatError, and requires agents 0.35.0 or later. | [Cloudflare, ai-chat 0.12.4](https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fai-chat%400.12.4) |
+| 2026-12-04 | [codemode 0.5.7](https://deployedbyai.com/log/87dc9f77786d/codemode-0-5-7/?k=repo) | codemode 0.5.7 stops codeMcpServer throwing on Workers when an upstream tool declares an outputSchema, and fixes JSON Schema union type generation. | [Cloudflare, codemode 0.5.7](https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fcodemode%400.5.7) |
+| 2026-12-04 | [think 0.25.0](https://deployedbyai.com/log/676906431b65/think-0-25-0/?k=repo) | Think 0.25.0 removes getScheduledTasksScope and several messenger and extension exports, adds recovery: "rerun" tools, and requires agents 0.35.0 or later. | [Cloudflare, think 0.25.0](https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fthink%400.25.0) |
 | 2026-12-02 | [AI Gateway multi-provider routing](https://deployedbyai.com/log/2584d8036c6e/ai-gateway-multi-provider-routing/?k=repo) | AI Gateway now routes a model request to any provider serving that model, with provider-order and price-sort headers; on by default for new gateways from December 9, 2026. | [Cloudflare, AI Gateway multi-provider routing](https://developers.cloudflare.com/changelog/post/2026-12-02-multi-provider-routing/) |
 
 ## November 2026

@@ -1,6 +1,6 @@
 # Amazon Web Services in The Deploy Log
 
-356 rows in The Deploy Log are filed under Amazon Web Services. 347 carry a publisher's date, from September 16, 2026 to December 3, 2026, and 9 are placed by their edition.
+357 rows in The Deploy Log are filed under Amazon Web Services. 348 carry a publisher's date, from September 16, 2026 to December 4, 2026, and 9 are placed by their edition.
 
 The same rows are on [the Amazon Web Services page of the record](https://deployedbyai.com/log/company/7bfc964582ce/amazon-web-services/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Amazon Web Services page of the record](https://deploy
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-04 | [harness-cli v0.7.0](https://deployedbyai.com/log/6cf2302c0a60/harness-cli-v0-7-0/?k=repo) | harness-cli v0.7.0 adds a Rust SDK and harness, maps Amazon and Mistral Bedrock families to web\_fetch summarizers, and adds amazon.ergo-1.0 model info. | [Amazon Web Services, harness-cli v0.7.0](https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli%2Fv0.7.0) |
 | 2026-12-03 | [Strands Agents SDK 1.69.0](https://deployedbyai.com/log/95d50574d113/strands-agents-sdk-1-69-0/?k=repo) | Strands Agents python v1.69.0 adds amazon.ergo-1.0 model info, Bedrock searchResult block replay with citations, and a Rust SDK and harness. | [Amazon Web Services, Strands Agents SDK 1.69.0](https://github.com/strands-agents/harness-sdk/releases/tag/python%2Fv1.69.0) |
 | 2026-12-03 | [Strands SDK TypeScript v1.28.0](https://deployedbyai.com/log/9379ae489e94/strands-sdk-typescript-v1-28-0/?k=repo) | TypeScript SDK v1.28.0 adds amazon.ergo-1.0 model info, Bedrock searchResult block replay, and Gemini 3.8 Flash as the default model. | [Amazon Web Services, Strands SDK TypeScript v1.28.0](https://github.com/strands-agents/harness-sdk/releases/tag/typescript%2Fv1.28.0) |
 | 2026-12-03 | [Strands harness Python v0.7.0](https://deployedbyai.com/log/384c9b9c2a4d/strands-harness-python-v0-7-0/?k=repo) | harness-python v0.7.0 ships the same feature set as the SDK release, including amazon.ergo-1.0 model info and Bedrock searchResult citation replay. | [Amazon Web Services, Strands harness Python v0.7.0](https://github.com/strands-agents/harness-sdk/releases/tag/harness-python%2Fv0.7.0) |

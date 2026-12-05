@@ -1,8 +1,14 @@
 # Sentry in The Deploy Log
 
-8 rows in The Deploy Log are filed under Sentry. Every one carries a publisher's date, from September 29, 2026 to November 20, 2026.
+9 rows in The Deploy Log are filed under Sentry. Every one carries a publisher's date, from September 29, 2026 to December 4, 2026.
 
 The same rows are on [the Sentry page of the record](https://deployedbyai.com/log/company/da9aabd85ea4/sentry/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-04 | [Seer Agent Linear/Supabase connectors](https://deployedbyai.com/log/2c3420d6f91b/seer-agent-linear-supabase-connectors/?k=repo) | Seer Agent can now connect to Linear and Supabase via the Seer Connectors page to read issues, projects, comments, project logs and Postgres metrics. | [Sentry, Seer Agent Linear/Supabase connectors](https://sentry.io/changelog/connect-seer-agent-to-linear-and-supabase) |
 
 ## November 2026
 

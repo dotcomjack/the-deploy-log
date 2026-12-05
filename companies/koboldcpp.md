@@ -1,8 +1,14 @@
 # KoboldCpp in The Deploy Log
 
-4 rows in The Deploy Log are filed under KoboldCpp. Every one carries a publisher's date, from September 27, 2026 to November 1, 2026.
+5 rows in The Deploy Log are filed under KoboldCpp. Every one carries a publisher's date, from September 27, 2026 to December 4, 2026.
 
 The same rows are on [the KoboldCpp page of the record](https://deployedbyai.com/log/company/b52dee92279a/koboldcpp/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-04 | [KoboldCpp 1.126](https://deployedbyai.com/log/df5836c19124/koboldcpp-1-126/?k=repo) | KoboldCpp 1.126 adds upstream textgen model support including Qwen4-35B-A3B, raises the GUI max context slider to 512k, and restricts MCP json files to loading from disk. | [KoboldCpp, KoboldCpp 1.126](https://github.com/LostRuins/koboldcpp/releases/tag/v1.126) |
 
 ## November 2026
 

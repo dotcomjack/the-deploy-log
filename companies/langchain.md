@@ -1,6 +1,6 @@
 # LangChain in The Deploy Log
 
-150 rows in The Deploy Log are filed under LangChain. 149 carry a publisher's date, from September 20, 2026 to December 3, 2026, and 1 is placed by its edition.
+153 rows in The Deploy Log are filed under LangChain. 152 carry a publisher's date, from September 20, 2026 to December 4, 2026, and 1 is placed by its edition.
 
 The same rows are on [the LangChain page of the record](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the LangChain page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-04 | [langchain-anthropic 1.9.0](https://deployedbyai.com/log/3a9f73c89937/langchain-anthropic-1-9-0/?k=repo) | langchain-anthropic 1.9.0 adds stream\_chunk\_timeout to ChatAnthropic, respects custom HTTP client timeouts, and forwards credentials and auth\_token. | [LangChain, langchain-anthropic 1.9.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.0) |
+| 2026-12-04 | [langchain-core 1.9.1](https://deployedbyai.com/log/76ad6cb0d08e/langchain-core-1-9-1/?k=repo) | langchain-core 1.9.1 fixes RemoveMessage target id comparison, cleans up after Python 3.10 removal, and sends explicit cancelled/interrupted run status from the tracer. | [LangChain, langchain-core 1.9.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1) |
+| 2026-12-04 | [langchain-openai 1.8.7](https://deployedbyai.com/log/d230f8b8336d/langchain-openai-1-8-7/?k=repo) | langchain-openai 1.8.7 bounds the stream open wait with stream\_chunk\_timeout and cleans up after Python 3.10 removal. | [LangChain, langchain-openai 1.8.7](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7) |
 | 2026-12-03 | [langchain-anthropic 1.8.0](https://deployedbyai.com/log/e1df5c01f985/langchain-anthropic-1-8-0/?k=repo) | langchain-anthropic 1.8.0 adds AnthropicPauseTurnMiddleware to finish paused turns and replaces retiring Claude 4.5 models. | [LangChain, langchain-anthropic 1.8.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0) |
 | 2026-12-03 | [langchain-core 1.9.0](https://deployedbyai.com/log/5b87979fb265/langchain-core-1-9-0/?k=repo) | langchain-core 1.9.0 gives every BaseMessage an id by default, exposes prompt-cache policies in model profiles, and replaces retiring Claude 4.5 models. | [LangChain, langchain-core 1.9.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0) |
 | 2026-12-03 | [langchain-openai 1.8.6](https://deployedbyai.com/log/8bc01b3570bd/langchain-openai-1-8-6/?k=repo) | langchain-openai 1.8.6 keeps the structured output refusal check in the parser step and refreshes model profile data with prompt-cache policies. | [LangChain, langchain-openai 1.8.6](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6) |

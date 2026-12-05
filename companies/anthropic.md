@@ -1,6 +1,6 @@
 # Anthropic in The Deploy Log
 
-301 rows in The Deploy Log are filed under Anthropic. 256 carry a publisher's date, from October 16, 2025 to December 3, 2026, and 45 are placed by their edition.
+304 rows in The Deploy Log are filed under Anthropic. 259 carry a publisher's date, from October 16, 2025 to December 4, 2026, and 45 are placed by their edition.
 
 The same rows are on [the Anthropic page of the record](https://deployedbyai.com/log/company/38efbad8cd2a/anthropic/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Anthropic page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-04 | [Claude Code v2.1.337](https://deployedbyai.com/log/f116d586c68c/claude-code-v2-1-337/?k=repo) | Claude Code v2.1.337 adds /plugin install from a git address, built\_in on MCP server details for hooks, and Run in background for skills. | [Anthropic, Claude Code v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) |
+| 2026-12-04 | [claude-agent-sdk-python 0.2.190](https://deployedbyai.com/log/d8a2b929d9b2/claude-agent-sdk-python-0-2-190/?k=repo) | Version 0.2.190 of the claude-agent-sdk Python package is published to PyPI and installable via pip. | [Anthropic, claude-agent-sdk-python 0.2.190](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.190) |
+| 2026-12-04 | [claude-agent-sdk-typescript](https://deployedbyai.com/log/e5505850ca53/claude-agent-sdk-typescript/?k=repo) | v0.3.337 adds reason and task\_type to task\_notification, api-request-route entries in transcripts, and auto\_mode\_unchecked permission denials, at parity with Claude Code v2.1.337. | [Anthropic, claude-agent-sdk-typescript](https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.337) |
 | 2026-12-03 | [Anthropic PHP SDK](https://deployedbyai.com/log/dc330191aba6/anthropic-php-sdk/?k=repo) | anthropic-sdk-php v1.17.0 adds beta analytics project listing and organization\_url\_fetch\_disabled, redacts credential headers and secrets in dumps and stack traces, and raises stream connection errors at createStream(). | [Anthropic, Anthropic PHP SDK](https://github.com/anthropics/anthropic-sdk-php/releases/tag/v1.17.0) |
 | 2026-12-03 | [Anthropic Ruby SDK](https://deployedbyai.com/log/bef68b4f9c4a/anthropic-ruby-sdk/?k=repo) | anthropic-sdk-ruby v2.17.0 adds beta analytics project listing and organization\_url\_fetch\_disabled, retries dropped response bodies up to max\_retries, and redacts sensitive values in inspect and to\_s. | [Anthropic, Anthropic Ruby SDK](https://github.com/anthropics/anthropic-sdk-ruby/releases/tag/v2.17.0) |
 | 2026-12-03 | [Claude Agent SDK TS 0.3.335](https://deployedbyai.com/log/7b44fd7e8320/claude-agent-sdk-ts-0-3-335/?k=repo) | Claude Agent SDK TypeScript v0.3.335 adds the Interrupt hook event and InterruptHookInput type, plus utilization\_precise in get\_usage rate-limit windows. | [Anthropic, Claude Agent SDK TS 0.3.335](https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.335) |

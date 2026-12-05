@@ -1,8 +1,14 @@
 # Pipecat in The Deploy Log
 
-4 rows in The Deploy Log are filed under Pipecat. Every one carries a publisher's date, from October 24, 2026 to November 22, 2026.
+5 rows in The Deploy Log are filed under Pipecat. Every one carries a publisher's date, from October 24, 2026 to December 5, 2026.
 
 The same rows are on [the Pipecat page of the record](https://deployedbyai.com/log/company/d590fddcfde1/pipecat/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-05 | [Pipecat v1.18.0](https://deployedbyai.com/log/329295c259eb/pipecat-v1-18-0/?k=repo) | Pipecat v1.18.0 adds DeepgramLLMService, Plivo TTS services, Sarvam reasoning and dictionary settings, and mix\_channels/repeat\_channels audio utilities. | [Pipecat, Pipecat v1.18.0](https://github.com/pipecat-ai/pipecat/releases/tag/v1.18.0) |
 
 ## November 2026
 
