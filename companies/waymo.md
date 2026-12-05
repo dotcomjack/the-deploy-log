@@ -1,6 +1,6 @@
 # Waymo in The Deploy Log
 
-20 rows in The Deploy Log are filed under Waymo. 8 carry a publisher's date, from September 17, 2025 to June 11, 2026, and 12 are placed by their edition.
+21 rows in The Deploy Log are filed under Waymo. 8 carry a publisher's date, from September 17, 2025 to June 11, 2026, and 13 are placed by their edition.
 
 The same rows are on [the Waymo page of the record](https://deployedbyai.com/log/company/70caf3ad4265/waymo/?k=repo).
 
@@ -44,10 +44,11 @@ The same rows are on [the Waymo page of the record](https://deployedbyai.com/log
 
 ## Placed by their edition
 
-12 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
+13 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
 
 | Edition | Row | What shipped | Source |
 |---|---|---|---|
+| Edition 63, 2026-12-05 | [Waymo AMD compute](https://deployedbyai.com/log/2a81cc03705a/waymo-amd-compute/?k=repo) | Waymo selected AMD x86 embedded processors in a multiyear partnership to power perception, planning and vehicle control, as its ride-hailing service runs in 15 U.S. cities. | [Waymo, Waymo Selects AMD to Help Power Autonomous Driving Compute at Scale](https://waymo.com/blog/2026/12/waymoxamd/) |
 | Edition 52, 2026-09-19 | [Waymo Singapore](https://deployedbyai.com/log/9f97cf1c424b/waymo-singapore/?k=repo) | Waymo announced a partnership with Singapore's Ministry of Transport and Land Transport Authority to launch a fully autonomous, all-electric commercial ride-hailing service via the Waymo app in 2028, after serving more than 20 million fully autonomous rides. | [Waymo, Singapore, Next Stop: Bringing Scalable, Safe Autonomous Mobility to the Lion City](https://waymo.com/blog/2026/09/waymo-in-singapore) |
 | Edition 50, 2026-09-05 | [Waymo Denver San Diego Tampa](https://deployedbyai.com/log/839c48046c77/waymo-denver-san-diego-tampa/?k=repo) | Waymo began welcoming first public riders in Denver, San Diego, and Tampa on September 1, 2026, marking 14 cities with fully autonomous trips. Tens of thousands in each city have signed up. | [Waymo, Welcoming our first riders in Denver, San Diego, and Tampa](https://waymo.com/blog/2026/09/ride-in-denver-san-diego-tampa) |
 | Edition 36, 2026-05-30 | [Waymo Ojai](https://deployedbyai.com/log/9b7e518b7ff9/waymo-ojai/?k=repo) | Waymo is welcoming its first public riders to the Ojai, a rider-first vehicle built on the Waymo Driver that has served over 20 million fully autonomous trips across 11+ cities. | [Waymo, Same Driver, new vehicle: Welcoming our first riders trips in the Ojai](https://waymo.com/blog/2026/05/welcoming-riders-in-the-ojai) |

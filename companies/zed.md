@@ -8,7 +8,7 @@ The same rows are on [the Zed page of the record](https://deployedbyai.com/log/c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
-| 2026-12-02 | [Zed v1.31.0](https://deployedbyai.com/log/759ed81c667f/zed-v1-31-0/?k=repo) | Zed v1.31.0 adds thread-only agent model, profile and thinking-effort choices, an Ultrafast response speed for supported OpenAI models, and global agent skills in remote projects. | [Zed, Zed v1.31.0](https://github.com/zed-industries/zed/releases/tag/v1.31.0) |
+| 2026-12-02 | [Zed 1.31](https://deployedbyai.com/log/759ed81c667f/zed-1-31/?k=repo) | Zed v1.31.0 adds thread-only choices for agent models, profiles and thinking effort, an Ultrafast response speed for supported OpenAI models, and Extra High thinking effort for Gemini 4 Neon, across 174 commits. | [Zed, v1.31.0](https://github.com/zed-industries/zed/releases/tag/v1.31.0) |
 
 ## November 2026
 

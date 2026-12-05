@@ -1,6 +1,6 @@
 # The Deploy Log, model by model
 
-Of the 130 models the record's rows name, 63 have a page there, and each is listed here, by companies, then by rows, then by name. The rows of the others are in `data.csv`.
+Of the 130 models the record's rows name, 64 have a page there, and each is listed here, by companies, then by rows, then by name. The rows of the others are in `data.csv`.
 
 The record lists its model pages on [its model index](https://deployedbyai.com/log/model/?k=repo).
 
@@ -58,6 +58,7 @@ The record lists its model pages on [its model index](https://deployedbyai.com/l
 | [Gemini 3.1 Flash Lite](gemini-3-1-flash-lite.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/48c909f40dad/gemini-3-1-flash-lite/?k=repo) |
 | [Gemini 3.1 Pro](gemini-3-1-pro.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/ed58247a6944/gemini-3-1-pro/?k=repo) |
 | [Gemini 3.6 Flash](gemini-3-6-flash.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/80adb9e81925/gemini-3-6-flash/?k=repo) |
+| [Gemini 4 Live](gemini-4-live.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/b1999fb3cb48/gemini-4-live/?k=repo) |
 | [GLM 5.3 FlashX](glm-5-3-flashx.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/06a359325fd5/glm-5-3-flashx/?k=repo) |
 | [GPT-5.1 Codex Max](gpt-5-1-codex-max.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/006dbb210ba1/gpt-5-1-codex-max/?k=repo) |
 | [GPT-6 Astra](gpt-6-astra.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/482de1f0f4b1/gpt-6-astra/?k=repo) |

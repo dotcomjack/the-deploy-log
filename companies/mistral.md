@@ -1,6 +1,6 @@
 # Mistral in The Deploy Log
 
-42 rows in The Deploy Log are filed under Mistral. 30 carry a publisher's date, from March 31, 2026 to December 3, 2026, and 12 are placed by their edition.
+44 rows in The Deploy Log are filed under Mistral. 30 carry a publisher's date, from March 31, 2026 to December 3, 2026, and 14 are placed by their edition.
 
 The same rows are on [the Mistral page of the record](https://deployedbyai.com/log/company/72d07fed89b4/mistral/?k=repo).
 
@@ -9,7 +9,7 @@ The same rows are on [the Mistral page of the record](https://deployedbyai.com/l
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2026-12-03 | [Mistral Vibe v3.2.1](https://deployedbyai.com/log/5b3e37307657/mistral-vibe-v3-2-1/?k=repo) | Vibe v3.2.1 adds an off-by-default herdr plugin, 5-minute default tool approval timeouts, a file-backed token store, and ACP session/delete and logout. | [Mistral, Mistral Vibe v3.2.1](https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.1) |
-| 2026-12-02 | [GLM-5.4 on Mistral Cloud](https://deployedbyai.com/log/9e9985a876c0/glm-5-4-on-mistral-cloud/?k=repo) | GLM-5.4 is available on Mistral Cloud EU endpoints at <span>$</span>1.4 per million input and <span>$</span>4.4 output tokens, with 1M context and 128K output. | [Mistral, GLM-5.4 on Mistral Cloud](https://mistral.ai/news/glm-5-4/) |
+| 2026-12-02 | [GLM-5.4](https://deployedbyai.com/log/9e9985a876c0/glm-5-4/?k=repo) | GLM-5.4 arrives on Mistral Cloud on day zero at <span>$</span>1.4 per million input tokens, <span>$</span>0.14 cached and <span>$</span>4.4 output, with a 1M token context window and image input. | [Mistral, GLM-5.4 is now available on Mistral Cloud, on day zero.](https://mistral.ai/news/glm-5-4/) |
 
 ## November 2026
 
@@ -76,10 +76,12 @@ The same rows are on [the Mistral page of the record](https://deployedbyai.com/l
 
 ## Placed by their edition
 
-12 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
+14 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
 
 | Edition | Row | What shipped | Source |
 |---|---|---|---|
+| Edition 63, 2026-12-05 | [Mistral Multimodal Embed](https://deployedbyai.com/log/94883c948c25/mistral-multimodal-embed/?k=repo) | Clipstral is a 1.24B parameter open-weight model under Apache 2.0 that reaches 59.7 R@1 on XM3600 across 36 languages and 71.2 mean R@1 on long-context retrieval. | [Mistral, Introducing Mistral Multimodal Embed](https://mistral.ai/news/mistral-multimodal-embed/) |
+| Edition 63, 2026-12-05 | [Voxtral Transcribe 3](https://deployedbyai.com/log/ab05a3327d00/voxtral-transcribe-3/?k=repo) | Voxtral Transcribe 3 covers 53 languages and the Mini variant transcribes audio up to 60 minutes at $0.003/min, with Voxtral Small Transcribe 3 at 4.0% average WER on FLEURS. | [Mistral, Voxtral Transcribe 3: Under the hood.](https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/) |
 | Edition 56, 2026-10-17 | [Timestral](https://deployedbyai.com/log/f6d31ac7a10c/timestral/?k=repo) | Mistral released Timestral, a family of time-series foundation models from 5M to 209M parameters that ranks first on GIFT-Eval, TIME and fev-bench and runs on CPUs without a GPU. | [Mistral, Introducing Timestral](https://mistral.ai/news/timestral/) |
 | Edition 46, 2026-08-08 | [Shieldstral](https://deployedbyai.com/log/e58856a39709/shieldstral/?k=repo) | Shieldstral is a 3B open-weights multimodal safety classifier under Apache 2.0 that matches or outperforms open guard models up to 7x its size on text safety, refusal detection, policy adaptability, and multimodal benchmarks. It runs on a single 16GB NVIDIA GPU. | [Mistral, Introducing Shieldstral](https://mistral.ai/news/shieldstral/) |
 | Edition 42, 2026-07-11 | [Robostral Navigate](https://deployedbyai.com/log/ea1cda74b3e7/robostral-navigate/?k=repo) | Robostral Navigate is an 8B model that navigates robots with a single RGB camera, achieving 76.6% success on unseen R2R-CE benchmarks and beating the best depth or multi-camera system by 4.5 points. | [Mistral, Introducing Robostral Navigate](https://mistral.ai/news/robostral-navigate/) |

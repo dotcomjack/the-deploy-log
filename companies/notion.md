@@ -1,6 +1,6 @@
 # Notion in The Deploy Log
 
-33 rows in The Deploy Log are filed under Notion. 21 carry a publisher's date, from November 10, 2025 to August 7, 2026, and 12 are placed by their edition.
+34 rows in The Deploy Log are filed under Notion. 21 carry a publisher's date, from November 10, 2025 to August 7, 2026, and 13 are placed by their edition.
 
 The same rows are on [the Notion page of the record](https://deployedbyai.com/log/company/4751f64514b9/notion/?k=repo).
 
@@ -67,10 +67,11 @@ The same rows are on [the Notion page of the record](https://deployedbyai.com/lo
 
 ## Placed by their edition
 
-12 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
+13 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
 
 | Edition | Row | What shipped | Source |
 |---|---|---|---|
+| Edition 63, 2026-12-05 | [Notion Notetaker](https://deployedbyai.com/log/acc89c4d9ffa/notion-notetaker/?k=repo) | Notion Notetaker transcribes calls, summarizes them with action items and adds speaker labels for Zoom and Google Meet, and Brainlabs built a meetings workflow that saves 100 hours per week. | [Notion, Introducing: Notion Notetaker](https://www.notion.com/releases/2026-12-01) |
 | Edition 41, 2026-07-04 | [Notion 3.6](https://deployedbyai.com/log/850d5be82ba2/notion-3-6/?k=repo) | Notion 3.6 lets you assign tasks to Claude and Cursor as External Agents from a shared board, adds speaker labels to AI Meeting Notes, and gives Notion Agents read and write access to PPTX, XLSX, DOCX, and more. | [Notion, Notion 3.6: External Agents, HTML blocks, and more](https://www.notion.so/releases/2026-07-01) |
 | Edition 33, 2026-05-09 | [Custom Agent Directory](https://deployedbyai.com/log/5eb870294b62/custom-agent-directory/?k=repo) | Notion added a Custom Agent Directory in your Library where you can browse all your workspace's agents, pin favorites, and create new ones to automate your team's busywork 24/7. | [Notion, New Custom Agent Directory](https://www.notion.so/releases/2026-05-06) |
 | Edition 30, 2026-04-18 | [Notion 3.4 part 2](https://deployedbyai.com/log/69baf9813331/notion-3-4-part-2/?k=repo) | Custom Agents are now 35-50% cheaper to run, AI Autofill brings them into databases, and initial page render is 28% faster. | [Notion, Notion 3.4, part 2](https://www.notion.so/releases/2026-04-14) |

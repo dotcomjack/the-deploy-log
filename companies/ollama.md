@@ -1,6 +1,6 @@
 # Ollama in The Deploy Log
 
-17 rows in The Deploy Log are filed under Ollama. 10 carry a publisher's date, from September 22, 2026 to November 27, 2026, and 7 are placed by their edition.
+18 rows in The Deploy Log are filed under Ollama. 10 carry a publisher's date, from September 22, 2026 to November 27, 2026, and 8 are placed by their edition.
 
 The same rows are on [the Ollama page of the record](https://deployedbyai.com/log/company/f5b7c084312d/ollama/?k=repo).
 
@@ -31,10 +31,11 @@ The same rows are on [the Ollama page of the record](https://deployedbyai.com/lo
 
 ## Placed by their edition
 
-7 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
+8 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
 
 | Edition | Row | What shipped | Source |
 |---|---|---|---|
+| Edition 63, 2026-12-05 | [Ollama v0.40.21](https://deployedbyai.com/log/e9cf30ef7440/ollama-v0-40-21/?k=repo) | Ollama v0.40.21 adds Alibaba's Qwen4-35B-A3B, four commits after v0.40.20 brought MedGemma 2 and Molmo 3 with Molmo 3 supported on Apple silicon. | [Ollama, v0.40.21](https://github.com/ollama/ollama/releases/tag/v0.40.21) |
 | Edition 57, 2026-10-24 | [NVIDIA Nemotron 3.5 Bolt E4B](https://deployedbyai.com/log/af81dbdbfb57/nvidia-nemotron-3-5-bolt-e4b/?k=repo) | Ollama v0.40.10 adds NVIDIA Nemotron 3.5 Bolt E4B, a Gemma 4-based vision-language model with a 128K-token context window and a DFlash draft for speculative decoding, runnable with ollama run nemotron-3.5-bolt:e4b. | [Ollama, v0.40.10](https://github.com/ollama/ollama/releases/tag/v0.40.10) |
 | Edition 56, 2026-10-17 | [Ollama v0.40.5](https://deployedbyai.com/log/476657731e05/ollama-v0-40-5/?k=repo) | Ollama v0.40.5 adds NVIDIA Nemotron 3.5 Super, a 120B-parameter vision-language model with 12B active per token, and Nemotron 3.5 Bolt, a 74B-parameter model tuned to fit a 24GB NVIDIA GPU. | [Ollama, v0.40.5](https://github.com/ollama/ollama/releases/tag/v0.40.5) |
 | Edition 55, 2026-10-10 | [Ollama v0.40.2](https://deployedbyai.com/log/4f1ad0a8c115/ollama-v0-40-2/?k=repo) | Ollama v0.40.2 upgrades models downloaded with earlier versions in the background the first time you run them for better performance and compatibility on llama.cpp, keeps the original copy as a backup, and makes ollama list stop showing duplicate entries for upgraded models. | [Ollama, Ollama v0.40.2 release notes](https://github.com/ollama/ollama/releases/tag/v0.40.2) |

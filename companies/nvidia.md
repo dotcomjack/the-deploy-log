@@ -1,6 +1,6 @@
 # NVIDIA in The Deploy Log
 
-69 rows in The Deploy Log are filed under NVIDIA. 63 carry a publisher's date, from August 20, 2026 to December 4, 2026, and 6 are placed by their edition.
+70 rows in The Deploy Log are filed under NVIDIA. 63 carry a publisher's date, from August 20, 2026 to December 4, 2026, and 7 are placed by their edition.
 
 The same rows are on [the NVIDIA page of the record](https://deployedbyai.com/log/company/c0c1c2efa10a/nvidia/?k=repo).
 
@@ -13,7 +13,7 @@ The same rows are on [the NVIDIA page of the record](https://deployedbyai.com/lo
 | 2026-12-02 | [asenavln-4b](https://deployedbyai.com/log/cd750e5a8fcb/asenavln-4b/?k=repo) | NVIDIA released asenavln-4b, a vision-language navigation model fine-tuned from Qwen3-VL-4B-Instruct that predicts metric waypoints, with inference code in the ASENA repository. | [NVIDIA, asenavln-4b](https://huggingface.co/nvidia/asenavln-4b) |
 | 2026-12-01 | [NVIDIA Space Computing](https://deployedbyai.com/log/b73815bc7d2f/nvidia-space-computing/?k=repo) | NVIDIA Space Computing pairs Kyber Galaxy orbital racks, up to 3.6 exaflops NVFP4 inference per satellite, with the open GeoNeMo geospatial agent toolkit and cuGeo/cuRF libraries on GitHub. | [NVIDIA, NVIDIA Space Computing](https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/) |
 | 2026-12-01 | [NVIDIA Vera Rubin and Groq 3 LPX](https://deployedbyai.com/log/d952573fedfd/nvidia-vera-rubin-and-groq-3-lpx/?k=repo) | NVIDIA said Vera Rubin ships over 1,000 racks a month to every hyperscaler, Groq 3 LPX is now shipping, and Kyber Galaxy with SpaceX launches in 2027. | [NVIDIA, NVIDIA Vera Rubin and Groq 3 LPX](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/) |
-| 2026-12-01 | [Vera Rubin on EC2 P7](https://deployedbyai.com/log/03d4fa51d6da/vera-rubin-on-ec2-p7/?k=repo) | Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are generally available, delivering 2.3x and 2.6x the GPU compute of the prior P6e-GB300 and P6-B300 generations. | [NVIDIA, Vera Rubin on EC2 P7](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/) |
+| 2026-12-01 | [Vera Rubin on EC2](https://deployedbyai.com/log/03d4fa51d6da/vera-rubin-on-ec2/?k=repo) | Amazon EC2 P7-VeraRubin UltraServers deliver 2.3x the GPU compute of P6e-GB300 UltraServers and P7-Rubin instances deliver 2.6x the GPU compute of P6-B300 instances, both now generally available. | [NVIDIA, NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/) |
 
 ## November 2026
 
@@ -94,10 +94,11 @@ The same rows are on [the NVIDIA page of the record](https://deployedbyai.com/lo
 
 ## Placed by their edition
 
-6 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
+7 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
 
 | Edition | Row | What shipped | Source |
 |---|---|---|---|
+| Edition 63, 2026-12-05 | [DGX Spark clusters](https://deployedbyai.com/log/46dd368c42ad/dgx-spark-clusters/?k=repo) | NVIDIA Sync now clusters up to eight DGX Spark systems, and an eight node cluster delivers an over 7x speedup over a single DGX Spark for pretraining a nanochat model with 896.5 million parameters. | [NVIDIA, NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device](https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/) |
 | Edition 59, 2026-11-07 | [Hogwarts Legacy DLSS 5](https://deployedbyai.com/log/ed844f6c9a08/hogwarts-legacy-dlss-5/?k=repo) | Hogwarts Legacy receives an NVIDIA DLSS 5 upgrade with 3D-Guided Neural Rendering on GeForce NOW, and 24 games join the library in November, including eight this week. | [NVIDIA, 'Hogwarts Legacy' Gets a Magical NVIDIA DLSS 5 Upgrade on GeForce NOW](https://blogs.nvidia.com/blog/geforce-now-thursday-hogwarts-legacy-dlss-5/) |
 | Edition 57, 2026-10-24 | [Call of Duty: Modern Warfare](https://deployedbyai.com/log/ac0797561c83/call-of-duty-modern-warfare/?k=repo) | Call of Duty: Modern Warfare 4 arrives on GeForce NOW at launch today, with GeForce RTX 5080-class performance for Ultimate members bringing ray-tracing support in the cloud. | [NVIDIA, Cloud Deployment Incoming: 'Call of Duty: Modern Warfare 4' Arrives on GeForce NOW](https://blogs.nvidia.com/blog/geforce-now-thursday-call-of-duty-modern-warfare-4/) |
 | Edition 56, 2026-10-17 | [GeForce NOW DLSS 4.5](https://deployedbyai.com/log/1cedf0b0370b/geforce-now-dlss-4-5/?k=repo) | NVIDIA DLSS 4.5 controls are now available on GeForce NOW, with Ultimate members on GeForce RTX 5080-powered cloud rigs getting Dynamic Multi Frame Generation up to 4X. | [NVIDIA, Dial Up the Cloud: NVIDIA DLSS 4.5 Controls Arrive on GeForce NOW](https://blogs.nvidia.com/blog/geforce-now-thursday-enshrouded-update/) |

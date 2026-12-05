@@ -1,6 +1,6 @@
 # Google Workspace in The Deploy Log
 
-63 rows in The Deploy Log are filed under Google Workspace. 48 carry a publisher's date, from August 28, 2026 to December 3, 2026, and 15 are placed by their edition.
+64 rows in The Deploy Log are filed under Google Workspace. 48 carry a publisher's date, from August 28, 2026 to December 3, 2026, and 16 are placed by their edition.
 
 The same rows are on [the Google Workspace page of the record](https://deployedbyai.com/log/company/d690a81815c8/google-workspace/?k=repo).
 
@@ -79,10 +79,11 @@ The same rows are on [the Google Workspace page of the record](https://deployedb
 
 ## Placed by their edition
 
-15 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
+16 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
 
 | Edition | Row | What shipped | Source |
 |---|---|---|---|
+| Edition 63, 2026-12-05 | [Meet speech translation](https://deployedbyai.com/log/8b6adc67ff2a/meet-speech-translation/?k=repo) | Google Meet speech translation moves to Gemini 4 Live Translate, cutting the wait before translated speech begins from over three seconds to under two seconds across 63 languages. | [Google Workspace, Faster, more accurate real-time speech translation in Google Meet with Gemini 4 Live Translate](https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html) |
 | Edition 62, 2026-11-28 | [Meet 1080p video](https://deployedbyai.com/log/90aa9c76fabf/meet-1080p-video/?k=repo) | 1080p Full HD video sending in Google Meet on the web is now enabled by default for all users on computers with a 1080p camera and sufficient compute and bandwidth. | [Google Workspace, Google Meet on the web now supports sending 1080p video for all users, enabled by default](https://workspaceupdates.googleblog.com/2026/11/google-meet-on-web-now-supports-sending-1080p-video-for-all-users-enabled-by-default.html) |
 | Edition 62, 2026-11-28 | [Workspace MCP servers](https://deployedbyai.com/log/cbb574f60091/workspace-mcp-servers/?k=repo) | Workspace MCP servers and the official Workspace CLI are generally available, with two usage tiers starting with Gmail, Drive, and Calendar. Over 99% of active developers currently operate within the Standard tier and will continue to access these APIs at no additional cost. | [Google Workspace, Simplifying agent access while keeping organizations in control: MCP servers, CLI, standardized usage tiers, and admin policies](https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html) |
 | Edition 61, 2026-11-21 | [Vids Assets section](https://deployedbyai.com/log/aa6196813f79/vids-assets-section/?k=repo) | Google Vids with Gemini Omni now stores generated media in an Assets section for reuse within the same project, rolling out gradually from November 17, 2026. | [Google Workspace, Google Vids now lets you reuse your media in video generation](https://workspaceupdates.googleblog.com/2026/11/google-vids-now-lets-you-reuse-your-media-in-video-generation.html) |

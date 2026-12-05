@@ -1,6 +1,6 @@
 # Google in The Deploy Log
 
-100 rows in The Deploy Log are filed under Google. 89 carry a publisher's date, from September 23, 2026 to December 4, 2026, and 11 are placed by their edition.
+101 rows in The Deploy Log are filed under Google. 89 carry a publisher's date, from September 23, 2026 to December 4, 2026, and 12 are placed by their edition.
 
 The same rows are on [the Google page of the record](https://deployedbyai.com/log/company/4b181d6cc893/google/?k=repo).
 
@@ -9,13 +9,13 @@ The same rows are on [the Google page of the record](https://deployedbyai.com/lo
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2026-12-04 | [mcp-toolbox v1.19.0](https://deployedbyai.com/log/db99ed8f76d9/mcp-toolbox-v1-19-0/?k=repo) | mcp-toolbox 1.19.0 adds an automated triage workflow and fixes config, stdio, and database tool annotation defaults. | [Google, mcp-toolbox v1.19.0](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.19.0) |
-| 2026-12-03 | [Gemini API mid-conversation instructions](https://deployedbyai.com/log/d79c0a4c9ae9/gemini-api-mid-conversation-instructions/?k=repo) | Mid-conversation system instruction and tool changes are available in preview in the Gemini API through the Interactions API, keeping the prompt cache intact. | [Google, Gemini API mid-conversation instructions](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) |
+| 2026-12-03 | [Gemini mid-conversation](https://deployedbyai.com/log/d79c0a4c9ae9/gemini-mid-conversation/?k=repo) | The Interactions API lets developers send a system\_input step at any turn to change system instructions or tools while earlier turns stay cached, in public preview across all Gemini 4 models. | [Google, Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) |
 | 2026-12-03 | [google/adk-python v2.16.0](https://deployedbyai.com/log/432fdfba03e3/google-adk-python-v2-16-0/?k=repo) | ADK Python 2.16.0 adds GroundingPlugin, GridSearchAgentOptimizer, GeminiDecisionsClassifier, Markdown skill loading, google-genai 3.x support, and freezes Workflow.retry\_config. | [Google, google/adk-python v2.16.0](https://github.com/google/adk-python/releases/tag/v2.16.0) |
 | 2026-12-03 | [googleapis/js-genai v3.7.0](https://deployedbyai.com/log/5f5725e3b150/googleapis-js-genai-v3-7-0/?k=repo) | js-genai 3.7.0 adds client.agents.templates and agents.update, stream\_function\_call\_arguments in GenerationConfig, SystemInputStep in the Interactions API, and text\_normalization in SpeechConfig. | [Google, googleapis/js-genai v3.7.0](https://github.com/googleapis/js-genai/releases/tag/v3.7.0) |
 | 2026-12-02 | [gemini-cli v0.72.0](https://deployedbyai.com/log/b3bb7d4182db/gemini-cli-v0-72-0/?k=repo) | gemini-cli v0.72.0 ships fixes for nested .gitignore negations, Windows home-relative path expansion, session resume order, and bearer token authentication in the a2a-server. | [Google, gemini-cli v0.72.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0) |
 | 2026-12-02 | [googleapis/java-genai v2.7.0](https://deployedbyai.com/log/29174395325e/googleapis-java-genai-v2-7-0/?k=repo) | Version 2.7.0 of the Java GenAI SDK adds agent templates, stream\_function\_call\_arguments to GenerationConfig, SystemInputStep, and server-side tool invocations on the Gemini Enterprise API. | [Google, googleapis/java-genai v2.7.0](https://github.com/googleapis/java-genai/releases/tag/v2.7.0) |
 | 2026-12-02 | [googleapis/python-genai v3.7.0](https://deployedbyai.com/log/1c30d08847e0/googleapis-python-genai-v3-7-0/?k=repo) | GenAI SDK v3.7.0 adds Agent Templates (client.agents.templates), server-side tool invocations, SystemInputStep, stream\_function\_call\_arguments and SpeechConfig text\_normalization. | [Google, googleapis/python-genai v3.7.0](https://github.com/googleapis/python-genai/releases/tag/v3.7.0) |
-| 2026-12-01 | [MedGemma 2](https://deployedbyai.com/log/411b1a54a212/medgemma-2/?k=repo) | Google released MedGemma 2, an open model built on Gemma 4 and trained on expanded clinical knowledge, for developers to build offline clinical tools. | [Google, MedGemma 2](https://blog.google/innovation-and-ai/technology/health/medgemma-2/) |
+| 2026-12-01 | [MedGemma 2](https://deployedbyai.com/log/411b1a54a212/medgemma-2/?k=repo) | MedGemma 2 is an open model built on Gemma 4. The 26B MoE activates 4B parameters at inference, and the E4B variant runs entirely offline on phones, tablets and laptops. MedGemma has passed 10 million downloads and 1,000 derivative models. | [Google, Introducing MedGemma 2: our most advanced open model for healthcare](https://blog.google/innovation-and-ai/technology/health/medgemma-2/) |
 
 ## November 2026
 
@@ -115,10 +115,11 @@ The same rows are on [the Google page of the record](https://deployedbyai.com/lo
 
 ## Placed by their edition
 
-11 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
+12 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
 
 | Edition | Row | What shipped | Source |
 |---|---|---|---|
+| Edition 63, 2026-12-05 | [Gemini 4 Live](https://deployedbyai.com/log/2eafaf51c212/gemini-4-live/?k=repo) | Gemini 4 Live cuts time to first audio by over 3x versus Gemini 3.8 Live, down to 0.39 seconds, and reaches 79.6% on Tau Voice v2, up from 65.1%. It adds adjustable thinking levels, custom voice replication and proactive video. | [Google, Introducing Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) |
 | Edition 62, 2026-11-28 | [Google Photos updates](https://deployedbyai.com/log/983598ce38a5/google-photos-updates/?k=repo) | Google Photos adds 12 new Remix templates, shared album filters by people or pets, face carousel taps, pinned Collections, and a Fujifilm print store. | [Google, Organize and share your holiday memories with these five updates in Google Photos.](https://blog.google/products-and-platforms/products/photos/google-photo-tools-holiday-season-2026/) |
 | Edition 62, 2026-11-28 | [Search Personal Intelligence](https://deployedbyai.com/log/aa4410938030/search-personal-intelligence/?k=repo) | Google Wallet joins Personal Intelligence in AI Mode, with Drive and the Gemini app following in the coming weeks. These apps join Gmail, Calendar, and Photos in delivering tailored responses with your personal context. | [Google, A more tailored Google Search that's uniquely yours](https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/) |
 | Edition 60, 2026-11-14 | [Intelligent Eyewear](https://deployedbyai.com/log/4c0d7d5ba6e1/intelligent-eyewear/?k=repo) | Pre-orders begin for Intelligent Eyewear collections from Gentle Monster and Warby Parker, with Gentle Monster starting at <span>$</span>449 and Warby Parker starting at <span>$</span>395, available in stores and online on December 10. | [Google, See our intelligent eyewear lineup and pre-order your pair](https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/) |
