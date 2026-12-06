@@ -1,6 +1,6 @@
 # Together AI in The Deploy Log
 
-18 rows in The Deploy Log are filed under Together AI. Every one carries a publisher's date, from September 29, 2026 to December 4, 2026.
+19 rows in The Deploy Log are filed under Together AI. Every one carries a publisher's date, from September 29, 2026 to December 5, 2026.
 
 The same rows are on [the Together AI page of the record](https://deployedbyai.com/log/company/e4dcca255aac/together-ai/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Together AI page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-05 | [StepFun Step 5 on Together](https://deployedbyai.com/log/0c960b96fcac/stepfun-step-5-on-together/?k=repo) | Step 5 is available on Together Serverless Inference as stepfun-ai/Step-5 with a 1M-token context at <span>$</span>1.00 per 1M input, <span>$</span>0.10 cached input and <span>$</span>2.70 per 1M output tokens. | [Together AI, StepFun Step 5 on Together](https://www.together.ai/blog/step-5-api) |
 | 2026-12-04 | [Kimi K3.1 Pro on Together](https://deployedbyai.com/log/22afb209a7a2/kimi-k3-1-pro-on-together/?k=repo) | moonshotai/Kimi-K3.1-Pro is now supported on serverless inference through the Messages API and Responses API. | [Together AI, Kimi K3.1 Pro on Together](https://docs.together.ai/docs/changelog#december-4-2026) |
 | 2026-12-02 | [Nemotron 3.5 Super VL fine-tuning](https://deployedbyai.com/log/890115fea9b6/nemotron-3-5-super-vl-fine-tuning/?k=repo) | Together AI now supports fine-tuning nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B on image and text data. | [Together AI, Nemotron 3.5 Super VL fine-tuning](https://docs.together.ai/docs/changelog#december-2-2026) |
 | 2026-12-01 | [Together Python SDK and CLI](https://deployedbyai.com/log/d9f6cd03c0ee/together-python-sdk-and-cli/?k=repo) | Together Python SDK and CLI 3.6.0 adds tg endpoints update --detach to remove a deployment from an A/B test or shadow experiment without starting a rollout. | [Together AI, Together Python SDK and CLI](https://docs.together.ai/docs/changelog#december-1-2026) |

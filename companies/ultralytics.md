@@ -1,6 +1,6 @@
 # Ultralytics in The Deploy Log
 
-39 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 4, 2026.
+40 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 5, 2026.
 
 The same rows are on [the Ultralytics page of the record](https://deployedbyai.com/log/company/cc7ab7c8cefb/ultralytics/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Ultralytics page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-05 | [ultralytics 8.4.228](https://deployedbyai.com/log/8323607d940e/ultralytics-8-4-228/?k=repo) | Prediction, tracking and most exports now allow up to 1,000 detections per image (up from 300), and retina\_masks=True returns masks at original image size by default. | [Ultralytics, ultralytics 8.4.228](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.228) |
 | 2026-12-04 | [Ultralytics 8.4.227 QNN export](https://deployedbyai.com/log/37d0472bae0a/ultralytics-8-4-227-qnn-export/?k=repo) | Ultralytics 8.4.227 adds per-channel weight scales to QNN W8A16 exports, gaining 0.038 mAP50-95 for YOLO26s at 640 on Snapdragon X Elite versus the previous export. | [Ultralytics, Ultralytics 8.4.227 QNN export](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.227) |
 | 2026-12-02 | [Ultralytics 8.4.226](https://deployedbyai.com/log/ba08bdf377e8/ultralytics-8-4-226/?k=repo) | Ultralytics 8.4.226 speeds up box and keypoint scaling 30-60% with in-place tensor views and adds FP16 Qualcomm QNN export on supported Snapdragon targets. | [Ultralytics, Ultralytics 8.4.226](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.226) |
 | 2026-12-01 | [Ultralytics v8.4.225](https://deployedbyai.com/log/5f4d24569dcc/ultralytics-v8-4-225/?k=repo) | AutoBatch stops probing larger batch sizes once one exceeds GPU memory, and ExecuTorch adds FP16 export for XNNPACK. | [Ultralytics, Ultralytics v8.4.225](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.225) |

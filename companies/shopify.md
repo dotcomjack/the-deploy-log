@@ -1,8 +1,14 @@
 # Shopify in The Deploy Log
 
-18 rows in The Deploy Log are filed under Shopify. Every one carries a publisher's date, from September 29, 2026 to November 11, 2026.
+19 rows in The Deploy Log are filed under Shopify. Every one carries a publisher's date, from September 29, 2026 to December 4, 2026.
 
 The same rows are on [the Shopify page of the record](https://deployedbyai.com/log/company/24b3b60d3d0e/shopify/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-04 | [Translate &amp; Adapt Auto-sync](https://deployedbyai.com/log/3dc6de7d0677/translate-adapt-auto-sync/?k=repo) | Auto-sync automatically translates new and updated store content weekly for any published language, and the number of languages Shopify translates rose from 2 to 8. | [Shopify, Translate &amp; Adapt Auto-sync](https://changelog.shopify.com/posts/translate-adapt-auto-sync-translations-for-up-to-8-languages-1) |
 
 ## November 2026
 

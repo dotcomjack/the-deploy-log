@@ -1,6 +1,6 @@
 # LangChain in The Deploy Log
 
-153 rows in The Deploy Log are filed under LangChain. 152 carry a publisher's date, from September 20, 2026 to December 4, 2026, and 1 is placed by its edition.
+154 rows in The Deploy Log are filed under LangChain. 153 carry a publisher's date, from September 20, 2026 to December 5, 2026, and 1 is placed by its edition.
 
 The same rows are on [the LangChain page of the record](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the LangChain page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-05 | [deepagents 0.7.45](https://deployedbyai.com/log/c7e4d9573a5c/deepagents-0-7-45/?k=repo) | Added selective delegation harness profiles for GPT-6.1 Sol and Kimi K3.1 Pro, single-skill source loading, and fixes for output reservation, rejected media and async subagent threads. | [LangChain, deepagents 0.7.45](https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.45) |
 | 2026-12-04 | [langchain-anthropic 1.9.0](https://deployedbyai.com/log/3a9f73c89937/langchain-anthropic-1-9-0/?k=repo) | langchain-anthropic 1.9.0 adds stream\_chunk\_timeout to ChatAnthropic, respects custom HTTP client timeouts, and forwards credentials and auth\_token. | [LangChain, langchain-anthropic 1.9.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.0) |
 | 2026-12-04 | [langchain-core 1.9.1](https://deployedbyai.com/log/76ad6cb0d08e/langchain-core-1-9-1/?k=repo) | langchain-core 1.9.1 fixes RemoveMessage target id comparison, cleans up after Python 3.10 removal, and sends explicit cancelled/interrupted run status from the tracer. | [LangChain, langchain-core 1.9.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1) |
 | 2026-12-04 | [langchain-openai 1.8.7](https://deployedbyai.com/log/d230f8b8336d/langchain-openai-1-8-7/?k=repo) | langchain-openai 1.8.7 bounds the stream open wait with stream\_chunk\_timeout and cleans up after Python 3.10 removal. | [LangChain, langchain-openai 1.8.7](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7) |

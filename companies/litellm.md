@@ -1,6 +1,6 @@
 # LiteLLM in The Deploy Log
 
-59 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to December 4, 2026.
+60 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to December 5, 2026.
 
 The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/log/company/e6e88af05f6d/litellm/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-05 | [LiteLLM 1.108.26 LTS](https://deployedbyai.com/log/694a578e6c7d/litellm-1-108-26-lts/?k=repo) | LiteLLM 1.108.26 LTS ships 7 PRs, 5 fixes and 1 change, including AWS Bedrock service-tier billing and Gemini batch json\_schema fixes, on the lts image tag. | [LiteLLM, LiteLLM 1.108.26 LTS](https://github.com/BerriAI/litellm/releases/tag/v1.108.26) |
 | 2026-12-04 | [LiteLLM 1.108.25 LTS](https://deployedbyai.com/log/721c7fbe394a/litellm-1-108-25-lts/?k=repo) | LiteLLM 1.108.25 LTS adds a CLI to link a GitHub Copilot account and fixes Copilot login, ollama\_chat tool replay, /v1/responses and streamed cost tracking. | [LiteLLM, LiteLLM 1.108.25 LTS](https://github.com/BerriAI/litellm/releases/tag/v1.108.25) |
 | 2026-12-04 | [LiteLLM v1.112.2](https://deployedbyai.com/log/7fece7fd3afc/litellm-v1-112-2/?k=repo) | LiteLLM v1.112.2 fixes PgBouncer key auth and read-only-root startup, and requires GEMINI\_API\_BASE on the proxy for /v1beta/agents. | [LiteLLM, LiteLLM v1.112.2](https://github.com/BerriAI/litellm/releases/tag/v1.112.2) |
 | 2026-12-03 | [LiteLLM 1.108.24 LTS](https://deployedbyai.com/log/e9a74b57c15a/litellm-1-108-24-lts/?k=repo) | LiteLLM 1.108.24 LTS ships 16 PRs including mistral/zai-glm-5-4 support, ElevenLabs scribe\_v3\_live realtime transcription, and an Anthropic drop\_params requirement for reasoning\_effort none. | [LiteLLM, LiteLLM 1.108.24 LTS](https://github.com/BerriAI/litellm/releases/tag/v1.108.24) |
