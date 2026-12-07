@@ -75,13 +75,13 @@ Of the 171 companies the record files a row under, 117 have a page there, and ea
 | [vLLM](vllm.md) | 9 | 8 | 2026-09-18 | 2026-11-22 | [page](https://deployedbyai.com/log/company/c69431b9c427/vllm/?k=repo) |
 | [Agenta](agenta.md) | 8 | 8 | 2026-11-18 | 2026-12-05 | [page](https://deployedbyai.com/log/company/98739d9246ae/agenta/?k=repo) |
 | [Amazon](amazon.md) | 8 | 8 | 2026-10-08 | 2026-12-03 | [page](https://deployedbyai.com/log/company/971dcd92d7ff/amazon/?k=repo) |
+| [CopilotKit](copilotkit.md) | 8 | 8 | 2026-11-17 | 2026-12-07 | [page](https://deployedbyai.com/log/company/a8c76e2769ad/copilotkit/?k=repo) |
 | [Ray](ray.md) | 8 | 8 | 2026-10-02 | 2026-12-05 | [page](https://deployedbyai.com/log/company/d4a327ffd86a/ray/?k=repo) |
 | [Raycast](raycast.md) | 8 | 8 | 2026-09-25 | 2026-12-02 | [page](https://deployedbyai.com/log/company/44e0db819832/raycast/?k=repo) |
 | [Salesforce](salesforce.md) | 8 | 8 | 2026-10-27 | 2026-12-02 | [page](https://deployedbyai.com/log/company/abcc8887570a/salesforce/?k=repo) |
 | [SAP](sap.md) | 8 | 8 | 2026-10-07 | 2026-11-03 | [page](https://deployedbyai.com/log/company/91948941b16c/sap/?k=repo) |
 | [Twilio](twilio.md) | 8 | 8 | 2026-10-05 | 2026-12-04 | [page](https://deployedbyai.com/log/company/021668fb8d05/twilio/?k=repo) |
 | [Charm](charm.md) | 7 | 7 | 2026-10-08 | 2026-12-03 | [page](https://deployedbyai.com/log/company/8c7fbb398e28/charm/?k=repo) |
-| [CopilotKit](copilotkit.md) | 7 | 7 | 2026-11-17 | 2026-12-03 | [page](https://deployedbyai.com/log/company/a8c76e2769ad/copilotkit/?k=repo) |
 | [CoreWeave](coreweave.md) | 7 | 7 | 2026-10-01 | 2026-11-10 | [page](https://deployedbyai.com/log/company/2b7c4e611a04/coreweave/?k=repo) |
 | [Datadog](datadog.md) | 7 | 7 | 2026-11-02 | 2026-11-30 | [page](https://deployedbyai.com/log/company/4125f9a2dbe3/datadog/?k=repo) |
 | [Docling](docling.md) | 7 | 7 | 2026-11-19 | 2026-12-02 | [page](https://deployedbyai.com/log/company/efa988105744/docling/?k=repo) |
