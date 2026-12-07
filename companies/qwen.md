@@ -1,6 +1,6 @@
 # Qwen in The Deploy Log
 
-59 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 4, 2026.
+61 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 6, 2026.
 
 The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/company/abb905e81511/qwen/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-06 | [Qwen Code Desktop v0.29.5](https://deployedbyai.com/log/3e05323cb377/qwen-code-desktop-v0-29-5/?k=repo) | Qwen Code Desktop v0.29.5 exposes Session Skills in the public API, loads AGENTS.md as default extension context, and adds model defaults to web-shell settings. | [Qwen, Qwen Code Desktop v0.29.5](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.5) |
+| 2026-12-06 | [Qwen Code v0.29.5](https://deployedbyai.com/log/da97d35cfd18/qwen-code-v0-29-5/?k=repo) | Qwen Code v0.29.5 adds a session-scoped JavaScript REPL sharing one QuickJS runtime, an opt-in confined shell profile for hosted agent sessions, and per-server MCP trust for managed agent extensions. | [Qwen, Qwen Code v0.29.5](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5) |
 | 2026-12-04 | [qwen-code SDK TypeScript](https://deployedbyai.com/log/74f91f3e52ea/qwen-code-sdk-typescript/?k=repo) | SDK TypeScript v0.1.45 published to npm, bundling CLI version 0.29.4. | [Qwen, qwen-code SDK TypeScript](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.45) |
 | 2026-12-03 | [Qwen4-35B-A3B](https://deployedbyai.com/log/886f60f8c327/qwen4-35b-a3b/?k=repo) | Qwen4-35B-A3B, a 35B-parameter model with 3B activated and a native 1,000,000-token context, is released as open weights on Hugging Face in Transformers format. | [Qwen, Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
 | 2026-12-03 | [qwen-code TypeScript SDK](https://deployedbyai.com/log/3f2140230428/qwen-code-typescript-sdk/?k=repo) | TypeScript SDK v0.1.44 published to npm, bundling CLI 0.29.3 built from the v0.29.3 source tag. | [Qwen, qwen-code TypeScript SDK](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.44) |

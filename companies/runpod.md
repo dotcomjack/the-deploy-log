@@ -1,6 +1,6 @@
 # RunPod in The Deploy Log
 
-32 rows in The Deploy Log are filed under RunPod. Every one carries a publisher's date, from September 25, 2026 to December 1, 2026.
+33 rows in The Deploy Log are filed under RunPod. Every one carries a publisher's date, from September 25, 2026 to December 6, 2026.
 
 The same rows are on [the RunPod page of the record](https://deployedbyai.com/log/company/3cc5d9cb66ef/runpod/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the RunPod page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-06 | [Runpod Batch Inference](https://deployedbyai.com/log/df0abdc47d50/runpod-batch-inference/?k=repo) | Batch Inference is now generally available on Runpod Serverless, alongside NVIDIA B300 GPUs with 288 GB of memory per card. | [RunPod, Runpod Batch Inference](https://www.runpod.io/blog/5-practical-ways-to-use-nvidia-b300s-on-runpod) |
 | 2026-12-01 | [Runpod Hybrid Cloud](https://deployedbyai.com/log/2eafb987a757/runpod-hybrid-cloud/?k=repo) | Hybrid Cloud runs AI workloads on GPUs teams already own or rent, falling back to Runpod's cloud when private machines are full, via console, CLI, API or MCP server. | [RunPod, Runpod Hybrid Cloud](https://www.runpod.io/blog/runpod-hybrid-cloud) |
 
 ## November 2026

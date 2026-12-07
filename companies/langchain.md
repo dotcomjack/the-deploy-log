@@ -1,6 +1,6 @@
 # LangChain in The Deploy Log
 
-154 rows in The Deploy Log are filed under LangChain. 153 carry a publisher's date, from September 20, 2026 to December 5, 2026, and 1 is placed by its edition.
+157 rows in The Deploy Log are filed under LangChain. Every one carries a publisher's date, from September 18, 2026 to December 6, 2026.
 
 The same rows are on [the LangChain page of the record](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the LangChain page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-06 | [deepagents 0.7.46](https://deployedbyai.com/log/f2b1e74b2b97/deepagents-0-7-46/?k=repo) | deepagents 0.7.46 fixes main-stack middleware exclusion handling for subagents, validates shared middleware exclusions once, and raises langchain-anthropic, langchain-core and langsmith minimums. | [LangChain, deepagents 0.7.46](https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.46) |
+| 2026-12-06 | [deepagents-code 0.2.17](https://deployedbyai.com/log/b8e51cc3fb50/deepagents-code-0-2-17/?k=repo) | deepagents-code 0.2.17 stops waiting on MCP discovery at startup, discovers each server once, and bumps deepagents to 0.7.46. | [LangChain, deepagents-code 0.2.17](https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.17) |
+| 2026-12-06 | [langchain-core 1.9.2](https://deployedbyai.com/log/23cf3d7352f2/langchain-core-1-9-2/?k=repo) | langchain-core 1.9.2 ends chat model runs when ainvoke is cancelled and fixes the abatch cancellation test. | [LangChain, langchain-core 1.9.2](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2) |
 | 2026-12-05 | [deepagents 0.7.45](https://deployedbyai.com/log/c7e4d9573a5c/deepagents-0-7-45/?k=repo) | Added selective delegation harness profiles for GPT-6.1 Sol and Kimi K3.1 Pro, single-skill source loading, and fixes for output reservation, rejected media and async subagent threads. | [LangChain, deepagents 0.7.45](https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.45) |
 | 2026-12-04 | [langchain-anthropic 1.9.0](https://deployedbyai.com/log/3a9f73c89937/langchain-anthropic-1-9-0/?k=repo) | langchain-anthropic 1.9.0 adds stream\_chunk\_timeout to ChatAnthropic, respects custom HTTP client timeouts, and forwards credentials and auth\_token. | [LangChain, langchain-anthropic 1.9.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.0) |
 | 2026-12-04 | [langchain-core 1.9.1](https://deployedbyai.com/log/76ad6cb0d08e/langchain-core-1-9-1/?k=repo) | langchain-core 1.9.1 fixes RemoveMessage target id comparison, cleans up after Python 3.10 removal, and sends explicit cancelled/interrupted run status from the tracer. | [LangChain, langchain-core 1.9.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1) |
@@ -176,11 +179,4 @@ The same rows are on [the LangChain page of the record](https://deployedbyai.com
 | 2026-09-21 | [langchain-core 1.6.4](https://deployedbyai.com/log/c18cb99967ce/langchain-core-1-6-4/?k=repo) | langchain-core 1.6.4 released with deprecation of chat message history. | [LangChain, langchain-core 1.6.4](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.6.4) |
 | 2026-09-21 | [langchain-openai 1.6.3](https://deployedbyai.com/log/b7b4939c9234/langchain-openai-1-6-3/?k=repo) | langchain-openai 1.6.3 released with support for GPT-6 request constraints. | [LangChain, langchain-openai 1.6.3](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.6.3) |
 | 2026-09-20 | [langchain-typesafe](https://deployedbyai.com/log/f33b8699cf1f/langchain-typesafe/?k=repo) | langchain-typesafe 0.0.1a3 released with TypeSafeClassifier and experimental middleware. | [LangChain, langchain-typesafe](https://github.com/langchain-ai/langchain/releases/tag/langchain-typesafe%3D%3D0.0.1a3) |
-
-## Placed by their edition
-
-1 row carries no publisher's date in the record and is listed by the date of the edition that carried it, which is not the day it shipped.
-
-| Edition | Row | What shipped | Source |
-|---|---|---|---|
-| Edition 52, 2026-09-19 | [LangChain 1.4.2](https://deployedbyai.com/log/c119f31d1cc4/langchain-1-4-2/?k=repo) | LangChain 1.4.2 fixed preserving model-generated tool calls in human-in-the-loop tool call edits and added a notice to ToolMessage. | [LangChain, langchain==1.4.2](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.4.2) |
+| 2026-09-18 | [LangChain 1.4.2](https://deployedbyai.com/log/c119f31d1cc4/langchain-1-4-2/?k=repo) | LangChain 1.4.2 fixed preserving model-generated tool calls in human-in-the-loop tool call edits and added a notice to ToolMessage. | [LangChain, langchain==1.4.2](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.4.2) |

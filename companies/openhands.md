@@ -1,6 +1,6 @@
 # OpenHands in The Deploy Log
 
-22 rows in The Deploy Log are filed under OpenHands. Every one carries a publisher's date, from September 25, 2026 to December 5, 2026.
+23 rows in The Deploy Log are filed under OpenHands. Every one carries a publisher's date, from September 25, 2026 to December 7, 2026.
 
 The same rows are on [the OpenHands page of the record](https://deployedbyai.com/log/company/3073c3e8ba0d/openhands/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the OpenHands page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-07 | [OpenHands 1.50.0](https://deployedbyai.com/log/9e036d5a8fcb/openhands-1-50-0/?k=repo) | OpenHands 1.50.0 shows running package versions in settings and fixes chat, runtime shutdown, VS Code probing and dependency bumps. | [OpenHands, OpenHands 1.50.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.50.0) |
 | 2026-12-05 | [OpenHands 1.49.0](https://deployedbyai.com/log/eaf85a0756a6/openhands-1-49-0/?k=repo) | OpenHands 1.49.0 lets automations select multiple events with searchable provider labels, alongside combobox and viewport fixes and dependency bumps. | [OpenHands, OpenHands 1.49.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.49.0) |
 | 2026-12-02 | [OpenHands v1.48.0](https://deployedbyai.com/log/b31c4c482abc/openhands-v1-48-0/?k=repo) | OpenHands 1.48.0 adds secrets, MCPs and models during conversations, factory-based automation management, and organization-approved Apps on cloud backends. | [OpenHands, OpenHands v1.48.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.48.0) |
 

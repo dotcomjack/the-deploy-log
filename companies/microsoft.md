@@ -1,6 +1,6 @@
 # Microsoft in The Deploy Log
 
-55 rows in The Deploy Log are filed under Microsoft. 53 carry a publisher's date, from September 28, 2026 to December 4, 2026, and 2 are placed by their edition.
+55 rows in The Deploy Log are filed under Microsoft. Every one carries a publisher's date, from September 28, 2026 to December 4, 2026.
 
 The same rows are on [the Microsoft page of the record](https://deployedbyai.com/log/company/28257922d62c/microsoft/?k=repo).
 
@@ -65,8 +65,10 @@ The same rows are on [the Microsoft page of the record](https://deployedbyai.com
 | 2026-10-08 | [ONNX Runtime CUDA Plugin EP 0.2.0](https://deployedbyai.com/log/8dfe3d5f141a/onnx-runtime-cuda-plugin-ep-0-2-0/?k=repo) | Expanded quantized inference and attention support, kernel performance improvements, and reliability fixes. | [Microsoft, ONNX Runtime CUDA Plugin EP 0.2.0](https://github.com/microsoft/onnxruntime/releases/tag/plugin-ep-cuda%2Fv0.2.0) |
 | 2026-10-08 | [Power Pages Sweden Central and Italy North](https://deployedbyai.com/log/08c6186c7818/power-pages-sweden-central-and-italy-north/?k=repo) | Microsoft Power Pages is generally available in Sweden Central and Italy North. | [Microsoft, Power Pages Sweden Central and Italy North](https://www.microsoft.com/en-us/power-platform/blog/power-pages/microsoft-power-pages-is-now-available-in-sweden-central-and-italy-north/) |
 | 2026-10-07 | [Agent Framework .NET 1.24.0](https://deployedbyai.com/log/3d440b478355/agent-framework-net-1-24-0/?k=repo) | Stabilizes Anthropic agent package and adds fixes for session state, search memory, and request messages. | [Microsoft, Agent Framework .NET 1.24.0](https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.24.0) |
+| 2026-10-07 | [MAI Code 1.1 Flash](https://deployedbyai.com/log/6f13dfbfa75a/mai-code-1-1-flash/?k=repo) | Microsoft AI developed a local version of MAI Code 1.1 Flash, a 137 billion total and 6.8 billion active parameter mixture-of-experts model, with the quantized on-device version coming in at 53GB, an 80% reduction in size, and scoring 70.80% on SWE-Bench Verified. | [Microsoft, Bringing local models and sandboxed tools to Windows and GitHub Copilot](https://commandline.microsoft.com/local-models-sandboxed-tools-github-windows/) |
 | 2026-10-06 | [Canvas authoring plugin](https://deployedbyai.com/log/be620070f529/canvas-authoring-plugin/?k=repo) | Canvas authoring plugin for Copilot is available in the Awesome Copilot marketplace to generate Azure canvas projects. | [Microsoft, Canvas authoring plugin](https://devblogs.microsoft.com/blog/build-azure-canvases-with-canvas-authoring/) |
 | 2026-10-02 | [ONNX Runtime v1.28.3](https://deployedbyai.com/log/7896fa86f4a0/onnx-runtime-v1-28-3/?k=repo) | Patch release with memory-safety, model-validation, plugin execution, and packaging fixes. | [Microsoft, ONNX Runtime v1.28.3](https://github.com/microsoft/onnxruntime/releases/tag/v1.28.3) |
+| 2026-10-01 | [MAI-Transcribe-2-Streaming](https://deployedbyai.com/log/eeea1807fe32/mai-transcribe-2-streaming/?k=repo) | Microsoft launched MAI-Transcribe-2-Streaming, which debuts at no. 1 on Artificial Analysis, alongside MAI-Voice-2.1 and MAI-Voice-2.1-Flash for speech generation. | [Microsoft, Our first streaming transcription model debuts at no. 1 on Artificial Analysis](https://microsoft.ai/news/our-first-streaming-transcription-model/) |
 
 ## September 2026
 
@@ -76,12 +78,3 @@ The same rows are on [the Microsoft page of the record](https://deployedbyai.com
 | 2026-09-29 | [Visual Studio BYOM](https://deployedbyai.com/log/8e38e4f072c4/visual-studio-byom/?k=repo) | Bring Your Own Model is available in preview and enabled by default across Community, Professional, and Enterprise SKUs. | [Microsoft, Visual Studio BYOM](https://devblogs.microsoft.com/visualstudio/visual-studio-september-update-power-your-workflow-with-your-model/) |
 | 2026-09-28 | [Blazor AI components](https://deployedbyai.com/log/6329fe2aacd9/blazor-ai-components/?k=repo) | Experimental Blazor AI components for agentic UI, available as a prerelease package with .NET 11 RC1 SDK. | [Microsoft, Blazor AI components](https://devblogs.microsoft.com/dotnet/build-agentic-ui-blazor/) |
 | 2026-09-28 | [playwright-mcp v0.0.83](https://deployedbyai.com/log/027587b3f1d9/playwright-mcp-v0-0-83/?k=repo) | Bug fixes for browser\_find, browser\_navigate, browser\_reload, and download handling. | [Microsoft, playwright-mcp v0.0.83](https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.83) |
-
-## Placed by their edition
-
-2 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
-
-| Edition | Row | What shipped | Source |
-|---|---|---|---|
-| Edition 55, 2026-10-10 | [MAI Code 1.1 Flash](https://deployedbyai.com/log/6f13dfbfa75a/mai-code-1-1-flash/?k=repo) | Microsoft AI developed a local version of MAI Code 1.1 Flash, a 137 billion total and 6.8 billion active parameter mixture-of-experts model, with the quantized on-device version coming in at 53GB, an 80% reduction in size, and scoring 70.80% on SWE-Bench Verified. | [Microsoft, Bringing local models and sandboxed tools to Windows and GitHub Copilot](https://commandline.microsoft.com/local-models-sandboxed-tools-github-windows/) |
-| Edition 54, 2026-10-03 | [MAI-Transcribe-2-Streaming](https://deployedbyai.com/log/eeea1807fe32/mai-transcribe-2-streaming/?k=repo) | Microsoft launched MAI-Transcribe-2-Streaming, which debuts at no. 1 on Artificial Analysis, alongside MAI-Voice-2.1 and MAI-Voice-2.1-Flash for speech generation. | [Microsoft, Our first streaming transcription model debuts at no. 1 on Artificial Analysis](https://microsoft.ai/news/our-first-streaming-transcription-model/) |

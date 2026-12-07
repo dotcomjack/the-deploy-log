@@ -1,6 +1,6 @@
 # Google DeepMind in The Deploy Log
 
-39 rows in The Deploy Log are filed under Google DeepMind. 13 carry a publisher's date, from October 25, 2025 to December 1, 2026, and 26 are placed by their edition.
+39 rows in The Deploy Log are filed under Google DeepMind. 14 carry a publisher's date, from October 25, 2025 to December 1, 2026, and 25 are placed by their edition.
 
 The same rows are on [the Google DeepMind page of the record](https://deployedbyai.com/log/company/c98c3052b742/google-deepmind/?k=repo).
 
@@ -30,6 +30,7 @@ The same rows are on [the Google DeepMind page of the record](https://deployedby
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-08-13 | [Gemini 3.7 Flash](https://deployedbyai.com/log/29a45d5f5000/gemini-3-7-flash/?k=repo) | Gemini 3.7 Flash is available at <span>$</span>0.75 per 1M input tokens and <span>$</span>3.75 per 1M output tokens through the end of the year, half the original 3.6 Flash cost per million tokens. | [Google DeepMind, Introducing Gemini 3.7 Flash](https://deepmind.google/blog/introducing-gemini-3-7-flash/) |
 | 2026-08-12 | [SL2T sign language model](https://deployedbyai.com/log/d4c61057007c/sl2t-sign-language-model/?k=repo) | Google DeepMind introduced SL2T, a sign-language-to-text model powering sign-to-text dictation in Gboard and Live Transcribe on Pixel 11, starting with ASL to English. | [Google DeepMind, Putting sign language AI into users’ hands](https://deepmind.google/blog/putting-sign-language-ai-into-users-hands/) |
 
 ## June 2026
@@ -59,12 +60,11 @@ The same rows are on [the Google DeepMind page of the record](https://deployedby
 
 ## Placed by their edition
 
-26 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
+25 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
 
 | Edition | Row | What shipped | Source |
 |---|---|---|---|
 | Edition 50, 2026-09-05 | [WeatherNext 3](https://deployedbyai.com/log/41cf5d9cb158/weathernext-3/?k=repo) | WeatherNext 3 generates hourly forecasts at 5-kilometer resolution, five times sharper than WeatherNext 2, and is integrated across Google Search, Gemini app, Google Maps, Google Maps Platform Weather API, and Google Earth Engine starting today. | [Google DeepMind, Introducing WeatherNext 3, our most advanced and accurate global weather AI model](https://deepmind.google/blog/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model/) |
-| Edition 47, 2026-08-15 | [Gemini 3.7 Flash](https://deployedbyai.com/log/29a45d5f5000/gemini-3-7-flash/?k=repo) | Gemini 3.7 Flash is available at <span>$</span>0.75 per 1M input tokens and <span>$</span>3.75 per 1M output tokens through the end of the year, half the original 3.6 Flash cost per million tokens. | [Google DeepMind, Introducing Gemini 3.7 Flash](https://deepmind.google/blog/introducing-gemini-3-7-flash/) |
 | Edition 45, 2026-08-01 | [Gemini Robotics ER 2](https://deployedbyai.com/log/62ccf9cdd30f/gemini-robotics-er-2/?k=repo) | Gemini Robotics ER 2 is now publicly available via the Gemini API, Google AI Studio, and in private preview on Gemini Enterprise Agent Platform, with 57.4% accuracy on progress classification and 91.3% accuracy with 0.96s mean absolute distance on moment-finding. | [Google DeepMind, Introducing Gemini Robotics ER 2](https://deepmind.google/blog/gemini-robotics-er-2-powering-robotics-with-video-understanding-task-orchestration-and-multi-robot-collaboration/) |
 | Edition 41, 2026-07-04 | [Nano Banana 2 Lite](https://deployedbyai.com/log/7a14ea62d73b/nano-banana-2-lite/?k=repo) | Nano Banana 2 Lite delivers text-to-image outputs in 4 seconds at $0.034 per 1K image, and is available today in Google AI Studio, Gemini API, and Gemini Enterprise Agent Platform. | [Google DeepMind, Start building with Nano Banana 2 Lite and Gemini Omni Flash](https://deepmind.google/blog/start-building-with-nano-banana-2-lite-and-gemini-omni-flash/) |
 | Edition 38, 2026-06-13 | [Gemma 4 12B](https://deployedbyai.com/log/a4dc959628b1/gemma-4-12b/?k=repo) | Gemma 4 12B is an encoder-free multimodal model that runs locally with 16GB of VRAM or unified memory, and Gemma 4 models have crossed 150 million downloads. | [Google DeepMind, Introducing Gemma 4 12B: a unified, encoder-free multimodal model](https://deepmind.google/blog/introducing-gemma-4-12b-a-unified-encoder-free-multimodal-model/) |

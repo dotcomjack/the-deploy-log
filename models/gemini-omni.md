@@ -1,20 +1,20 @@
 # Gemini Omni
 
-6 rows in The Deploy Log from 5 companies name Gemini Omni. 5 carry a publisher's date, from September 23, 2026 to November 5, 2026, and 1 is placed by its edition.
+6 rows in The Deploy Log from 5 companies name Gemini Omni. Every one carries a publisher's date, from September 23, 2026 to November 5, 2026.
 
 The same rows are on [the Gemini Omni page of the record](https://deployedbyai.com/log/model/ab874304d6f3/gemini-omni/?k=repo).
 
 ## Companies with rows naming it
 
-A company is listed when one of its rows names the model, and each row says what shipped. First listed is the earliest publisher's date among the company's rows here that has come in New York; a company whose rows carry none is listed by the earliest edition that carried one, which is not the day it shipped.
+A company is listed when one of its rows names the model, and each row says what shipped. First listed is the earliest publisher's date among the company's rows here that has come in New York.
 
 | Company | First listed | Rows |
 |---|---|---:|
+| [Google](../companies/google.md) | 2026-09-23 | 1 |
 | [Google Workspace](../companies/google-workspace.md) | 2026-09-23 | 1 |
 | [OpenRouter](../companies/openrouter.md) | 2026-11-04 | 2 |
 | [Google DeepMind](../companies/google-deepmind.md) | 2026-11-05 | 1 |
 | [Vercel](../companies/vercel.md) | 2026-11-05 | 1 |
-| [Google](../companies/google.md) | Edition 53, 2026-09-26 | 1 |
 
 ## November 2026
 
@@ -29,12 +29,5 @@ A company is listed when one of its rows names the model, and each row says what
 
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
+| 2026-09-23 | [Google](../companies/google.md) | [Gemini Omni in Vids](https://deployedbyai.com/log/39618fdc9c59/gemini-omni-in-vids/?k=repo) | Google Vids now lets anyone with a Google or Google Workspace account generate 1080p HD videos at no cost using Gemini Omni 1.1 Flash, with scene extension, exact clip durations, and upscaling of existing AI clips. | [Google, Anyone can make stunning HD videos with Gemini Omni in Google Vids](https://blog.google/products-and-platforms/products/workspace/gemini-omni-in-google-vids/) |
 | 2026-09-23 | [Google Workspace](../companies/google-workspace.md) | [Gemini Omni 1.1 Flash in Vids](https://deployedbyai.com/log/9246fb9d6fce/gemini-omni-1-1-flash-in-vids/?k=repo) | Gemini Omni 1.1 Flash is now in Google Vids with 1080p generation and upscaling, rolling out starting September 23, 2026. | [Google Workspace, Gemini Omni 1.1 Flash in Vids](http://workspaceupdates.googleblog.com/2026/09/gemini-omni-11-flash-now-in-vids-with-improved-extension-quality-1080p-and-duration-control.html) |
-
-## Placed by their edition
-
-1 row carries no publisher's date in the record and is listed by the date of the edition that carried it, which is not the day it shipped.
-
-| Edition | Company | Row | What shipped | Source |
-|---|---|---|---|---|
-| Edition 53, 2026-09-26 | [Google](../companies/google.md) | [Gemini Omni in Vids](https://deployedbyai.com/log/39618fdc9c59/gemini-omni-in-vids/?k=repo) | Google Vids now lets anyone with a Google or Google Workspace account generate 1080p HD videos at no cost using Gemini Omni 1.1 Flash, with scene extension, exact clip durations, and upscaling of existing AI clips. | [Google, Anyone can make stunning HD videos with Gemini Omni in Google Vids](https://blog.google/products-and-platforms/products/workspace/gemini-omni-in-google-vids/) |

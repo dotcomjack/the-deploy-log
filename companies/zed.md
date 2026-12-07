@@ -1,6 +1,6 @@
 # Zed in The Deploy Log
 
-7 rows in The Deploy Log are filed under Zed. 4 carry a publisher's date, from November 18, 2026 to December 2, 2026, and 3 are placed by their edition.
+7 rows in The Deploy Log are filed under Zed. Every one carries a publisher's date, from September 2, 2026 to December 2, 2026.
 
 The same rows are on [the Zed page of the record](https://deployedbyai.com/log/company/0a5dec84a039/zed/?k=repo).
 
@@ -18,12 +18,10 @@ The same rows are on [the Zed page of the record](https://deployedbyai.com/log/c
 | 2026-11-20 | [Zed v1.29.3](https://deployedbyai.com/log/856eeda78abc/zed-v1-29-3/?k=repo) | Zed v1.29.3 fixes prompt caching for reusable OpenAI system instructions on GPT-6.2 and later, and fixes Text Finder showing stale results. | [Zed, Zed v1.29.3](https://github.com/zed-industries/zed/releases/tag/v1.29.3) |
 | 2026-11-18 | [Zed v1.29.1](https://deployedbyai.com/log/0a5bcdcf9345/zed-v1-29-1/?k=repo) | Zed v1.29.1 adds support for Claude Fable 5.2 and Claude Mythos 5.2 for Anthropic BYOK users. | [Zed, Zed v1.29.1](https://github.com/zed-industries/zed/releases/tag/v1.29.1) |
 
-## Placed by their edition
+## September 2026
 
-3 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
-
-| Edition | Row | What shipped | Source |
+| Date | Row | What shipped | Source |
 |---|---|---|---|
-| Edition 53, 2026-09-26 | [Zed v1.21.0](https://deployedbyai.com/log/4e8dc6433a54/zed-v1-21-0/?k=repo) | Zed v1.21.0 adds BYOK support for Claude Opus 5.5 with an Anthropic API key and GPT-6 Astra, Sol, and Luna with an OpenAI API key. | [Zed, v1.21.0](https://github.com/zed-industries/zed/releases/tag/v1.21.0) |
-| Edition 52, 2026-09-19 | [Zed v1.20.2](https://deployedbyai.com/log/f50979ffc29b/zed-v1-20-2/?k=repo) | Zed v1.20.2 fixed payment errors from non-Zed model providers incorrectly prompting users to upgrade to Zed Pro, and fixed different snippet extensions for the same language canceling each other. | [Zed, v1.20.2](https://github.com/zed-industries/zed/releases/tag/v1.20.2) |
-| Edition 50, 2026-09-05 | [Zed v1.18.0](https://deployedbyai.com/log/e031e7d1cfcf/zed-v1-18-0/?k=repo) | Zed v1.18.0 adds support for GPT-5.6's 1M-token context window on Amazon Bedrock, Gemini 3.5 Flash-Lite, Grok 4.5 and Grok 4.6, and inline debugger values for C and C++. | [Zed, v1.18.0](https://github.com/zed-industries/zed/releases/tag/v1.18.0) |
+| 2026-09-23 | [Zed v1.21.0](https://deployedbyai.com/log/4e8dc6433a54/zed-v1-21-0/?k=repo) | Zed v1.21.0 adds BYOK support for Claude Opus 5.5 with an Anthropic API key and GPT-6 Astra, Sol, and Luna with an OpenAI API key. | [Zed, v1.21.0](https://github.com/zed-industries/zed/releases/tag/v1.21.0) |
+| 2026-09-17 | [Zed v1.20.2](https://deployedbyai.com/log/f50979ffc29b/zed-v1-20-2/?k=repo) | Zed v1.20.2 fixed payment errors from non-Zed model providers incorrectly prompting users to upgrade to Zed Pro, and fixed different snippet extensions for the same language canceling each other. | [Zed, v1.20.2](https://github.com/zed-industries/zed/releases/tag/v1.20.2) |
+| 2026-09-02 | [Zed v1.18.0](https://deployedbyai.com/log/e031e7d1cfcf/zed-v1-18-0/?k=repo) | Zed v1.18.0 adds support for GPT-5.6's 1M-token context window on Amazon Bedrock, Gemini 3.5 Flash-Lite, Grok 4.5 and Grok 4.6, and inline debugger values for C and C++. | [Zed, v1.18.0](https://github.com/zed-industries/zed/releases/tag/v1.18.0) |

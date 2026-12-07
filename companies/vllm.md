@@ -1,6 +1,6 @@
 # vLLM in The Deploy Log
 
-9 rows in The Deploy Log are filed under vLLM. 7 carry a publisher's date, from September 22, 2026 to November 22, 2026, and 2 are placed by their edition.
+9 rows in The Deploy Log are filed under vLLM. 8 carry a publisher's date, from September 18, 2026 to November 22, 2026, and 1 is placed by its edition.
 
 The same rows are on [the vLLM page of the record](https://deployedbyai.com/log/company/c69431b9c427/vllm/?k=repo).
 
@@ -25,12 +25,12 @@ The same rows are on [the vLLM page of the record](https://deployedbyai.com/log/
 |---|---|---|---|
 | 2026-09-23 | [vLLM v0.30.1rc0](https://deployedbyai.com/log/9d0dd820a735/vllm-v0-30-1rc0/?k=repo) | vLLM v0.30.1rc0 adds MI355 dense NVFP4 and MoRI kernel mirrors. | [vLLM, vLLM v0.30.1rc0](https://github.com/vllm-project/vllm/releases/tag/v0.30.1rc0) |
 | 2026-09-22 | [vLLM v0.30.0](https://deployedbyai.com/log/75905aa7e59e/vllm-v0-30-0/?k=repo) | vLLM v0.30.0 fixes DeepGEMM CUDA 12.9 release builds. | [vLLM, vLLM v0.30.0](https://github.com/vllm-project/vllm/releases/tag/v0.30.0) |
+| 2026-09-18 | [vLLM v0.30.0rc2](https://deployedbyai.com/log/3bc80132c344/vllm-v0-30-0rc2/?k=repo) | vLLM v0.30.0rc2 tagged a bugfix to avoid receive reports for notification-only requests in NIXL. | [vLLM, v0.30.0rc2](https://github.com/vllm-project/vllm/releases/tag/v0.30.0rc2) |
 
 ## Placed by their edition
 
-2 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
+1 row carries no publisher's date in the record and is listed by the date of the edition that carried it, which is not the day it shipped.
 
 | Edition | Row | What shipped | Source |
 |---|---|---|---|
 | Edition 54, 2026-10-03 | [vLLM v0.31.0](https://deployedbyai.com/log/b130bd19141f/vllm-v0-31-0/?k=repo) | vLLM v0.31.0 adds a Transformers version upper bound in requirements. | [vLLM, v0.31.0: \[Misc\] Add Transformers version upper bound in requirements (#59614)](https://github.com/vllm-project/vllm/releases/tag/v0.31.0) |
-| Edition 52, 2026-09-19 | [vLLM v0.30.0rc2](https://deployedbyai.com/log/3bc80132c344/vllm-v0-30-0rc2/?k=repo) | vLLM v0.30.0rc2 tagged a bugfix to avoid receive reports for notification-only requests in NIXL. | [vLLM, v0.30.0rc2](https://github.com/vllm-project/vllm/releases/tag/v0.30.0rc2) |

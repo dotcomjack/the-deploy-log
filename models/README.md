@@ -55,7 +55,7 @@ The record lists its model pages on [its model index](https://deployedbyai.com/l
 | [DeepSeek-V4-Pro](deepseek-v4-pro.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/f8202526b8a2/deepseek-v4-pro/?k=repo) |
 | [Gemini 3 Flash](gemini-3-flash.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/1f28b3b4d5c1/gemini-3-flash/?k=repo) |
 | [Gemini 3 Pro](gemini-3-pro.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/0e91ba9fba0e/gemini-3-pro/?k=repo) |
-| [Gemini 3.1 Flash Lite](gemini-3-1-flash-lite.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/48c909f40dad/gemini-3-1-flash-lite/?k=repo) |
+| [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/48c909f40dad/gemini-3-1-flash-lite/?k=repo) |
 | [Gemini 3.1 Pro](gemini-3-1-pro.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/ed58247a6944/gemini-3-1-pro/?k=repo) |
 | [Gemini 3.6 Flash](gemini-3-6-flash.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/80adb9e81925/gemini-3-6-flash/?k=repo) |
 | [Gemini 4 Live](gemini-4-live.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/b1999fb3cb48/gemini-4-live/?k=repo) |
