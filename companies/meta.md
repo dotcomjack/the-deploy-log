@@ -1,8 +1,14 @@
 # Meta in The Deploy Log
 
-9 rows in The Deploy Log are filed under Meta. 8 carry a publisher's date, from October 9, 2026 to November 26, 2026, and 1 is placed by its edition.
+10 rows in The Deploy Log are filed under Meta. 9 carry a publisher's date, from October 9, 2026 to December 7, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Meta page of the record](https://deployedbyai.com/log/company/50c5556ca53b/meta/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-07 | [Muse](https://deployedbyai.com/log/ed4504ae9dd4/muse/?k=repo) | Meta's personal AI agent Muse, powered by the Muse Spark model, is now available in the EU, free to use with optional subscription plans for more usage. | [Meta, Muse](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/) |
 
 ## November 2026
 

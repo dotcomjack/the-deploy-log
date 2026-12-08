@@ -1,6 +1,6 @@
 # Vercel in The Deploy Log
 
-363 rows in The Deploy Log are filed under Vercel. 362 carry a publisher's date, from September 15, 2025 to December 4, 2026, and 1 is placed by its edition.
+365 rows in The Deploy Log are filed under Vercel. 364 carry a publisher's date, from September 15, 2025 to December 7, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Vercel page of the record](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Vercel page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-07 | [Workflow SDK rate limits](https://deployedbyai.com/log/fcf5e498736b/workflow-sdk-rate-limits/?k=repo) | experimental\_rateLimit() in workflow 5.8.0 and later lets every run in a project and environment share a key's limit, suspending runs until their slot. | [Vercel, Workflow SDK rate limits](https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits) |
+| 2026-12-07 | [screen-relay](https://deployedbyai.com/log/4dd52798dffc/screen-relay/?k=repo) | screen-relay streams a Vercel Sandbox desktop at 1280x720 60fps to a browser or chat client, with remote control, via Sandbox CLI 4.12.0 or later. | [Vercel, screen-relay](https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client) |
 | 2026-12-04 | [Tinsel Alpha on AI Gateway](https://deployedbyai.com/log/39440b249a1f/tinsel-alpha-on-ai-gateway/?k=repo) | Tinsel Alpha, a small model for coding subtasks and tool calling, is available free on AI Gateway as a stealth preview under the model name stealth/tinsel-alpha. | [Vercel, Tinsel Alpha on AI Gateway](https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway) |
 | 2026-12-04 | [Vercel Drives named snapshots](https://deployedbyai.com/log/b9637057867c/vercel-drives-named-snapshots/?k=repo) | Vercel Drives now supports named read-only snapshots that can be mounted in multiple sandboxes at once or forked into new writable drives, via CLI 68.3.0 and the SDKs. | [Vercel, Vercel Drives named snapshots](https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots) |
 | 2026-12-04 | [Vercel Sandbox arm64](https://deployedbyai.com/log/3c86589e7c00/vercel-sandbox-arm64/?k=repo) | Vercel Sandbox now supports arm64 container images in public beta in the iad1 region, with arm64 builds of the universal, node, python and ubuntu managed images. | [Vercel, Vercel Sandbox arm64](https://vercel.com/changelog/vercel-sandbox-now-supports-arm) |

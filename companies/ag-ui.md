@@ -1,6 +1,6 @@
 # AG-UI in The Deploy Log
 
-4 rows in The Deploy Log are filed under AG-UI. Every one carries a publisher's date, from November 21, 2026 to December 3, 2026.
+5 rows in The Deploy Log are filed under AG-UI. Every one carries a publisher's date, from November 21, 2026 to December 8, 2026.
 
 The same rows are on [the AG-UI page of the record](https://deployedbyai.com/log/company/fe8541e540cc/ag-ui/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the AG-UI page of the record](https://deployedbyai.com/log
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-08 | [ag\_ui\_strands 1.2.0](https://deployedbyai.com/log/3cbe360fb89a/ag-ui-strands-1-2-0/?k=repo) | ag\_ui\_strands 1.2.0 adds StrandsHarnessAgent, which builds one harness per thread via create\_harness and serves it over AG-UI, with approval gates as tool\_call interrupts. | [AG-UI, ag\_ui\_strands 1.2.0](https://github.com/ag-ui-protocol/ag-ui/releases/tag/release%2F2026-12-08) |
 | 2026-12-03 | [AG-UI cloudflare-agents](https://deployedbyai.com/log/6dddc8ebb816/ag-ui-cloudflare-agents/?k=repo) | @ag-ui/cloudflare-agents 0.2.0 adds approvalValues with run.approvalValue(toolCallId), one-at-a-time approval claiming, and records {} initial state; approvals with a value but no schema now return INVALID\_RESUME. | [AG-UI, AG-UI cloudflare-agents](https://github.com/ag-ui-protocol/ag-ui/releases/tag/release%2F2026-12-03) |
 | 2026-12-01 | [AG-UI ADK run guidance](https://deployedbyai.com/log/abd6e4de93bc/ag-ui-adk-run-guidance/?k=repo) | ag\_ui\_adk 0.15.0 adds OpenBot run guidance v1 for standalone Python ADK agents, giving authorized callers role and tool guidance on each model request, enabled by default in the FastAPI example. | [AG-UI, AG-UI ADK run guidance](https://github.com/ag-ui-protocol/ag-ui/releases/tag/release%2F2026-12-01) |
 

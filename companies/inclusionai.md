@@ -1,6 +1,6 @@
 # inclusionAI in The Deploy Log
 
-18 rows in The Deploy Log are filed under inclusionAI. Every one carries a publisher's date, from October 13, 2026 to December 1, 2026.
+19 rows in The Deploy Log are filed under inclusionAI. Every one carries a publisher's date, from October 13, 2026 to December 6, 2026.
 
 The same rows are on [the inclusionAI page of the record](https://deployedbyai.com/log/company/0bf2ab34cf07/inclusionai/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the inclusionAI page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-06 | [Ling-3.2-flash](https://deployedbyai.com/log/5d04d1aef2f1/ling-3-2-flash/?k=repo) | Ling-3.2-flash, a 560B-total/25B-active multimodal MoE with 1M-token context, is released on Hugging Face with SGLang inference recipes. | [inclusionAI, Ling-3.2-flash](https://huggingface.co/inclusionAI/Ling-3.2-flash) |
 | 2026-12-01 | [Qwen3.8-27B-UBTree-B16](https://deployedbyai.com/log/16e5101790b7/qwen3-8-27b-ubtree-b16/?k=repo) | A 1.842B-parameter BF16 draft checkpoint with a five-layer backbone and bigram selector, served with SGLang at a 32-node tree budget and 16K context. | [inclusionAI, Qwen3.8-27B-UBTree-B16](https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree) |
 | 2026-12-01 | [SingVL\_S1\_27B](https://deployedbyai.com/log/7ce0340d7b35/singvl-s1-27b/?k=repo) | SingVL\_S1\_27B, a 27B multimodal decision model built on Qwen3.5-27B that scores candidate labels over text or up to four images, is released with a downloadable inference adapter. | [inclusionAI, SingVL\_S1\_27B](https://huggingface.co/inclusionAI/SingVL_S1_27B) |
 

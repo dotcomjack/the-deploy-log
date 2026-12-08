@@ -1,6 +1,6 @@
 # LangChain in The Deploy Log
 
-157 rows in The Deploy Log are filed under LangChain. Every one carries a publisher's date, from September 18, 2026 to December 6, 2026.
+159 rows in The Deploy Log are filed under LangChain. Every one carries a publisher's date, from September 18, 2026 to December 7, 2026.
 
 The same rows are on [the LangChain page of the record](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the LangChain page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-07 | [deepagents-code 0.2.18](https://deployedbyai.com/log/24271d0675ad/deepagents-code-0-2-18/?k=repo) | deepagents-code 0.2.18 adds live installation progress during startup auto-updates, shows provider refusals instead of empty turns, and bumps genai-prices to 0.3. | [LangChain, deepagents-code 0.2.18](https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.18) |
+| 2026-12-07 | [langgraph-cli 0.5.0](https://deployedbyai.com/log/153bfa908fa1/langgraph-cli-0-5-0/?k=repo) | langgraph-cli 0.5.0 drops Python 3.10 support and bumps dependencies including filelock, minimatch and cross-spawn. | [LangChain, langgraph-cli 0.5.0](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.0) |
 | 2026-12-06 | [deepagents 0.7.46](https://deployedbyai.com/log/f2b1e74b2b97/deepagents-0-7-46/?k=repo) | deepagents 0.7.46 fixes main-stack middleware exclusion handling for subagents, validates shared middleware exclusions once, and raises langchain-anthropic, langchain-core and langsmith minimums. | [LangChain, deepagents 0.7.46](https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.46) |
 | 2026-12-06 | [deepagents-code 0.2.17](https://deployedbyai.com/log/b8e51cc3fb50/deepagents-code-0-2-17/?k=repo) | deepagents-code 0.2.17 stops waiting on MCP discovery at startup, discovers each server once, and bumps deepagents to 0.7.46. | [LangChain, deepagents-code 0.2.17](https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.17) |
 | 2026-12-06 | [langchain-core 1.9.2](https://deployedbyai.com/log/23cf3d7352f2/langchain-core-1-9-2/?k=repo) | langchain-core 1.9.2 ends chat model runs when ainvoke is cancelled and fixes the abatch cancellation test. | [LangChain, langchain-core 1.9.2](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2) |

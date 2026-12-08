@@ -1,6 +1,6 @@
 # Google Cloud in The Deploy Log
 
-105 rows in The Deploy Log are filed under Google Cloud. Every one carries a publisher's date, from September 17, 2026 to December 4, 2026.
+106 rows in The Deploy Log are filed under Google Cloud. Every one carries a publisher's date, from September 17, 2026 to December 7, 2026.
 
 The same rows are on [the Google Cloud page of the record](https://deployedbyai.com/log/company/0cea73712411/google-cloud/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Google Cloud page of the record](https://deployedbyai.
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-07 | [Gemini Enterprise dev tools dashboard](https://deployedbyai.com/log/ed9dd23b2b0b/gemini-enterprise-dev-tools-dashboard/?k=repo) | The Developer tools metrics dashboard in Gemini Enterprise is GA with three tabs covering adoption, token and cost attribution, and per-user activity, the last in preview. | [Google Cloud, Gemini Enterprise dev tools dashboard](https://docs.cloud.google.com/release-notes#December_07_2026) |
 | 2026-12-04 | [Gemini Enterprise data stores](https://deployedbyai.com/log/9de0bff292ad/gemini-enterprise-data-stores/?k=repo) | Bitly, CourtListener and Notion third-party data stores are generally available in Gemini Enterprise. | [Google Cloud, Gemini Enterprise data stores](https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_04_2026) |
 | 2026-12-02 | [API Gateway agent skills](https://deployedbyai.com/log/6553cc4bcfc8/api-gateway-agent-skills/?k=repo) | Four API Gateway agent skills are available in the public google/skills repository, covering OpenAPI authoring, backend security and rate limiting, MCP server exposure (Preview), and troubleshooting. | [Google Cloud, API Gateway agent skills](https://docs.cloud.google.com/release-notes#December_02_2026) |
 | 2026-12-02 | [Gemini 4 in AlphaEvolve](https://deployedbyai.com/log/443f91649135/gemini-4-in-alphaevolve/?k=repo) | Gemini 4 Carbon and Gemini 4 Neon are available in AlphaEvolve, per the Gemini Enterprise release notes. | [Google Cloud, Gemini 4 in AlphaEvolve](https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_02_2026) |

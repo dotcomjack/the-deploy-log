@@ -1,6 +1,6 @@
 # Microsoft Azure in The Deploy Log
 
-50 rows in The Deploy Log are filed under Microsoft Azure. Every one carries a publisher's date, from September 21, 2026 to December 2, 2026.
+51 rows in The Deploy Log are filed under Microsoft Azure. Every one carries a publisher's date, from September 21, 2026 to December 7, 2026.
 
 The same rows are on [the Microsoft Azure page of the record](https://deployedbyai.com/log/company/1d25b33b529f/microsoft-azure/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Microsoft Azure page of the record](https://deployedby
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-07 | [Azure Speech LLM 11-2026](https://deployedbyai.com/log/5acc9e6278ab/azure-speech-llm-11-2026/?k=repo) | Azure Speech LLM 11-2026 supports 103 languages across 166 locales, up from 50 languages, and rolls out automatically with no code changes. | [Microsoft Azure, Azure Speech LLM 11-2026](https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/) |
 | 2026-12-02 | [Intelligent Terminal v0.3.33](https://deployedbyai.com/log/0a1c1efa76fd/intelligent-terminal-v0-3-33/?k=repo) | Intelligent Terminal v0.3.33 adds OSC 7501 live agent status reporting, native profiles for custom agents, and directional pane splits, available from the Microsoft Store and winget. | [Microsoft Azure, Intelligent Terminal v0.3.33](https://devblogs.microsoft.com/commandline/intelligent-terminal-v0-3-33-quality-improvements-across-agents-sidebar-and-sessions/) |
 | 2026-12-01 | [Azure AI Projects 2.10.0 Python](https://deployedbyai.com/log/c67cf6ed8587/azure-ai-projects-2-10-0-python/?k=repo) | AI Projects 2.10.0 for Python adds optional soundscapes for Voice Agents, input-transcript profanity filtering, and Azure Speech streaming transcription for cascaded text-model conversations. | [Microsoft Azure, Azure AI Projects 2.10.0 Python](https://devblogs.microsoft.com/azure-sdk/azure-sdk-release-november-2026/) |
 

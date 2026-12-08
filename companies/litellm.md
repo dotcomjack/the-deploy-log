@@ -1,6 +1,6 @@
 # LiteLLM in The Deploy Log
 
-60 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to December 5, 2026.
+62 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to December 7, 2026.
 
 The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/log/company/e6e88af05f6d/litellm/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-07 | [LiteLLM 1.108.27 LTS](https://deployedbyai.com/log/d7c64fd615e8/litellm-1-108-27-lts/?k=repo) | LiteLLM v1.108.27 LTS patch release with Gemini thought-signature token counting, custom deployment pricing, Vertex batch error surfacing, and Anthropic thinking-block fixes. | [LiteLLM, LiteLLM 1.108.27 LTS](https://github.com/BerriAI/litellm/releases/tag/v1.108.27) |
+| 2026-12-07 | [LiteLLM v1.112.3](https://deployedbyai.com/log/9596a982b086/litellm-v1-112-3/?k=repo) | LiteLLM v1.112.3 ships a libpq verify-ca chain-only check fix, capped concurrent spend deliveries, and a Wolfi base image refresh for OpenSSL 4.0.4. | [LiteLLM, LiteLLM v1.112.3](https://github.com/BerriAI/litellm/releases/tag/v1.112.3) |
 | 2026-12-05 | [LiteLLM 1.108.26 LTS](https://deployedbyai.com/log/694a578e6c7d/litellm-1-108-26-lts/?k=repo) | LiteLLM 1.108.26 LTS ships 7 PRs, 5 fixes and 1 change, including AWS Bedrock service-tier billing and Gemini batch json\_schema fixes, on the lts image tag. | [LiteLLM, LiteLLM 1.108.26 LTS](https://github.com/BerriAI/litellm/releases/tag/v1.108.26) |
 | 2026-12-04 | [LiteLLM 1.108.25 LTS](https://deployedbyai.com/log/721c7fbe394a/litellm-1-108-25-lts/?k=repo) | LiteLLM 1.108.25 LTS adds a CLI to link a GitHub Copilot account and fixes Copilot login, ollama\_chat tool replay, /v1/responses and streamed cost tracking. | [LiteLLM, LiteLLM 1.108.25 LTS](https://github.com/BerriAI/litellm/releases/tag/v1.108.25) |
 | 2026-12-04 | [LiteLLM v1.112.2](https://deployedbyai.com/log/7fece7fd3afc/litellm-v1-112-2/?k=repo) | LiteLLM v1.112.2 fixes PgBouncer key auth and read-only-root startup, and requires GEMINI\_API\_BASE on the proxy for /v1beta/agents. | [LiteLLM, LiteLLM v1.112.2](https://github.com/BerriAI/litellm/releases/tag/v1.112.2) |

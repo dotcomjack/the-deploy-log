@@ -1,6 +1,6 @@
 # Agno in The Deploy Log
 
-13 rows in The Deploy Log are filed under Agno. Every one carries a publisher's date, from October 1, 2026 to December 2, 2026.
+14 rows in The Deploy Log are filed under Agno. Every one carries a publisher's date, from October 1, 2026 to December 7, 2026.
 
 The same rows are on [the Agno page of the record](https://deployedbyai.com/log/company/18c156da0579/agno/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Agno page of the record](https://deployedbyai.com/log/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-07 | [Agno v3.3.1](https://deployedbyai.com/log/5a0823bb4fa1/agno-v3-3-1/?k=repo) | Agno v3.3.1 adds MCP elicitation handlers, opt-in MCP Tasks with timeouts, AgentOS MCP sign-in and proactive Super Agent decisions. | [Agno, Agno v3.3.1](https://github.com/agno-agi/agno/releases/tag/v3.3.1) |
 | 2026-12-02 | [Agno v3.3.0](https://deployedbyai.com/log/19a2cba7a9ce/agno-v3-3-0/?k=repo) | Agno v3.3.0 renames Company Product to Goal, changes authorization scope semantics, and requires running MigrationManager(db).up() before serving Company. | [Agno, Agno v3.3.0](https://github.com/agno-agi/agno/releases/tag/v3.3.0) |
 
 ## November 2026

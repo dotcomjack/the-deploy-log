@@ -1,6 +1,6 @@
 # Databricks in The Deploy Log
 
-110 rows in The Deploy Log are filed under Databricks. Every one carries a publisher's date, from September 22, 2026 to December 3, 2026.
+112 rows in The Deploy Log are filed under Databricks. Every one carries a publisher's date, from September 22, 2026 to December 7, 2026.
 
 The same rows are on [the Databricks page of the record](https://deployedbyai.com/log/company/9def70023d9f/databricks/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Databricks page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-07 | [Databricks Vector Optimization](https://deployedbyai.com/log/d575b91ee733/databricks-vector-optimization/?k=repo) | Databricks announced the Beta of Vector Optimization, which adds a vector index to accelerate approximate nearest-neighbor searches for NEAREST BY batch vector search on lakehouse data in open table formats. | [Databricks, Databricks Vector Optimization](https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization) |
+| 2026-12-07 | [Genie web search](https://deployedbyai.com/log/f400dba19bc5/genie-web-search/?k=repo) | Web search in Genie Code and Genie One is generally available, rolling out to eligible workspaces and on by default. | [Databricks, Genie web search](https://docs.databricks.com/aws/en/release-notes/product/2026/december#web-search-in-genie-code-and-genie-one-is-now-generally-available) |
 | 2026-12-03 | [Copilot on Unity Gateway](https://deployedbyai.com/log/4bc9c5916af8/copilot-on-unity-gateway/?k=repo) | Unity Gateway now accepts a bring-your-own GitHub Copilot subscription and lets the Copilot app connect to governed models, MCP tools and skills. | [Databricks, Copilot on Unity Gateway](https://docs.databricks.com/aws/en/release-notes/product/2026/december#use-github-copilot-subscriptions-and-the-copilot-app-with-unity-gateway) |
 | 2026-12-03 | [Genie Slack/Teams notifications](https://deployedbyai.com/log/d1749013d2a5/genie-slack-teams-notifications/?k=repo) | Slack and Microsoft Teams notification destinations using the Databricks Genie app are generally available, with admins connecting the app and choosing a channel. | [Databricks, Genie Slack/Teams notifications](https://docs.databricks.com/aws/en/release-notes/product/2026/december#slack-and-microsoft-teams-genie-app-notification-destinations-are-generally-available) |
 | 2026-12-02 | [1xRTX6000 on AI Runtime](https://deployedbyai.com/log/f7f86de39c4b/1xrtx6000-on-ai-runtime/?k=repo) | AI Runtime now supports the 1xRTX6000 accelerator, a single NVIDIA RTX PRO 6000 GPU with 96 GB of GPU memory, selectable in notebooks, workload YAML, and bundle tasks. | [Databricks, 1xRTX6000 on AI Runtime](https://docs.databricks.com/aws/en/release-notes/product/2026/december#rtx-pro-6000-gpus-are-generally-available-on-ai-runtime) |

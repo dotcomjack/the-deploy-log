@@ -1,6 +1,6 @@
 # Docling in The Deploy Log
 
-7 rows in The Deploy Log are filed under Docling. Every one carries a publisher's date, from November 19, 2026 to December 2, 2026.
+8 rows in The Deploy Log are filed under Docling. Every one carries a publisher's date, from November 19, 2026 to December 8, 2026.
 
 The same rows are on [the Docling page of the record](https://deployedbyai.com/log/company/efa988105744/docling/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Docling page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-08 | [Docling v2.157.0](https://deployedbyai.com/log/2a573ff47e25/docling-v2-157-0/?k=repo) | Docling v2.157.0 adds keying of form fields with a trained classifier, a wikitext XML backend, elapsed-time number formats in xlsx, and loading of .docm, .dotx and .dotm files. | [Docling, Docling v2.157.0](https://github.com/docling-project/docling/releases/tag/v2.157.0) |
 | 2026-12-02 | [Docling v2.156.0](https://deployedbyai.com/log/d60c70a02939/docling-v2-156-0/?k=repo) | Docling v2.156.0 makes Granite Docling V2 500m the default VLM preset and decodes it on MLX with its MTP heads. | [Docling, Docling v2.156.0](https://github.com/docling-project/docling/releases/tag/v2.156.0) |
 
 ## November 2026

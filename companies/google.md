@@ -1,6 +1,6 @@
 # Google in The Deploy Log
 
-101 rows in The Deploy Log are filed under Google. 100 carry a publisher's date, from September 23, 2026 to December 4, 2026, and 1 is placed by its edition.
+104 rows in The Deploy Log are filed under Google. 103 carry a publisher's date, from September 23, 2026 to December 7, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Google page of the record](https://deployedbyai.com/log/company/4b181d6cc893/google/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Google page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-07 | [googleapis/java-genai v2.8.0](https://deployedbyai.com/log/2ea6fb21d06c/googleapis-java-genai-v2-8-0/?k=repo) | Java Gen AI SDK 2.8.0 adds ImageConfig.background, ImageConfig.task, Part.image\_metadata, image config and citation fields in the Interactions API, and request-object overloads. | [Google, googleapis/java-genai v2.8.0](https://github.com/googleapis/java-genai/releases/tag/v2.8.0) |
+| 2026-12-07 | [googleapis/js-genai v3.8.0](https://deployedbyai.com/log/d4e38d81da22/googleapis-js-genai-v3-8-0/?k=repo) | js-genai 3.8.0 adds ImageConfig.background, ImageConfig.task and Part.image\_metadata, image config and citation fields on the Interactions API, and default retry of HTTP 529. | [Google, googleapis/js-genai v3.8.0](https://github.com/googleapis/js-genai/releases/tag/v3.8.0) |
+| 2026-12-07 | [googleapis/python-genai v3.8.0](https://deployedbyai.com/log/c19289a7bd4a/googleapis-python-genai-v3-8-0/?k=repo) | python-genai 3.8.0 adds ImageConfig.background, ImageConfig.task and Part.image\_metadata, image config and citation fields on the Interactions API, and default retry of HTTP 529. | [Google, googleapis/python-genai v3.8.0](https://github.com/googleapis/python-genai/releases/tag/v3.8.0) |
 | 2026-12-04 | [mcp-toolbox v1.19.0](https://deployedbyai.com/log/db99ed8f76d9/mcp-toolbox-v1-19-0/?k=repo) | mcp-toolbox 1.19.0 adds an automated triage workflow and fixes config, stdio, and database tool annotation defaults. | [Google, mcp-toolbox v1.19.0](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.19.0) |
 | 2026-12-03 | [Gemini mid-conversation](https://deployedbyai.com/log/d79c0a4c9ae9/gemini-mid-conversation/?k=repo) | The Interactions API lets developers send a system\_input step at any turn to change system instructions or tools while earlier turns stay cached, in public preview across all Gemini 4 models. | [Google, Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) |
 | 2026-12-03 | [google/adk-python v2.16.0](https://deployedbyai.com/log/432fdfba03e3/google-adk-python-v2-16-0/?k=repo) | ADK Python 2.16.0 adds GroundingPlugin, GridSearchAgentOptimizer, GeminiDecisionsClassifier, Markdown skill loading, google-genai 3.x support, and freezes Workflow.retry\_config. | [Google, google/adk-python v2.16.0](https://github.com/google/adk-python/releases/tag/v2.16.0) |

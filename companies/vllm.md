@@ -1,8 +1,15 @@
 # vLLM in The Deploy Log
 
-9 rows in The Deploy Log are filed under vLLM. 8 carry a publisher's date, from September 18, 2026 to November 22, 2026, and 1 is placed by its edition.
+11 rows in The Deploy Log are filed under vLLM. 10 carry a publisher's date, from September 18, 2026 to December 7, 2026, and 1 is placed by its edition.
 
 The same rows are on [the vLLM page of the record](https://deployedbyai.com/log/company/c69431b9c427/vllm/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-07 | [vLLM Ascend v0.30.0.post2](https://deployedbyai.com/log/81bab5892206/vllm-ascend-v0-30-0-post2/?k=repo) | First post release of vLLM Ascend v0.30.0 with KV Pool correctness fixes, A5 UBX and PCIe Dockerfiles, native packed MXFP4 checkpoints, and KV Pool dependencies moved to 1.3.1. | [vLLM, vLLM Ascend v0.30.0.post2](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.30.0.post2) |
+| 2026-12-07 | [vLLM v0.35.0](https://deployedbyai.com/log/344007d6a980/vllm-v0-35-0/?k=repo) | vLLM v0.35.0 ships 1709 commits from 571 contributors, adding Kimi K3.1 Pro, Tencent HY4, Inkling 2, Nemotron and DeepSeek-V4.1 support, with Python 3.14, CUDA 13.2.1 and ROCm 10.1 defaults. | [vLLM, vLLM v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) |
 
 ## November 2026
 
