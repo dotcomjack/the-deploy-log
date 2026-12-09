@@ -1,6 +1,6 @@
 # Cloudflare in The Deploy Log
 
-90 rows in The Deploy Log are filed under Cloudflare. Every one carries a publisher's date, from August 13, 2026 to December 4, 2026.
+95 rows in The Deploy Log are filed under Cloudflare. Every one carries a publisher's date, from August 13, 2026 to December 8, 2026.
 
 The same rows are on [the Cloudflare page of the record](https://deployedbyai.com/log/company/a248aed96312/cloudflare/?k=repo).
 
@@ -8,6 +8,11 @@ The same rows are on [the Cloudflare page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-08 | [@cloudflare/ai-chat 0.12.5](https://deployedbyai.com/log/e1e460c6c7f5/cloudflare-ai-chat-0-12-5/?k=repo) | ai-chat 0.12.5 makes useAgentChat run a client tool that needs approval once the user approves it, in the approving tab, continuing the reply once with its result. | [Cloudflare, @cloudflare/ai-chat 0.12.5](https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fai-chat%400.12.5) |
+| 2026-12-08 | [@cloudflare/think 0.25.1](https://deployedbyai.com/log/d49764b7d35b/cloudflare-think-0-25-1/?k=repo) | Think 0.25.1 fixes beforeTurn tools, restores earlier turn steps to tool hooks, keeps evicted media and fetched files in their own folders, and requires agents &gt;=0.35.1. | [Cloudflare, @cloudflare/think 0.25.1](https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fthink%400.25.1) |
+| 2026-12-08 | [Agents SDK v0.35.1](https://deployedbyai.com/log/3048f26d545f/agents-sdk-v0-35-1/?k=repo) | Agents SDK v0.35.1 runs PiHarness on Pi 1.8 and the OpenCode harness on OpenCode 2.4, requiring agents 0.35.1 with pi-durable, pi-ai, pi-schema and chord at \~1.8.0. | [Cloudflare, Agents SDK v0.35.1](https://developers.cloudflare.com/changelog/post/2026-12-08-pi-harness-pi-1-8/) |
+| 2026-12-08 | [Cloudflare Agents 0.35.1](https://deployedbyai.com/log/6bc8eef83eee/cloudflare-agents-0-35-1/?k=repo) | agents@0.35.1 runs Gemini models through agents/models/pi-ai, adds experimental ai.decision() with Clef, and fixes Think beforeTurn tools plus chat recovery and resume bugs. | [Cloudflare, Cloudflare Agents 0.35.1](https://github.com/cloudflare/agents/releases/tag/agents%400.35.1) |
+| 2026-12-08 | [Cloudflare prompt injection model](https://deployedbyai.com/log/b47a17e9fe8d/cloudflare-prompt-injection-model/?k=repo) | Cloudflare deployed an updated prompt injection detection model for AI Security for Apps, with improved detection and changed cf.llm.prompt.injection\_score values. | [Cloudflare, Cloudflare prompt injection model](https://developers.cloudflare.com/changelog/post/2026-12-08-ai-security-for-apps-prompt-injection-detection/) |
 | 2026-12-04 | [AI Gateway policies](https://deployedbyai.com/log/86f9b346fb69/ai-gateway-policies/?k=repo) | AI Gateway policies let admins allow, block, or cap spend per identity and model, with caps resetting hourly to monthly, replacing the now-deprecated spend limits. | [Cloudflare, AI Gateway policies](https://developers.cloudflare.com/changelog/post/2026-12-04-policies/) |
 | 2026-12-04 | [Cloudflare Agents SDK 0.35.0](https://deployedbyai.com/log/e0c6df0afb1e/cloudflare-agents-sdk-0-35-0/?k=repo) | agents@0.35.0 replaces AiSdkHarness with experimental ThinkHarness, renames tasks state fields, raises SQLite row size to 8 MB, and requires upgrading agents, ai-chat and think together. | [Cloudflare, Cloudflare Agents SDK 0.35.0](https://github.com/cloudflare/agents/releases/tag/agents%400.35.0) |
 | 2026-12-04 | [Kitesurf WebMCP updates](https://deployedbyai.com/log/c373030eaaf3/kitesurf-webmcp-updates/?k=repo) | Kitesurf added WebMCP tool events and waitForToolsUntil(), spec-compliant custom element upgrades, CSS filter and backdrop-filter rendering, and now passes 1,574,685 of 1,739,334 Web Platform Tests. | [Cloudflare, Kitesurf WebMCP updates](https://developers.cloudflare.com/changelog/post/2026-12-04-kitesurf-updates/) |

@@ -1,8 +1,14 @@
 # Retool in The Deploy Log
 
-16 rows in The Deploy Log are filed under Retool. Every one carries a publisher's date, from September 30, 2026 to November 23, 2026.
+17 rows in The Deploy Log are filed under Retool. Every one carries a publisher's date, from September 30, 2026 to December 8, 2026.
 
 The same rows are on [the Retool page of the record](https://deployedbyai.com/log/company/07a5ddfe307f/retool/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-08 | [Claude Haiku 5.5 in Retool](https://deployedbyai.com/log/28c0b6085f97/claude-haiku-5-5-in-retool/?k=repo) | Claude Haiku 5.5 is now available in Retool via Anthropic and Amazon Bedrock, usable with AI resource queries and app building. | [Retool, Claude Haiku 5.5 in Retool](https://docs.retool.com/changelog/claude-haiku-5-5) |
 
 ## November 2026
 

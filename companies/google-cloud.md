@@ -1,6 +1,6 @@
 # Google Cloud in The Deploy Log
 
-106 rows in The Deploy Log are filed under Google Cloud. Every one carries a publisher's date, from September 17, 2026 to December 7, 2026.
+109 rows in The Deploy Log are filed under Google Cloud. Every one carries a publisher's date, from September 17, 2026 to December 8, 2026.
 
 The same rows are on [the Google Cloud page of the record](https://deployedbyai.com/log/company/0cea73712411/google-cloud/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Google Cloud page of the record](https://deployedbyai.
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-08 | [Gemini Notebook Studio formats](https://deployedbyai.com/log/2af85bb29ff1/gemini-notebook-studio-formats/?k=repo) | Gemini Notebook for business adds selectable Studio output formats for audio, video, slides, infographics, reports, flashcards and quizzes, starting December 8, 2026 in global and US multi-region, then EU multi-region. | [Google Cloud, Gemini Notebook Studio formats](https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_08_2026) |
+| 2026-12-08 | [Nano Banana 3](https://deployedbyai.com/log/528621adc27f/nano-banana-3/?k=repo) | Nano Banana 3 is generally available in Gemini for business via the API, adding element-level edits, reusable layers, layered SVG with live text, and transparent backgrounds. | [Google Cloud, Nano Banana 3](https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/) |
+| 2026-12-08 | [Nano Banana 3 developer guide](https://deployedbyai.com/log/7e87cbbd4a95/nano-banana-3-developer-guide/?k=repo) | Nano Banana 3 is available to developers via the API and Interactions API as gemini-nano-banana-3, generating at 1K and 2K and upscaling to 2K, 4K or 8K. | [Google Cloud, Nano Banana 3 developer guide](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3/) |
 | 2026-12-07 | [Gemini Enterprise dev tools dashboard](https://deployedbyai.com/log/ed9dd23b2b0b/gemini-enterprise-dev-tools-dashboard/?k=repo) | The Developer tools metrics dashboard in Gemini Enterprise is GA with three tabs covering adoption, token and cost attribution, and per-user activity, the last in preview. | [Google Cloud, Gemini Enterprise dev tools dashboard](https://docs.cloud.google.com/release-notes#December_07_2026) |
 | 2026-12-04 | [Gemini Enterprise data stores](https://deployedbyai.com/log/9de0bff292ad/gemini-enterprise-data-stores/?k=repo) | Bitly, CourtListener and Notion third-party data stores are generally available in Gemini Enterprise. | [Google Cloud, Gemini Enterprise data stores](https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_04_2026) |
 | 2026-12-02 | [API Gateway agent skills](https://deployedbyai.com/log/6553cc4bcfc8/api-gateway-agent-skills/?k=repo) | Four API Gateway agent skills are available in the public google/skills repository, covering OpenAPI authoring, backend security and rate limiting, MCP server exposure (Preview), and troubleshooting. | [Google Cloud, API Gateway agent skills](https://docs.cloud.google.com/release-notes#December_02_2026) |

@@ -1,6 +1,6 @@
 # OpenAI in The Deploy Log
 
-408 rows in The Deploy Log are filed under OpenAI. 304 carry a publisher's date, from September 25, 2025 to December 7, 2026, and 104 are placed by their edition.
+411 rows in The Deploy Log are filed under OpenAI. 307 carry a publisher's date, from September 25, 2025 to December 8, 2026, and 104 are placed by their edition.
 
 The same rows are on [the OpenAI page of the record](https://deployedbyai.com/log/company/8e31fcb84155/openai/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the OpenAI page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-08 | [Codex CLI 0.175.0](https://deployedbyai.com/log/fdf3075f6efa/codex-cli-0-175-0/?k=repo) | Codex CLI 0.175.0 adds running and resuming Cloud tasks via codex exec --cloud with JSON streaming, full-worktree /diff, and plugin-declared hooks. | [OpenAI, Codex CLI 0.175.0](https://github.com/openai/codex/releases/tag/rust-v0.175.0) |
+| 2026-12-08 | [openai-go v4.4.0](https://deployedbyai.com/log/2bd67bd38ece/openai-go-v4-4-0/?k=repo) | openai-go 4.4.0 adds custom endpoints and storage routing plus moderation controls for image edits, with API doc clarifications and dependency bumps. | [OpenAI, openai-go v4.4.0](https://github.com/openai/openai-go/releases/tag/v4.4.0) |
+| 2026-12-08 | [openai-ruby v1.8.1](https://deployedbyai.com/log/62ad2764ac1d/openai-ruby-v1-8-1/?k=repo) | openai-ruby 1.8.1 fixes the Ruby ChatKit thread deletion example and uses native constants for fixed schema values. | [OpenAI, openai-ruby v1.8.1](https://github.com/openai/openai-ruby/releases/tag/v1.8.1) |
 | 2026-12-07 | [openai-python 3.66.0](https://deployedbyai.com/log/34100307c225/openai-python-3-66-0/?k=repo) | openai-python 3.66.0 adds moderation options to image edits, subagent token usage, cyber access programs on agent sessions, and opt-in websocket connect errors. | [OpenAI, openai-python 3.66.0](https://github.com/openai/openai-python/releases/tag/v3.66.0) |
 | 2026-12-07 | [openai-ruby v1.8.0](https://deployedbyai.com/log/1eff0a1e9acc/openai-ruby-v1-8-0/?k=repo) | openai-ruby 1.8.0 adds moderation options to image edits, subagent token usage, and cyber access programs on agent sessions. | [OpenAI, openai-ruby v1.8.0](https://github.com/openai/openai-ruby/releases/tag/v1.8.0) |
 | 2026-12-06 | [openai-java v5.0.0](https://deployedbyai.com/log/26a9b9052662/openai-java-v5-0-0/?k=repo) | OpenAI Java SDK v5.0.0 ships with breaking API changes, Kotlin 2.3 required, Optional getters, removed Assistants/Threads/Videos/Evals bindings, and a split responses package. | [OpenAI, openai-java v5.0.0](https://github.com/openai/openai-java/releases/tag/v5.0.0) |

@@ -1,6 +1,6 @@
 # GitHub in The Deploy Log
 
-144 rows in The Deploy Log are filed under GitHub. Every one carries a publisher's date, from September 17, 2026 to December 7, 2026.
+145 rows in The Deploy Log are filed under GitHub. Every one carries a publisher's date, from September 17, 2026 to December 8, 2026.
 
 The same rows are on [the GitHub page of the record](https://deployedbyai.com/log/company/057e2e5f0d0b/github/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the GitHub page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-08 | [Copilot CLI 1.0.123](https://deployedbyai.com/log/c1dde8311ec1/copilot-cli-1-0-123/?k=repo) | Copilot CLI v1.0.123 adds opt-in programmatic tool calling in /settings, off by default, and warns when skill information exceeds the prompt budget, adjustable via SKILL\_CHAR\_BUDGET. | [GitHub, Copilot CLI 1.0.123](https://github.com/github/copilot-cli/releases/tag/v1.0.123) |
 | 2026-12-07 | [GitHub Copilot CLI 1.0.122](https://deployedbyai.com/log/655f455030b4/github-copilot-cli-1-0-122/?k=repo) | Copilot CLI 1.0.122 adds workspaceIndependent MCP config, sandbox-enforced allow-all mode and fixes for subagents, /rewind and MCP tool search. | [GitHub, GitHub Copilot CLI 1.0.122](https://github.com/github/copilot-cli/releases/tag/v1.0.122) |
 | 2026-12-04 | [Copilot server-to-server auth](https://deployedbyai.com/log/3775b3fbff0a/copilot-server-to-server-auth/?k=repo) | Server-to-server authentication for the GitHub Copilot SDK is generally available, letting services and agents use short-lived GitHub App installation tokens billed to the organization. | [GitHub, Copilot server-to-server auth](https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/) |
 | 2026-12-04 | [GitHub Copilot CLI 1.0.121](https://deployedbyai.com/log/81568b57e20a/github-copilot-cli-1-0-121/?k=repo) | Copilot CLI 1.0.121 adds a transparentBackground setting, HTTPS ZIP marketplace plugin installs with optional SHA-256 verification, and numerous session, MCP and sandbox fixes. | [GitHub, GitHub Copilot CLI 1.0.121](https://github.com/github/copilot-cli/releases/tag/v1.0.121) |

@@ -1,6 +1,6 @@
 # CopilotKit in The Deploy Log
 
-8 rows in The Deploy Log are filed under CopilotKit. Every one carries a publisher's date, from November 17, 2026 to December 7, 2026.
+9 rows in The Deploy Log are filed under CopilotKit. Every one carries a publisher's date, from November 17, 2026 to December 8, 2026.
 
 The same rows are on [the CopilotKit page of the record](https://deployedbyai.com/log/company/a8c76e2769ad/copilotkit/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the CopilotKit page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-08 | [CopilotKit v1.92.0](https://deployedbyai.com/log/caec44b90f96/copilotkit-v1-92-0/?k=repo) | CopilotKit v1.92.0 requires an explicit cors.origin for credentialed CORS and fixes AG-UI adapter reporting, chunk continuation, Worker channel loading, memory use, and React chat layout. | [CopilotKit, CopilotKit v1.92.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.0) |
 | 2026-12-07 | [CopilotKit Angular 0.7.0](https://deployedbyai.com/log/9d2cb2cfcffc/copilotkit-angular-0-7-0/?k=repo) | Angular apps can now render agent-generated Angular components via provideGenerativeUI with all 69 catalog components, plus MCP Apps fullscreen and model context sharing. | [CopilotKit, CopilotKit Angular 0.7.0](https://github.com/CopilotKit/CopilotKit/releases/tag/angular%2Fv0.7.0) |
 | 2026-12-03 | [CopilotKit Svelte SDK](https://deployedbyai.com/log/104125dc8ca6/copilotkit-svelte-sdk/?k=repo) | First release of @copilotkit/svelte, a Svelte 5 integration for CopilotKit with prebuilt chat UI, frontend tools, tool-call rendering, human-in-the-loop and reactive agent/thread lifecycle, tested against @copilotkit/core 1.87.1. | [CopilotKit, CopilotKit Svelte SDK](https://github.com/CopilotKit/CopilotKit/releases/tag/svelte%2Fv0.1.0) |
 | 2026-12-03 | [CopilotKit Svelte SDK 0.1.1](https://deployedbyai.com/log/7e29c9dd4d90/copilotkit-svelte-sdk-0-1-1/?k=repo) | svelte/v0.1.1 fixes @copilotkit/svelte so it installs and runs from npm and makes CopilotChat share the app's agent. | [CopilotKit, CopilotKit Svelte SDK 0.1.1](https://github.com/CopilotKit/CopilotKit/releases/tag/svelte%2Fv0.1.1) |

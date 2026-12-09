@@ -1,8 +1,14 @@
 # MLflow in The Deploy Log
 
-3 rows in The Deploy Log are filed under MLflow. Every one carries a publisher's date, from October 7, 2026 to October 21, 2026.
+4 rows in The Deploy Log are filed under MLflow. Every one carries a publisher's date, from October 7, 2026 to December 9, 2026.
 
 The same rows are on [the MLflow page of the record](https://deployedbyai.com/log/company/c2fe27b9863b/mlflow/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-09 | [MLflow 3.18.1](https://deployedbyai.com/log/07435263a4be/mlflow-3-18-1/?k=repo) | MLflow 3.18.1 is a patch release adding an experimental inference.batchable argument to log\_model plus security, dependency and bug fixes. | [MLflow, MLflow 3.18.1](https://github.com/mlflow/mlflow/releases/tag/v3.18.1) |
 
 ## October 2026
 

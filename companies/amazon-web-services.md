@@ -1,6 +1,6 @@
 # Amazon Web Services in The Deploy Log
 
-367 rows in The Deploy Log are filed under Amazon Web Services. Every one carries a publisher's date, from September 16, 2026 to December 7, 2026.
+368 rows in The Deploy Log are filed under Amazon Web Services. Every one carries a publisher's date, from September 16, 2026 to December 8, 2026.
 
 The same rows are on [the Amazon Web Services page of the record](https://deployedbyai.com/log/company/7bfc964582ce/amazon-web-services/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Amazon Web Services page of the record](https://deploy
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-08 | [Amazon Connect email extraction](https://deployedbyai.com/log/6a6696cdf83e/amazon-connect-email-extraction/?k=repo) | Amazon Connect Customer's Information Extraction flow block extracts intent, sentiment, language and specified values such as order IDs from customer emails and attachments, available in 9 regions. | [Amazon Web Services, Amazon Connect email extraction](https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/) |
 | 2026-12-07 | [AWS Quick usage datasets](https://deployedbyai.com/log/e1fd03040e15/aws-quick-usage-datasets/?k=repo) | AWS Quick usage datasets deliver chat activity, agent hours, feedback and index usage logs to an Amazon S3 bucket via an open source setup script, with an optional daily-refresh dashboard. | [Amazon Web Services, AWS Quick usage datasets](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/) |
 | 2026-12-07 | [Amazon Bedrock console](https://deployedbyai.com/log/bf3d5cf6d5ee/amazon-bedrock-console/?k=repo) | A redesigned Amazon Bedrock console combining model discovery, Workbench comparison, API access and usage monitoring is now available in all commercial AWS Regions. | [Amazon Web Services, Amazon Bedrock console](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/) |
 | 2026-12-07 | [Bedrock AgentCore memory](https://deployedbyai.com/log/9bcc7e1c53a7/bedrock-agentcore-memory/?k=repo) | Amazon Bedrock AgentCore memory, generally available, supports cross-agent semantic memory through hierarchical namespaces and memory strategies shared across multiple agents. | [Amazon Web Services, Bedrock AgentCore memory](https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/) |

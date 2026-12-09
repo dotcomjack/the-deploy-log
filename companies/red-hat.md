@@ -1,6 +1,6 @@
 # Red Hat in The Deploy Log
 
-15 rows in The Deploy Log are filed under Red Hat. Every one carries a publisher's date, from October 8, 2026 to December 2, 2026.
+16 rows in The Deploy Log are filed under Red Hat. Every one carries a publisher's date, from October 8, 2026 to December 8, 2026.
 
 The same rows are on [the Red Hat page of the record](https://deployedbyai.com/log/company/f3385ce24af8/red-hat/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Red Hat page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-08 | [Red Hat AI 3.6 observability](https://deployedbyai.com/log/b0740acb18eb/red-hat-ai-3-6-observability/?k=repo) | Full inference-stack observability is generally available in Red Hat AI 3.6, with OpenTelemetry metrics, logs and traces across vLLM, llm-d, MaaS and KServe. | [Red Hat, Red Hat AI 3.6 observability](https://www.redhat.com/en/blog/full-inference-stack-observability-now-ga-red-hat-ai-36-monitor-llm-inference-latency-and-gpu-utilization-production) |
 | 2026-12-02 | [Spectrum-X Ethernet on OpenShift](https://deployedbyai.com/log/942b35d34a6e/spectrum-x-ethernet-on-openshift/?k=repo) | Single-plane NVIDIA Spectrum-X Ethernet is generally available on Red Hat OpenShift 4.22, configured via the NVIDIA Network Operator and NIC configuration operator. | [Red Hat, Spectrum-X Ethernet on OpenShift](https://www.redhat.com/en/blog/empowering-ai-factories-nvidia-spectrum-x-ethernet-now-supported-red-hat-openshift) |
 
 ## November 2026

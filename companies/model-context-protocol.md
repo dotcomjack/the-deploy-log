@@ -1,6 +1,6 @@
 # Model Context Protocol in The Deploy Log
 
-35 rows in The Deploy Log are filed under Model Context Protocol. Every one carries a publisher's date, from September 28, 2026 to December 5, 2026.
+36 rows in The Deploy Log are filed under Model Context Protocol. Every one carries a publisher's date, from September 28, 2026 to December 8, 2026.
 
 The same rows are on [the Model Context Protocol page of the record](https://deployedbyai.com/log/company/088b60189c15/model-context-protocol/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Model Context Protocol page of the record](https://dep
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-08 | [MCP TypeScript SDK 2.5.0](https://deployedbyai.com/log/9c036ea7fced/mcp-typescript-sdk-2-5-0/?k=repo) | MCP TypeScript SDK 2.5.0 adds opt-in OpenTelemetry tracing, experimental server and client extensions, custom logging, and stricter x-mcp-header validation returning 400/-32020. | [Model Context Protocol, MCP TypeScript SDK 2.5.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0) |
 | 2026-12-05 | [MCP Inspector 2.18.0](https://deployedbyai.com/log/46eedf5b2870/mcp-inspector-2-18-0/?k=repo) | MCP Inspector 2.18.0 escapes server-controlled terminal control characters in CLI, mcpdo and TUI output, plus OAuth, webhook and CLI flag fixes. | [Model Context Protocol, MCP Inspector 2.18.0](https://github.com/modelcontextprotocol/inspector/releases/tag/2.18.0) |
 | 2026-12-04 | [MCP Inspector 1.0.8](https://deployedbyai.com/log/e0e305cf8538/mcp-inspector-1-0-8/?k=repo) | 1.0.8 is a security release for the deprecated v1 line, fixing sandbox proxy origin forwarding and escaping terminal control characters in CLI output. | [Model Context Protocol, MCP Inspector 1.0.8](https://github.com/modelcontextprotocol/inspector/releases/tag/1.0.8) |
 

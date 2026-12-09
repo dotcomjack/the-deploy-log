@@ -1,6 +1,6 @@
 # Pydantic in The Deploy Log
 
-30 rows in The Deploy Log are filed under Pydantic. Every one carries a publisher's date, from September 25, 2026 to December 4, 2026.
+31 rows in The Deploy Log are filed under Pydantic. Every one carries a publisher's date, from September 25, 2026 to December 8, 2026.
 
 The same rows are on [the Pydantic page of the record](https://deployedbyai.com/log/company/49425b50f21d/pydantic/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Pydantic page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-08 | [Pydantic AI v2.80.0](https://deployedbyai.com/log/5ebfd6bd2eca/pydantic-ai-v2-80-0/?k=repo) | Pydantic AI v2.80.0 adds OpenRouter decision models, gemini-4-live support in GoogleRealtimeModel, a process\_history capability hook, ModelFallback(passes=N), and Pax UI tool-call display. | [Pydantic, Pydantic AI v2.80.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0) |
 | 2026-12-04 | [pydantic-ai v2.79.0](https://deployedbyai.com/log/913ee5d94b70/pydantic-ai-v2-79-0/?k=repo) | pydantic-ai v2.79.0 adds FileSystem(max\_media\_bytes=), a ConvertFiles capability that converts unreadable images to JPEG or PNG, DynamicOutput, and turns on DetectLoops and WrapUpAtLimits by default in Coder. | [Pydantic, pydantic-ai v2.79.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0) |
 | 2026-12-02 | [Pydantic AI v2.78.0](https://deployedbyai.com/log/b91b84609723/pydantic-ai-v2-78-0/?k=repo) | Pydantic AI v2.78.0 makes agent-graph waits durable on AWS Lambda, Absurd and pgtask, attaches capability-supplied workspaces before for\_run, and adds five input.\* settings. | [Pydantic, Pydantic AI v2.78.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0) |
 

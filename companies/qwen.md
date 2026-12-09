@@ -1,6 +1,6 @@
 # Qwen in The Deploy Log
 
-63 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 7, 2026.
+64 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 8, 2026.
 
 The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/company/abb905e81511/qwen/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-08 | [qwen-code v0.29.7](https://deployedbyai.com/log/c3e6b4f69f5f/qwen-code-v0-29-7/?k=repo) | qwen-code v0.29.7 chunks hosted hook inputs over 60 KiB under an 8 MiB cap, adds ACP capabilities to the managed agent endpoint, and fixes two daemon resource leaks. | [Qwen, qwen-code v0.29.7](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.7) |
 | 2026-12-07 | [Qwen Code SDK TypeScript](https://deployedbyai.com/log/075cc65fca40/qwen-code-sdk-typescript/?k=repo) | SDK TypeScript v0.1.47 published to npm, bundling CLI version 0.29.6 built from the same branch. | [Qwen, Qwen Code SDK TypeScript](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.47) |
 | 2026-12-07 | [Qwen Code v0.29.6](https://deployedbyai.com/log/0587e3e5c2bc/qwen-code-v0-29-6/?k=repo) | Qwen Code v0.29.6 adds a compile-time-validated maxTurns cap for extension subagents plus Hosted Harness reliability and streaming performance fixes. | [Qwen, Qwen Code v0.29.6](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6) |
 | 2026-12-06 | [Qwen Code Desktop v0.29.5](https://deployedbyai.com/log/3e05323cb377/qwen-code-desktop-v0-29-5/?k=repo) | Qwen Code Desktop v0.29.5 exposes Session Skills in the public API, loads AGENTS.md as default extension context, and adds model defaults to web-shell settings. | [Qwen, Qwen Code Desktop v0.29.5](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.5) |

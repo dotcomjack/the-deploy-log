@@ -1,6 +1,6 @@
 # Databricks in The Deploy Log
 
-112 rows in The Deploy Log are filed under Databricks. Every one carries a publisher's date, from September 22, 2026 to December 7, 2026.
+113 rows in The Deploy Log are filed under Databricks. Every one carries a publisher's date, from September 22, 2026 to December 8, 2026.
 
 The same rows are on [the Databricks page of the record](https://deployedbyai.com/log/company/9def70023d9f/databricks/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Databricks page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-08 | [Agent Memory History](https://deployedbyai.com/log/f6ebb8968325/agent-memory-history/?k=repo) | Memory history for managed memory stores created after December 8, 2026, traceable to the agent session, API request, or pipeline run that made each change. | [Databricks, Agent Memory History](https://docs.databricks.com/aws/en/release-notes/product/2026/december#agent-memory-history) |
 | 2026-12-07 | [Databricks Vector Optimization](https://deployedbyai.com/log/d575b91ee733/databricks-vector-optimization/?k=repo) | Databricks announced the Beta of Vector Optimization, which adds a vector index to accelerate approximate nearest-neighbor searches for NEAREST BY batch vector search on lakehouse data in open table formats. | [Databricks, Databricks Vector Optimization](https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization) |
 | 2026-12-07 | [Genie web search](https://deployedbyai.com/log/f400dba19bc5/genie-web-search/?k=repo) | Web search in Genie Code and Genie One is generally available, rolling out to eligible workspaces and on by default. | [Databricks, Genie web search](https://docs.databricks.com/aws/en/release-notes/product/2026/december#web-search-in-genie-code-and-genie-one-is-now-generally-available) |
 | 2026-12-03 | [Copilot on Unity Gateway](https://deployedbyai.com/log/4bc9c5916af8/copilot-on-unity-gateway/?k=repo) | Unity Gateway now accepts a bring-your-own GitHub Copilot subscription and lets the Copilot app connect to governed models, MCP tools and skills. | [Databricks, Copilot on Unity Gateway](https://docs.databricks.com/aws/en/release-notes/product/2026/december#use-github-copilot-subscriptions-and-the-copilot-app-with-unity-gateway) |

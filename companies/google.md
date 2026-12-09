@@ -1,6 +1,6 @@
 # Google in The Deploy Log
 
-104 rows in The Deploy Log are filed under Google. 103 carry a publisher's date, from September 23, 2026 to December 7, 2026, and 1 is placed by its edition.
+109 rows in The Deploy Log are filed under Google. 108 carry a publisher's date, from September 23, 2026 to December 8, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Google page of the record](https://deployedbyai.com/log/company/4b181d6cc893/google/?k=repo).
 
@@ -8,6 +8,11 @@ The same rows are on [the Google page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-08 | [Gemini CLI v0.73.0](https://deployedbyai.com/log/82f1690d96eb/gemini-cli-v0-73-0/?k=repo) | Gemini CLI v0.73.0 enforces origin consistency in the MCP OAuth flow, implements ACP session/close with advertised capability, and fixes Windows cmd.exe path quoting and hook command normalization. | [Google, Gemini CLI v0.73.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0) |
+| 2026-12-08 | [Nano Banana 3 in Gemini](https://deployedbyai.com/log/11d5a534c075/nano-banana-3-in-gemini/?k=repo) | Nano Banana 3 launches in the Gemini app with custom styles from reference images, object-level editing, a new gallery and SynthID watermarks with C2PA credentials. | [Google, Nano Banana 3 in Gemini](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/) |
+| 2026-12-08 | [Nano Banana 3 in Google Flow](https://deployedbyai.com/log/7edc11529ff2/nano-banana-3-in-google-flow/?k=repo) | Nano Banana 3 rolls out in Google Flow with a new image editor, up to 14 reference images, 1K/2K generation upscalable to 8K, and eight new Flow Tools. | [Google, Nano Banana 3 in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/) |
+| 2026-12-08 | [Nano Banana 3 in Search](https://deployedbyai.com/log/8fa990c38c4b/nano-banana-3-in-search/?k=repo) | Nano Banana 3 rolls out globally in Google Search, letting signed-in users 18+ create and edit images in Search, AI Mode and Lens. | [Google, Nano Banana 3 in Search](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/) |
+| 2026-12-07 | [Magenta RealTime 3](https://deployedbyai.com/log/10db620d85dc/magenta-realtime-3/?k=repo) | Google DeepMind released Magenta RealTime 3, an open 2.3B-parameter streaming encoder-decoder model for real-time on-device musical accompaniment steered by live audio input. | [Google, Magenta RealTime 3](https://huggingface.co/google/magenta-realtime-3) |
 | 2026-12-07 | [googleapis/java-genai v2.8.0](https://deployedbyai.com/log/2ea6fb21d06c/googleapis-java-genai-v2-8-0/?k=repo) | Java Gen AI SDK 2.8.0 adds ImageConfig.background, ImageConfig.task, Part.image\_metadata, image config and citation fields in the Interactions API, and request-object overloads. | [Google, googleapis/java-genai v2.8.0](https://github.com/googleapis/java-genai/releases/tag/v2.8.0) |
 | 2026-12-07 | [googleapis/js-genai v3.8.0](https://deployedbyai.com/log/d4e38d81da22/googleapis-js-genai-v3-8-0/?k=repo) | js-genai 3.8.0 adds ImageConfig.background, ImageConfig.task and Part.image\_metadata, image config and citation fields on the Interactions API, and default retry of HTTP 529. | [Google, googleapis/js-genai v3.8.0](https://github.com/googleapis/js-genai/releases/tag/v3.8.0) |
 | 2026-12-07 | [googleapis/python-genai v3.8.0](https://deployedbyai.com/log/c19289a7bd4a/googleapis-python-genai-v3-8-0/?k=repo) | python-genai 3.8.0 adds ImageConfig.background, ImageConfig.task and Part.image\_metadata, image config and citation fields on the Interactions API, and default retry of HTTP 529. | [Google, googleapis/python-genai v3.8.0](https://github.com/googleapis/python-genai/releases/tag/v3.8.0) |

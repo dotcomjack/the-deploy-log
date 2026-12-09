@@ -1,8 +1,14 @@
 # Supabase in The Deploy Log
 
-4 rows in The Deploy Log are filed under Supabase. Every one carries a publisher's date, from October 13, 2026 to October 26, 2026.
+5 rows in The Deploy Log are filed under Supabase. Every one carries a publisher's date, from October 13, 2026 to December 8, 2026.
 
 The same rows are on [the Supabase page of the record](https://deployedbyai.com/log/company/9ab23321c6a5/supabase/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-08 | [Supabase MCP scoped access](https://deployedbyai.com/log/49a6b96716bb/supabase-mcp-scoped-access/?k=repo) | Supabase MCP can be limited to selected projects, runs with the connecting teammate's role permissions, and prompts before destructive SQL or paid resources. | [Supabase, Supabase MCP scoped access](https://supabase.com/blog/scoped-access-for-supabase-mcp) |
 
 ## October 2026
 

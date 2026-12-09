@@ -1,6 +1,6 @@
 # LangChain in The Deploy Log
 
-159 rows in The Deploy Log are filed under LangChain. Every one carries a publisher's date, from September 18, 2026 to December 7, 2026.
+162 rows in The Deploy Log are filed under LangChain. Every one carries a publisher's date, from September 18, 2026 to December 9, 2026.
 
 The same rows are on [the LangChain page of the record](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the LangChain page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-09 | [deepagents-code 0.2.19](https://deployedbyai.com/log/90906a4c2965/deepagents-code-0-2-19/?k=repo) | deepagents-code 0.2.19 requires approval for MCP tools in ACP sessions, adds owner\_ls\_user\_id to traces, and raises langchain-aws, langchain-openai and langgraph-cli minimums. | [LangChain, deepagents-code 0.2.19](https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.19) |
+| 2026-12-08 | [LangGraph 1.3.0](https://deployedbyai.com/log/837185d978c4/langgraph-1-3-0/?k=repo) | LangGraph 1.3.0 optimizes StreamMessagesHandler output and v2 streaming paths, scans only new input messages in stream\_mode=messages, and drops Python 3.10 support. | [LangChain, LangGraph 1.3.0](https://github.com/langchain-ai/langgraph/releases/tag/1.3.0) |
+| 2026-12-08 | [langchain 1.5.3](https://deployedbyai.com/log/7ffcff4488ad/langchain-1-5-3/?k=repo) | langchain 1.5.3 times out stalled MCP calls and returns failures to the model, raises IncompleteStreamError on streams without a finish signal, and allows langgraph 1.3. | [LangChain, langchain 1.5.3](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3) |
 | 2026-12-07 | [deepagents-code 0.2.18](https://deployedbyai.com/log/24271d0675ad/deepagents-code-0-2-18/?k=repo) | deepagents-code 0.2.18 adds live installation progress during startup auto-updates, shows provider refusals instead of empty turns, and bumps genai-prices to 0.3. | [LangChain, deepagents-code 0.2.18](https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.18) |
 | 2026-12-07 | [langgraph-cli 0.5.0](https://deployedbyai.com/log/153bfa908fa1/langgraph-cli-0-5-0/?k=repo) | langgraph-cli 0.5.0 drops Python 3.10 support and bumps dependencies including filelock, minimatch and cross-spawn. | [LangChain, langgraph-cli 0.5.0](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.0) |
 | 2026-12-06 | [deepagents 0.7.46](https://deployedbyai.com/log/f2b1e74b2b97/deepagents-0-7-46/?k=repo) | deepagents 0.7.46 fixes main-stack middleware exclusion handling for subagents, validates shared middleware exclusions once, and raises langchain-anthropic, langchain-core and langsmith minimums. | [LangChain, deepagents 0.7.46](https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.46) |

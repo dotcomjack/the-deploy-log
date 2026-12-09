@@ -1,6 +1,6 @@
 # OpenRouter in The Deploy Log
 
-58 rows in The Deploy Log are filed under OpenRouter. Every one carries a publisher's date, from September 25, 2026 to December 4, 2026.
+59 rows in The Deploy Log are filed under OpenRouter. Every one carries a publisher's date, from September 25, 2026 to December 8, 2026.
 
 The same rows are on [the OpenRouter page of the record](https://deployedbyai.com/log/company/2cc19bb941af/openrouter/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the OpenRouter page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-08 | [Nano Banana 3 on OpenRouter](https://deployedbyai.com/log/11b162cc2f4b/nano-banana-3-on-openrouter/?k=repo) | Google's Nano Banana 3 image generation and editing model is available on OpenRouter at <span>$</span>1.50 per 1M input and <span>$</span>30 per 1M output tokens, with 1K, 2K and 4K output. | [OpenRouter, Nano Banana 3 on OpenRouter](https://openrouter.ai/google/gemini-nano-banana-3) |
 | 2026-12-04 | [Qwen4 35B A3B](https://deployedbyai.com/log/331373b5f134/qwen4-35b-a3b/?k=repo) | Qwen4 35B A3B, a 35B-total/3B-active open-weight multimodal model with 1M context, is available on OpenRouter at <span>$</span>0.06/<span>$</span>0.36 per 1M tokens. | [OpenRouter, Qwen4 35B A3B](https://openrouter.ai/qwen/qwen4-35b-a3b) |
 | 2026-12-03 | [MiniMax M4 on OpenRouter](https://deployedbyai.com/log/275825f11c29/minimax-m4-on-openrouter/?k=repo) | MiniMax M4, a 66B active / 2.74T total parameter open-weight multimodal reasoning model with 1.0M context, is available on OpenRouter at <span>$</span>0.80/<span>$</span>3.10 per 1M tokens. | [OpenRouter, MiniMax M4 on OpenRouter](https://openrouter.ai/minimax/minimax-m4) |
 | 2026-12-02 | [Z.ai GLM 5.4](https://deployedbyai.com/log/a80daff2325e/z-ai-glm-5-4/?k=repo) | GLM 5.4, Z.ai's first flagship with native vision and Loop Transformer architecture, is available on OpenRouter at <span>$</span>0.40/<span>$</span>2.464 per 1M tokens with 1.0M context. | [OpenRouter, Z.ai GLM 5.4](https://openrouter.ai/z-ai/glm-5.4) |

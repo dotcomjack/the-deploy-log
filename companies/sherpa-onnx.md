@@ -1,8 +1,14 @@
 # sherpa-onnx in The Deploy Log
 
-3 rows in The Deploy Log are filed under sherpa-onnx. Every one carries a publisher's date, from October 23, 2026 to November 19, 2026.
+4 rows in The Deploy Log are filed under sherpa-onnx. Every one carries a publisher's date, from October 23, 2026 to December 9, 2026.
 
 The same rows are on [the sherpa-onnx page of the record](https://deployedbyai.com/log/company/b2b1ea908070/sherpa-onnx/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-09 | [sherpa-onnx v2.0.4](https://deployedbyai.com/log/660f56c8dabf/sherpa-onnx-v2-0-4/?k=repo) | sherpa-onnx v2.0.4 adds C++ runtime and Python API for w2v-BERT 2.0 CTC models, C API and Dart bindings for offline speaker diarization, plus fixes across ASR, TTS and VAD. | [sherpa-onnx, sherpa-onnx v2.0.4](https://github.com/k2-fsa/sherpa-onnx/releases/tag/v2.0.4) |
 
 ## November 2026
 

@@ -1,6 +1,6 @@
 # Anthropic in The Deploy Log
 
-313 rows in The Deploy Log are filed under Anthropic. 312 carry a publisher's date, from September 15, 2025 to December 7, 2026, and 1 is placed by its edition.
+316 rows in The Deploy Log are filed under Anthropic. 315 carry a publisher's date, from September 15, 2025 to December 8, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Anthropic page of the record](https://deployedbyai.com/log/company/38efbad8cd2a/anthropic/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Anthropic page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-08 | [Claude Centralized Management](https://deployedbyai.com/log/ad05af487e45/claude-centralized-management/?k=repo) | Centralized Management is out of beta: enrolled parent organizations can create Admin API keys at admin.claude.com that work across all their organizations. | [Anthropic, Claude Centralized Management](https://platform.claude.com/docs/en/release-notes/overview#centralized-management) |
+| 2026-12-08 | [Claude Code v2.1.340](https://deployedbyai.com/log/f5e5d3a6e590/claude-code-v2-1-340/?k=repo) | Claude Code v2.1.340 adds lockedEffortLevel managed setting, Google sign-in for Vertex AI orgs, gateway audit events and numerous fixes. | [Anthropic, Claude Code v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) |
+| 2026-12-08 | [claude-agent-sdk-typescript 0.3.340](https://deployedbyai.com/log/4757a9796674/claude-agent-sdk-typescript-0-3-340/?k=repo) | v0.3.340 adds lockedEffortLevel and CLAUDE\_CODE\_ENABLE\_BG\_SHELL\_PRESSURE\_REAP, and deprecates the @modelcontextprotocol/sdk v1 peer dependency ahead of a v2 peer release. | [Anthropic, claude-agent-sdk-typescript 0.3.340](https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.340) |
 | 2026-12-07 | [Claude Code v2.1.339](https://deployedbyai.com/log/ef52ff261485/claude-code-v2-1-339/?k=repo) | Claude Code v2.1.339 adds Haiku 5.5 to /model on Bedrock, Vertex and Foundry, Remote Control, /background and /fork in Code Mode, and a from option for <span>$</span>.model.complete and <span>$</span>.model.stream. | [Anthropic, Claude Code v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) |
 | 2026-12-07 | [anthropic google-cloud-sdk v1.1.5](https://deployedbyai.com/log/a4ede27a1f98/anthropic-google-cloud-sdk-v1-1-5/?k=repo) | Google Cloud SDK v1.1.5 raises APIConnectionError instead of GaxiosError when a Google token request loses its connection. | [Anthropic, anthropic google-cloud-sdk v1.1.5](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.1.5) |
 | 2026-12-07 | [anthropic-sdk-go v2.19.0](https://deployedbyai.com/log/53e0394537c8/anthropic-sdk-go-v2-19-0/?k=repo) | Go SDK v2.19.0 adds plugin\_id to organization skills analytics, policy attestations and eligibility lists, and fixes auth refresh, header param leakage and memory file writes. | [Anthropic, anthropic-sdk-go v2.19.0](https://github.com/anthropics/anthropic-sdk-go/releases/tag/v2.19.0) |

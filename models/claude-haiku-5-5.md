@@ -1,6 +1,6 @@
 # Claude Haiku 5.5
 
-11 rows in The Deploy Log from 9 companies name Claude Haiku 5.5. Every one carries a publisher's date, from October 7, 2026 to November 26, 2026.
+12 rows in The Deploy Log from 10 companies name Claude Haiku 5.5. Every one carries a publisher's date, from October 7, 2026 to December 8, 2026.
 
 The same rows are on [the Claude Haiku 5.5 page of the record](https://deployedbyai.com/log/model/0b47278aeb76/claude-haiku-5-5/?k=repo).
 
@@ -19,6 +19,13 @@ A company is listed when one of its rows names the model, and each row says what
 | [Vercel](../companies/vercel.md) | 2026-10-07 | 1 |
 | [DigitalOcean](../companies/digitalocean.md) | 2026-10-09 | 1 |
 | [Lovable](../companies/lovable.md) | 2026-11-26 | 1 |
+| [Retool](../companies/retool.md) | 2026-12-08 | 1 |
+
+## December 2026
+
+| Date | Company | Row | What shipped | Source |
+|---|---|---|---|---|
+| 2026-12-08 | [Retool](../companies/retool.md) | [Claude Haiku 5.5 in Retool](https://deployedbyai.com/log/28c0b6085f97/claude-haiku-5-5-in-retool/?k=repo) | Claude Haiku 5.5 is now available in Retool via Anthropic and Amazon Bedrock, usable with AI resource queries and app building. | [Retool, Claude Haiku 5.5 in Retool](https://docs.retool.com/changelog/claude-haiku-5-5) |
 
 ## November 2026
 
