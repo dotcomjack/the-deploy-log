@@ -1,6 +1,6 @@
 # Ultralytics in The Deploy Log
 
-42 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 8, 2026.
+43 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 10, 2026.
 
 The same rows are on [the Ultralytics page of the record](https://deployedbyai.com/log/company/cc7ab7c8cefb/ultralytics/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Ultralytics page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-10 | [Ultralytics 8.4.232](https://deployedbyai.com/log/8a6a6b79bf57/ultralytics-8-4-232/?k=repo) | Ultralytics 8.4.232 waits up to 60 seconds for a numeric Retry-After on rate-limited dataset image downloads, with inference, training and tuning fixes. | [Ultralytics, Ultralytics 8.4.232](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.232) |
 | 2026-12-08 | [Ultralytics Tracker](https://deployedbyai.com/log/3981aea30110/ultralytics-tracker/?k=repo) | Ultralytics Tracker becomes the default tracking option in Python and Solutions, using appearance matching from existing YOLO detection features with no separate ReID model. | [Ultralytics, Ultralytics Tracker](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.231) |
 | 2026-12-07 | [Ultralytics 8.4.230](https://deployedbyai.com/log/68be419ec049/ultralytics-8-4-230/?k=repo) | Ultralytics 8.4.230 stops retaining, serializing and uploading per-cell confusion-matrix example images in detection validation, keeping heatmaps, counts and mAP. | [Ultralytics, Ultralytics 8.4.230](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.230) |
 | 2026-12-05 | [ultralytics 8.4.228](https://deployedbyai.com/log/8323607d940e/ultralytics-8-4-228/?k=repo) | Prediction, tracking and most exports now allow up to 1,000 detections per image (up from 300), and retina\_masks=True returns masks at original image size by default. | [Ultralytics, ultralytics 8.4.228](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.228) |

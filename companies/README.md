@@ -1,6 +1,6 @@
 # The Deploy Log, company by company
 
-Of the 175 companies the record files a row under, 118 have a page there, and each is listed here, by rows, then by name. The rows of the others are in `data.csv`.
+Of the 176 companies the record files a row under, 118 have a page there, and each is listed here, by rows, then by name. The rows of the others are in `data.csv`.
 
 | Company | Rows | With a publisher's date | First | Latest | In the record |
 |---|---:|---:|---|---|---|
@@ -24,7 +24,7 @@ Of the 175 companies the record files a row under, 118 have a page there, and ea
 | [Microsoft Azure](microsoft-azure.md) | 51 | 51 | 2026-09-21 | 2026-12-07 | [page](https://deployedbyai.com/log/company/1d25b33b529f/microsoft-azure/?k=repo) |
 | [Langfuse](langfuse.md) | 47 | 47 | 2026-09-25 | 2026-12-10 | [page](https://deployedbyai.com/log/company/52628f607201/langfuse/?k=repo) |
 | [Mistral](mistral.md) | 45 | 44 | 2025-10-24 | 2026-12-09 | [page](https://deployedbyai.com/log/company/72d07fed89b4/mistral/?k=repo) |
-| [Ultralytics](ultralytics.md) | 42 | 42 | 2026-10-01 | 2026-12-08 | [page](https://deployedbyai.com/log/company/cc7ab7c8cefb/ultralytics/?k=repo) |
+| [Ultralytics](ultralytics.md) | 43 | 43 | 2026-10-01 | 2026-12-10 | [page](https://deployedbyai.com/log/company/cc7ab7c8cefb/ultralytics/?k=repo) |
 | [Google DeepMind](google-deepmind.md) | 39 | 14 | 2025-10-25 | 2026-12-01 | [page](https://deployedbyai.com/log/company/c98c3052b742/google-deepmind/?k=repo) |
 | [Model Context Protocol](model-context-protocol.md) | 36 | 36 | 2026-09-28 | 2026-12-08 | [page](https://deployedbyai.com/log/company/088b60189c15/model-context-protocol/?k=repo) |
 | [Google Research](google-research.md) | 35 | 22 | 2025-10-16 | 2026-12-03 | [page](https://deployedbyai.com/log/company/de1f4bdca32b/google-research/?k=repo) |
