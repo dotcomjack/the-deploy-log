@@ -1,12 +1,12 @@
 # The Deploy Log, model by model
 
-Of the 132 models the record's rows name, 65 have a page there, and each is listed here, by companies, then by rows, then by name. The rows of the others are in `data.csv`.
+Of the 132 models the record's rows name, 66 have a page there, and each is listed here, by companies, then by rows, then by name. The rows of the others are in `data.csv`.
 
 The record lists its model pages on [its model index](https://deployedbyai.com/log/model/?k=repo).
 
 | Model | Rows | Companies | In the record |
 |---|---:|---:|---|
-| [Gemini 4](gemini-4.md) | 45 | 14 | [page](https://deployedbyai.com/log/model/4dd7bce95daa/gemini-4/?k=repo) |
+| [Gemini 4](gemini-4.md) | 46 | 14 | [page](https://deployedbyai.com/log/model/4dd7bce95daa/gemini-4/?k=repo) |
 | [Claude Fable 5.2](claude-fable-5-2.md) | 14 | 12 | [page](https://deployedbyai.com/log/model/5ab775ff4586/claude-fable-5-2/?k=repo) |
 | [Gemini 4 Argon](gemini-4-argon.md) | 12 | 11 | [page](https://deployedbyai.com/log/model/7411d53bc8f6/gemini-4-argon/?k=repo) |
 | [Claude Haiku 5.5](claude-haiku-5-5.md) | 12 | 10 | [page](https://deployedbyai.com/log/model/0b47278aeb76/claude-haiku-5-5/?k=repo) |
@@ -24,10 +24,10 @@ The record lists its model pages on [its model index](https://deployedbyai.com/l
 | [Nano Banana 2.1](nano-banana-2-1.md) | 7 | 7 | [page](https://deployedbyai.com/log/model/f81c9a91e7d0/nano-banana-2-1/?k=repo) |
 | [Nemotron 3.5 Super VL](nemotron-3-5-super-vl.md) | 7 | 7 | [page](https://deployedbyai.com/log/model/6ab574eda2e8/nemotron-3-5-super-vl/?k=repo) |
 | [Claude Opus 5.5](claude-opus-5-5.md) | 8 | 6 | [page](https://deployedbyai.com/log/model/2ad9765b2b79/claude-opus-5-5/?k=repo) |
-| [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md) | 7 | 5 | [page](https://deployedbyai.com/log/model/2a4b7fb26960/deepseek-v4-1-flash/?k=repo) |
+| [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md) | 8 | 5 | [page](https://deployedbyai.com/log/model/2a4b7fb26960/deepseek-v4-1-flash/?k=repo) |
+| [Nano Banana 3](nano-banana-3.md) | 8 | 5 | [page](https://deployedbyai.com/log/model/8f26b2a1cbee/nano-banana-3/?k=repo) |
 | [Mistral Large 4](mistral-large-4.md) | 7 | 5 | [page](https://deployedbyai.com/log/model/5f2749c5e6a7/mistral-large-4/?k=repo) |
 | [Gemini Omni](gemini-omni.md) | 6 | 5 | [page](https://deployedbyai.com/log/model/ab874304d6f3/gemini-omni/?k=repo) |
-| [Nano Banana 3](nano-banana-3.md) | 7 | 4 | [page](https://deployedbyai.com/log/model/8f26b2a1cbee/nano-banana-3/?k=repo) |
 | [GLM 5.4](glm-5-4.md) | 4 | 4 | [page](https://deployedbyai.com/log/model/c8ee92ea3fa1/glm-5-4/?k=repo) |
 | [Inkling 2 Small](inkling-2-small.md) | 4 | 4 | [page](https://deployedbyai.com/log/model/2334fce5c914/inkling-2-small/?k=repo) |
 | [Grok 4.7](grok-4-7.md) | 6 | 3 | [page](https://deployedbyai.com/log/model/b80f8124ea06/grok-4-7/?k=repo) |
@@ -67,6 +67,7 @@ The record lists its model pages on [its model index](https://deployedbyai.com/l
 | [MiniMax M2.5](minimax-m2-5.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/5bea07317137/minimax-m2-5/?k=repo) |
 | [MiniMax M4](minimax-m4.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/898084cf1176/minimax-m4/?k=repo) |
 | [Muse Ember](muse-ember.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/5445ce070625/muse-ember/?k=repo) |
+| [Muse Ember 1.1](muse-ember-1-1.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/24cc150e1751/muse-ember-1-1/?k=repo) |
 | [Muse Wonder](muse-wonder.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/8bcaef523a9b/muse-wonder/?k=repo) |
 | [Nano Banana Pro](nano-banana-pro.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/1ad163ea6107/nano-banana-pro/?k=repo) |
 | [Nemotron 3 Diarization](nemotron-3-diarization.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/43b3614d5817/nemotron-3-diarization/?k=repo) |

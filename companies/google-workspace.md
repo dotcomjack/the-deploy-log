@@ -1,6 +1,6 @@
 # Google Workspace in The Deploy Log
 
-65 rows in The Deploy Log are filed under Google Workspace. 49 carry a publisher's date, from August 28, 2026 to December 8, 2026, and 16 are placed by their edition.
+66 rows in The Deploy Log are filed under Google Workspace. 50 carry a publisher's date, from August 28, 2026 to December 9, 2026, and 16 are placed by their edition.
 
 The same rows are on [the Google Workspace page of the record](https://deployedbyai.com/log/company/d690a81815c8/google-workspace/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Google Workspace page of the record](https://deployedb
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-09 | [Gemini Notebook usage metrics](https://deployedbyai.com/log/54ac17f7a67b/gemini-notebook-usage-metrics/?k=repo) | Admins can now view Gemini Notebook usage at org and user level in the Gemini reports dashboard, with Admin SDK Reports API and BigQuery export. | [Google Workspace, Gemini Notebook usage metrics](http://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html) |
 | 2026-12-08 | [Meet notes in 25 languages](https://deployedbyai.com/log/85b6cdba0b5e/meet-notes-in-25-languages/?k=repo) | Google Meet's Take notes for me, transcripts and recorded captions expand from 8 to 25 spoken languages across web, mobile and Meet hardware. | [Google Workspace, Meet notes in 25 languages](http://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html) |
 | 2026-12-03 | [Gemini 4 Live Translate](https://deployedbyai.com/log/eaf4c6b937df/gemini-4-live-translate/?k=repo) | Google Meet speech translation upgrades to Gemini 4 Live Translate, cutting typical wait before translated speech from over three seconds to under two, across 63 languages. | [Google Workspace, Gemini 4 Live Translate](http://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html) |
 | 2026-12-03 | [Google Meet video recaps](https://deployedbyai.com/log/0af6965b11ca/google-meet-video-recaps/?k=repo) | Google Meet creates AI-narrated short video recaps from meeting notes and recordings when recording and Take notes for me are on, English meetings only, rolling out from December 2, 2026. | [Google Workspace, Google Meet video recaps](http://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html) |

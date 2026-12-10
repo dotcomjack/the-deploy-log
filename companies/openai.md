@@ -1,6 +1,6 @@
 # OpenAI in The Deploy Log
 
-411 rows in The Deploy Log are filed under OpenAI. 307 carry a publisher's date, from September 25, 2025 to December 8, 2026, and 104 are placed by their edition.
+418 rows in The Deploy Log are filed under OpenAI. 314 carry a publisher's date, from September 25, 2025 to December 9, 2026, and 104 are placed by their edition.
 
 The same rows are on [the OpenAI page of the record](https://deployedbyai.com/log/company/8e31fcb84155/openai/?k=repo).
 
@@ -8,6 +8,13 @@ The same rows are on [the OpenAI page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-09 | [agents-extensions 0.23.2](https://deployedbyai.com/log/d121eeecf44d/agents-extensions-0-23-2/?k=repo) | 0.23.2 restores Blaxel PTY connections in Cloudflare Workers with header authentication and adds support for Vercel Sandbox 5 while preserving legacy runtime behavior. | [OpenAI, agents-extensions 0.23.2](https://github.com/openai/openai-agents-js/releases/tag/%40openai%2Fagents-extensions%400.23.2) |
+| 2026-12-09 | [agents-openai 0.23.2](https://deployedbyai.com/log/7518ddc286b6/agents-openai-0-23-2/?k=repo) | 0.23.2 sends maxTokens as max\_completion\_tokens on the official OpenAI Chat Completions endpoint and fixes replay of retained user messages after standalone compaction. | [OpenAI, agents-openai 0.23.2](https://github.com/openai/openai-agents-js/releases/tag/%40openai%2Fagents-openai%400.23.2) |
+| 2026-12-09 | [agents-realtime 0.23.2](https://deployedbyai.com/log/2a246c3e8c5e/agents-realtime-0-23-2/?k=repo) | 0.23.2 rejects Realtime MCP approval requests with malformed arguments, exposes hosted MCP request arguments on RunToolApprovalItem, and updates the ws dependency to 8.23.0. | [OpenAI, agents-realtime 0.23.2](https://github.com/openai/openai-agents-js/releases/tag/%40openai%2Fagents-realtime%400.23.2) |
+| 2026-12-09 | [openai-agents-python v0.27.0](https://deployedbyai.com/log/cf10cf93856b/openai-agents-python-v0-27-0/?k=repo) | v0.27.0 of the OpenAI Agents SDK adds call IDs to realtime tool start and end events and fixes MCP connection handling. | [OpenAI, openai-agents-python v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0) |
+| 2026-12-09 | [openai-node v7.72.0](https://deployedbyai.com/log/a7bf508f6d2e/openai-node-v7-72-0/?k=repo) | openai-node 7.72.0 adds moderation options to image edits, subagent token usage, and image model IDs in responses. | [OpenAI, openai-node v7.72.0](https://github.com/openai/openai-node/releases/tag/v7.72.0) |
+| 2026-12-09 | [openai/agents 0.23.2](https://deployedbyai.com/log/a275485d7788/openai-agents-0-23-2/?k=repo) | Version 0.23.2 of the @openai/agents package updates its dependencies to agents-openai, agents-core and agents-realtime 0.23.2. | [OpenAI, openai/agents 0.23.2](https://github.com/openai/openai-agents-js/releases/tag/%40openai%2Fagents%400.23.2) |
+| 2026-12-09 | [openai/agents-core 0.23.2](https://deployedbyai.com/log/5075b79de21b/openai-agents-core-0-23-2/?k=repo) | Patch release 0.23.2 of the OpenAI Agents SDK core fixes MCP tool cache collisions, recursive Zod tool parameters, compaction replay, and updates tar and SDK dependencies. | [OpenAI, openai/agents-core 0.23.2](https://github.com/openai/openai-agents-js/releases/tag/%40openai%2Fagents-core%400.23.2) |
 | 2026-12-08 | [Codex CLI 0.175.0](https://deployedbyai.com/log/fdf3075f6efa/codex-cli-0-175-0/?k=repo) | Codex CLI 0.175.0 adds running and resuming Cloud tasks via codex exec --cloud with JSON streaming, full-worktree /diff, and plugin-declared hooks. | [OpenAI, Codex CLI 0.175.0](https://github.com/openai/codex/releases/tag/rust-v0.175.0) |
 | 2026-12-08 | [openai-go v4.4.0](https://deployedbyai.com/log/2bd67bd38ece/openai-go-v4-4-0/?k=repo) | openai-go 4.4.0 adds custom endpoints and storage routing plus moderation controls for image edits, with API doc clarifications and dependency bumps. | [OpenAI, openai-go v4.4.0](https://github.com/openai/openai-go/releases/tag/v4.4.0) |
 | 2026-12-08 | [openai-ruby v1.8.1](https://deployedbyai.com/log/62ad2764ac1d/openai-ruby-v1-8-1/?k=repo) | openai-ruby 1.8.1 fixes the Ruby ChatKit thread deletion example and uses native constants for fixed schema values. | [OpenAI, openai-ruby v1.8.1](https://github.com/openai/openai-ruby/releases/tag/v1.8.1) |

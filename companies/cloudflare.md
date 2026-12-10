@@ -1,6 +1,6 @@
 # Cloudflare in The Deploy Log
 
-95 rows in The Deploy Log are filed under Cloudflare. Every one carries a publisher's date, from August 13, 2026 to December 8, 2026.
+97 rows in The Deploy Log are filed under Cloudflare. Every one carries a publisher's date, from August 13, 2026 to December 9, 2026.
 
 The same rows are on [the Cloudflare page of the record](https://deployedbyai.com/log/company/a248aed96312/cloudflare/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Cloudflare page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-09 | [Agents SDK ai.decision()](https://deployedbyai.com/log/eb56cad44038/agents-sdk-ai-decision/?k=repo) | Agents SDK v0.35.1 adds ai.decision(modelId, options?) to createAI, returning a model for experimental\_decide against Workers AI clef and clef-flash decision models. | [Cloudflare, Agents SDK ai.decision()](https://developers.cloudflare.com/changelog/post/2026-12-09-createai-clef-decisions/) |
+| 2026-12-09 | [Cloudflare Clairic](https://deployedbyai.com/log/e97f2f821491/cloudflare-clairic/?k=repo) | Clairic and Clairic Flash now accept up to 32 images or PDF pages per request, up from 4, with median latency down 49-66% and 22-30% on tested documents. | [Cloudflare, Cloudflare Clairic](https://developers.cloudflare.com/changelog/post/2026-12-09-clairic-faster-more-images/) |
 | 2026-12-08 | [@cloudflare/ai-chat 0.12.5](https://deployedbyai.com/log/e1e460c6c7f5/cloudflare-ai-chat-0-12-5/?k=repo) | ai-chat 0.12.5 makes useAgentChat run a client tool that needs approval once the user approves it, in the approving tab, continuing the reply once with its result. | [Cloudflare, @cloudflare/ai-chat 0.12.5](https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fai-chat%400.12.5) |
 | 2026-12-08 | [@cloudflare/think 0.25.1](https://deployedbyai.com/log/d49764b7d35b/cloudflare-think-0-25-1/?k=repo) | Think 0.25.1 fixes beforeTurn tools, restores earlier turn steps to tool hooks, keeps evicted media and fetched files in their own folders, and requires agents &gt;=0.35.1. | [Cloudflare, @cloudflare/think 0.25.1](https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fthink%400.25.1) |
 | 2026-12-08 | [Agents SDK v0.35.1](https://deployedbyai.com/log/3048f26d545f/agents-sdk-v0-35-1/?k=repo) | Agents SDK v0.35.1 runs PiHarness on Pi 1.8 and the OpenCode harness on OpenCode 2.4, requiring agents 0.35.1 with pi-durable, pi-ai, pi-schema and chord at \~1.8.0. | [Cloudflare, Agents SDK v0.35.1](https://developers.cloudflare.com/changelog/post/2026-12-08-pi-harness-pi-1-8/) |

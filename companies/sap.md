@@ -1,8 +1,14 @@
 # SAP in The Deploy Log
 
-8 rows in The Deploy Log are filed under SAP. Every one carries a publisher's date, from October 7, 2026 to November 3, 2026.
+9 rows in The Deploy Log are filed under SAP. Every one carries a publisher's date, from October 7, 2026 to December 9, 2026.
 
 The same rows are on [the SAP page of the record](https://deployedbyai.com/log/company/91948941b16c/sap/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-09 | [SAP Data Migration Acceleration](https://deployedbyai.com/log/9d4273d1dd32/sap-data-migration-acceleration/?k=repo) | SAP Data Migration Acceleration by Palantir, combining Palantir AIP with SAP Data Accelerator for AI-enabled data migrations to SAP Cloud ERP, is now generally available on SAP Store. | [SAP, SAP Data Migration Acceleration](https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/) |
 
 ## November 2026
 

@@ -1,8 +1,14 @@
 # BAAI in The Deploy Log
 
-6 rows in The Deploy Log are filed under BAAI. Every one carries a publisher's date, from October 25, 2026 to November 30, 2026.
+7 rows in The Deploy Log are filed under BAAI. Every one carries a publisher's date, from October 25, 2026 to December 9, 2026.
 
 The same rows are on [the BAAI page of the record](https://deployedbyai.com/log/company/8f9e26f345b3/baai/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-09 | [HAI world model](https://deployedbyai.com/log/d4e6ed410822/hai-world-model/?k=repo) | BAAI released HAI, a Cosmos-Predict2.5-2B-based action-conditioned multiview world model generating synchronized head and wrist videos, with setup, data prep and training code. | [BAAI, HAI world model](https://huggingface.co/BAAI/HAI) |
 
 ## November 2026
 

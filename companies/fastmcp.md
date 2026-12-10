@@ -1,6 +1,6 @@
 # FastMCP in The Deploy Log
 
-19 rows in The Deploy Log are filed under FastMCP. Every one carries a publisher's date, from September 25, 2026 to December 4, 2026.
+20 rows in The Deploy Log are filed under FastMCP. Every one carries a publisher's date, from September 25, 2026 to December 9, 2026.
 
 The same rows are on [the FastMCP page of the record](https://deployedbyai.com/log/company/11b827318913/fastmcp/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the FastMCP page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-09 | [FastMCP](https://deployedbyai.com/log/f6cd331fcb1d/fastmcp/?k=repo) | FastMCP v4.2.8 patches CLI, sampling, events, auth and proxy bugs; authenticated proxies now drop the client's Authorization header instead of forwarding it to the backend. | [FastMCP, FastMCP](https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.8) |
 | 2026-12-04 | [FastMCP v3.4.13](https://deployedbyai.com/log/b54dd3ee91b2/fastmcp-v3-4-13/?k=repo) | FastMCP v3.4.13 backports one fix so resource reads through a mount or proxy resolve respelled URIs before authorization. | [FastMCP, FastMCP v3.4.13](https://github.com/PrefectHQ/fastmcp/releases/tag/v3.4.13) |
 | 2026-12-04 | [FastMCP v4.2.7](https://deployedbyai.com/log/17f42d941b3a/fastmcp-v4-2-7/?k=repo) | FastMCP v4.2.7 adds event sources that listen to outside streams and signed webhook delivery, plus a RedisEventLog rename and OAuthProxy fixes. | [FastMCP, FastMCP v4.2.7](https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.7) |
 | 2026-12-02 | [FastMCP 3.4.12](https://deployedbyai.com/log/5222b542611f/fastmcp-3-4-12/?k=repo) | FastMCP 3.4.12 backports safe SKILL.md quoting, preserved provider required\_scopes, and OAuth issuer binding that requires setting issuer to take effect. | [FastMCP, FastMCP 3.4.12](https://github.com/PrefectHQ/fastmcp/releases/tag/v3.4.12) |

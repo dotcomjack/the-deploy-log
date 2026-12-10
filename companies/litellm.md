@@ -1,6 +1,6 @@
 # LiteLLM in The Deploy Log
 
-64 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to December 8, 2026.
+66 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to December 9, 2026.
 
 The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/log/company/e6e88af05f6d/litellm/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-09 | [LiteLLM v1.108.29](https://deployedbyai.com/log/2339f70e4e60/litellm-v1-108-29/?k=repo) | LiteLLM v1.108.29 fixes proxy pagination of customer lists and usage filters on the 1.108 LTS line. | [LiteLLM, LiteLLM v1.108.29](https://github.com/BerriAI/litellm/releases/tag/v1.108.29) |
+| 2026-12-09 | [LiteLLM v1.113.1](https://deployedbyai.com/log/493b61ad6c91/litellm-v1-113-1/?k=repo) | LiteLLM v1.113.1 backports fixes for delegated agent RBAC, retry/fallback pricing identity, AWS credential refetch, proxy URL allowlist and OTel spans. | [LiteLLM, LiteLLM v1.113.1](https://github.com/BerriAI/litellm/releases/tag/v1.113.1) |
 | 2026-12-08 | [LiteLLM 1.108.28 LTS](https://deployedbyai.com/log/1f70b64436a6/litellm-1-108-28-lts/?k=repo) | LiteLLM 1.108.28 LTS ships 14 PRs and 11 fixes across Bedrock, Vertex/Gemini, Perplexity, Cohere, Infinity embeddings, MCP OAuth and cost tracking, with no action needed to upgrade. | [LiteLLM, LiteLLM 1.108.28 LTS](https://github.com/BerriAI/litellm/releases/tag/v1.108.28) |
 | 2026-12-08 | [LiteLLM v1.113.0](https://deployedbyai.com/log/062d98b21024/litellm-v1-113-0/?k=repo) | LiteLLM v1.113.0 adds key and team tracing controls in Lens and fixes guardrail PII masking, hosted MCP tool\_choice under drop\_params, and Vertex Gemini image size handling. | [LiteLLM, LiteLLM v1.113.0](https://github.com/BerriAI/litellm/releases/tag/v1.113.0) |
 | 2026-12-07 | [LiteLLM 1.108.27 LTS](https://deployedbyai.com/log/d7c64fd615e8/litellm-1-108-27-lts/?k=repo) | LiteLLM v1.108.27 LTS patch release with Gemini thought-signature token counting, custom deployment pricing, Vertex batch error surfacing, and Anthropic thinking-block fixes. | [LiteLLM, LiteLLM 1.108.27 LTS](https://github.com/BerriAI/litellm/releases/tag/v1.108.27) |

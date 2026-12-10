@@ -1,6 +1,6 @@
 # Google in The Deploy Log
 
-109 rows in The Deploy Log are filed under Google. 108 carry a publisher's date, from September 23, 2026 to December 8, 2026, and 1 is placed by its edition.
+114 rows in The Deploy Log are filed under Google. 113 carry a publisher's date, from September 23, 2026 to December 9, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Google page of the record](https://deployedbyai.com/log/company/4b181d6cc893/google/?k=repo).
 
@@ -8,6 +8,11 @@ The same rows are on [the Google page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-09 | [Gemini 4 in coding agents](https://deployedbyai.com/log/0ee70a82e721/gemini-4-in-coding-agents/?k=repo) | Google AI Ultra subscribers get a separate monthly allowance to use Gemini 4 models inside Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi through January 9, 2027. | [Google, Gemini 4 in coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) |
+| 2026-12-09 | [Views to Compose migration](https://deployedbyai.com/log/efca541480de/views-to-compose-migration/?k=repo) | Views to Compose migration is now available in Android Studio Rabbit 3, converting XML layouts and surrounding code into Compose using the AI coding agent of your choice. | [Google, Views to Compose migration](https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose) |
+| 2026-12-09 | [google/adk-python v2.16.1](https://deployedbyai.com/log/ab9e339b56c9/google-adk-python-v2-16-1/?k=repo) | ADK Python 2.16.1 adds out-of-the-box support for Gemini 4 and later Live models and reloads mTLS certificates and service account tokens on 401 errors. | [Google, google/adk-python v2.16.1](https://github.com/google/adk-python/releases/tag/v2.16.1) |
+| 2026-12-09 | [googleapis/js-genai v3.9.0](https://deployedbyai.com/log/7f9b0cdef715/googleapis-js-genai-v3-9-0/?k=repo) | Version 3.9.0 of the GenAI SDKs adds language\_code to audio transcription, exposes Agent.environment and AgentEnvironment, cache\_control on GenerateContentConfig, and historyConfig on LiveConnectConfig. | [Google, googleapis/js-genai v3.9.0](https://github.com/googleapis/js-genai/releases/tag/v3.9.0) |
+| 2026-12-09 | [googleapis/python-genai v3.9.0](https://deployedbyai.com/log/0e87850b2277/googleapis-python-genai-v3-9-0/?k=repo) | Version 3.9.0 of the GenAI SDK adds language\_code to AudioTranscription and WordInfo, exposes Agent.environment and AgentEnvironment, and adds cache\_control on GenerateContentConfig. | [Google, googleapis/python-genai v3.9.0](https://github.com/googleapis/python-genai/releases/tag/v3.9.0) |
 | 2026-12-08 | [Gemini CLI v0.73.0](https://deployedbyai.com/log/82f1690d96eb/gemini-cli-v0-73-0/?k=repo) | Gemini CLI v0.73.0 enforces origin consistency in the MCP OAuth flow, implements ACP session/close with advertised capability, and fixes Windows cmd.exe path quoting and hook command normalization. | [Google, Gemini CLI v0.73.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0) |
 | 2026-12-08 | [Nano Banana 3 in Gemini](https://deployedbyai.com/log/11d5a534c075/nano-banana-3-in-gemini/?k=repo) | Nano Banana 3 launches in the Gemini app with custom styles from reference images, object-level editing, a new gallery and SynthID watermarks with C2PA credentials. | [Google, Nano Banana 3 in Gemini](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/) |
 | 2026-12-08 | [Nano Banana 3 in Google Flow](https://deployedbyai.com/log/7edc11529ff2/nano-banana-3-in-google-flow/?k=repo) | Nano Banana 3 rolls out in Google Flow with a new image editor, up to 14 reference images, 1K/2K generation upscalable to 8K, and eight new Flow Tools. | [Google, Nano Banana 3 in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/) |

@@ -1,6 +1,6 @@
 # Netlify in The Deploy Log
 
-28 rows in The Deploy Log are filed under Netlify. Every one carries a publisher's date, from September 28, 2026 to December 3, 2026.
+31 rows in The Deploy Log are filed under Netlify. Every one carries a publisher's date, from September 28, 2026 to December 9, 2026.
 
 The same rows are on [the Netlify page of the record](https://deployedbyai.com/log/company/7adffd5ee2c8/netlify/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Netlify page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-09 | [Netlify MCP Observability](https://deployedbyai.com/log/1b4e4d80d7c4/netlify-mcp-observability/?k=repo) | The Netlify MCP server now gives agents read-only access to a project's Observability data, including request breakdowns, top URLs, latency percentiles and individual request logs. | [Netlify, Netlify MCP Observability](https://www.netlify.com/changelog/2026-12-09-observability-in-netlify-mcp/) |
+| 2026-12-08 | [Gemini Nano Banana 3 on AI Gateway](https://deployedbyai.com/log/a4c0a55e7ec9/gemini-nano-banana-3-on-ai-gateway/?k=repo) | Google's Gemini Nano Banana 3 model is available through Netlify's AI Gateway with zero configuration, usable via the Google GenAI SDK in all Function types. | [Netlify, Gemini Nano Banana 3 on AI Gateway](https://www.netlify.com/changelog/gemini-nano-banana-3-ai-gateway/) |
+| 2026-12-08 | [Muse Ember 1.1 on AI Gateway](https://deployedbyai.com/log/8a05ff9cb9de/muse-ember-1-1-on-ai-gateway/?k=repo) | Meta's Muse Ember 1.1 model is available through Netlify's AI Gateway with zero configuration, usable via the OpenAI SDK in all Function types. | [Netlify, Muse Ember 1.1 on AI Gateway](https://www.netlify.com/changelog/meta-muse-ember-1-1-ai-gateway/) |
 | 2026-12-03 | [Amazon Ergo in Agent Runners](https://deployedbyai.com/log/2e1026311e15/amazon-ergo-in-agent-runners/?k=repo) | Amazon Ergo, an open-weight reasoning model with a 1M-token context window and tool calling, is selectable in Netlify Agent Runners through OpenCode. | [Netlify, Amazon Ergo in Agent Runners](https://www.netlify.com/changelog/2026-12-03-amazon-ergo-agent-runners/) |
 
 ## November 2026

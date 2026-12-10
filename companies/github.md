@@ -1,6 +1,6 @@
 # GitHub in The Deploy Log
 
-145 rows in The Deploy Log are filed under GitHub. Every one carries a publisher's date, from September 17, 2026 to December 8, 2026.
+147 rows in The Deploy Log are filed under GitHub. Every one carries a publisher's date, from September 17, 2026 to December 9, 2026.
 
 The same rows are on [the GitHub page of the record](https://deployedbyai.com/log/company/057e2e5f0d0b/github/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the GitHub page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-09 | [Copilot CLI 1.0.124](https://deployedbyai.com/log/91db9f68ec7e/copilot-cli-1-0-124/?k=repo) | Copilot CLI v1.0.124 adds voice dictation for free-text prompts, per-platform sandbox filesystem rules, oauthScopes for remote MCP servers, and Computer Use on Linux. | [GitHub, Copilot CLI 1.0.124](https://github.com/github/copilot-cli/releases/tag/v1.0.124) |
+| 2026-12-09 | [Copilot code review severity filters](https://deployedbyai.com/log/ae8ae0d0406a/copilot-code-review-severity-filters/?k=repo) | A repository setting now lets admins choose whether Copilot code review posts all comments, medium and high only, or high only, generally available on github.com. | [GitHub, Copilot code review severity filters](https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/) |
 | 2026-12-08 | [Copilot CLI 1.0.123](https://deployedbyai.com/log/c1dde8311ec1/copilot-cli-1-0-123/?k=repo) | Copilot CLI v1.0.123 adds opt-in programmatic tool calling in /settings, off by default, and warns when skill information exceeds the prompt budget, adjustable via SKILL\_CHAR\_BUDGET. | [GitHub, Copilot CLI 1.0.123](https://github.com/github/copilot-cli/releases/tag/v1.0.123) |
 | 2026-12-07 | [GitHub Copilot CLI 1.0.122](https://deployedbyai.com/log/655f455030b4/github-copilot-cli-1-0-122/?k=repo) | Copilot CLI 1.0.122 adds workspaceIndependent MCP config, sandbox-enforced allow-all mode and fixes for subagents, /rewind and MCP tool search. | [GitHub, GitHub Copilot CLI 1.0.122](https://github.com/github/copilot-cli/releases/tag/v1.0.122) |
 | 2026-12-04 | [Copilot server-to-server auth](https://deployedbyai.com/log/3775b3fbff0a/copilot-server-to-server-auth/?k=repo) | Server-to-server authentication for the GitHub Copilot SDK is generally available, letting services and agents use short-lived GitHub App installation tokens billed to the organization. | [GitHub, Copilot server-to-server auth](https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/) |

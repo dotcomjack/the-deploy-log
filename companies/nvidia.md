@@ -1,6 +1,6 @@
 # NVIDIA in The Deploy Log
 
-70 rows in The Deploy Log are filed under NVIDIA. Every one carries a publisher's date, from August 20, 2026 to December 4, 2026.
+73 rows in The Deploy Log are filed under NVIDIA. Every one carries a publisher's date, from August 20, 2026 to December 9, 2026.
 
 The same rows are on [the NVIDIA page of the record](https://deployedbyai.com/log/company/c0c1c2efa10a/nvidia/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the NVIDIA page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-09 | [ModelOpt 0.48.1](https://deployedbyai.com/log/b7c4bf514fb2/modelopt-0-48-1/?k=repo) | ModelOpt 0.48.1 fixes NVFP4 fake quantization with Triton 3.9 on GPUs of compute capability 8.9 or newer. | [NVIDIA, ModelOpt 0.48.1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.1) |
+| 2026-12-09 | [ModelOpt 0.49.0](https://deployedbyai.com/log/87db2409f75c/modelopt-0-49-0/?k=repo) | ModelOpt 0.49.0 adds imatrix calibration for GGML formats, per-node ONNX AutoCast calibration, and FSDP2 KV-cache AutoQuantize. | [NVIDIA, ModelOpt 0.49.0](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0) |
+| 2026-12-09 | [NCCL 2.32 runtime diagnostics](https://deployedbyai.com/log/ce4afca77f4e/nccl-2-32-runtime-diagnostics/?k=repo) | NCCL 2.32 adds active bandwidth validation and RAS diagnostics, enabled with NCCL\_RUN\_DIAGNOSTICS=1, plus on-demand ncclras queries. | [NVIDIA, NCCL 2.32 runtime diagnostics](https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/) |
 | 2026-12-04 | [Dynamo](https://deployedbyai.com/log/0cb4e9fd2bb0/dynamo/?k=repo) | Dynamo v1.7.1 patch release fixes frontend response framing, migration metrics and prefill rollout, and adds DYN\_LORA\_S3\_TLS\_INSECURE for S3 LoRA downloads. | [NVIDIA, Dynamo](https://github.com/ai-dynamo/dynamo/releases/tag/v1.7.1) |
 | 2026-12-03 | [FailureGen YAM bimanual bundle](https://deployedbyai.com/log/120ed3b97364/failuregen-yam-bimanual-bundle/?k=repo) | An adapted Cosmos3-Nano forward-dynamics checkpoint (iteration 1,243, FP32 shards) with Wan2.2 VAE, Qwen3-VL-8B tokenizer files, six example episodes and a recipe, about 63.6 GB. | [NVIDIA, FailureGen YAM bimanual bundle](https://huggingface.co/nvidia/failure-gen-yam-bimanual-inference) |
 | 2026-12-02 | [asenavln-4b](https://deployedbyai.com/log/cd750e5a8fcb/asenavln-4b/?k=repo) | NVIDIA released asenavln-4b, a vision-language navigation model fine-tuned from Qwen3-VL-4B-Instruct that predicts metric waypoints, with inference code in the ASENA repository. | [NVIDIA, asenavln-4b](https://huggingface.co/nvidia/asenavln-4b) |

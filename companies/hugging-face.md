@@ -1,6 +1,6 @@
 # Hugging Face in The Deploy Log
 
-119 rows in The Deploy Log are filed under Hugging Face. Every one carries a publisher's date, from September 16, 2025 to December 7, 2026.
+120 rows in The Deploy Log are filed under Hugging Face. Every one carries a publisher's date, from September 16, 2025 to December 9, 2026.
 
 The same rows are on [the Hugging Face page of the record](https://deployedbyai.com/log/company/45f89a539985/hugging-face/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Hugging Face page of the record](https://deployedbyai.
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-09 | [TRL v1.20.0](https://deployedbyai.com/log/5a9a7943d886/trl-v1-20-0/?k=repo) | TRL v1.20.0 adds tree-packed Qwen4 and Qwen3.8-Flash-Next in AsyncGRPO, vLLM 0.35 support, and training speedups up to 56% per optimizer step. | [Hugging Face, TRL v1.20.0](https://github.com/huggingface/trl/releases/tag/v1.20.0) |
 | 2026-12-07 | [Transformers v5.27.0](https://deployedbyai.com/log/e4679977b45e/transformers-v5-27-0/?k=repo) | Transformers v5.27.0 adds Cohere ASR v2 in 2.15B and 0.45B sizes, transcribing 14 languages, plus MegaBlocks MoE kernel restoration and bugfixes. | [Hugging Face, Transformers v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0) |
 | 2026-12-04 | [Transformers v5.26.0](https://deployedbyai.com/log/9cc25dc8ad90/transformers-v5-26-0/?k=repo) | Transformers v5.26.0 adds Qwen4 and Qwen4 MoE causal and conditional generation classes, Ai2's Molmo3 vision-language family, WeatherNext 2, and the Liquid Codec speech codec. | [Hugging Face, Transformers v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) |
 | 2026-12-04 | [huggingface\_hub v2.6.0](https://deployedbyai.com/log/7b67e09fe671/huggingface-hub-v2-6-0/?k=repo) | huggingface\_hub v2.6.0 adds CLI and Python resource-group management, a billing credits command group, and Inference Endpoint deploys with an optional "us" or "eu" region. | [Hugging Face, huggingface\_hub v2.6.0](https://github.com/huggingface/huggingface_hub/releases/tag/v2.6.0) |

@@ -1,6 +1,6 @@
 # Oracle in The Deploy Log
 
-22 rows in The Deploy Log are filed under Oracle. Every one carries a publisher's date, from September 25, 2026 to December 8, 2026.
+23 rows in The Deploy Log are filed under Oracle. Every one carries a publisher's date, from September 25, 2026 to December 8, 2026.
 
 The same rows are on [the Oracle page of the record](https://deployedbyai.com/log/company/20d0d42a1ab9/oracle/?k=repo).
 
@@ -9,6 +9,7 @@ The same rows are on [the Oracle page of the record](https://deployedbyai.com/lo
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2026-12-08 | [OCI Console AI regions](https://deployedbyai.com/log/101749c3f9f1/oci-console-ai-regions/?k=repo) | Console AI is now available in 21 additional regions, bringing the total to 29, for commercial OCI customers whose tenancy home region is listed or subscribed. | [Oracle, OCI Console AI regions](https://docs.oracle.com/iaas/releasenotes/console/consoleai-availability-dec-2026.htm) |
+| 2026-12-08 | [OCI Gen AI Guardrails topics](https://deployedbyai.com/log/0160999f0beb/oci-gen-ai-guardrails-topics/?k=repo) | Topic management in OCI Generative AI Guardrails, available from system version 1.2.0 via ApplyGuardrails, evaluates text against 1 to 25 defined topics. | [Oracle, OCI Gen AI Guardrails topics](https://docs.oracle.com/iaas/releasenotes/generative-ai/topic-management.htm) |
 | 2026-12-02 | [OCI Generative AI watermarking](https://deployedbyai.com/log/abcca212ed2a/oci-generative-ai-watermarking/?k=repo) | OCI Generative AI automatically adds machine-readable watermarks to supported model text outputs, applied without new API parameters or customer action. | [Oracle, OCI Generative AI watermarking](https://docs.oracle.com/iaas/releasenotes/generative-ai/watermarking.htm) |
 
 ## November 2026

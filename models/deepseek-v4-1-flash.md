@@ -1,6 +1,6 @@
 # DeepSeek V4.1 Flash
 
-7 rows in The Deploy Log from 5 companies name DeepSeek V4.1 Flash. Every one carries a publisher's date, from October 7, 2026 to November 7, 2026.
+8 rows in The Deploy Log from 5 companies name DeepSeek V4.1 Flash. Every one carries a publisher's date, from October 7, 2026 to December 9, 2026.
 
 The same rows are on [the DeepSeek V4.1 Flash page of the record](https://deployedbyai.com/log/model/2a4b7fb26960/deepseek-v4-1-flash/?k=repo).
 
@@ -10,11 +10,17 @@ A company is listed when one of its rows names the model, and each row says what
 
 | Company | First listed | Rows |
 |---|---|---:|
-| [Databricks](../companies/databricks.md) | 2026-10-07 | 2 |
+| [Databricks](../companies/databricks.md) | 2026-10-07 | 3 |
 | [Baseten](../companies/baseten.md) | 2026-10-08 | 1 |
 | [OpenRouter](../companies/openrouter.md) | 2026-10-17 | 1 |
 | [Vercel](../companies/vercel.md) | 2026-10-17 | 2 |
 | [Cloudflare](../companies/cloudflare.md) | 2026-10-19 | 1 |
+
+## December 2026
+
+| Date | Company | Row | What shipped | Source |
+|---|---|---|---|---|
+| 2026-12-09 | [Databricks](../companies/databricks.md) | [DeepSeek V4.1 Flash 1017 Fast](https://deployedbyai.com/log/5d08f74f9522/deepseek-v4-1-flash-1017-fast/?k=repo) | DeepSeek V4.1 Flash 1017 Fast is available on Unity Gateway pay-per-token endpoints in us-east-1, with text and image inputs and reasoning for coding and agentic tool use. | [Databricks, DeepSeek V4.1 Flash 1017 Fast](https://docs.databricks.com/aws/en/release-notes/product/2026/december#deepseek-v41-flash-1017-fast-is-now-available-on-unity-gateway) |
 
 ## November 2026
 

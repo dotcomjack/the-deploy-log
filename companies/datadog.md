@@ -1,6 +1,6 @@
 # Datadog in The Deploy Log
 
-8 rows in The Deploy Log are filed under Datadog. Every one carries a publisher's date, from November 2, 2026 to December 8, 2026.
+9 rows in The Deploy Log are filed under Datadog. Every one carries a publisher's date, from November 2, 2026 to December 9, 2026.
 
 The same rows are on [the Datadog page of the record](https://deployedbyai.com/log/company/4125f9a2dbe3/datadog/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Datadog page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-09 | [Agentic Tracking Plans](https://deployedbyai.com/log/0aaee181b3bd/agentic-tracking-plans/?k=repo) | Agentic Tracking Plans is now generally available in Datadog Product Analytics, mapping a PRD to events and properties and having Bits Code open a pull request for missing instrumentation. | [Datadog, Agentic Tracking Plans](https://www.datadoghq.com/blog/agentic-tracking-plans-product-analytics/) |
 | 2026-12-08 | [Bits AI in Datadog RUM](https://deployedbyai.com/log/f0f9ddb2cabb/bits-ai-in-datadog-rum/?k=repo) | Bits AI in Datadog RUM analyzes sessions, resource timelines, and traces to surface hypotheses for frontend investigations and hand off fixes to Bits Code. | [Datadog, Bits AI in Datadog RUM](https://www.datadoghq.com/blog/rum-bits-ai/) |
 
 ## November 2026

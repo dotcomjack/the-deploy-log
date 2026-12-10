@@ -1,6 +1,6 @@
 # Nano Banana 3
 
-7 rows in The Deploy Log from 4 companies name Nano Banana 3. Every one carries a publisher's date, all on December 8, 2026.
+8 rows in The Deploy Log from 5 companies name Nano Banana 3. Every one carries a publisher's date, all on December 8, 2026.
 
 The same rows are on [the Nano Banana 3 page of the record](https://deployedbyai.com/log/model/8f26b2a1cbee/nano-banana-3/?k=repo).
 
@@ -12,6 +12,7 @@ A company is listed when one of its rows names the model, and each row says what
 |---|---|---:|
 | [Google](../companies/google.md) | 2026-12-08 | 3 |
 | [Google Cloud](../companies/google-cloud.md) | 2026-12-08 | 2 |
+| [Netlify](../companies/netlify.md) | 2026-12-08 | 1 |
 | [OpenRouter](../companies/openrouter.md) | 2026-12-08 | 1 |
 | [Vercel](../companies/vercel.md) | 2026-12-08 | 1 |
 
@@ -24,5 +25,6 @@ A company is listed when one of its rows names the model, and each row says what
 | 2026-12-08 | [Google](../companies/google.md) | [Nano Banana 3 in Search](https://deployedbyai.com/log/8fa990c38c4b/nano-banana-3-in-search/?k=repo) | Nano Banana 3 rolls out globally in Google Search, letting signed-in users 18+ create and edit images in Search, AI Mode and Lens. | [Google, Nano Banana 3 in Search](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/) |
 | 2026-12-08 | [Google Cloud](../companies/google-cloud.md) | [Nano Banana 3](https://deployedbyai.com/log/528621adc27f/nano-banana-3/?k=repo) | Nano Banana 3 is generally available in Gemini for business via the API, adding element-level edits, reusable layers, layered SVG with live text, and transparent backgrounds. | [Google Cloud, Nano Banana 3](https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/) |
 | 2026-12-08 | [Google Cloud](../companies/google-cloud.md) | [Nano Banana 3 developer guide](https://deployedbyai.com/log/7e87cbbd4a95/nano-banana-3-developer-guide/?k=repo) | Nano Banana 3 is available to developers via the API and Interactions API as gemini-nano-banana-3, generating at 1K and 2K and upscaling to 2K, 4K or 8K. | [Google Cloud, Nano Banana 3 developer guide](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3/) |
+| 2026-12-08 | [Netlify](../companies/netlify.md) | [Gemini Nano Banana 3 on AI Gateway](https://deployedbyai.com/log/a4c0a55e7ec9/gemini-nano-banana-3-on-ai-gateway/?k=repo) | Google's Gemini Nano Banana 3 model is available through Netlify's AI Gateway with zero configuration, usable via the Google GenAI SDK in all Function types. | [Netlify, Gemini Nano Banana 3 on AI Gateway](https://www.netlify.com/changelog/gemini-nano-banana-3-ai-gateway/) |
 | 2026-12-08 | [OpenRouter](../companies/openrouter.md) | [Nano Banana 3 on OpenRouter](https://deployedbyai.com/log/11b162cc2f4b/nano-banana-3-on-openrouter/?k=repo) | Google's Nano Banana 3 image generation and editing model is available on OpenRouter at <span>$</span>1.50 per 1M input and <span>$</span>30 per 1M output tokens, with 1K, 2K and 4K output. | [OpenRouter, Nano Banana 3 on OpenRouter](https://openrouter.ai/google/gemini-nano-banana-3) |
 | 2026-12-08 | [Vercel](../companies/vercel.md) | [Gemini Nano Banana 3 on AI Gateway](https://deployedbyai.com/log/126bd6dd648a/gemini-nano-banana-3-on-ai-gateway/?k=repo) | Gemini Nano Banana 3 is available on AI Gateway, generating and editing images at 1K, 2K or 4K with configurable thinkingLevel and transparent backgrounds. | [Vercel, Gemini Nano Banana 3 on AI Gateway](https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway) |
