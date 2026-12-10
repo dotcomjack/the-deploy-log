@@ -1,6 +1,6 @@
 # Langfuse in The Deploy Log
 
-46 rows in The Deploy Log are filed under Langfuse. Every one carries a publisher's date, from September 25, 2026 to December 8, 2026.
+47 rows in The Deploy Log are filed under Langfuse. Every one carries a publisher's date, from September 25, 2026 to December 10, 2026.
 
 The same rows are on [the Langfuse page of the record](https://deployedbyai.com/log/company/52628f607201/langfuse/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Langfuse page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-10 | [Langfuse v4.96.0](https://deployedbyai.com/log/b462222c51f5/langfuse-v4-96-0/?k=repo) | Langfuse v4.96.0 adds AI gateway virtual models with fallback steps and session-based weighted routing, plus configurable trace transcript max characters. | [Langfuse, Langfuse v4.96.0](https://github.com/langfuse/langfuse/releases/tag/v4.96.0) |
 | 2026-12-08 | [Langfuse v4.95.0](https://deployedbyai.com/log/9610b36f22de/langfuse-v4-95-0/?k=repo) | Langfuse v4.95.0 adds AI gateway reasoning-level and fast-mode limits in model access policies, trace evaluations on self-hosted, and audit log export. | [Langfuse, Langfuse v4.95.0](https://github.com/langfuse/langfuse/releases/tag/v4.95.0) |
 | 2026-12-04 | [Langfuse v4.94.0](https://deployedbyai.com/log/19228b880a89/langfuse-v4-94-0/?k=repo) | Langfuse v4.94.0 adds AI gateway model access policies, metadata keys as tracing table columns, S3 event bucket encryption, and sharing confirmation before traces go public. | [Langfuse, Langfuse v4.94.0](https://github.com/langfuse/langfuse/releases/tag/v4.94.0) |
 | 2026-12-03 | [Langfuse v4.93.0](https://deployedbyai.com/log/f90e2bee433b/langfuse-v4-93-0/?k=repo) | Langfuse v4.93.0 adds multi-query widgets, formulas and curated dashboards, group support for AI Gateway budgets and guardrails, and numeric metadata filters on every query view. | [Langfuse, Langfuse v4.93.0](https://github.com/langfuse/langfuse/releases/tag/v4.93.0) |

@@ -1,6 +1,6 @@
 # Roboflow in The Deploy Log
 
-19 rows in The Deploy Log are filed under Roboflow. Every one carries a publisher's date, from October 2, 2026 to December 9, 2026.
+20 rows in The Deploy Log are filed under Roboflow. Every one carries a publisher's date, from October 2, 2026 to December 10, 2026.
 
 The same rows are on [the Roboflow page of the record](https://deployedbyai.com/log/company/80d681b2d1d5/roboflow/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Roboflow page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-10 | [supervision 0.33.2](https://deployedbyai.com/log/958f9fa08d74/supervision-0-33-2/?k=repo) | supervision 0.33.2 blocks path traversal in classification export, makes per-class LineZone counts JSON-serialisable, and fixes annotator and metric crashes. | [Roboflow, supervision 0.33.2](https://github.com/roboflow/supervision/releases/tag/0.33.2) |
 | 2026-12-09 | [supervision 0.33.1](https://deployedbyai.com/log/040d9d994c78/supervision-0-33-1/?k=repo) | supervision 0.33.1 fixes video writing to raise on mismatched frames and overwriting input, adds Pillow La image annotation, and loads more oriented-box responses. | [Roboflow, supervision 0.33.1](https://github.com/roboflow/supervision/releases/tag/0.33.1) |
 | 2026-12-06 | [supervision 0.33.0](https://deployedbyai.com/log/c7da8cba39d0/supervision-0-33-0/?k=repo) | supervision 0.33.0 adds weighted box fusion on sv.Detections and Inference parsing that resizes compact masks 2.7x to 37x faster in a 20-mask benchmark. | [Roboflow, supervision 0.33.0](https://github.com/roboflow/supervision/releases/tag/0.33.0) |
 | 2026-12-01 | [Roboflow Inference v1.9.1](https://deployedbyai.com/log/da94e4b01658/roboflow-inference-v1-9-1/?k=repo) | Inference v1.9.1 adds Rate Limiter v2, new Stabilize Detections, Detections Merge and Time in Zone blocks, an Ubuntu 24.04 CUDA 12.6.3 GPU image, and rfdetr-atto/femto/pico aliases. | [Roboflow, Roboflow Inference v1.9.1](https://github.com/roboflow/inference/releases/tag/v1.9.1) |

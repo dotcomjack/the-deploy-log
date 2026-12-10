@@ -1,6 +1,6 @@
 # Weaviate in The Deploy Log
 
-7 rows in The Deploy Log are filed under Weaviate. Every one carries a publisher's date, from October 28, 2026 to December 3, 2026.
+9 rows in The Deploy Log are filed under Weaviate. Every one carries a publisher's date, from October 28, 2026 to December 10, 2026.
 
 The same rows are on [the Weaviate page of the record](https://deployedbyai.com/log/company/d55d3deea995/weaviate/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Weaviate page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-10 | [Weaviate v1.40.12](https://deployedbyai.com/log/18b3eae48098/weaviate-v1-40-12/?k=repo) | Weaviate v1.40.12 backports the fix for filtered aggregation on references, speeding them up by up to 70%, plus RBAC and base URL fixes. | [Weaviate, Weaviate v1.40.12](https://github.com/weaviate/weaviate/releases/tag/v1.40.12) |
+| 2026-12-10 | [Weaviate v1.41.3](https://deployedbyai.com/log/fb3e32f2cfb1/weaviate-v1-41-3/?k=repo) | Weaviate v1.41.3 fixes filtered aggregation on references and speeds them up by up to 70%, with RBAC group prefix and base URL range fixes. | [Weaviate, Weaviate v1.41.3](https://github.com/weaviate/weaviate/releases/tag/v1.41.3) |
 | 2026-12-03 | [Weaviate v1.40.9](https://deployedbyai.com/log/626f0e1845b0/weaviate-v1-40-9/?k=repo) | Weaviate v1.40.9 ships fixes only, including module base URL validation, ref2vec centroid recomputation on reference changes, and MCP tool-call refusal for forbidden operational modes. | [Weaviate, Weaviate v1.40.9](https://github.com/weaviate/weaviate/releases/tag/v1.40.9) |
 
 ## November 2026

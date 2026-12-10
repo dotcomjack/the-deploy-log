@@ -1,6 +1,6 @@
 # Docker in The Deploy Log
 
-20 rows in The Deploy Log are filed under Docker. Every one carries a publisher's date, from October 5, 2026 to December 4, 2026.
+21 rows in The Deploy Log are filed under Docker. Every one carries a publisher's date, from October 5, 2026 to December 10, 2026.
 
 The same rows are on [the Docker page of the record](https://deployedbyai.com/log/company/33dab0a853cb/docker/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Docker page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-10 | [docker-agent v1.171.0](https://deployedbyai.com/log/79b8a93c343b/docker-agent-v1-171-0/?k=repo) | Adds Infer and TrustedRouter as built-in providers, frontend tool support for AG-UI, and switches the Gemini provider to the Interactions API. | [Docker, docker-agent v1.171.0](https://github.com/docker/docker-agent/releases/tag/v1.171.0) |
 | 2026-12-04 | [docker-agent v1.170.0](https://deployedbyai.com/log/f91bbe352110/docker-agent-v1-170-0/?k=repo) | docker-agent v1.170.0 adds UncensoredLabs to the built-in provider catalog and answers MCP elicitations through AG-UI interrupts via an opt-in --elicitation flag. | [Docker, docker-agent v1.170.0](https://github.com/docker/docker-agent/releases/tag/v1.170.0) |
 | 2026-12-02 | [docker-agent v1.168.0](https://deployedbyai.com/log/b207fb945203/docker-agent-v1-168-0/?k=repo) | docker-agent v1.168.0 adds an AG-UI protocol server over SSE, opt-in A2A tool approval via INPUT\_REQUIRED, a durable resumable runtime, and raises max request size to 32MiB. | [Docker, docker-agent v1.168.0](https://github.com/docker/docker-agent/releases/tag/v1.168.0) |
 | 2026-12-02 | [docker-agent v1.168.1](https://deployedbyai.com/log/b388dee11a55/docker-agent-v1-168-1/?k=repo) | docker-agent v1.168.1 adds support for the \_session/steering ACP extension, letting a client inject a message into a running turn without cancelling it, and fixes steers during follow-up checks. | [Docker, docker-agent v1.168.1](https://github.com/docker/docker-agent/releases/tag/v1.168.1) |

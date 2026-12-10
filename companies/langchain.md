@@ -1,6 +1,6 @@
 # LangChain in The Deploy Log
 
-167 rows in The Deploy Log are filed under LangChain. Every one carries a publisher's date, from September 18, 2026 to December 9, 2026.
+168 rows in The Deploy Log are filed under LangChain. Every one carries a publisher's date, from September 18, 2026 to December 9, 2026.
 
 The same rows are on [the LangChain page of the record](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo).
 
@@ -13,6 +13,7 @@ The same rows are on [the LangChain page of the record](https://deployedbyai.com
 | 2026-12-09 | [deepagents 0.7.48](https://deployedbyai.com/log/1ba97e731b9f/deepagents-0-7-48/?k=repo) | deepagents 0.7.48 adds public SDK hooks to customize the skills listing. | [LangChain, deepagents 0.7.48](https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.48) |
 | 2026-12-09 | [deepagents-code 0.2.19](https://deployedbyai.com/log/90906a4c2965/deepagents-code-0-2-19/?k=repo) | deepagents-code 0.2.19 requires approval for MCP tools in ACP sessions, adds owner\_ls\_user\_id to traces, and raises langchain-aws, langchain-openai and langgraph-cli minimums. | [LangChain, deepagents-code 0.2.19](https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.19) |
 | 2026-12-09 | [langchain-core 1.9.3](https://deployedbyai.com/log/870625ffcd31/langchain-core-1-9-3/?k=repo) | langchain-core 1.9.3 raises IncompleteStreamError when a stream ends without a finish signal, accepts a single message as model input, and fixes cancelled agenerate and image detail forwarding. | [LangChain, langchain-core 1.9.3](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3) |
+| 2026-12-09 | [langgraph 1.3.1](https://deployedbyai.com/log/d56645d9011d/langgraph-1-3-1/?k=repo) | langgraph 1.3.1 avoids copying already-stamped message writes and maintains the message ID index across supersteps. | [LangChain, langgraph 1.3.1](https://github.com/langchain-ai/langgraph/releases/tag/1.3.1) |
 | 2026-12-09 | [langgraph-sdk 0.4.15](https://deployedbyai.com/log/1121a0311ecc/langgraph-sdk-0-4-15/?k=repo) | langgraph-sdk 0.4.15 ships typed stream events, drops Python 3.10 support, and bumps langchain-core to 1.9.0 and websockets to 17.4. | [LangChain, langgraph-sdk 0.4.15](https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.15) |
 | 2026-12-08 | [LangGraph 1.3.0](https://deployedbyai.com/log/837185d978c4/langgraph-1-3-0/?k=repo) | LangGraph 1.3.0 optimizes StreamMessagesHandler output and v2 streaming paths, scans only new input messages in stream\_mode=messages, and drops Python 3.10 support. | [LangChain, LangGraph 1.3.0](https://github.com/langchain-ai/langgraph/releases/tag/1.3.0) |
 | 2026-12-08 | [langchain 1.5.3](https://deployedbyai.com/log/7ffcff4488ad/langchain-1-5-3/?k=repo) | langchain 1.5.3 times out stalled MCP calls and returns failures to the model, raises IncompleteStreamError on streams without a finish signal, and allows langgraph 1.3. | [LangChain, langchain 1.5.3](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3) |
