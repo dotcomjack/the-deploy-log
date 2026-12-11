@@ -1,6 +1,6 @@
 # Databricks in The Deploy Log
 
-114 rows in The Deploy Log are filed under Databricks. Every one carries a publisher's date, from September 22, 2026 to December 9, 2026.
+115 rows in The Deploy Log are filed under Databricks. Every one carries a publisher's date, from September 22, 2026 to December 10, 2026.
 
 The same rows are on [the Databricks page of the record](https://deployedbyai.com/log/company/9def70023d9f/databricks/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Databricks page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-10 | [Genie for Financial Services](https://deployedbyai.com/log/3f0be0aa223a/genie-for-financial-services/?k=repo) | Genie for Financial Services launches with five Genie Context Engines, available in the Databricks Marketplace, covering credit risk, finance and treasury, AML, insurance underwriting and investment research. | [Databricks, Genie for Financial Services](https://www.databricks.com/blog/genie-for-financial-services) |
 | 2026-12-09 | [DeepSeek V4.1 Flash 1017 Fast](https://deployedbyai.com/log/5d08f74f9522/deepseek-v4-1-flash-1017-fast/?k=repo) | DeepSeek V4.1 Flash 1017 Fast is available on Unity Gateway pay-per-token endpoints in us-east-1, with text and image inputs and reasoning for coding and agentic tool use. | [Databricks, DeepSeek V4.1 Flash 1017 Fast](https://docs.databricks.com/aws/en/release-notes/product/2026/december#deepseek-v41-flash-1017-fast-is-now-available-on-unity-gateway) |
 | 2026-12-08 | [Agent Memory History](https://deployedbyai.com/log/f6ebb8968325/agent-memory-history/?k=repo) | Memory history for managed memory stores created after December 8, 2026, traceable to the agent session, API request, or pipeline run that made each change. | [Databricks, Agent Memory History](https://docs.databricks.com/aws/en/release-notes/product/2026/december#agent-memory-history) |
 | 2026-12-07 | [Databricks Vector Optimization](https://deployedbyai.com/log/d575b91ee733/databricks-vector-optimization/?k=repo) | Databricks announced the Beta of Vector Optimization, which adds a vector index to accelerate approximate nearest-neighbor searches for NEAREST BY batch vector search on lakehouse data in open table formats. | [Databricks, Databricks Vector Optimization](https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization) |

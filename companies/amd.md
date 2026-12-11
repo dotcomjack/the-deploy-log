@@ -1,6 +1,6 @@
 # AMD in The Deploy Log
 
-10 rows in The Deploy Log are filed under AMD. Every one carries a publisher's date, from October 5, 2026 to December 5, 2026.
+11 rows in The Deploy Log are filed under AMD. Every one carries a publisher's date, from October 5, 2026 to December 10, 2026.
 
 The same rows are on [the AMD page of the record](https://deployedbyai.com/log/company/d916c9b502ed/amd/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the AMD page of the record](https://deployedbyai.com/log/c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-10 | [GAIA v0.28.0](https://deployedbyai.com/log/dbfe99a6ff8d/gaia-v0-28-0/?k=repo) | GAIA v0.28.0 makes Qwen4-35B-A3B the default model on 64 GB+ Strix Halo or 48 GB GPUs, with per-model thinking and summarized long chats. | [AMD, GAIA v0.28.0](https://github.com/amd/gaia/releases/tag/v0.28.0) |
 | 2026-12-05 | [GAIA v0.27.2](https://deployedbyai.com/log/18bc500e2c5a/gaia-v0-27-2/?k=repo) | GAIA v0.27.2 adds a Claude Code plugin running gaiacpp as a sub-agent, an MCP bundle, a desktop terminal, and support for any OpenAI-compatible cloud provider. | [AMD, GAIA v0.27.2](https://github.com/amd/gaia/releases/tag/v0.27.2) |
 | 2026-12-02 | [GAIA v0.27.1](https://deployedbyai.com/log/3ea59d13c97c/gaia-v0-27-1/?k=repo) | GAIA v0.27.1 adds Light, Balanced and Full modes sized to PC memory, a Local or Cloud run mode, a usage panel and MCP tools loaded per turn. | [AMD, GAIA v0.27.1](https://github.com/amd/gaia/releases/tag/v0.27.1) |
 

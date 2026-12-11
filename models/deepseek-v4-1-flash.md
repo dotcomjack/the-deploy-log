@@ -1,6 +1,6 @@
 # DeepSeek V4.1 Flash
 
-8 rows in The Deploy Log from 5 companies name DeepSeek V4.1 Flash. Every one carries a publisher's date, from October 7, 2026 to December 9, 2026.
+9 rows in The Deploy Log from 6 companies name DeepSeek V4.1 Flash. Every one carries a publisher's date, from October 7, 2026 to December 10, 2026.
 
 The same rows are on [the DeepSeek V4.1 Flash page of the record](https://deployedbyai.com/log/model/2a4b7fb26960/deepseek-v4-1-flash/?k=repo).
 
@@ -15,11 +15,13 @@ A company is listed when one of its rows names the model, and each row says what
 | [OpenRouter](../companies/openrouter.md) | 2026-10-17 | 1 |
 | [Vercel](../companies/vercel.md) | 2026-10-17 | 2 |
 | [Cloudflare](../companies/cloudflare.md) | 2026-10-19 | 1 |
+| [Together AI](../companies/together-ai.md) | 2026-12-10 | 1 |
 
 ## December 2026
 
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
+| 2026-12-10 | [Together AI](../companies/together-ai.md) | [DeepSeek-V4.1-Flash on serverless](https://deployedbyai.com/log/0b66651ea191/deepseek-v4-1-flash-on-serverless/?k=repo) | deepseek-ai/DeepSeek-V4.1-Flash-1017-spot is now available on serverless with 1,000,000 context length, NVFP4 quantization, function calling, structured outputs, at <span>$</span>0.20 input / <span>$</span>0.80 output / <span>$</span>0.004 cached input per 1M tokens. | [Together AI, DeepSeek-V4.1-Flash on serverless](https://docs.together.ai/docs/changelog#december-10-2026) |
 | 2026-12-09 | [Databricks](../companies/databricks.md) | [DeepSeek V4.1 Flash 1017 Fast](https://deployedbyai.com/log/5d08f74f9522/deepseek-v4-1-flash-1017-fast/?k=repo) | DeepSeek V4.1 Flash 1017 Fast is available on Unity Gateway pay-per-token endpoints in us-east-1, with text and image inputs and reasoning for coding and agentic tool use. | [Databricks, DeepSeek V4.1 Flash 1017 Fast](https://docs.databricks.com/aws/en/release-notes/product/2026/december#deepseek-v41-flash-1017-fast-is-now-available-on-unity-gateway) |
 
 ## November 2026

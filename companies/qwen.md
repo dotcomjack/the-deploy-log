@@ -1,6 +1,6 @@
 # Qwen in The Deploy Log
 
-64 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 8, 2026.
+67 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 10, 2026.
 
 The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/company/abb905e81511/qwen/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-10 | [Qwen Code Desktop](https://deployedbyai.com/log/837781edf71b/qwen-code-desktop/?k=repo) | Desktop v0.29.9 adds ACP transport and session/permission alignment for managed agents, VS Code persisted-conversation search, and Hosted Hook input chunking above 60 KiB. | [Qwen, Qwen Code Desktop](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.9) |
+| 2026-12-10 | [Qwen Code TypeScript SDK](https://deployedbyai.com/log/cc99c6649d59/qwen-code-typescript-sdk/?k=repo) | SDK TypeScript v0.1.50 published to npm, bundling Qwen Code CLI 0.29.9 built from the same branch. | [Qwen, Qwen Code TypeScript SDK](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.50) |
+| 2026-12-10 | [qwen-code v0.29.9](https://deployedbyai.com/log/d871073bdce8/qwen-code-v0-29-9/?k=repo) | qwen-code v0.29.9 adds low-disk warnings checked every 30 seconds, server-owned recencyAt session ordering, and faster loading of large sessions. | [Qwen, qwen-code v0.29.9](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.9) |
 | 2026-12-08 | [qwen-code v0.29.7](https://deployedbyai.com/log/c3e6b4f69f5f/qwen-code-v0-29-7/?k=repo) | qwen-code v0.29.7 chunks hosted hook inputs over 60 KiB under an 8 MiB cap, adds ACP capabilities to the managed agent endpoint, and fixes two daemon resource leaks. | [Qwen, qwen-code v0.29.7](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.7) |
 | 2026-12-07 | [Qwen Code SDK TypeScript](https://deployedbyai.com/log/075cc65fca40/qwen-code-sdk-typescript/?k=repo) | SDK TypeScript v0.1.47 published to npm, bundling CLI version 0.29.6 built from the same branch. | [Qwen, Qwen Code SDK TypeScript](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.47) |
 | 2026-12-07 | [Qwen Code v0.29.6](https://deployedbyai.com/log/0587e3e5c2bc/qwen-code-v0-29-6/?k=repo) | Qwen Code v0.29.6 adds a compile-time-validated maxTurns cap for extension subagents plus Hosted Harness reliability and streaming performance fixes. | [Qwen, Qwen Code v0.29.6](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6) |

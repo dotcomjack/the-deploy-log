@@ -1,6 +1,6 @@
 # Cloudflare in The Deploy Log
 
-97 rows in The Deploy Log are filed under Cloudflare. Every one carries a publisher's date, from August 13, 2026 to December 9, 2026.
+102 rows in The Deploy Log are filed under Cloudflare. Every one carries a publisher's date, from August 13, 2026 to December 11, 2026.
 
 The same rows are on [the Cloudflare page of the record](https://deployedbyai.com/log/company/a248aed96312/cloudflare/?k=repo).
 
@@ -8,6 +8,11 @@ The same rows are on [the Cloudflare page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-11 | [Cloudflare AI Search for Agents](https://deployedbyai.com/log/ab9615305726/cloudflare-ai-search-for-agents/?k=repo) | Cloudflare AI Search now lets you turn on the search\_for\_agents zone setting and link it to an AI Search instance via the API, in any namespace. | [Cloudflare, Cloudflare AI Search for Agents](https://developers.cloudflare.com/changelog/post/2026-12-11-search-for-agents-api/) |
+| 2026-12-10 | [AI Gateway spend alerts](https://deployedbyai.com/log/ca5d68ca6e9f/ai-gateway-spend-alerts/?k=repo) | AI Gateway policies can now send email or webhook alerts at up to five percentage thresholds, such as 50% and 80% of a $100 daily cap. | [Cloudflare, AI Gateway spend alerts](https://developers.cloudflare.com/changelog/post/2026-12-10-policy-spend-alerts/) |
+| 2026-12-10 | [agents 0.36.0](https://deployedbyai.com/log/1e7acb1bfc51/agents-0-36-0/?k=repo) | Moves to Pi 1.9.0 peer ranges, adds Gemini 3 thought-signature support, and sends MCP auth\_url only to writable connections. | [Cloudflare, agents 0.36.0](https://github.com/cloudflare/agents/releases/tag/agents%400.36.0) |
+| 2026-12-10 | [cloudflare/ai-chat 0.12.6](https://deployedbyai.com/log/b693bb66f2fb/cloudflare-ai-chat-0-12-6/?k=repo) | Tool results, tool approvals and pushed transcripts from readonly connections are now ignored in AIChatAgent. | [Cloudflare, cloudflare/ai-chat 0.12.6](https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fai-chat%400.12.6) |
+| 2026-12-10 | [cloudflare/think 0.25.2](https://deployedbyai.com/log/4d03d7936e89/cloudflare-think-0-25-2/?k=repo) | Think.addMessages({ broadcast: false }) again honors the option, so those messages send no transcript to connected tabs. | [Cloudflare, cloudflare/think 0.25.2](https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fthink%400.25.2) |
 | 2026-12-09 | [Agents SDK ai.decision()](https://deployedbyai.com/log/eb56cad44038/agents-sdk-ai-decision/?k=repo) | Agents SDK v0.35.1 adds ai.decision(modelId, options?) to createAI, returning a model for experimental\_decide against Workers AI clef and clef-flash decision models. | [Cloudflare, Agents SDK ai.decision()](https://developers.cloudflare.com/changelog/post/2026-12-09-createai-clef-decisions/) |
 | 2026-12-09 | [Cloudflare Clairic](https://deployedbyai.com/log/e97f2f821491/cloudflare-clairic/?k=repo) | Clairic and Clairic Flash now accept up to 32 images or PDF pages per request, up from 4, with median latency down 49-66% and 22-30% on tested documents. | [Cloudflare, Cloudflare Clairic](https://developers.cloudflare.com/changelog/post/2026-12-09-clairic-faster-more-images/) |
 | 2026-12-08 | [@cloudflare/ai-chat 0.12.5](https://deployedbyai.com/log/e1e460c6c7f5/cloudflare-ai-chat-0-12-5/?k=repo) | ai-chat 0.12.5 makes useAgentChat run a client tool that needs approval once the user approves it, in the approving tab, continuing the reply once with its result. | [Cloudflare, @cloudflare/ai-chat 0.12.5](https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fai-chat%400.12.5) |

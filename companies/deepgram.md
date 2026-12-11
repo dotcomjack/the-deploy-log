@@ -1,6 +1,6 @@
 # Deepgram in The Deploy Log
 
-15 rows in The Deploy Log are filed under Deepgram. Every one carries a publisher's date, from September 30, 2026 to December 9, 2026.
+16 rows in The Deploy Log are filed under Deepgram. Every one carries a publisher's date, from September 30, 2026 to December 10, 2026.
 
 The same rows are on [the Deepgram page of the record](https://deployedbyai.com/log/company/d875bddf276c/deepgram/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Deepgram page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-10 | [Nova-3 multilingual models](https://deployedbyai.com/log/7579d00921de/nova-3-multilingual-models/?k=repo) | Fourteen improved Nova-3 monolingual models across eight languages, batch and streaming, live for all users with no API changes. | [Deepgram, Nova-3 multilingual models](https://developers.deepgram.com/changelog/2026/12/10) |
 | 2026-12-09 | [Nova-3 improved models](https://deployedbyai.com/log/62812bd07d58/nova-3-improved-models/?k=repo) | Ten improved Nova-3 monolingual models across nine languages, live for all users with no API request changes. | [Deepgram, Nova-3 improved models](https://developers.deepgram.com/changelog/2026/12/9) |
 | 2026-12-02 | [Nova-3 multilingual models](https://deployedbyai.com/log/063162724342/nova-3-multilingual-models/?k=repo) | Ten improved Nova-3 monolingual models across nine languages, live for all users with no API request changes; self-hosted customers must request the updated models. | [Deepgram, Nova-3 multilingual models](https://developers.deepgram.com/changelog/2026/12/2) |
 | 2026-12-01 | [Deepgram Self-Hosted 261201](https://deployedbyai.com/log/4b759e631a62/deepgram-self-hosted-261201/?k=repo) | Release 261201 ships self-hosted api, engine, license-proxy and billing images plus FIPS 140-3 variants, and changes PCI redaction to numbered placeholders. | [Deepgram, Deepgram Self-Hosted 261201](https://developers.deepgram.com/changelog/2026/12/1) |

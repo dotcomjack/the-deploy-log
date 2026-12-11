@@ -1,6 +1,6 @@
 # Meta in The Deploy Log
 
-10 rows in The Deploy Log are filed under Meta. 9 carry a publisher's date, from October 9, 2026 to December 7, 2026, and 1 is placed by its edition.
+11 rows in The Deploy Log are filed under Meta. 10 carry a publisher's date, from October 9, 2026 to December 10, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Meta page of the record](https://deployedbyai.com/log/company/50c5556ca53b/meta/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Meta page of the record](https://deployedbyai.com/log/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-10 | [Muse for Small Business](https://deployedbyai.com/log/e5f7f5daf33d/muse-for-small-business/?k=repo) | Meta launched Muse for Small Business in Australia with new connectors for Xero, Adobe, Hootsuite, HubSpot, Gusto and Zendesk alongside Shopify, Canva and Google Workspace. | [Meta, Muse for Small Business](https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/) |
 | 2026-12-07 | [Muse](https://deployedbyai.com/log/ed4504ae9dd4/muse/?k=repo) | Meta's personal AI agent Muse, powered by the Muse Spark model, is now available in the EU, free to use with optional subscription plans for more usage. | [Meta, Muse](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/) |
 
 ## November 2026

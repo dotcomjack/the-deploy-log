@@ -1,8 +1,15 @@
 # PostHog in The Deploy Log
 
-17 rows in The Deploy Log are filed under PostHog. Every one carries a publisher's date, from September 25, 2026 to November 27, 2026.
+19 rows in The Deploy Log are filed under PostHog. Every one carries a publisher's date, from September 25, 2026 to December 10, 2026.
 
 The same rows are on [the PostHog page of the record](https://deployedbyai.com/log/company/97fc8c3bb9de/posthog/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-10 | [PostHog Apple Foundation Models](https://deployedbyai.com/log/69b1a4cddb5e/posthog-apple-foundation-models/?k=repo) | The iOS SDK captures turns from Apple Foundation Models in AI observability, including token usage, latency, errors, and tool calls, via postHog: on LanguageModelSession creation. | [PostHog, PostHog Apple Foundation Models](https://posthog.com/changelog?id=3202) |
+| 2026-12-10 | [PostHog MCP input analytics](https://deployedbyai.com/log/8004d05a810a/posthog-mcp-input-analytics/?k=repo) | MCP analytics records the questions a tool asks and whether a user accepts, declines, or cancels, keeping typed responses and pre-filled values out of the event. | [PostHog, PostHog MCP input analytics](https://posthog.com/changelog?id=3198) |
 
 ## November 2026
 

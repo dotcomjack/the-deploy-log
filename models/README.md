@@ -23,13 +23,13 @@ The record lists its model pages on [its model index](https://deployedbyai.com/l
 | [Muse Spark Open](muse-spark-open.md) | 8 | 7 | [page](https://deployedbyai.com/log/model/cf8d39ffbef8/muse-spark-open/?k=repo) |
 | [Nano Banana 2.1](nano-banana-2-1.md) | 7 | 7 | [page](https://deployedbyai.com/log/model/f81c9a91e7d0/nano-banana-2-1/?k=repo) |
 | [Nemotron 3.5 Super VL](nemotron-3-5-super-vl.md) | 7 | 7 | [page](https://deployedbyai.com/log/model/6ab574eda2e8/nemotron-3-5-super-vl/?k=repo) |
+| [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md) | 9 | 6 | [page](https://deployedbyai.com/log/model/2a4b7fb26960/deepseek-v4-1-flash/?k=repo) |
 | [Claude Opus 5.5](claude-opus-5-5.md) | 8 | 6 | [page](https://deployedbyai.com/log/model/2ad9765b2b79/claude-opus-5-5/?k=repo) |
-| [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md) | 8 | 5 | [page](https://deployedbyai.com/log/model/2a4b7fb26960/deepseek-v4-1-flash/?k=repo) |
 | [Nano Banana 3](nano-banana-3.md) | 8 | 5 | [page](https://deployedbyai.com/log/model/8f26b2a1cbee/nano-banana-3/?k=repo) |
 | [Mistral Large 4](mistral-large-4.md) | 7 | 5 | [page](https://deployedbyai.com/log/model/5f2749c5e6a7/mistral-large-4/?k=repo) |
 | [Gemini Omni](gemini-omni.md) | 6 | 5 | [page](https://deployedbyai.com/log/model/ab874304d6f3/gemini-omni/?k=repo) |
+| [Inkling 2 Small](inkling-2-small.md) | 5 | 5 | [page](https://deployedbyai.com/log/model/2334fce5c914/inkling-2-small/?k=repo) |
 | [GLM 5.4](glm-5-4.md) | 4 | 4 | [page](https://deployedbyai.com/log/model/c8ee92ea3fa1/glm-5-4/?k=repo) |
-| [Inkling 2 Small](inkling-2-small.md) | 4 | 4 | [page](https://deployedbyai.com/log/model/2334fce5c914/inkling-2-small/?k=repo) |
 | [Grok 4.7](grok-4-7.md) | 6 | 3 | [page](https://deployedbyai.com/log/model/b80f8124ea06/grok-4-7/?k=repo) |
 | [Claude Mythos 5.2](claude-mythos-5-2.md) | 3 | 3 | [page](https://deployedbyai.com/log/model/55b268387e08/claude-mythos-5-2/?k=repo) |
 | [Claude Opus 5](claude-opus-5.md) | 3 | 3 | [page](https://deployedbyai.com/log/model/0b9a44f2d0c1/claude-opus-5/?k=repo) |

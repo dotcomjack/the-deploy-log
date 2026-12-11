@@ -1,6 +1,6 @@
 # Google Cloud in The Deploy Log
 
-112 rows in The Deploy Log are filed under Google Cloud. Every one carries a publisher's date, from September 17, 2026 to December 9, 2026.
+113 rows in The Deploy Log are filed under Google Cloud. Every one carries a publisher's date, from September 17, 2026 to December 10, 2026.
 
 The same rows are on [the Google Cloud page of the record](https://deployedbyai.com/log/company/0cea73712411/google-cloud/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Google Cloud page of the record](https://deployedbyai.
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-10 | [Dataflow AI inference updates](https://deployedbyai.com/log/e8bb59924c2a/dataflow-ai-inference-updates/?k=repo) | Dataflow added G4 VMs with NVIDIA RTX PRO 6000 Blackwell GPUs (96 GB memory, 1.6 TB/s bandwidth) for 70B+ parameter inference, Pause/Resume for batch jobs, and embedded ADK agents. | [Google Cloud, Dataflow AI inference updates](https://cloud.google.com/blog/products/data-analytics/dataflow-in-2026-new-ai-streaming-compute-and-lakehouse-tools/) |
 | 2026-12-09 | [Antigravity plugin controls](https://deployedbyai.com/log/87012a8b9a38/antigravity-plugin-controls/?k=repo) | Gemini Enterprise administrators can configure access to Google Antigravity agent plugins and the plugin marketplace from the AI developer tools tab. | [Google Cloud, Antigravity plugin controls](https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_09_2026) |
 | 2026-12-09 | [Gemini Team plans](https://deployedbyai.com/log/6a690e5110b4/gemini-team-plans/?k=repo) | Gemini Team Standard and Premium plans are generally available for teams of 1-200 users, with a 30-day free trial for up to five users on Standard. | [Google Cloud, Gemini Team plans](https://docs.cloud.google.com/release-notes#December_09_2026) |
 | 2026-12-08 | [Gemini Notebook Studio formats](https://deployedbyai.com/log/2af85bb29ff1/gemini-notebook-studio-formats/?k=repo) | Gemini Notebook for business adds selectable Studio output formats for audio, video, slides, infographics, reports, flashcards and quizzes, starting December 8, 2026 in global and US multi-region, then EU multi-region. | [Google Cloud, Gemini Notebook Studio formats](https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_08_2026) |

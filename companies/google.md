@@ -1,6 +1,6 @@
 # Google in The Deploy Log
 
-114 rows in The Deploy Log are filed under Google. 113 carry a publisher's date, from September 23, 2026 to December 9, 2026, and 1 is placed by its edition.
+118 rows in The Deploy Log are filed under Google. 117 carry a publisher's date, from September 23, 2026 to December 11, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Google page of the record](https://deployedbyai.com/log/company/4b181d6cc893/google/?k=repo).
 
@@ -8,7 +8,11 @@ The same rows are on [the Google page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-11 | [mcp-toolbox v1.20.0](https://deployedbyai.com/log/d69791049210/mcp-toolbox-v1-20-0/?k=repo) | mcp-toolbox 1.20.0 adds env-var restrictions on sources and tools, a prebuilt looker-agents configuration, and BigQuery list limit/prefix options. | [Google, mcp-toolbox v1.20.0](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.20.0) |
+| 2026-12-10 | [SynthID Detector C2PA](https://deployedbyai.com/log/ba1cba38a6fa/synthid-detector-c2pa/?k=repo) | SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside SynthID watermarks, and the Verify AI API is generally available for images. | [Google, SynthID Detector C2PA](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/) |
+| 2026-12-10 | [java-genai v2.9.0](https://deployedbyai.com/log/102e35b0c417/java-genai-v2-9-0/?k=repo) | googleapis/java-genai 2.9.0 exposes Agent.environment, Agent.environment\_id and AgentEnvironment, adds cache\_control on GenerateContentConfig, and adds language\_code to AudioTranscription and WordInfo. | [Google, java-genai v2.9.0](https://github.com/googleapis/java-genai/releases/tag/v2.9.0) |
 | 2026-12-09 | [Gemini 4 in coding agents](https://deployedbyai.com/log/0ee70a82e721/gemini-4-in-coding-agents/?k=repo) | Google AI Ultra subscribers get a separate monthly allowance to use Gemini 4 models inside Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi through January 9, 2027. | [Google, Gemini 4 in coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) |
+| 2026-12-09 | [Search Live visual responses](https://deployedbyai.com/log/28b24f28fa62/search-live-visual-responses/?k=repo) | Search Live now shows glanceable on-screen visual responses alongside voice conversations, powered by the new Gemini 4 Live model, available globally in all supported AI Mode locations and languages. | [Google, Search Live visual responses](https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/) |
 | 2026-12-09 | [Views to Compose migration](https://deployedbyai.com/log/efca541480de/views-to-compose-migration/?k=repo) | Views to Compose migration is now available in Android Studio Rabbit 3, converting XML layouts and surrounding code into Compose using the AI coding agent of your choice. | [Google, Views to Compose migration](https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose) |
 | 2026-12-09 | [google/adk-python v2.16.1](https://deployedbyai.com/log/ab9e339b56c9/google-adk-python-v2-16-1/?k=repo) | ADK Python 2.16.1 adds out-of-the-box support for Gemini 4 and later Live models and reloads mTLS certificates and service account tokens on 401 errors. | [Google, google/adk-python v2.16.1](https://github.com/google/adk-python/releases/tag/v2.16.1) |
 | 2026-12-09 | [googleapis/js-genai v3.9.0](https://deployedbyai.com/log/7f9b0cdef715/googleapis-js-genai-v3-9-0/?k=repo) | Version 3.9.0 of the GenAI SDKs adds language\_code to audio transcription, exposes Agent.environment and AgentEnvironment, cache\_control on GenerateContentConfig, and historyConfig on LiveConnectConfig. | [Google, googleapis/js-genai v3.9.0](https://github.com/googleapis/js-genai/releases/tag/v3.9.0) |

@@ -1,6 +1,6 @@
 # GitHub in The Deploy Log
 
-147 rows in The Deploy Log are filed under GitHub. Every one carries a publisher's date, from September 17, 2026 to December 9, 2026.
+150 rows in The Deploy Log are filed under GitHub. Every one carries a publisher's date, from September 17, 2026 to December 10, 2026.
 
 The same rows are on [the GitHub page of the record](https://deployedbyai.com/log/company/057e2e5f0d0b/github/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the GitHub page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-10 | [Copilot image generation](https://deployedbyai.com/log/612f21b59b6e/copilot-image-generation/?k=repo) | GitHub Copilot can generate and edit images with GPT Image 2.5 Flare in chat, preview them, and save them to the project, billed separately against AI credits. | [GitHub, Copilot image generation](https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/) |
+| 2026-12-10 | [Copilot programmatic tool calling](https://deployedbyai.com/log/09f7a9c3aa27/copilot-programmatic-tool-calling/?k=repo) | Programmatic tool calling is available in public preview, off by default, for GitHub Copilot CLI v1.0.123+, the Copilot app v1.7.0+ and the Copilot SDK v2.0.11+. | [GitHub, Copilot programmatic tool calling](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/) |
+| 2026-12-10 | [GitHub Desktop 4.0](https://deployedbyai.com/log/c3a90dfa1543/github-desktop-4-0/?k=repo) | GitHub Desktop 4.0 adds Copilot-assisted commits that split selected changes into focused commits with generated messages, available to users on all GitHub Copilot plans. | [GitHub, GitHub Desktop 4.0](https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/) |
 | 2026-12-09 | [Copilot CLI 1.0.124](https://deployedbyai.com/log/91db9f68ec7e/copilot-cli-1-0-124/?k=repo) | Copilot CLI v1.0.124 adds voice dictation for free-text prompts, per-platform sandbox filesystem rules, oauthScopes for remote MCP servers, and Computer Use on Linux. | [GitHub, Copilot CLI 1.0.124](https://github.com/github/copilot-cli/releases/tag/v1.0.124) |
 | 2026-12-09 | [Copilot code review severity filters](https://deployedbyai.com/log/ae8ae0d0406a/copilot-code-review-severity-filters/?k=repo) | A repository setting now lets admins choose whether Copilot code review posts all comments, medium and high only, or high only, generally available on github.com. | [GitHub, Copilot code review severity filters](https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/) |
 | 2026-12-08 | [Copilot CLI 1.0.123](https://deployedbyai.com/log/c1dde8311ec1/copilot-cli-1-0-123/?k=repo) | Copilot CLI v1.0.123 adds opt-in programmatic tool calling in /settings, off by default, and warns when skill information exceeds the prompt budget, adjustable via SKILL\_CHAR\_BUDGET. | [GitHub, Copilot CLI 1.0.123](https://github.com/github/copilot-cli/releases/tag/v1.0.123) |

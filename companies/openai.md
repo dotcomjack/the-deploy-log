@@ -1,6 +1,6 @@
 # OpenAI in The Deploy Log
 
-418 rows in The Deploy Log are filed under OpenAI. 314 carry a publisher's date, from September 25, 2025 to December 9, 2026, and 104 are placed by their edition.
+421 rows in The Deploy Log are filed under OpenAI. 317 carry a publisher's date, from September 25, 2025 to December 10, 2026, and 104 are placed by their edition.
 
 The same rows are on [the OpenAI page of the record](https://deployedbyai.com/log/company/8e31fcb84155/openai/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the OpenAI page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-10 | [Codex CLI 0.176.0](https://deployedbyai.com/log/0bb6dd841f29/codex-cli-0-176-0/?k=repo) | Codex CLI 0.176.0 routes approval requests to the user by default, adds archived chat search and multi-image paste, and fixes legacy MCP server connections. | [OpenAI, Codex CLI 0.176.0](https://github.com/openai/codex/releases/tag/rust-v0.176.0) |
+| 2026-12-10 | [Codex CLI 0.177.0](https://deployedbyai.com/log/d795b783dcc2/codex-cli-0-177-0/?k=repo) | Codex CLI 0.177.0 adds ChatGPT plugin search with /plugins, conversation switching that preserves live output, and OpenTelemetry export through the managed gateway. | [OpenAI, Codex CLI 0.177.0](https://github.com/openai/codex/releases/tag/rust-v0.177.0) |
+| 2026-12-10 | [openai-ruby v1.9.0](https://deployedbyai.com/log/71441c191bb1/openai-ruby-v1-9-0/?k=repo) | openai-ruby 1.9.0 exposes image model IDs in responses, redacts secrets from SDK diagnostics, and routes Bedrock Mantle GPT inference to the documented API path. | [OpenAI, openai-ruby v1.9.0](https://github.com/openai/openai-ruby/releases/tag/v1.9.0) |
 | 2026-12-09 | [agents-extensions 0.23.2](https://deployedbyai.com/log/d121eeecf44d/agents-extensions-0-23-2/?k=repo) | 0.23.2 restores Blaxel PTY connections in Cloudflare Workers with header authentication and adds support for Vercel Sandbox 5 while preserving legacy runtime behavior. | [OpenAI, agents-extensions 0.23.2](https://github.com/openai/openai-agents-js/releases/tag/%40openai%2Fagents-extensions%400.23.2) |
 | 2026-12-09 | [agents-openai 0.23.2](https://deployedbyai.com/log/7518ddc286b6/agents-openai-0-23-2/?k=repo) | 0.23.2 sends maxTokens as max\_completion\_tokens on the official OpenAI Chat Completions endpoint and fixes replay of retained user messages after standalone compaction. | [OpenAI, agents-openai 0.23.2](https://github.com/openai/openai-agents-js/releases/tag/%40openai%2Fagents-openai%400.23.2) |
 | 2026-12-09 | [agents-realtime 0.23.2](https://deployedbyai.com/log/2a246c3e8c5e/agents-realtime-0-23-2/?k=repo) | 0.23.2 rejects Realtime MCP approval requests with malformed arguments, exposes hosted MCP request arguments on RunToolApprovalItem, and updates the ws dependency to 8.23.0. | [OpenAI, agents-realtime 0.23.2](https://github.com/openai/openai-agents-js/releases/tag/%40openai%2Fagents-realtime%400.23.2) |

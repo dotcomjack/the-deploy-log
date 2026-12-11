@@ -1,6 +1,6 @@
 # Inkling 2 Small
 
-4 rows in The Deploy Log from 4 companies name Inkling 2 Small. Every one carries a publisher's date, from November 12, 2026 to November 16, 2026.
+5 rows in The Deploy Log from 5 companies name Inkling 2 Small. Every one carries a publisher's date, from November 12, 2026 to December 10, 2026.
 
 The same rows are on [the Inkling 2 Small page of the record](https://deployedbyai.com/log/model/2334fce5c914/inkling-2-small/?k=repo).
 
@@ -14,6 +14,13 @@ A company is listed when one of its rows names the model, and each row says what
 | [Snowflake](../companies/snowflake.md) | 2026-11-12 | 1 |
 | [Vercel](../companies/vercel.md) | 2026-11-12 | 1 |
 | [Together AI](../companies/together-ai.md) | 2026-11-16 | 1 |
+| [DigitalOcean](../companies/digitalocean.md) | 2026-12-10 | 1 |
+
+## December 2026
+
+| Date | Company | Row | What shipped | Source |
+|---|---|---|---|---|
+| 2026-12-10 | [DigitalOcean](../companies/digitalocean.md) | [Inkling 2 Small on DigitalOcean](https://deployedbyai.com/log/6a6af0a651e2/inkling-2-small-on-digitalocean/?k=repo) | Thinking Machines Lab's Inkling 2 Small model is now available on DigitalOcean Inference for serverless inference. | [DigitalOcean, Inkling 2 Small on DigitalOcean](https://docs.digitalocean.com/notes/2026/inference-inkling-2-small-model/) |
 
 ## November 2026
 

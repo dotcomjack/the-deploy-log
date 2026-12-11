@@ -1,6 +1,6 @@
 # Vercel in The Deploy Log
 
-369 rows in The Deploy Log are filed under Vercel. 368 carry a publisher's date, from September 15, 2025 to December 9, 2026, and 1 is placed by its edition.
+370 rows in The Deploy Log are filed under Vercel. 369 carry a publisher's date, from September 15, 2025 to December 10, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Vercel page of the record](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Vercel page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-10 | [HappyWan on AI Gateway](https://deployedbyai.com/log/780aa3fe0eb8/happywan-on-ai-gateway/?k=repo) | Alibaba's HappyWan and HappyWan Prime are on AI Gateway as alibaba/happywan and alibaba/happywan-prime, generating up to 45 seconds of video with synchronized audio at up to 1080p. | [Vercel, HappyWan on AI Gateway](https://vercel.com/changelog/happywan-and-happywan-prime-now-available-on-ai-gateway) |
 | 2026-12-09 | [Factory on AI Gateway credits](https://deployedbyai.com/log/b0e4cdb7e954/factory-on-ai-gateway-credits/?k=repo) | Factory runs on AI Gateway credits, billing every request to an authorized Vercel team with no API key, at provider pricing with no markup or platform fee. | [Vercel, Factory on AI Gateway credits](https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory) |
 | 2026-12-09 | [Vercel Board MCP Events](https://deployedbyai.com/log/8dd41601ce17/vercel-board-mcp-events/?k=repo) | Vercel Board now supports MCP Events, so agents can subscribe to a board, channel or thread and receive signed webhook events instead of polling for new posts. | [Vercel, Vercel Board MCP Events](https://vercel.com/changelog/vercel-board-now-supports-mcp-events) |
 | 2026-12-08 | [Gemini Nano Banana 3 on AI Gateway](https://deployedbyai.com/log/126bd6dd648a/gemini-nano-banana-3-on-ai-gateway/?k=repo) | Gemini Nano Banana 3 is available on AI Gateway, generating and editing images at 1K, 2K or 4K with configurable thinkingLevel and transparent backgrounds. | [Vercel, Gemini Nano Banana 3 on AI Gateway](https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway) |

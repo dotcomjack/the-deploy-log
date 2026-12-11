@@ -1,6 +1,6 @@
 # Microsoft in The Deploy Log
 
-57 rows in The Deploy Log are filed under Microsoft. Every one carries a publisher's date, from September 28, 2026 to December 8, 2026.
+58 rows in The Deploy Log are filed under Microsoft. Every one carries a publisher's date, from September 28, 2026 to December 10, 2026.
 
 The same rows are on [the Microsoft page of the record](https://deployedbyai.com/log/company/28257922d62c/microsoft/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Microsoft page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-10 | [Playwright MCP v0.0.87](https://deployedbyai.com/log/1de1f5d06399/playwright-mcp-v0-0-87/?k=repo) | v0.0.87 adds named snapshot revisions with change summaries, browser\_route network mocking behind --caps=network, and opt-in extension session resume. | [Microsoft, Playwright MCP v0.0.87](https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.87) |
 | 2026-12-08 | [Agent Framework python 1.27.0](https://deployedbyai.com/log/45ffe5a82b9b/agent-framework-python-1-27-0/?k=repo) | Agent Framework python-1.27.0 preserves MCP information-flow labels on tool results, rejects absolute FileCheckpointStorage IDs and relative shell paths as breaking changes, and defaults guest code to a 30-second limit. | [Microsoft, Agent Framework python 1.27.0](https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0) |
 | 2026-12-08 | [agent-framework dotnet 1.29.0](https://deployedbyai.com/log/3d315267fffb/agent-framework-dotnet-1-29-0/?k=repo) | dotnet-1.29.0 adds PersistPartialMessagesOnCancellation, promotes Microsoft.Agents.AI.A2A to release candidate, and drops net8.0 and net9.0 for net11.0. | [Microsoft, agent-framework dotnet 1.29.0](https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.29.0) |
 | 2026-12-04 | [Sico-GUI model family](https://deployedbyai.com/log/679ba2eff07a/sico-gui-model-family/?k=repo) | Microsoft released Sico-GUI-0.8B, 2B, 4B and 9B, multimodal Android GUI agents fine-tuned from Qwen3.5-9B with 262,144-token context, under MIT license. | [Microsoft, Sico-GUI model family](https://huggingface.co/microsoft/Sico-GUI-9B) |

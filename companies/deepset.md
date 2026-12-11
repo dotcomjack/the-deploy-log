@@ -1,8 +1,15 @@
 # deepset in The Deploy Log
 
-6 rows in The Deploy Log are filed under deepset. Every one carries a publisher's date, from October 1, 2026 to November 10, 2026.
+8 rows in The Deploy Log are filed under deepset. Every one carries a publisher's date, from October 1, 2026 to December 10, 2026.
 
 The same rows are on [the deepset page of the record](https://deployedbyai.com/log/company/e37233297afe/deepset/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-10 | [Haystack 3.6.0](https://deployedbyai.com/log/41f3770d08cd/haystack-3-6-0/?k=repo) | Haystack 3.6.0 adds experimental BackupAnswerHook for max\_agent\_steps exits and ToolBudgetHook capping per-tool calls per Agent run, plus hook\_point in State. | [deepset, Haystack 3.6.0](https://haystack.deepset.ai/release-notes/3.6.0/) |
+| 2026-12-10 | [Haystack v3.6.0](https://deployedbyai.com/log/10d120d8e4d9/haystack-v3-6-0/?k=repo) | Haystack v3.6.0 adds experimental BackupAnswerHook for guaranteed agent answers and ToolBudgetHook to cap per-tool calls per run. | [deepset, Haystack v3.6.0](https://github.com/deepset-ai/haystack/releases/tag/v3.6.0) |
 
 ## November 2026
 
