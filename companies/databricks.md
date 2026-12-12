@@ -1,6 +1,6 @@
 # Databricks in The Deploy Log
 
-118 rows in The Deploy Log are filed under Databricks. Every one carries a publisher's date, from September 22, 2026 to December 11, 2026.
+120 rows in The Deploy Log are filed under Databricks. Every one carries a publisher's date, from September 22, 2026 to December 11, 2026.
 
 The same rows are on [the Databricks page of the record](https://deployedbyai.com/log/company/9def70023d9f/databricks/?k=repo).
 
@@ -8,7 +8,9 @@ The same rows are on [the Databricks page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-11 | [GPT-6.3 Astra on Unity Gateway](https://deployedbyai.com/log/ecd1de2b2409/gpt-6-3-astra-on-unity-gateway/?k=repo) | OpenAI GPT-6.3 Astra is available on Unity Gateway via Foundation Model APIs, supporting text and image inputs, function calling, reasoning, and priority pay-per-token. | [Databricks, GPT-6.3 Astra on Unity Gateway](https://docs.databricks.com/aws/en/release-notes/product/2026/december#openai-gpt-63-astra-is-now-available-on-unity-gateway) |
 | 2026-12-11 | [Genie Agents Flash](https://deployedbyai.com/log/9dabbbf5965a/genie-agents-flash/?k=repo) | Flash, the faster Agent mode option in Genie Agents, is now generally available. | [Databricks, Genie Agents Flash](https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#flash-in-genie-agents-is-generally-available) |
+| 2026-12-11 | [Genie Code tasks in Lakeflow Jobs](https://deployedbyai.com/log/6eacbadd2abd/genie-code-tasks-in-lakeflow-jobs/?k=repo) | Genie Code tasks in Lakeflow Jobs are now available by default for workspaces with the compliance security profile enabled. | [Databricks, Genie Code tasks in Lakeflow Jobs](https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-code-tasks-in-lakeflow-jobs-are-now-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled) |
 | 2026-12-11 | [Lakewatch Slack alerts](https://deployedbyai.com/log/cea487f59219/lakewatch-slack-alerts/?k=repo) | Lakewatch can now post alerts and system errors to a Slack channel through a workspace notification destination, at most one message per new alert. | [Databricks, Lakewatch Slack alerts](https://docs.databricks.com/aws/en/release-notes/lakewatch#send-lakewatch-alerts-to-slack) |
 | 2026-12-10 | [Genie for Financial Services](https://deployedbyai.com/log/3f0be0aa223a/genie-for-financial-services/?k=repo) | Genie for Financial Services launches with five Genie Context Engines, available in the Databricks Marketplace, covering credit risk, finance and treasury, AML, insurance underwriting and investment research. | [Databricks, Genie for Financial Services](https://www.databricks.com/blog/genie-for-financial-services) |
 | 2026-12-09 | [DeepSeek V4.1 Flash 1017 Fast](https://deployedbyai.com/log/5d08f74f9522/deepseek-v4-1-flash-1017-fast/?k=repo) | DeepSeek V4.1 Flash 1017 Fast is available on Unity Gateway pay-per-token endpoints in us-east-1, with text and image inputs and reasoning for coding and agentic tool use. | [Databricks, DeepSeek V4.1 Flash 1017 Fast](https://docs.databricks.com/aws/en/release-notes/product/2026/december#deepseek-v41-flash-1017-fast-is-now-available-on-unity-gateway) |

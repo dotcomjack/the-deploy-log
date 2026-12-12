@@ -1,6 +1,6 @@
 # Qwen in The Deploy Log
 
-67 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 10, 2026.
+69 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 12, 2026.
 
 The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/company/abb905e81511/qwen/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-12 | [qwen-code SDK TypeScript 0.1.51](https://deployedbyai.com/log/dea33b9cfd79/qwen-code-sdk-typescript-0-1-51/?k=repo) | TypeScript SDK release 0.1.51 published to npm, bundling CLI version 0.29.10 built from the same branch. | [Qwen, qwen-code SDK TypeScript 0.1.51](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.51) |
+| 2026-12-12 | [qwen-code v0.29.10](https://deployedbyai.com/log/dddf30223b98/qwen-code-v0-29-10/?k=repo) | Web Shell adds prompt history ranked by frequency with up to 30 pinned prompts synced across desktop and mobile, plus split-view status dots and daemon memory diagnostics. | [Qwen, qwen-code v0.29.10](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10) |
 | 2026-12-10 | [Qwen Code Desktop](https://deployedbyai.com/log/837781edf71b/qwen-code-desktop/?k=repo) | Desktop v0.29.9 adds ACP transport and session/permission alignment for managed agents, VS Code persisted-conversation search, and Hosted Hook input chunking above 60 KiB. | [Qwen, Qwen Code Desktop](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.9) |
 | 2026-12-10 | [Qwen Code TypeScript SDK](https://deployedbyai.com/log/cc99c6649d59/qwen-code-typescript-sdk/?k=repo) | SDK TypeScript v0.1.50 published to npm, bundling Qwen Code CLI 0.29.9 built from the same branch. | [Qwen, Qwen Code TypeScript SDK](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.50) |
 | 2026-12-10 | [qwen-code v0.29.9](https://deployedbyai.com/log/d871073bdce8/qwen-code-v0-29-9/?k=repo) | qwen-code v0.29.9 adds low-disk warnings checked every 30 seconds, server-owned recencyAt session ordering, and faster loading of large sessions. | [Qwen, qwen-code v0.29.9](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.9) |

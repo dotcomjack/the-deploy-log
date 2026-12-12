@@ -1,6 +1,6 @@
 # DigitalOcean in The Deploy Log
 
-20 rows in The Deploy Log are filed under DigitalOcean. Every one carries a publisher's date, from September 25, 2026 to December 10, 2026.
+21 rows in The Deploy Log are filed under DigitalOcean. Every one carries a publisher's date, from September 25, 2026 to December 12, 2026.
 
 The same rows are on [the DigitalOcean page of the record](https://deployedbyai.com/log/company/b6b9ec924bad/digitalocean/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the DigitalOcean page of the record](https://deployedbyai.
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-12 | [GPT-6.3 Astra on DigitalOcean](https://deployedbyai.com/log/0c4f3c208f54/gpt-6-3-astra-on-digitalocean/?k=repo) | OpenAI's GPT-6.3 Astra model is now available on DigitalOcean Inference. | [DigitalOcean, GPT-6.3 Astra on DigitalOcean](https://docs.digitalocean.com/notes/2026/inference-gpt-6-3-astra-model/) |
 | 2026-12-10 | [Inkling 2 Small on DigitalOcean](https://deployedbyai.com/log/6a6af0a651e2/inkling-2-small-on-digitalocean/?k=repo) | Thinking Machines Lab's Inkling 2 Small model is now available on DigitalOcean Inference for serverless inference. | [DigitalOcean, Inkling 2 Small on DigitalOcean](https://docs.digitalocean.com/notes/2026/inference-inkling-2-small-model/) |
 
 ## November 2026

@@ -18,6 +18,7 @@ The record lists its model pages on [its model index](https://deployedbyai.com/l
 | [Gemini 4 Hydrogen](gemini-4-hydrogen.md) | 10 | 8 | [page](https://deployedbyai.com/log/model/574998c1c9df/gemini-4-hydrogen/?k=repo) |
 | [Gemini 4 Neon](gemini-4-neon.md) | 9 | 8 | [page](https://deployedbyai.com/log/model/4d688e3a3ec1/gemini-4-neon/?k=repo) |
 | [GPT-6.1 Terra](gpt-6-1-terra.md) | 9 | 8 | [page](https://deployedbyai.com/log/model/8ceb74094866/gpt-6-1-terra/?k=repo) |
+| [GPT-6.3 Astra](gpt-6-3-astra.md) | 8 | 8 | [page](https://deployedbyai.com/log/model/5db417af4b0f/gpt-6-3-astra/?k=repo) |
 | [Kimi K3.1](kimi-k3-1.md) | 11 | 7 | [page](https://deployedbyai.com/log/model/ee78bb2e64c3/kimi-k3-1/?k=repo) |
 | [GPT-6.1 Sol](gpt-6-1-sol.md) | 8 | 7 | [page](https://deployedbyai.com/log/model/93e8b53bdb07/gpt-6-1-sol/?k=repo) |
 | [Muse Spark Open](muse-spark-open.md) | 8 | 7 | [page](https://deployedbyai.com/log/model/cf8d39ffbef8/muse-spark-open/?k=repo) |
@@ -26,7 +27,6 @@ The record lists its model pages on [its model index](https://deployedbyai.com/l
 | [Nano Banana 3](nano-banana-3.md) | 10 | 6 | [page](https://deployedbyai.com/log/model/8f26b2a1cbee/nano-banana-3/?k=repo) |
 | [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md) | 9 | 6 | [page](https://deployedbyai.com/log/model/2a4b7fb26960/deepseek-v4-1-flash/?k=repo) |
 | [Claude Opus 5.5](claude-opus-5-5.md) | 8 | 6 | [page](https://deployedbyai.com/log/model/2ad9765b2b79/claude-opus-5-5/?k=repo) |
-| [GPT-6.3 Astra](gpt-6-3-astra.md) | 6 | 6 | [page](https://deployedbyai.com/log/model/5db417af4b0f/gpt-6-3-astra/?k=repo) |
 | [Mistral Large 4](mistral-large-4.md) | 7 | 5 | [page](https://deployedbyai.com/log/model/5f2749c5e6a7/mistral-large-4/?k=repo) |
 | [Gemini Omni](gemini-omni.md) | 6 | 5 | [page](https://deployedbyai.com/log/model/ab874304d6f3/gemini-omni/?k=repo) |
 | [Inkling 2 Small](inkling-2-small.md) | 5 | 5 | [page](https://deployedbyai.com/log/model/2334fce5c914/inkling-2-small/?k=repo) |

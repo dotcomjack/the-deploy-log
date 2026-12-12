@@ -1,6 +1,6 @@
 # LiteLLM in The Deploy Log
 
-69 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to December 10, 2026.
+71 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to December 11, 2026.
 
 The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/log/company/e6e88af05f6d/litellm/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-11 | [LiteLLM v1.112.5](https://deployedbyai.com/log/5e2c3e5de918/litellm-v1-112-5/?k=repo) | LiteLLM v1.112.5 fixes key, team and user spend falling behind on a retry backlog and changes the proxy extra to install meteorjson in place of orjson. | [LiteLLM, LiteLLM v1.112.5](https://github.com/BerriAI/litellm/releases/tag/v1.112.5) |
+| 2026-12-11 | [LiteLLM v1.113.3](https://deployedbyai.com/log/75fcacd82e71/litellm-v1-113-3/?k=repo) | LiteLLM v1.113.3 ships FIPS mode for JWT, SigV4, Redis TLS and MCP token crypto, faster MCP tools/list, and a proxy extra that installs meteorjson instead of orjson. | [LiteLLM, LiteLLM v1.113.3](https://github.com/BerriAI/litellm/releases/tag/v1.113.3) |
 | 2026-12-10 | [LiteLLM v1.108.30](https://deployedbyai.com/log/89dfb09b0ee2/litellm-v1-108-30/?k=repo) | LTS patch release backports streamed deployment TPM counting, Fireworks usage.cost logging, Vertex Discovery and Lyria spend fixes, and routes gpt-transcribe to GPT audio transcription config. | [LiteLLM, LiteLLM v1.108.30](https://github.com/BerriAI/litellm/releases/tag/v1.108.30) |
 | 2026-12-10 | [LiteLLM v1.113.2](https://deployedbyai.com/log/8b283d9f2987/litellm-v1-113-2/?k=repo) | LiteLLM v1.113.2 backports Fireworks AI served-model and reported-cost logging to stable/1.113.x and bumps versions. | [LiteLLM, LiteLLM v1.113.2](https://github.com/BerriAI/litellm/releases/tag/v1.113.2) |
 | 2026-12-09 | [LiteLLM v1.108.29](https://deployedbyai.com/log/2339f70e4e60/litellm-v1-108-29/?k=repo) | LiteLLM v1.108.29 fixes proxy pagination of customer lists and usage filters on the 1.108 LTS line. | [LiteLLM, LiteLLM v1.108.29](https://github.com/BerriAI/litellm/releases/tag/v1.108.29) |
