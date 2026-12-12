@@ -1,6 +1,6 @@
 # Cognition in The Deploy Log
 
-18 rows in The Deploy Log are filed under Cognition. Every one carries a publisher's date, from September 28, 2026 to December 7, 2026.
+19 rows in The Deploy Log are filed under Cognition. Every one carries a publisher's date, from September 28, 2026 to December 11, 2026.
 
 The same rows are on [the Cognition page of the record](https://deployedbyai.com/log/company/a3079d818e00/cognition/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Cognition page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-11 | [GPT-6.3 Astra in Devin](https://deployedbyai.com/log/791f3249f719/gpt-6-3-astra-in-devin/?k=repo) | GPT-6.3 Astra is now live in Devin Desktop and Devin CLI, scoring 44.1% on FrontierCode 2.0 at <span>$</span>4.56 per task versus GPT-6.2 Astra's <span>$</span>5.97. | [Cognition, GPT-6.3 Astra in Devin](https://devin.ai/blog/gpt-6-3-astra) |
 | 2026-12-07 | [Devin Red Teaming](https://deployedbyai.com/log/6192a0664fc7/devin-red-teaming/?k=repo) | Devin Red Teaming, an agent orchestration that tests live systems and maps findings to code with ready-to-merge fixes, is available, with one free comprehensive test per organization through January 2027. | [Cognition, Devin Red Teaming](https://devin.ai/blog/red-teaming) |
 | 2026-12-02 | [Devin GPU Cloud VMs](https://deployedbyai.com/log/821b47c8a88a/devin-gpu-cloud-vms/?k=repo) | GPU support for Devin's Cloud VMs, giving each session its own NVIDIA T4 via PCI passthrough, with more GPU support rolling out soon. | [Cognition, Devin GPU Cloud VMs](https://devin.ai/blog/devin-gets-a-gpu) |
 | 2026-12-02 | [Devin in AWS Transform](https://deployedbyai.com/log/46095c020b38/devin-in-aws-transform/?k=repo) | Devin sessions can now be started from the AWS Transform job chat, with the orchestrator running on Amazon Bedrock AgentCore Runtime in the customer's AWS account. | [Cognition, Devin in AWS Transform](https://devin.ai/blog/devin-in-aws-transform) |

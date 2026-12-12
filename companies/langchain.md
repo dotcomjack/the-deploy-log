@@ -1,6 +1,6 @@
 # LangChain in The Deploy Log
 
-177 rows in The Deploy Log are filed under LangChain. Every one carries a publisher's date, from September 18, 2026 to December 10, 2026.
+182 rows in The Deploy Log are filed under LangChain. Every one carries a publisher's date, from September 18, 2026 to December 11, 2026.
 
 The same rows are on [the LangChain page of the record](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo).
 
@@ -8,6 +8,11 @@ The same rows are on [the LangChain page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-11 | [deepagents-acp 0.1.1](https://deployedbyai.com/log/3ff01c2c7520/deepagents-acp-0-1-1/?k=repo) | deepagents-acp 0.1.1 raises the minimum deepagents SDK version to &gt;=0.7.49 to exclude orjson. | [LangChain, deepagents-acp 0.1.1](https://github.com/langchain-ai/deepagents/releases/tag/deepagents-acp%3D%3D0.1.1) |
+| 2026-12-11 | [deepagents-code 0.2.21](https://deployedbyai.com/log/a3c4952029a4/deepagents-code-0-2-21/?k=repo) | deepagents-code 0.2.21 preserves the prompt cache when extensions add tools mid-session, resets the loopback OAuth callback server between attempts, and bumps langchain-aws, langchain-mistralai and langgraph-cli minimums. | [LangChain, deepagents-code 0.2.21](https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.21) |
+| 2026-12-11 | [langchain-anthropic 1.9.1](https://deployedbyai.com/log/07047ddf9522/langchain-anthropic-1-9-1/?k=repo) | langchain-anthropic 1.9.1 requires a finish signal by default on Anthropic's own API and bumps SDK minimums. | [LangChain, langchain-anthropic 1.9.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.1) |
+| 2026-12-11 | [langchain-fireworks 1.8.1](https://deployedbyai.com/log/d1fc135388dd/langchain-fireworks-1-8-1/?k=repo) | langchain-fireworks 1.8.1 requires a finish signal by default and refreshes model profile data. | [LangChain, langchain-fireworks 1.8.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.1) |
+| 2026-12-11 | [langchain-mistralai 1.2.1](https://deployedbyai.com/log/b7fbc2171c65/langchain-mistralai-1-2-1/?k=repo) | langchain-mistralai 1.2.1 merges streamed tool call deltas at index 0 and bumps LangSmith and LangGraph SDK minimums. | [LangChain, langchain-mistralai 1.2.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.1) |
 | 2026-12-10 | [deepagents 0.7.49](https://deployedbyai.com/log/7cec4b328e88/deepagents-0-7-49/?k=repo) | deepagents 0.7.49 raises the minimum supported LangSmith and LangGraph versions in the SDK. | [LangChain, deepagents 0.7.49](https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.49) |
 | 2026-12-10 | [deepagents-code 0.2.20](https://deployedbyai.com/log/bc1cabe0ba56/deepagents-code-0-2-20/?k=repo) | deepagents-code 0.2.20 adds opt-in MCP search and dispatch and raises the default interpreter.max\_result\_chars to 40,000. | [LangChain, deepagents-code 0.2.20](https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.20) |
 | 2026-12-10 | [langchain 1.6.0](https://deployedbyai.com/log/6aa8128a7b93/langchain-1-6-0/?k=repo) | langchain 1.6.0 adds native tool search mode, client-side tool search middleware, an embedding retriever for tool search, and fallback\_on in ModelFallbackMiddleware. | [LangChain, langchain 1.6.0](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0) |

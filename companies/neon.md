@@ -1,6 +1,6 @@
 # Neon in The Deploy Log
 
-9 rows in The Deploy Log are filed under Neon. Every one carries a publisher's date, from October 2, 2026 to December 4, 2026.
+10 rows in The Deploy Log are filed under Neon. Every one carries a publisher's date, from October 2, 2026 to December 11, 2026.
 
 The same rows are on [the Neon page of the record](https://deployedbyai.com/log/company/010df784046c/neon/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Neon page of the record](https://deployedbyai.com/log/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-11 | [Neon software-factory template](https://deployedbyai.com/log/5d4f9c95589b/neon-software-factory-template/?k=repo) | Neon released a software-factory Function template that turns Sentry errors, GitHub issues and pull requests into coding-agent jobs, plus 21 new Functions templates including AI and agent templates. | [Neon, Neon software-factory template](https://neon.com/docs/changelog/2026-12-11) |
 | 2026-12-04 | [Neon Durable Streams + Gemini 4](https://deployedbyai.com/log/6d4c87ef35f2/neon-durable-streams-gemini-4/?k=repo) | Neon shipped Durable Streams for resumable agent output, added Gemini 4 Neon and Gemini 4 Hydrogen (1M-token context) to its AI Gateway, and cut egress to $0.09/GB. | [Neon, Neon Durable Streams + Gemini 4](https://neon.com/docs/changelog/2026-12-04) |
 
 ## November 2026

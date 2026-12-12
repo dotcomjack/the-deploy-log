@@ -1,6 +1,6 @@
 # Langfuse in The Deploy Log
 
-48 rows in The Deploy Log are filed under Langfuse. Every one carries a publisher's date, from September 25, 2026 to December 10, 2026.
+49 rows in The Deploy Log are filed under Langfuse. Every one carries a publisher's date, from September 25, 2026 to December 11, 2026.
 
 The same rows are on [the Langfuse page of the record](https://deployedbyai.com/log/company/52628f607201/langfuse/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Langfuse page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-11 | [Langfuse v4.98.0](https://deployedbyai.com/log/43c57667520f/langfuse-v4-98-0/?k=repo) | Langfuse v4.98.0 adds plan-lock banners, a single Traces tracing setup, grouped topics, and an option to silence alert recovery notifications. | [Langfuse, Langfuse v4.98.0](https://github.com/langfuse/langfuse/releases/tag/v4.98.0) |
 | 2026-12-10 | [Langfuse v4.96.0](https://deployedbyai.com/log/b462222c51f5/langfuse-v4-96-0/?k=repo) | Langfuse v4.96.0 adds AI gateway virtual models with fallback steps and session-based weighted routing, plus configurable trace transcript max characters. | [Langfuse, Langfuse v4.96.0](https://github.com/langfuse/langfuse/releases/tag/v4.96.0) |
 | 2026-12-10 | [Langfuse v4.97.0](https://deployedbyai.com/log/0ddaa68dcd82/langfuse-v4-97-0/?k=repo) | v4.97.0 raises topics max input chars to 800k with context-window overflow tracking, adds an MCP benchmark run with Harbor, and drops beta badges from the AI gateway. | [Langfuse, Langfuse v4.97.0](https://github.com/langfuse/langfuse/releases/tag/v4.97.0) |
 | 2026-12-08 | [Langfuse v4.95.0](https://deployedbyai.com/log/9610b36f22de/langfuse-v4-95-0/?k=repo) | Langfuse v4.95.0 adds AI gateway reasoning-level and fast-mode limits in model access policies, trace evaluations on self-hosted, and audit log export. | [Langfuse, Langfuse v4.95.0](https://github.com/langfuse/langfuse/releases/tag/v4.95.0) |

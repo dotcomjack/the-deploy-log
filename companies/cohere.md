@@ -1,6 +1,6 @@
 # Cohere in The Deploy Log
 
-7 rows in The Deploy Log are filed under Cohere. Every one carries a publisher's date, from October 21, 2026 to December 4, 2026.
+8 rows in The Deploy Log are filed under Cohere. Every one carries a publisher's date, from October 21, 2026 to December 10, 2026.
 
 The same rows are on [the Cohere page of the record](https://deployedbyai.com/log/company/28c9fa52f6c5/cohere/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Cohere page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-10 | [North-Mini-Code-1.0-dspark](https://deployedbyai.com/log/6d0ae5d722f4/north-mini-code-1-0-dspark/?k=repo) | Cohere released a 0.4B-parameter DSpark speculative drafter for North Mini Code 1.0 FP8, with a 7-token draft block and vLLM serving config. | [Cohere, North-Mini-Code-1.0-dspark](https://huggingface.co/CohereLabs/North-Mini-Code-1.0-dspark) |
 | 2026-12-04 | [cohere-transcribe-2.0](https://deployedbyai.com/log/6f4ae7fb0d9d/cohere-transcribe-2-0/?k=repo) | Cohere released cohere-transcribe-2.0, a 2B-parameter open-weight ASR model for 14 languages with word-level timestamps, plus a 450M-parameter nano sibling, under Apache 2.0. | [Cohere, cohere-transcribe-2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) |
 
 ## November 2026

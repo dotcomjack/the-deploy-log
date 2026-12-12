@@ -1,6 +1,6 @@
 # Hugging Face in The Deploy Log
 
-121 rows in The Deploy Log are filed under Hugging Face. Every one carries a publisher's date, from September 16, 2025 to December 10, 2026.
+122 rows in The Deploy Log are filed under Hugging Face. Every one carries a publisher's date, from September 16, 2025 to December 11, 2026.
 
 The same rows are on [the Hugging Face page of the record](https://deployedbyai.com/log/company/45f89a539985/hugging-face/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Hugging Face page of the record](https://deployedbyai.
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-11 | [Transformers v5.27.1](https://deployedbyai.com/log/7b52a41e4182/transformers-v5-27-1/?k=repo) | Transformers v5.27.1 fixes Inkling 2 quantization and attention masks for gpt-oss, AFMoE, GraniteMoeHybrid, OPT, XGLM and BioGPT, and a Trainer gradient leak. | [Hugging Face, Transformers v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) |
 | 2026-12-10 | [huggingface\_hub v2.7.0](https://deployedbyai.com/log/4e4d1d1e003a/huggingface-hub-v2-7-0/?k=repo) | v2.7.0 rebuilds the hf-cli agent skill from 8.7k to 2.3k tokens, adds bucket descriptions and POSIX file modes, and parses hf jobs run arguments like docker run. | [Hugging Face, huggingface\_hub v2.7.0](https://github.com/huggingface/huggingface_hub/releases/tag/v2.7.0) |
 | 2026-12-09 | [TRL v1.20.0](https://deployedbyai.com/log/5a9a7943d886/trl-v1-20-0/?k=repo) | TRL v1.20.0 adds tree-packed Qwen4 and Qwen3.8-Flash-Next in AsyncGRPO, vLLM 0.35 support, and training speedups up to 56% per optimizer step. | [Hugging Face, TRL v1.20.0](https://github.com/huggingface/trl/releases/tag/v1.20.0) |
 | 2026-12-07 | [Transformers v5.27.0](https://deployedbyai.com/log/e4679977b45e/transformers-v5-27-0/?k=repo) | Transformers v5.27.0 adds Cohere ASR v2 in 2.15B and 0.45B sizes, transcribing 14 languages, plus MegaBlocks MoE kernel restoration and bugfixes. | [Hugging Face, Transformers v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0) |

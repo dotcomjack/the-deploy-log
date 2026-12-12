@@ -1,6 +1,6 @@
 # GitHub in The Deploy Log
 
-150 rows in The Deploy Log are filed under GitHub. Every one carries a publisher's date, from September 17, 2026 to December 10, 2026.
+151 rows in The Deploy Log are filed under GitHub. Every one carries a publisher's date, from September 17, 2026 to December 11, 2026.
 
 The same rows are on [the GitHub page of the record](https://deployedbyai.com/log/company/057e2e5f0d0b/github/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the GitHub page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-11 | [Copilot CLI 1.0.125](https://deployedbyai.com/log/e8986459b5a1/copilot-cli-1-0-125/?k=repo) | Copilot CLI v1.0.125 lets ACP clients send follow-up messages mid-turn, adds copilot sessions list with --json, and shows MCP connector docs in /config mcp. | [GitHub, Copilot CLI 1.0.125](https://github.com/github/copilot-cli/releases/tag/v1.0.125) |
 | 2026-12-10 | [Copilot image generation](https://deployedbyai.com/log/612f21b59b6e/copilot-image-generation/?k=repo) | GitHub Copilot can generate and edit images with GPT Image 2.5 Flare in chat, preview them, and save them to the project, billed separately against AI credits. | [GitHub, Copilot image generation](https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/) |
 | 2026-12-10 | [Copilot programmatic tool calling](https://deployedbyai.com/log/09f7a9c3aa27/copilot-programmatic-tool-calling/?k=repo) | Programmatic tool calling is available in public preview, off by default, for GitHub Copilot CLI v1.0.123+, the Copilot app v1.7.0+ and the Copilot SDK v2.0.11+. | [GitHub, Copilot programmatic tool calling](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/) |
 | 2026-12-10 | [GitHub Desktop 4.0](https://deployedbyai.com/log/c3a90dfa1543/github-desktop-4-0/?k=repo) | GitHub Desktop 4.0 adds Copilot-assisted commits that split selected changes into focused commits with generated messages, available to users on all GitHub Copilot plans. | [GitHub, GitHub Desktop 4.0](https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/) |

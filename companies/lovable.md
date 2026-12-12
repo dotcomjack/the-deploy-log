@@ -1,6 +1,6 @@
 # Lovable in The Deploy Log
 
-32 rows in The Deploy Log are filed under Lovable. Every one carries a publisher's date, from September 27, 2026 to December 4, 2026.
+34 rows in The Deploy Log are filed under Lovable. Every one carries a publisher's date, from September 27, 2026 to December 11, 2026.
 
 The same rows are on [the Lovable page of the record](https://deployedbyai.com/log/company/00260c69b4d7/lovable/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Lovable page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-11 | [Lovable agent browser](https://deployedbyai.com/log/8d859ba9f6ec/lovable-agent-browser/?k=repo) | Lovable's agent browser lets the agent use websites and the user's accounts in a cloud browser or the user's own Chrome-based browser, with no separate browser charge. | [Lovable, Lovable agent browser](https://docs.lovable.dev/changelog#dec-11-2026) |
+| 2026-12-11 | [Nano Banana 3 in Lovable](https://deployedbyai.com/log/c9689b436253/nano-banana-3-in-lovable/?k=repo) | Lovable apps can use google/gemini-nano-banana-3 to generate and edit images up to 8K, with transparent backgrounds at 1K or 2K, except while EU inference is enabled. | [Lovable, Nano Banana 3 in Lovable](https://docs.lovable.dev/changelog#dec-9-2026) |
 | 2026-12-04 | [Lovable Google Workspace add-on](https://deployedbyai.com/log/44733939b7d4/lovable-google-workspace-add-on/?k=repo) | The Lovable add-on for Google Workspace is installable from the Marketplace and builds a new Lovable project from the content of the Sheets, Docs, or Slides file you are in. | [Lovable, Lovable Google Workspace add-on](https://docs.lovable.dev/changelog#dec-3-2026) |
 | 2026-12-02 | [Gemini 4 on Lovable](https://deployedbyai.com/log/0c68f1efa31e/gemini-4-on-lovable/?k=repo) | Lovable apps can now use Gemini 4 Neon, Carbon and Hydrogen for AI features, with Neon and Carbon at premium price and Hydrogen at lower cost. | [Lovable, Gemini 4 on Lovable](https://docs.lovable.dev/changelog#nov-28-2026) |
 | 2026-12-02 | [Lovable Kustom connector](https://deployedbyai.com/log/72545930a2e3/lovable-kustom-connector/?k=repo) | Lovable apps can now connect to Kustom (formerly Klarna Checkout) for hosted checkout, refunds, cancellations and payouts, and Cal.com supports per-user access. | [Lovable, Lovable Kustom connector](https://docs.lovable.dev/changelog#dec-1-2026) |

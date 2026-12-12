@@ -1,6 +1,6 @@
 # Anthropic in The Deploy Log
 
-337 rows in The Deploy Log are filed under Anthropic. 336 carry a publisher's date, from September 15, 2025 to December 10, 2026, and 1 is placed by its edition.
+339 rows in The Deploy Log are filed under Anthropic. 338 carry a publisher's date, from September 15, 2025 to December 11, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Anthropic page of the record](https://deployedbyai.com/log/company/38efbad8cd2a/anthropic/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Anthropic page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-11 | [Claude Code v2.1.346](https://deployedbyai.com/log/4972908c0c44/claude-code-v2-1-346/?k=repo) | Claude Code v2.1.346 adds sandbox.allowNewRepositories for macOS, OTEL\_LOG\_SYSTEM\_PROMPTS for system prompts on trace spans, and error.type and tool names on OpenTelemetry spans. | [Anthropic, Claude Code v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) |
+| 2026-12-11 | [claude-agent-sdk v0.3.346](https://deployedbyai.com/log/baa5297402d3/claude-agent-sdk-v0-3-346/?k=repo) | claude-agent-sdk-typescript v0.3.346 adds sandbox.allowNewRepositories, notebook cell part fields and a notText field, and fixes MCP tools/list\_changed updates and sessionStore resume. | [Anthropic, claude-agent-sdk v0.3.346](https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.346) |
 | 2026-12-10 | [Claude Agent SDK TypeScript](https://deployedbyai.com/log/d490e532d8ad/claude-agent-sdk-typescript/?k=repo) | v0.3.345 adds settingsDelivery 'initialize' to send inline settings and sandbox after startup, an alpha testing export runSessionStoreConformance, and optional model and context\_window hook fields. | [Anthropic, Claude Agent SDK TypeScript](https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.345) |
 | 2026-12-10 | [Claude Code v2.1.345](https://deployedbyai.com/log/3aacbd5294ad/claude-code-v2-1-345/?k=repo) | Claude Code v2.1.345 adds resuming stopped or failed workflows with p in /workflows, Workforce Identity and Entra ID sign-in, and model and context\_window\_size in hooks. | [Anthropic, Claude Code v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) |
 | 2026-12-10 | [anthropic-sdk-go v2.21.0](https://deployedbyai.com/log/62ce4ac067bf/anthropic-sdk-go-v2-21-0/?k=repo) | Go SDK v2.21.0 adds claude.ai Project filtering and grouping to usage and cost reports, Project tags in the Admin API, and a 5-minute stream idle timeout option. | [Anthropic, anthropic-sdk-go v2.21.0](https://github.com/anthropics/anthropic-sdk-go/releases/tag/v2.21.0) |

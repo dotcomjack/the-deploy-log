@@ -1,6 +1,6 @@
 # Mistral in The Deploy Log
 
-45 rows in The Deploy Log are filed under Mistral. 44 carry a publisher's date, from October 24, 2025 to December 9, 2026, and 1 is placed by its edition.
+46 rows in The Deploy Log are filed under Mistral. 45 carry a publisher's date, from October 24, 2025 to December 11, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Mistral page of the record](https://deployedbyai.com/log/company/72d07fed89b4/mistral/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Mistral page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-11 | [Mistral Vibe v3.2.3](https://deployedbyai.com/log/ad93c055bcae/mistral-vibe-v3-2-3/?k=repo) | Mistral Vibe v3.2.3 adds a native web\_search tool backed by the Mistral Conversations API and a hardened local web\_fetch tool with SSRF protection and DNS pinning. | [Mistral, Mistral Vibe v3.2.3](https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.3) |
 | 2026-12-09 | [Mistral Vibe v3.2.2](https://deployedbyai.com/log/3498d8ccec59/mistral-vibe-v3-2-2/?k=repo) | Mistral Vibe v3.2.2 adds /logout and vibe logout, OIDC sign-in by default, agent-initiated context compaction, and new x86\_64 musl and Windows ARM64 builds. | [Mistral, Mistral Vibe v3.2.2](https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.2) |
 | 2026-12-03 | [Mistral Vibe v3.2.1](https://deployedbyai.com/log/5b3e37307657/mistral-vibe-v3-2-1/?k=repo) | Vibe v3.2.1 adds an off-by-default herdr plugin, 5-minute default tool approval timeouts, a file-backed token store, and ACP session/delete and logout. | [Mistral, Mistral Vibe v3.2.1](https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.1) |
 | 2026-12-02 | [GLM-5.4](https://deployedbyai.com/log/9e9985a876c0/glm-5-4/?k=repo) | GLM-5.4 arrives on Mistral Cloud on day zero at <span>$</span>1.4 per million input tokens, <span>$</span>0.14 cached and <span>$</span>4.4 output, with a 1M token context window and image input. | [Mistral, GLM-5.4 is now available on Mistral Cloud, on day zero.](https://mistral.ai/news/glm-5-4/) |

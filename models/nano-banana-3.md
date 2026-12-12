@@ -1,6 +1,6 @@
 # Nano Banana 3
 
-8 rows in The Deploy Log from 5 companies name Nano Banana 3. Every one carries a publisher's date, all on December 8, 2026.
+10 rows in The Deploy Log from 6 companies name Nano Banana 3. Every one carries a publisher's date, from December 8, 2026 to December 11, 2026.
 
 The same rows are on [the Nano Banana 3 page of the record](https://deployedbyai.com/log/model/8f26b2a1cbee/nano-banana-3/?k=repo).
 
@@ -10,16 +10,19 @@ A company is listed when one of its rows names the model, and each row says what
 
 | Company | First listed | Rows |
 |---|---|---:|
-| [Google](../companies/google.md) | 2026-12-08 | 3 |
+| [Google](../companies/google.md) | 2026-12-08 | 4 |
 | [Google Cloud](../companies/google-cloud.md) | 2026-12-08 | 2 |
 | [Netlify](../companies/netlify.md) | 2026-12-08 | 1 |
 | [OpenRouter](../companies/openrouter.md) | 2026-12-08 | 1 |
 | [Vercel](../companies/vercel.md) | 2026-12-08 | 1 |
+| [Lovable](../companies/lovable.md) | 2026-12-11 | 1 |
 
 ## December 2026
 
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
+| 2026-12-11 | [Google](../companies/google.md) | [Nano Banana 3](https://deployedbyai.com/log/da1c53350462/nano-banana-3/?k=repo) | Nano Banana 3 is available in Gemini with finer creative control: editing individual objects or text, splitting images into layers, transparent backgrounds, and consistent characters across edits. | [Google, Nano Banana 3](https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/) |
+| 2026-12-11 | [Lovable](../companies/lovable.md) | [Nano Banana 3 in Lovable](https://deployedbyai.com/log/c9689b436253/nano-banana-3-in-lovable/?k=repo) | Lovable apps can use google/gemini-nano-banana-3 to generate and edit images up to 8K, with transparent backgrounds at 1K or 2K, except while EU inference is enabled. | [Lovable, Nano Banana 3 in Lovable](https://docs.lovable.dev/changelog#dec-9-2026) |
 | 2026-12-08 | [Google](../companies/google.md) | [Nano Banana 3 in Gemini](https://deployedbyai.com/log/11d5a534c075/nano-banana-3-in-gemini/?k=repo) | Nano Banana 3 launches in the Gemini app with custom styles from reference images, object-level editing, a new gallery and SynthID watermarks with C2PA credentials. | [Google, Nano Banana 3 in Gemini](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/) |
 | 2026-12-08 | [Google](../companies/google.md) | [Nano Banana 3 in Google Flow](https://deployedbyai.com/log/7edc11529ff2/nano-banana-3-in-google-flow/?k=repo) | Nano Banana 3 rolls out in Google Flow with a new image editor, up to 14 reference images, 1K/2K generation upscalable to 8K, and eight new Flow Tools. | [Google, Nano Banana 3 in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/) |
 | 2026-12-08 | [Google](../companies/google.md) | [Nano Banana 3 in Search](https://deployedbyai.com/log/8fa990c38c4b/nano-banana-3-in-search/?k=repo) | Nano Banana 3 rolls out globally in Google Search, letting signed-in users 18+ create and edit images in Search, AI Mode and Lens. | [Google, Nano Banana 3 in Search](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/) |

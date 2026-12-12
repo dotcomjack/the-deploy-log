@@ -1,6 +1,6 @@
 # Google in The Deploy Log
 
-118 rows in The Deploy Log are filed under Google. 117 carry a publisher's date, from September 23, 2026 to December 11, 2026, and 1 is placed by its edition.
+119 rows in The Deploy Log are filed under Google. 118 carry a publisher's date, from September 23, 2026 to December 11, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Google page of the record](https://deployedbyai.com/log/company/4b181d6cc893/google/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Google page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-11 | [Nano Banana 3](https://deployedbyai.com/log/da1c53350462/nano-banana-3/?k=repo) | Nano Banana 3 is available in Gemini with finer creative control: editing individual objects or text, splitting images into layers, transparent backgrounds, and consistent characters across edits. | [Google, Nano Banana 3](https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/) |
 | 2026-12-11 | [mcp-toolbox v1.20.0](https://deployedbyai.com/log/d69791049210/mcp-toolbox-v1-20-0/?k=repo) | mcp-toolbox 1.20.0 adds env-var restrictions on sources and tools, a prebuilt looker-agents configuration, and BigQuery list limit/prefix options. | [Google, mcp-toolbox v1.20.0](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.20.0) |
 | 2026-12-10 | [SynthID Detector C2PA](https://deployedbyai.com/log/ba1cba38a6fa/synthid-detector-c2pa/?k=repo) | SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside SynthID watermarks, and the Verify AI API is generally available for images. | [Google, SynthID Detector C2PA](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/) |
 | 2026-12-10 | [java-genai v2.9.0](https://deployedbyai.com/log/102e35b0c417/java-genai-v2-9-0/?k=repo) | googleapis/java-genai 2.9.0 exposes Agent.environment, Agent.environment\_id and AgentEnvironment, adds cache\_control on GenerateContentConfig, and adds language\_code to AudioTranscription and WordInfo. | [Google, java-genai v2.9.0](https://github.com/googleapis/java-genai/releases/tag/v2.9.0) |

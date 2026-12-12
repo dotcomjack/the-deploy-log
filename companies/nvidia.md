@@ -1,6 +1,6 @@
 # NVIDIA in The Deploy Log
 
-73 rows in The Deploy Log are filed under NVIDIA. Every one carries a publisher's date, from August 20, 2026 to December 9, 2026.
+74 rows in The Deploy Log are filed under NVIDIA. Every one carries a publisher's date, from August 20, 2026 to December 11, 2026.
 
 The same rows are on [the NVIDIA page of the record](https://deployedbyai.com/log/company/c0c1c2efa10a/nvidia/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the NVIDIA page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-11 | [NV-KERMT-70M-v2-1](https://deployedbyai.com/log/9067af115909/nv-kermt-70m-v2-1/?k=repo) | NVIDIA released the KERMT v2.1 checkpoint, a graph-transformer molecular encoder pretrained on 10,059,020 molecules with a graph-padding correction, available for commercial and non-commercial use. | [NVIDIA, NV-KERMT-70M-v2-1](https://huggingface.co/nvidia/NV-KERMT-70M-v2-1) |
 | 2026-12-09 | [ModelOpt 0.48.1](https://deployedbyai.com/log/b7c4bf514fb2/modelopt-0-48-1/?k=repo) | ModelOpt 0.48.1 fixes NVFP4 fake quantization with Triton 3.9 on GPUs of compute capability 8.9 or newer. | [NVIDIA, ModelOpt 0.48.1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.1) |
 | 2026-12-09 | [ModelOpt 0.49.0](https://deployedbyai.com/log/87db2409f75c/modelopt-0-49-0/?k=repo) | ModelOpt 0.49.0 adds imatrix calibration for GGML formats, per-node ONNX AutoCast calibration, and FSDP2 KV-cache AutoQuantize. | [NVIDIA, ModelOpt 0.49.0](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0) |
 | 2026-12-09 | [NCCL 2.32 runtime diagnostics](https://deployedbyai.com/log/ce4afca77f4e/nccl-2-32-runtime-diagnostics/?k=repo) | NCCL 2.32 adds active bandwidth validation and RAS diagnostics, enabled with NCCL\_RUN\_DIAGNOSTICS=1, plus on-demand ncclras queries. | [NVIDIA, NCCL 2.32 runtime diagnostics](https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/) |

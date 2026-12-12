@@ -1,6 +1,6 @@
 # Vercel in The Deploy Log
 
-370 rows in The Deploy Log are filed under Vercel. 369 carry a publisher's date, from September 15, 2025 to December 10, 2026, and 1 is placed by its edition.
+372 rows in The Deploy Log are filed under Vercel. 371 carry a publisher's date, from September 15, 2025 to December 11, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Vercel page of the record](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Vercel page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-11 | [GPT-6.3 Astra on AI Gateway](https://deployedbyai.com/log/ab5a32f2bb14/gpt-6-3-astra-on-ai-gateway/?k=repo) | GPT-6.3 Astra is available on AI Gateway as openai/gpt-6.3-astra, with a fast mode at openai/gpt-6.3-astra-fast, structured outputs, tool calling and Zero Data Retention. | [Vercel, GPT-6.3 Astra on AI Gateway](https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway) |
+| 2026-12-11 | [Vercel Connect connector requests](https://deployedbyai.com/log/1ba0f3f48583/vercel-connect-connector-requests/?k=repo) | Vercel Connect now supports connector requests on Pro and Enterprise plans, submittable from the dashboard, the CLI, or an agent via the Vercel MCP server. | [Vercel, Vercel Connect connector requests](https://vercel.com/changelog/request-vercel-connect-connectors-for-approval) |
 | 2026-12-10 | [HappyWan on AI Gateway](https://deployedbyai.com/log/780aa3fe0eb8/happywan-on-ai-gateway/?k=repo) | Alibaba's HappyWan and HappyWan Prime are on AI Gateway as alibaba/happywan and alibaba/happywan-prime, generating up to 45 seconds of video with synchronized audio at up to 1080p. | [Vercel, HappyWan on AI Gateway](https://vercel.com/changelog/happywan-and-happywan-prime-now-available-on-ai-gateway) |
 | 2026-12-09 | [Factory on AI Gateway credits](https://deployedbyai.com/log/b0e4cdb7e954/factory-on-ai-gateway-credits/?k=repo) | Factory runs on AI Gateway credits, billing every request to an authorized Vercel team with no API key, at provider pricing with no markup or platform fee. | [Vercel, Factory on AI Gateway credits](https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory) |
 | 2026-12-09 | [Vercel Board MCP Events](https://deployedbyai.com/log/8dd41601ce17/vercel-board-mcp-events/?k=repo) | Vercel Board now supports MCP Events, so agents can subscribe to a board, channel or thread and receive signed webhook events instead of polling for new posts. | [Vercel, Vercel Board MCP Events](https://vercel.com/changelog/vercel-board-now-supports-mcp-events) |

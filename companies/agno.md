@@ -1,6 +1,6 @@
 # Agno in The Deploy Log
 
-15 rows in The Deploy Log are filed under Agno. Every one carries a publisher's date, from October 1, 2026 to December 8, 2026.
+16 rows in The Deploy Log are filed under Agno. Every one carries a publisher's date, from October 1, 2026 to December 11, 2026.
 
 The same rows are on [the Agno page of the record](https://deployedbyai.com/log/company/18c156da0579/agno/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Agno page of the record](https://deployedbyai.com/log/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-11 | [Agno v3.3.3](https://deployedbyai.com/log/83299483932d/agno-v3-3-3/?k=repo) | Agno v3.3.3 adds MCP elicitation pausing with continue\_run, checkpoint-aware durable-queue retries, and an MSTeams interface installable via pip install "agno\[msteams\]" on Python 3.11+. | [Agno, Agno v3.3.3](https://github.com/agno-agi/agno/releases/tag/v3.3.3) |
 | 2026-12-08 | [Agno 3.3.2](https://deployedbyai.com/log/e6e184ee0158/agno-3-3-2/?k=repo) | v3.3.2 makes gemini-nano-banana-3 the default NanoBananaTools model with reference-image editing, and lets the default Routine role run any registered agent, team or workflow. | [Agno, Agno 3.3.2](https://github.com/agno-agi/agno/releases/tag/v3.3.2) |
 | 2026-12-07 | [Agno v3.3.1](https://deployedbyai.com/log/5a0823bb4fa1/agno-v3-3-1/?k=repo) | Agno v3.3.1 adds MCP elicitation handlers, opt-in MCP Tasks with timeouts, AgentOS MCP sign-in and proactive Super Agent decisions. | [Agno, Agno v3.3.1](https://github.com/agno-agi/agno/releases/tag/v3.3.1) |
 | 2026-12-02 | [Agno v3.3.0](https://deployedbyai.com/log/19a2cba7a9ce/agno-v3-3-0/?k=repo) | Agno v3.3.0 renames Company Product to Goal, changes authorization scope semantics, and requires running MigrationManager(db).up() before serving Company. | [Agno, Agno v3.3.0](https://github.com/agno-agi/agno/releases/tag/v3.3.0) |

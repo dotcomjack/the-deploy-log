@@ -1,0 +1,29 @@
+# GPT-6.3 Astra
+
+6 rows in The Deploy Log from 6 companies name GPT-6.3 Astra. Every one carries a publisher's date, all on December 11, 2026.
+
+The same rows are on [the GPT-6.3 Astra page of the record](https://deployedbyai.com/log/model/5db417af4b0f/gpt-6-3-astra/?k=repo).
+
+## Companies with rows naming it
+
+A company is listed when one of its rows names the model, and each row says what shipped. First listed is the earliest publisher's date among the company's rows here that has come in New York.
+
+| Company | First listed | Rows |
+|---|---|---:|
+| [Amazon Web Services](../companies/amazon-web-services.md) | 2026-12-11 | 1 |
+| [Cognition](../companies/cognition.md) | 2026-12-11 | 1 |
+| [Netlify](../companies/netlify.md) | 2026-12-11 | 1 |
+| [OpenAI](../companies/openai.md) | 2026-12-11 | 1 |
+| [OpenRouter](../companies/openrouter.md) | 2026-12-11 | 1 |
+| [Vercel](../companies/vercel.md) | 2026-12-11 | 1 |
+
+## December 2026
+
+| Date | Company | Row | What shipped | Source |
+|---|---|---|---|---|
+| 2026-12-11 | [Amazon Web Services](../companies/amazon-web-services.md) | [OpenAI GPT-6.3 Astra on Bedrock](https://deployedbyai.com/log/9c54eb7732dc/openai-gpt-6-3-astra-on-bedrock/?k=repo) | OpenAI GPT-6.3 Astra, the successor to GPT-6.2 Astra, is generally available on Amazon Bedrock via the console and supported Bedrock APIs. | [Amazon Web Services, OpenAI GPT-6.3 Astra on Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/) |
+| 2026-12-11 | [Cognition](../companies/cognition.md) | [GPT-6.3 Astra in Devin](https://deployedbyai.com/log/791f3249f719/gpt-6-3-astra-in-devin/?k=repo) | GPT-6.3 Astra is now live in Devin Desktop and Devin CLI, scoring 44.1% on FrontierCode 2.0 at <span>$</span>4.56 per task versus GPT-6.2 Astra's <span>$</span>5.97. | [Cognition, GPT-6.3 Astra in Devin](https://devin.ai/blog/gpt-6-3-astra) |
+| 2026-12-11 | [Netlify](../companies/netlify.md) | [GPT-6.3 Astra on Netlify AI Gateway](https://deployedbyai.com/log/5f3f88721c93/gpt-6-3-astra-on-netlify-ai-gateway/?k=repo) | OpenAI's GPT-6.3 Astra is available through Netlify's AI Gateway and Agent Runners with zero configuration, usable via the OpenAI SDK in Functions without managing API keys. | [Netlify, GPT-6.3 Astra on Netlify AI Gateway](https://www.netlify.com/changelog/gpt-6-3-astra-ai-gateway-agent-runners/) |
+| 2026-12-11 | [OpenAI](../companies/openai.md) | [GPT-6.3 Astra](https://deployedbyai.com/log/a307344e2c70/gpt-6-3-astra/?k=repo) | GPT-6.3 Astra, OpenAI's new flagship model, is available in ChatGPT and the API with 3x higher Plus/Pro/Business usage limits and 25% faster standard and fast modes. | [OpenAI, GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) |
+| 2026-12-11 | [OpenRouter](../companies/openrouter.md) | [GPT-6.3 Astra on OpenRouter](https://deployedbyai.com/log/08a0aff4d687/gpt-6-3-astra-on-openrouter/?k=repo) | OpenAI's GPT-6.3 Astra is available on OpenRouter at <span>$</span>8/<span>$</span>40 per 1M tokens with 1.1M context, plus a fast tier at <span>$</span>16/<span>$</span>80. | [OpenRouter, GPT-6.3 Astra on OpenRouter](https://openrouter.ai/openai/gpt-6.3-astra) |
+| 2026-12-11 | [Vercel](../companies/vercel.md) | [GPT-6.3 Astra on AI Gateway](https://deployedbyai.com/log/ab5a32f2bb14/gpt-6-3-astra-on-ai-gateway/?k=repo) | GPT-6.3 Astra is available on AI Gateway as openai/gpt-6.3-astra, with a fast mode at openai/gpt-6.3-astra-fast, structured outputs, tool calling and Zero Data Retention. | [Vercel, GPT-6.3 Astra on AI Gateway](https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway) |

@@ -1,6 +1,6 @@
 # Ultralytics in The Deploy Log
 
-44 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 10, 2026.
+45 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 11, 2026.
 
 The same rows are on [the Ultralytics page of the record](https://deployedbyai.com/log/company/cc7ab7c8cefb/ultralytics/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Ultralytics page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-11 | [Ultralytics 8.4.234](https://deployedbyai.com/log/274626c232f5/ultralytics-8-4-234/?k=repo) | Ultralytics 8.4.234 lets exported YOLO models track with detector appearance features via embed=1, and fixes OCR, tune defaults, Triton loading and CPU thread limits. | [Ultralytics, Ultralytics 8.4.234](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.234) |
 | 2026-12-10 | [Ultralytics 8.4.232](https://deployedbyai.com/log/8a6a6b79bf57/ultralytics-8-4-232/?k=repo) | Ultralytics 8.4.232 waits up to 60 seconds for a numeric Retry-After on rate-limited dataset image downloads, with inference, training and tuning fixes. | [Ultralytics, Ultralytics 8.4.232](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.232) |
 | 2026-12-10 | [Ultralytics 8.4.233](https://deployedbyai.com/log/cf37f9af63b1/ultralytics-8-4-233/?k=repo) | Ultralytics 8.4.233 raises the minimum ultralytics-platform version to 0.2.0 on Python 3.11+, fixes CUDA Adam/AdamW crashes and tracking edge cases, and updates deployment guides. | [Ultralytics, Ultralytics 8.4.233](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.233) |
 | 2026-12-08 | [Ultralytics Tracker](https://deployedbyai.com/log/3981aea30110/ultralytics-tracker/?k=repo) | Ultralytics Tracker becomes the default tracking option in Python and Solutions, using appearance matching from existing YOLO detection features with no separate ReID model. | [Ultralytics, Ultralytics Tracker](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.231) |

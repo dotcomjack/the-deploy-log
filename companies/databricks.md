@@ -1,6 +1,6 @@
 # Databricks in The Deploy Log
 
-115 rows in The Deploy Log are filed under Databricks. Every one carries a publisher's date, from September 22, 2026 to December 10, 2026.
+118 rows in The Deploy Log are filed under Databricks. Every one carries a publisher's date, from September 22, 2026 to December 11, 2026.
 
 The same rows are on [the Databricks page of the record](https://deployedbyai.com/log/company/9def70023d9f/databricks/?k=repo).
 
@@ -8,8 +8,11 @@ The same rows are on [the Databricks page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-11 | [Genie Agents Flash](https://deployedbyai.com/log/9dabbbf5965a/genie-agents-flash/?k=repo) | Flash, the faster Agent mode option in Genie Agents, is now generally available. | [Databricks, Genie Agents Flash](https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#flash-in-genie-agents-is-generally-available) |
+| 2026-12-11 | [Lakewatch Slack alerts](https://deployedbyai.com/log/cea487f59219/lakewatch-slack-alerts/?k=repo) | Lakewatch can now post alerts and system errors to a Slack channel through a workspace notification destination, at most one message per new alert. | [Databricks, Lakewatch Slack alerts](https://docs.databricks.com/aws/en/release-notes/lakewatch#send-lakewatch-alerts-to-slack) |
 | 2026-12-10 | [Genie for Financial Services](https://deployedbyai.com/log/3f0be0aa223a/genie-for-financial-services/?k=repo) | Genie for Financial Services launches with five Genie Context Engines, available in the Databricks Marketplace, covering credit risk, finance and treasury, AML, insurance underwriting and investment research. | [Databricks, Genie for Financial Services](https://www.databricks.com/blog/genie-for-financial-services) |
 | 2026-12-09 | [DeepSeek V4.1 Flash 1017 Fast](https://deployedbyai.com/log/5d08f74f9522/deepseek-v4-1-flash-1017-fast/?k=repo) | DeepSeek V4.1 Flash 1017 Fast is available on Unity Gateway pay-per-token endpoints in us-east-1, with text and image inputs and reasoning for coding and agentic tool use. | [Databricks, DeepSeek V4.1 Flash 1017 Fast](https://docs.databricks.com/aws/en/release-notes/product/2026/december#deepseek-v41-flash-1017-fast-is-now-available-on-unity-gateway) |
+| 2026-12-09 | [Genie Search access controls](https://deployedbyai.com/log/3d647402a30d/genie-search-access-controls/?k=repo) | Account admins can now limit Genie Search to specific users and groups, for example to pilot it with one team. | [Databricks, Genie Search access controls](https://docs.databricks.com/aws/en/release-notes/product/2026/december#limit-genie-search-to-specific-users-and-groups) |
 | 2026-12-08 | [Agent Memory History](https://deployedbyai.com/log/f6ebb8968325/agent-memory-history/?k=repo) | Memory history for managed memory stores created after December 8, 2026, traceable to the agent session, API request, or pipeline run that made each change. | [Databricks, Agent Memory History](https://docs.databricks.com/aws/en/release-notes/product/2026/december#agent-memory-history) |
 | 2026-12-07 | [Databricks Vector Optimization](https://deployedbyai.com/log/d575b91ee733/databricks-vector-optimization/?k=repo) | Databricks announced the Beta of Vector Optimization, which adds a vector index to accelerate approximate nearest-neighbor searches for NEAREST BY batch vector search on lakehouse data in open table formats. | [Databricks, Databricks Vector Optimization](https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization) |
 | 2026-12-07 | [Genie web search](https://deployedbyai.com/log/f400dba19bc5/genie-web-search/?k=repo) | Web search in Genie Code and Genie One is generally available, rolling out to eligible workspaces and on by default. | [Databricks, Genie web search](https://docs.databricks.com/aws/en/release-notes/product/2026/december#web-search-in-genie-code-and-genie-one-is-now-generally-available) |
