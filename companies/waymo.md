@@ -1,6 +1,6 @@
 # Waymo in The Deploy Log
 
-21 rows in The Deploy Log are filed under Waymo. Every one carries a publisher's date, from September 17, 2025 to December 1, 2026.
+22 rows in The Deploy Log are filed under Waymo. Every one carries a publisher's date, from September 17, 2025 to December 10, 2026.
 
 The same rows are on [the Waymo page of the record](https://deployedbyai.com/log/company/70caf3ad4265/waymo/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Waymo page of the record](https://deployedbyai.com/log
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-10 | [Waymo Driver](https://deployedbyai.com/log/0d82390fef95/waymo-driver/?k=repo) | Swiss Re's third study covers 220.7 million fully autonomous miles and finds the Waymo Driver recorded 95.2% (20.8x) fewer bodily injury liability claims and 93.7% (15.9x) fewer property damage liability claims than zip-code-matched human drivers. | [Waymo, Over 220 Million Miles Later: New Swiss Re Study Shows Waymo’s Safety Advantage Sharpened at Commercial Scale](https://waymo.com/blog/2026/12/swissre220milestudy/) |
 | 2026-12-01 | [Waymo AMD compute](https://deployedbyai.com/log/2a81cc03705a/waymo-amd-compute/?k=repo) | Waymo selected AMD x86 embedded processors in a multiyear partnership to power perception, planning and vehicle control, as its ride-hailing service runs in 15 U.S. cities. | [Waymo, Waymo Selects AMD to Help Power Autonomous Driving Compute at Scale](https://waymo.com/blog/2026/12/waymoxamd/) |
 
 ## September 2026

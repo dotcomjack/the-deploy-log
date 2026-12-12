@@ -1,6 +1,6 @@
 # Cloudflare in The Deploy Log
 
-103 rows in The Deploy Log are filed under Cloudflare. Every one carries a publisher's date, from August 13, 2026 to December 11, 2026.
+104 rows in The Deploy Log are filed under Cloudflare. Every one carries a publisher's date, from August 13, 2026 to December 11, 2026.
 
 The same rows are on [the Cloudflare page of the record](https://deployedbyai.com/log/company/a248aed96312/cloudflare/?k=repo).
 
@@ -9,8 +9,9 @@ The same rows are on [the Cloudflare page of the record](https://deployedbyai.co
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2026-12-11 | [Cloudflare AI Search for Agents](https://deployedbyai.com/log/ab9615305726/cloudflare-ai-search-for-agents/?k=repo) | Cloudflare AI Search now lets you turn on the search\_for\_agents zone setting and link it to an AI Search instance via the API, in any namespace. | [Cloudflare, Cloudflare AI Search for Agents](https://developers.cloudflare.com/changelog/post/2026-12-11-search-for-agents-api/) |
-| 2026-12-11 | [Infire inference engine](https://deployedbyai.com/log/fe4d21b9cbcc/infire-inference-engine/?k=repo) | Cloudflare open-sourced Infire, its Rust inference engine, as a reference implementation on GitHub, noting it is a generation behind other engines on newer models. | [Cloudflare, Infire inference engine](https://blog.cloudflare.com/open-sourcing-infire/) |
+| 2026-12-11 | [Infire](https://deployedbyai.com/log/fe4d21b9cbcc/infire/?k=repo) | Cloudflare open-sources Infire, its Rust inference engine, as a reference implementation after serving Llama 4 Scout on four H100 GPUs. | [Cloudflare, Open-sourcing Infire: Lessons from building an inference engine in Rust](https://blog.cloudflare.com/open-sourcing-infire/) |
 | 2026-12-10 | [AI Gateway spend alerts](https://deployedbyai.com/log/ca5d68ca6e9f/ai-gateway-spend-alerts/?k=repo) | AI Gateway policies can now send email or webhook alerts at up to five percentage thresholds, such as 50% and 80% of a $100 daily cap. | [Cloudflare, AI Gateway spend alerts](https://developers.cloudflare.com/changelog/post/2026-12-10-policy-spend-alerts/) |
+| 2026-12-10 | [Cloudflare Artifacts](https://deployedbyai.com/log/2da6d0c337fe/cloudflare-artifacts/?k=repo) | Cloudflare Artifacts grew roughly 5x in 90 days to more than 40 million repositories, with over 500,000 created a day and about 1.5 billion operations per month, and is now generally available including on the free tier. | [Cloudflare, What we learned from scaling Git to 40 million repos in 3 months](https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/) |
 | 2026-12-10 | [agents 0.36.0](https://deployedbyai.com/log/1e7acb1bfc51/agents-0-36-0/?k=repo) | Moves to Pi 1.9.0 peer ranges, adds Gemini 3 thought-signature support, and sends MCP auth\_url only to writable connections. | [Cloudflare, agents 0.36.0](https://github.com/cloudflare/agents/releases/tag/agents%400.36.0) |
 | 2026-12-10 | [cloudflare/ai-chat 0.12.6](https://deployedbyai.com/log/b693bb66f2fb/cloudflare-ai-chat-0-12-6/?k=repo) | Tool results, tool approvals and pushed transcripts from readonly connections are now ignored in AIChatAgent. | [Cloudflare, cloudflare/ai-chat 0.12.6](https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fai-chat%400.12.6) |
 | 2026-12-10 | [cloudflare/think 0.25.2](https://deployedbyai.com/log/4d03d7936e89/cloudflare-think-0-25-2/?k=repo) | Think.addMessages({ broadcast: false }) again honors the option, so those messages send no transcript to connected tabs. | [Cloudflare, cloudflare/think 0.25.2](https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fthink%400.25.2) |

@@ -1,6 +1,6 @@
 # Google Workspace in The Deploy Log
 
-66 rows in The Deploy Log are filed under Google Workspace. 50 carry a publisher's date, from August 28, 2026 to December 9, 2026, and 16 are placed by their edition.
+68 rows in The Deploy Log are filed under Google Workspace. 50 carry a publisher's date, from August 28, 2026 to December 9, 2026, and 18 are placed by their edition.
 
 The same rows are on [the Google Workspace page of the record](https://deployedbyai.com/log/company/d690a81815c8/google-workspace/?k=repo).
 
@@ -81,10 +81,12 @@ The same rows are on [the Google Workspace page of the record](https://deployedb
 
 ## Placed by their edition
 
-16 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
+18 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
 
 | Edition | Row | What shipped | Source |
 |---|---|---|---|
+| Edition 64, 2026-12-12 | [Gemini plugins](https://deployedbyai.com/log/c3532fd40096/gemini-plugins/?k=repo) | Three Gemini app plugins, Productivity suite, Travel planning and booking, and Business, are available now to users 18 and older across Workspace customers and personal accounts. | [Google Workspace, Get more out of the Gemini app with new plugins](https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html) |
+| Edition 64, 2026-12-12 | [Google Pics](https://deployedbyai.com/log/e56da1962a0a/google-pics/?k=repo) | Google Pics upgrades to Nano Banana 3 with layer editing, one-click background removal and an inspiration gallery, rolling out to Rapid Release domains in 1 to 3 days from December 8, 2026. | [Google Workspace, Google Pics upgrades to Nano Banana 3 with layer editing, one-click image tools, and visual inspiration](https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html) |
 | Edition 63, 2026-12-05 | [Meet speech translation](https://deployedbyai.com/log/8b6adc67ff2a/meet-speech-translation/?k=repo) | Google Meet speech translation moves to Gemini 4 Live Translate, cutting the wait before translated speech begins from over three seconds to under two seconds across 63 languages. | [Google Workspace, Faster, more accurate real-time speech translation in Google Meet with Gemini 4 Live Translate](https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html) |
 | Edition 62, 2026-11-28 | [Meet 1080p video](https://deployedbyai.com/log/90aa9c76fabf/meet-1080p-video/?k=repo) | 1080p Full HD video sending in Google Meet on the web is now enabled by default for all users on computers with a 1080p camera and sufficient compute and bandwidth. | [Google Workspace, Google Meet on the web now supports sending 1080p video for all users, enabled by default](https://workspaceupdates.googleblog.com/2026/11/google-meet-on-web-now-supports-sending-1080p-video-for-all-users-enabled-by-default.html) |
 | Edition 62, 2026-11-28 | [Workspace MCP servers](https://deployedbyai.com/log/cbb574f60091/workspace-mcp-servers/?k=repo) | Workspace MCP servers and the official Workspace CLI are generally available, with two usage tiers starting with Gmail, Drive, and Calendar. Over 99% of active developers currently operate within the Standard tier and will continue to access these APIs at no additional cost. | [Google Workspace, Simplifying agent access while keeping organizations in control: MCP servers, CLI, standardized usage tiers, and admin policies](https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html) |

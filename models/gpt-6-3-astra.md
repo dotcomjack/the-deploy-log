@@ -1,6 +1,6 @@
 # GPT-6.3 Astra
 
-8 rows in The Deploy Log from 8 companies name GPT-6.3 Astra. Every one carries a publisher's date, from December 11, 2026 to December 12, 2026.
+7 rows in The Deploy Log from 7 companies name GPT-6.3 Astra. Every one carries a publisher's date, from December 11, 2026 to December 12, 2026.
 
 The same rows are on [the GPT-6.3 Astra page of the record](https://deployedbyai.com/log/model/5db417af4b0f/gpt-6-3-astra/?k=repo).
 
@@ -16,7 +16,6 @@ A company is listed when one of its rows names the model, and each row says what
 | [Netlify](../companies/netlify.md) | 2026-12-11 | 1 |
 | [OpenAI](../companies/openai.md) | 2026-12-11 | 1 |
 | [OpenRouter](../companies/openrouter.md) | 2026-12-11 | 1 |
-| [Vercel](../companies/vercel.md) | 2026-12-11 | 1 |
 | [DigitalOcean](../companies/digitalocean.md) | 2026-12-12 | 1 |
 
 ## December 2026
@@ -28,6 +27,5 @@ A company is listed when one of its rows names the model, and each row says what
 | 2026-12-11 | [Cognition](../companies/cognition.md) | [GPT-6.3 Astra in Devin](https://deployedbyai.com/log/791f3249f719/gpt-6-3-astra-in-devin/?k=repo) | GPT-6.3 Astra is now live in Devin Desktop and Devin CLI, scoring 44.1% on FrontierCode 2.0 at <span>$</span>4.56 per task versus GPT-6.2 Astra's <span>$</span>5.97. | [Cognition, GPT-6.3 Astra in Devin](https://devin.ai/blog/gpt-6-3-astra) |
 | 2026-12-11 | [Databricks](../companies/databricks.md) | [GPT-6.3 Astra on Unity Gateway](https://deployedbyai.com/log/ecd1de2b2409/gpt-6-3-astra-on-unity-gateway/?k=repo) | OpenAI GPT-6.3 Astra is available on Unity Gateway via Foundation Model APIs, supporting text and image inputs, function calling, reasoning, and priority pay-per-token. | [Databricks, GPT-6.3 Astra on Unity Gateway](https://docs.databricks.com/aws/en/release-notes/product/2026/december#openai-gpt-63-astra-is-now-available-on-unity-gateway) |
 | 2026-12-11 | [Netlify](../companies/netlify.md) | [GPT-6.3 Astra on Netlify AI Gateway](https://deployedbyai.com/log/5f3f88721c93/gpt-6-3-astra-on-netlify-ai-gateway/?k=repo) | OpenAI's GPT-6.3 Astra is available through Netlify's AI Gateway and Agent Runners with zero configuration, usable via the OpenAI SDK in Functions without managing API keys. | [Netlify, GPT-6.3 Astra on Netlify AI Gateway](https://www.netlify.com/changelog/gpt-6-3-astra-ai-gateway-agent-runners/) |
-| 2026-12-11 | [OpenAI](../companies/openai.md) | [GPT-6.3 Astra](https://deployedbyai.com/log/a307344e2c70/gpt-6-3-astra/?k=repo) | GPT-6.3 Astra, OpenAI's new flagship model, is available in ChatGPT and the API with 3x higher Plus/Pro/Business usage limits and 25% faster standard and fast modes. | [OpenAI, GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) |
+| 2026-12-11 | [OpenAI](../companies/openai.md) | [GPT-6.3 Astra](https://deployedbyai.com/log/a307344e2c70/gpt-6-3-astra/?k=repo) | OpenAI's new flagship model scores 67.3% on Terminal-Bench 4.1 at <span>$</span>4.40 per task, against 65.8% at <span>$</span>49.98 for Claude Fable 5.2. It reaches 89.6% on Vals Code Migration v1.1 and 71.7% on Vals Index v2.3 professional work. | [OpenAI, GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) |
 | 2026-12-11 | [OpenRouter](../companies/openrouter.md) | [GPT-6.3 Astra on OpenRouter](https://deployedbyai.com/log/08a0aff4d687/gpt-6-3-astra-on-openrouter/?k=repo) | OpenAI's GPT-6.3 Astra is available on OpenRouter at <span>$</span>8/<span>$</span>40 per 1M tokens with 1.1M context, plus a fast tier at <span>$</span>16/<span>$</span>80. | [OpenRouter, GPT-6.3 Astra on OpenRouter](https://openrouter.ai/openai/gpt-6.3-astra) |
-| 2026-12-11 | [Vercel](../companies/vercel.md) | [GPT-6.3 Astra on AI Gateway](https://deployedbyai.com/log/ab5a32f2bb14/gpt-6-3-astra-on-ai-gateway/?k=repo) | GPT-6.3 Astra is available on AI Gateway as openai/gpt-6.3-astra, with a fast mode at openai/gpt-6.3-astra-fast, structured outputs, tool calling and Zero Data Retention. | [Vercel, GPT-6.3 Astra on AI Gateway](https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway) |
