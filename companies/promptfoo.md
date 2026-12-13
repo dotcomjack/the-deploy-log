@@ -1,6 +1,6 @@
 # Promptfoo in The Deploy Log
 
-5 rows in The Deploy Log are filed under Promptfoo. Every one carries a publisher's date, from October 8, 2026 to December 2, 2026.
+6 rows in The Deploy Log are filed under Promptfoo. Every one carries a publisher's date, from October 8, 2026 to December 13, 2026.
 
 The same rows are on [the Promptfoo page of the record](https://deployedbyai.com/log/company/bf654b67c0f3/promptfoo/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Promptfoo page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-13 | [Promptfoo 0.128.0](https://deployedbyai.com/log/5e6b8289524c/promptfoo-0-128-0/?k=repo) | Promptfoo 0.128.0 adds Claude Managed Agents workflows, GPT-6.3 Astra and Gemini 4 provider support, ships the AI agent plugin in the npm package, and makes OpenCode and Docker npm opt-in. | [Promptfoo, Promptfoo 0.128.0](https://github.com/promptfoo/promptfoo/releases/tag/0.128.0) |
 | 2026-12-02 | [Promptfoo 0.127.0](https://deployedbyai.com/log/8033f55309ab/promptfoo-0-127-0/?k=repo) | Promptfoo 0.127.0 adds portable Bedrock Converse and Gemini config schemas, LiteLLM and Vertex Responses schema support, OpenAI on Google Cloud, and an AIUC-1 redteam preset. | [Promptfoo, Promptfoo 0.127.0](https://github.com/promptfoo/promptfoo/releases/tag/0.127.0) |
 
 ## November 2026

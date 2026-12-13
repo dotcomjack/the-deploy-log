@@ -1,8 +1,14 @@
 # Ollama in The Deploy Log
 
-18 rows in The Deploy Log are filed under Ollama. 14 carry a publisher's date, from September 1, 2026 to November 27, 2026, and 4 are placed by their edition.
+19 rows in The Deploy Log are filed under Ollama. 15 carry a publisher's date, from September 1, 2026 to December 11, 2026, and 4 are placed by their edition.
 
 The same rows are on [the Ollama page of the record](https://deployedbyai.com/log/company/f5b7c084312d/ollama/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-11 | [Ollama v0.40.22](https://deployedbyai.com/log/3427a7a77ff9/ollama-v0-40-22/?k=repo) | Ollama v0.40.22 adds local support for DeepSeek V4.1 Flash on Apple hardware, a multimodal MoE model with a one-million-token context requiring at least 300 GB VRAM, plus MLX conversation paging. | [Ollama, Ollama v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22) |
 
 ## November 2026
 

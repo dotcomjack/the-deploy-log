@@ -1,6 +1,6 @@
 # Meta in The Deploy Log
 
-11 rows in The Deploy Log are filed under Meta. 10 carry a publisher's date, from October 9, 2026 to December 10, 2026, and 1 is placed by its edition.
+12 rows in The Deploy Log are filed under Meta. 11 carry a publisher's date, from October 9, 2026 to December 10, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Meta page of the record](https://deployedbyai.com/log/company/50c5556ca53b/meta/?k=repo).
 
@@ -9,6 +9,7 @@ The same rows are on [the Meta page of the record](https://deployedbyai.com/log/
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2026-12-10 | [Muse for Small Business](https://deployedbyai.com/log/e5f7f5daf33d/muse-for-small-business/?k=repo) | Meta launched Muse for Small Business in Australia with new connectors for Xero, Adobe, Hootsuite, HubSpot, Gusto and Zendesk alongside Shopify, Canva and Google Workspace. | [Meta, Muse for Small Business](https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/) |
+| 2026-12-09 | [Surround](https://deployedbyai.com/log/eba2610f5b76/surround/?k=repo) | Four Surround checkpoints (15.5B parameters, \~62 GB each) for camera-controllable 360° video from sparse views, at 960p and 1440p, bidirectional 40-step and autoregressive 4-step. | [Meta, Surround](https://huggingface.co/facebook/surround) |
 | 2026-12-07 | [Muse](https://deployedbyai.com/log/ed4504ae9dd4/muse/?k=repo) | Meta's personal AI agent Muse, powered by the Muse Spark model, is now available in the EU, free to use with optional subscription plans for more usage. | [Meta, Muse](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/) |
 
 ## November 2026
