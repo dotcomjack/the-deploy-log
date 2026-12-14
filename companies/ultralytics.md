@@ -1,6 +1,6 @@
 # Ultralytics in The Deploy Log
 
-48 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 13, 2026.
+49 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 14, 2026.
 
 The same rows are on [the Ultralytics page of the record](https://deployedbyai.com/log/company/cc7ab7c8cefb/ultralytics/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Ultralytics page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-14 | [ultralytics 8.4.238](https://deployedbyai.com/log/9e5c1b669323/ultralytics-8-4-238/?k=repo) | Ultralytics 8.4.238 cuts single-image yolo predict time from 2.71 to 1.14 seconds on CPU and 3.22 to 1.85 on GPU, with 37-45% faster saved CLI video predictions. | [Ultralytics, ultralytics 8.4.238](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.238) |
 | 2026-12-13 | [Ultralytics 8.4.237](https://deployedbyai.com/log/62040d1c9d07/ultralytics-8-4-237/?k=repo) | Ultralytics Tracker now honors lower new\_track\_thresh settings when confirming track IDs, empty-mask detections are filtered, and Platform adds D-Robotics RDK X5 export. | [Ultralytics, Ultralytics 8.4.237](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.237) |
 | 2026-12-12 | [Ultralytics 8.4.235](https://deployedbyai.com/log/150ee9b57332/ultralytics-8-4-235/?k=repo) | Ultralytics 8.4.235 keeps all classes as crowd evidence when tracking with a classes filter, clips RT-DETR boxes to image bounds, and speeds up result plotting and text saving. | [Ultralytics, Ultralytics 8.4.235](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.235) |
 | 2026-12-12 | [Ultralytics RDK X5 export](https://deployedbyai.com/log/a7103a237baf/ultralytics-rdk-x5-export/?k=repo) | format=rdk compiles YOLO checkpoints to INT8 for the RDK X5 BPU, with calibration data via data and tail.onnx for CPU decoding. | [Ultralytics, Ultralytics RDK X5 export](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.236) |

@@ -1,6 +1,6 @@
 # LangChain in The Deploy Log
 
-193 rows in The Deploy Log are filed under LangChain. Every one carries a publisher's date, from September 18, 2026 to December 13, 2026.
+194 rows in The Deploy Log are filed under LangChain. Every one carries a publisher's date, from September 18, 2026 to December 14, 2026.
 
 The same rows are on [the LangChain page of the record](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the LangChain page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-14 | [deepagents-code 0.2.25](https://deployedbyai.com/log/307c627c509e/deepagents-code-0-2-25/?k=repo) | deepagents-code 0.2.25 fixes the ACP model picker to show recommended models and refreshes Auto classifier recommendations. | [LangChain, deepagents-code 0.2.25](https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.25) |
 | 2026-12-13 | [deepagents-code 0.2.24](https://deployedbyai.com/log/92b4c8dd6fea/deepagents-code-0-2-24/?k=repo) | deepagents-code 0.2.24 adds server-scoped MCP selectors to the PTC allowlist, keeps Claude threads usable when an MCP server fails, and speeds up startup and shutdown. | [LangChain, deepagents-code 0.2.24](https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.24) |
 | 2026-12-12 | [deepagents-code 0.2.23](https://deployedbyai.com/log/63fdb73bae56/deepagents-code-0-2-23/?k=repo) | deepagents-code 0.2.23 preserves per-model costs when resuming a session, clears stale partial-cost warnings, and reduces time to first paint. | [LangChain, deepagents-code 0.2.23](https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.23) |
 | 2026-12-12 | [langchain-daytona 0.0.10](https://deployedbyai.com/log/80d40fbfe385/langchain-daytona-0-0-10/?k=repo) | langchain-daytona 0.0.10 raises minimum dependency versions to exclude orjson, caps daytona at &gt;=0.197.0,&lt;1 and moves deepagents to &gt;=0.7.49,&lt;0.8.0. | [LangChain, langchain-daytona 0.0.10](https://github.com/langchain-ai/deepagents/releases/tag/langchain-daytona%3D%3D0.0.10) |
