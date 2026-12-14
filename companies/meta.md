@@ -1,6 +1,6 @@
 # Meta in The Deploy Log
 
-12 rows in The Deploy Log are filed under Meta. 11 carry a publisher's date, from October 9, 2026 to December 10, 2026, and 1 is placed by its edition.
+12 rows in The Deploy Log are filed under Meta. 11 carry a publisher's date, from October 8, 2026 to December 10, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Meta page of the record](https://deployedbyai.com/log/company/50c5556ca53b/meta/?k=repo).
 
@@ -28,7 +28,7 @@ The same rows are on [the Meta page of the record](https://deployedbyai.com/log/
 | 2026-10-21 | [Meta Q3 2026 Results](https://deployedbyai.com/log/8b5f2f376f64/meta-q3-2026-results/?k=repo) | Meta reported Q3 2026 revenue of <span>$</span>64.60 billion and capital expenditures of <span>$</span>34.91 billion, and launched Muse and Muse Wonder. | [Meta, Meta Q3 2026 Results](https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm) |
 | 2026-10-19 | [ogx v1.4.1](https://deployedbyai.com/log/e8621d5a7730/ogx-v1-4-1/?k=repo) | ogx v1.4.1 adds PostgreSQL connection URI support for SQL and key-value stores. | [Meta, ogx v1.4.1](https://github.com/ogx-ai/ogx/releases/tag/v1.4.1) |
 | 2026-10-12 | [Instagram Live MoQ ingest](https://deployedbyai.com/log/1f2113fee37e/instagram-live-moq-ingest/?k=repo) | Instagram Live now uses Media over QUIC (MoQ) for live video ingest on iOS and Android. | [Meta, Instagram Live MoQ ingest](https://engineering.fb.com/2026/10/12/video-engineering/shipping-media-over-quic-at-meta-scale-for-instagram-live-ingest/) |
-| 2026-10-09 | [ogx v1.5.0](https://deployedbyai.com/log/1b956f1f8a7d/ogx-v1-5-0/?k=repo) | ogx v1.5.0 adds Text-Embeddings-Inference provider, DeepSeek and Fireworks AI passthrough, and Anthropic reasoning model thinking support. | [Meta, ogx v1.5.0](https://github.com/ogx-ai/ogx/releases/tag/v1.5.0) |
+| 2026-10-08 | [ogx v1.5.0](https://deployedbyai.com/log/1b956f1f8a7d/ogx-v1-5-0/?k=repo) | ogx v1.5.0 adds Text-Embeddings-Inference provider, DeepSeek and Fireworks AI passthrough, and Anthropic reasoning model thinking support. | [Meta, ogx v1.5.0](https://github.com/ogx-ai/ogx/releases/tag/v1.5.0) |
 
 ## Placed by their edition
 

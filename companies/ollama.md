@@ -34,7 +34,7 @@ The same rows are on [the Ollama page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
-| 2026-09-29 | [Ollama v0.35.0](https://deployedbyai.com/log/6f46b234c944/ollama-v0-35-0/?k=repo) | Ollama now supports decision models through /v1/systemone, returning choices, probabilities, and scores. | [Ollama, Ollama v0.35.0](https://github.com/ollama/ollama/releases/tag/v0.35.0) |
+| 2026-09-28 | [Ollama v0.35.0](https://deployedbyai.com/log/6f46b234c944/ollama-v0-35-0/?k=repo) | Ollama now supports decision models through /v1/systemone, returning choices, probabilities, and scores. | [Ollama, Ollama v0.35.0](https://github.com/ollama/ollama/releases/tag/v0.35.0) |
 | 2026-09-22 | [Ollama v0.34.3](https://deployedbyai.com/log/07eb9a0a6fc8/ollama-v0-34-3/?k=repo) | Ollama v0.34.3 adds Nemotron H vision model support on Apple Silicon with MLX and fixes HuggingFace model pulls. | [Ollama, Ollama v0.34.3](https://github.com/ollama/ollama/releases/tag/v0.34.3) |
 | 2026-09-22 | [Ollama v0.34.4](https://deployedbyai.com/log/7b466b47626c/ollama-v0-34-4/?k=repo) | Ollama v0.34.4 makes structured outputs on thinking models apply in a single pass, and Qwen 3.8 prompt processing is faster on Apple Silicon. | [Ollama, v0.34.4](https://github.com/ollama/ollama/releases/tag/v0.34.4) |
 | 2026-09-01 | [Ollama v0.33.3](https://deployedbyai.com/log/3a5b29c19771/ollama-v0-33-3/?k=repo) | Ollama v0.33.3 adds image and audio support for Gemma 4 on the MLX engine, reports cached prompt tokens, and honors GGUF model defined default parameters. | [Ollama, v0.33.3](https://github.com/ollama/ollama/releases/tag/v0.33.3) |

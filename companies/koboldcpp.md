@@ -23,7 +23,7 @@ The same rows are on [the KoboldCpp page of the record](https://deployedbyai.com
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2026-10-31 | [KoboldCpp 1.124](https://deployedbyai.com/log/cf05069b6142/koboldcpp-1-124/?k=repo) | KoboldCpp 1.124 adds YuE2 music generation and BreezeTTS 2, Ming 3.0, Qwen3-TTS, and VoxCPM2 TTS models. | [KoboldCpp, KoboldCpp 1.124](https://github.com/LostRuins/koboldcpp/releases/tag/v1.124) |
-| 2026-10-16 | [KoboldCpp 1.123.1](https://deployedbyai.com/log/ac70669e10c6/koboldcpp-1-123-1/?k=repo) | KoboldCpp 1.123.1 adds a community website and support for Qwen Image 2.1 image generation and editing. | [KoboldCpp, KoboldCpp 1.123.1](https://github.com/LostRuins/koboldcpp/releases/tag/v1.123.1) |
+| 2026-10-15 | [KoboldCpp 1.123.1](https://deployedbyai.com/log/ac70669e10c6/koboldcpp-1-123-1/?k=repo) | KoboldCpp 1.123.1 adds a community website and support for Qwen Image 2.1 image generation and editing. | [KoboldCpp, KoboldCpp 1.123.1](https://github.com/LostRuins/koboldcpp/releases/tag/v1.123.1) |
 
 ## September 2026
 
