@@ -1,6 +1,6 @@
 # Google in The Deploy Log
 
-121 rows in The Deploy Log are filed under Google. 120 carry a publisher's date, from September 23, 2026 to December 11, 2026, and 1 is placed by its edition.
+122 rows in The Deploy Log are filed under Google. 121 carry a publisher's date, from September 23, 2026 to December 14, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Google page of the record](https://deployedbyai.com/log/company/4b181d6cc893/google/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Google page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-14 | [ADK Java 2.0](https://deployedbyai.com/log/45500d78a0ae/adk-java-2-0/?k=repo) | ADK Java 2.0 adds graph workflows connecting agents, tools and code, with routing, parallel branches, loops, retries, timeouts and OpenTelemetry tracing. | [Google, ADK Java 2.0](https://github.com/google/adk-java/releases/tag/v2.0.0) |
 | 2026-12-11 | [Nano Banana 3](https://deployedbyai.com/log/da1c53350462/nano-banana-3/?k=repo) | Nano Banana 3 is available in Gemini with finer creative control: editing individual objects or text, splitting images into layers, transparent backgrounds, and consistent characters across edits. | [Google, Nano Banana 3](https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/) |
 | 2026-12-11 | [mcp-toolbox v1.20.0](https://deployedbyai.com/log/d69791049210/mcp-toolbox-v1-20-0/?k=repo) | mcp-toolbox 1.20.0 adds env-var restrictions on sources and tools, a prebuilt looker-agents configuration, and BigQuery list limit/prefix options. | [Google, mcp-toolbox v1.20.0](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.20.0) |
 | 2026-12-10 | [Gemini Transcribe Live 1](https://deployedbyai.com/log/cbbb78d018d0/gemini-transcribe-live-1/?k=repo) | Gemini Transcribe Live 1 reaches 2.6% streaming word error rate across 88 languages, and Gemini Transcribe 1 handles audio up to 8 hours with 2.2% non-streaming WER. | [Google, Accurate, robust transcription for real-world audio](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) |

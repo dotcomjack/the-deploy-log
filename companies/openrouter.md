@@ -1,6 +1,6 @@
 # OpenRouter in The Deploy Log
 
-60 rows in The Deploy Log are filed under OpenRouter. Every one carries a publisher's date, from September 25, 2026 to December 11, 2026.
+61 rows in The Deploy Log are filed under OpenRouter. Every one carries a publisher's date, from September 25, 2026 to December 14, 2026.
 
 The same rows are on [the OpenRouter page of the record](https://deployedbyai.com/log/company/2cc19bb941af/openrouter/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the OpenRouter page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-14 | [DeepSeek V4.1 Flash 1214](https://deployedbyai.com/log/74672080c089/deepseek-v4-1-flash-1214/?k=repo) | DeepSeek V4.1 Flash 1214 is available on OpenRouter at <span>$</span>0.15/<span>$</span>0.60 per 1M tokens with a 1.0M context window. | [OpenRouter, DeepSeek V4.1 Flash 1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) |
 | 2026-12-11 | [GPT-6.3 Astra on OpenRouter](https://deployedbyai.com/log/08a0aff4d687/gpt-6-3-astra-on-openrouter/?k=repo) | OpenAI's GPT-6.3 Astra is available on OpenRouter at <span>$</span>8/<span>$</span>40 per 1M tokens with 1.1M context, plus a fast tier at <span>$</span>16/<span>$</span>80. | [OpenRouter, GPT-6.3 Astra on OpenRouter](https://openrouter.ai/openai/gpt-6.3-astra) |
 | 2026-12-08 | [Nano Banana 3 on OpenRouter](https://deployedbyai.com/log/11b162cc2f4b/nano-banana-3-on-openrouter/?k=repo) | Google's Nano Banana 3 image generation and editing model is available on OpenRouter at <span>$</span>1.50 per 1M input and <span>$</span>30 per 1M output tokens, with 1K, 2K and 4K output. | [OpenRouter, Nano Banana 3 on OpenRouter](https://openrouter.ai/google/gemini-nano-banana-3) |
 | 2026-12-04 | [Qwen4 35B A3B](https://deployedbyai.com/log/331373b5f134/qwen4-35b-a3b/?k=repo) | Qwen4 35B A3B, a 35B-total/3B-active open-weight multimodal model with 1M context, is available on OpenRouter at <span>$</span>0.06/<span>$</span>0.36 per 1M tokens. | [OpenRouter, Qwen4 35B A3B](https://openrouter.ai/qwen/qwen4-35b-a3b) |

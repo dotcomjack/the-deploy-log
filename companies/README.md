@@ -10,8 +10,8 @@ Of the 177 companies the record files a row under, 119 have a page there, and ea
 | [Anthropic](anthropic.md) | 339 | 338 | 2025-09-15 | 2026-12-11 | [page](https://deployedbyai.com/log/company/38efbad8cd2a/anthropic/?k=repo) |
 | [LangChain](langchain.md) | 194 | 194 | 2026-09-18 | 2026-12-14 | [page](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo) |
 | [GitHub](github.md) | 153 | 153 | 2026-09-17 | 2026-12-12 | [page](https://deployedbyai.com/log/company/057e2e5f0d0b/github/?k=repo) |
+| [Google](google.md) | 122 | 121 | 2026-09-23 | 2026-12-14 | [page](https://deployedbyai.com/log/company/4b181d6cc893/google/?k=repo) |
 | [Hugging Face](hugging-face.md) | 122 | 122 | 2025-09-16 | 2026-12-11 | [page](https://deployedbyai.com/log/company/45f89a539985/hugging-face/?k=repo) |
-| [Google](google.md) | 121 | 120 | 2026-09-23 | 2026-12-11 | [page](https://deployedbyai.com/log/company/4b181d6cc893/google/?k=repo) |
 | [Databricks](databricks.md) | 120 | 120 | 2026-09-22 | 2026-12-11 | [page](https://deployedbyai.com/log/company/9def70023d9f/databricks/?k=repo) |
 | [Google Cloud](google-cloud.md) | 114 | 114 | 2026-09-17 | 2026-12-10 | [page](https://deployedbyai.com/log/company/0cea73712411/google-cloud/?k=repo) |
 | [Cloudflare](cloudflare.md) | 104 | 104 | 2026-08-13 | 2026-12-11 | [page](https://deployedbyai.com/log/company/a248aed96312/cloudflare/?k=repo) |
@@ -20,7 +20,7 @@ Of the 177 companies the record files a row under, 119 have a page there, and ea
 | [Qwen](qwen.md) | 71 | 71 | 2026-09-29 | 2026-12-13 | [page](https://deployedbyai.com/log/company/abb905e81511/qwen/?k=repo) |
 | [Google Workspace](google-workspace.md) | 68 | 50 | 2026-08-28 | 2026-12-09 | [page](https://deployedbyai.com/log/company/d690a81815c8/google-workspace/?k=repo) |
 | [Microsoft](microsoft.md) | 62 | 62 | 2026-09-28 | 2026-12-10 | [page](https://deployedbyai.com/log/company/28257922d62c/microsoft/?k=repo) |
-| [OpenRouter](openrouter.md) | 60 | 60 | 2026-09-25 | 2026-12-11 | [page](https://deployedbyai.com/log/company/2cc19bb941af/openrouter/?k=repo) |
+| [OpenRouter](openrouter.md) | 61 | 61 | 2026-09-25 | 2026-12-14 | [page](https://deployedbyai.com/log/company/2cc19bb941af/openrouter/?k=repo) |
 | [Microsoft Azure](microsoft-azure.md) | 51 | 51 | 2026-09-21 | 2026-12-07 | [page](https://deployedbyai.com/log/company/1d25b33b529f/microsoft-azure/?k=repo) |
 | [Langfuse](langfuse.md) | 49 | 49 | 2026-09-25 | 2026-12-11 | [page](https://deployedbyai.com/log/company/52628f607201/langfuse/?k=repo) |
 | [Ultralytics](ultralytics.md) | 49 | 49 | 2026-10-01 | 2026-12-14 | [page](https://deployedbyai.com/log/company/cc7ab7c8cefb/ultralytics/?k=repo) |
