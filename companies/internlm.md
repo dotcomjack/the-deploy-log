@@ -1,8 +1,14 @@
 # InternLM in The Deploy Log
 
-5 rows in The Deploy Log are filed under InternLM. Every one carries a publisher's date, from September 26, 2026 to November 27, 2026.
+6 rows in The Deploy Log are filed under InternLM. Every one carries a publisher's date, from September 26, 2026 to December 15, 2026.
 
 The same rows are on [the InternLM page of the record](https://deployedbyai.com/log/company/0d32feae2eb7/internlm/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-15 | [Sage-Decision-1.5](https://deployedbyai.com/log/9606beb95cca/sage-decision-1-5/?k=repo) | Sage-Decision-1.5 models at 0.8B, 2B, 4B, 9B and 27B return calibrated per-question probabilities in one forward pass, with the 27B scoring 73.76 on Public Decision Index 0.3. | [InternLM, Sage-Decision-1.5](https://huggingface.co/internlm/Sage-Decision-1.5-27B) |
 
 ## November 2026
 

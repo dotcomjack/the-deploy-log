@@ -1,6 +1,6 @@
 # Qwen in The Deploy Log
 
-71 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 13, 2026.
+73 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 15, 2026.
 
 The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/company/abb905e81511/qwen/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-15 | [Qwen Code Desktop v0.30.1](https://deployedbyai.com/log/66caef691ce5/qwen-code-desktop-v0-30-1/?k=repo) | Qwen Code Desktop v0.30.1 adds approval-policy changes on idle-suspended sessions, stacked sub-session worktrees with lineage display, and streaming directory fingerprints in serve. | [Qwen, Qwen Code Desktop v0.30.1](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.1) |
+| 2026-12-15 | [Qwen Code v0.30.1](https://deployedbyai.com/log/88839928b3c5/qwen-code-v0-30-1/?k=repo) | Qwen Code v0.30.1 aligns Managed Agent approval modes, adds stacked sub-session worktrees and a Live Monitor Wall for 12-20+ sessions, and loads saved tool-card details in Hosted Sessions. | [Qwen, Qwen Code v0.30.1](https://github.com/QwenLM/qwen-code/releases/tag/v0.30.1) |
 | 2026-12-13 | [Qwen Code Desktop v0.30.0](https://deployedbyai.com/log/f91d43fce5ef/qwen-code-desktop-v0-30-0/?k=repo) | Qwen Code Desktop v0.30.0 ships with on-demand AI title generation in the sidebar, sharded workspace sessions across bounded ACP child processes, and cached session recency reads. | [Qwen, Qwen Code Desktop v0.30.0](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.0) |
 | 2026-12-13 | [qwen-code TypeScript SDK](https://deployedbyai.com/log/42122e78ec45/qwen-code-typescript-sdk/?k=repo) | sdk-typescript v0.1.52 is published to npm, bundling CLI version 0.30.0 built from the same branch as the SDK. | [Qwen, qwen-code TypeScript SDK](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.52) |
 | 2026-12-12 | [qwen-code SDK TypeScript 0.1.51](https://deployedbyai.com/log/dea33b9cfd79/qwen-code-sdk-typescript-0-1-51/?k=repo) | TypeScript SDK release 0.1.51 published to npm, bundling CLI version 0.29.10 built from the same branch. | [Qwen, qwen-code SDK TypeScript 0.1.51](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.51) |

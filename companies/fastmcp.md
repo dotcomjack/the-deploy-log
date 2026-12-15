@@ -1,6 +1,6 @@
 # FastMCP in The Deploy Log
 
-23 rows in The Deploy Log are filed under FastMCP. Every one carries a publisher's date, from September 25, 2026 to December 12, 2026.
+24 rows in The Deploy Log are filed under FastMCP. Every one carries a publisher's date, from September 25, 2026 to December 14, 2026.
 
 The same rows are on [the FastMCP page of the record](https://deployedbyai.com/log/company/11b827318913/fastmcp/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the FastMCP page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-14 | [fastmcp-ts 1.19.0](https://deployedbyai.com/log/fe9e72b0f321/fastmcp-ts-1-19-0/?k=repo) | FastMCP TypeScript 1.19.0 adds server title, description, websiteUrl and icons in serverInfo, OAuth issuer pinning, and moves GenerativeUI to QuickJS in WebAssembly. | [FastMCP, fastmcp-ts 1.19.0](https://github.com/PrefectHQ/fastmcp/releases/tag/%40prefecthq%2Ffastmcp-ts%401.19.0) |
 | 2026-12-12 | [FastMCP v3.4.15](https://deployedbyai.com/log/31d15d5c7ad1/fastmcp-v3-4-15/?k=repo) | An authenticated 3.x proxy stops forwarding the client's Authorization header to the backend; set auth or headers on the backend transport instead. | [FastMCP, FastMCP v3.4.15](https://github.com/PrefectHQ/fastmcp/releases/tag/v3.4.15) |
 | 2026-12-11 | [FastMCP v3.4.14](https://deployedbyai.com/log/f95a58f255f5/fastmcp-v3-4-14/?k=repo) | FastMCP v3.4.14 backports the loopback Host/Origin guard returning 421, bounded resource-template matching, and OpenAPI object-argument rejection to the 3.x line. | [FastMCP, FastMCP v3.4.14](https://github.com/PrefectHQ/fastmcp/releases/tag/v3.4.14) |
 | 2026-12-11 | [FastMCP v4.2.9](https://deployedbyai.com/log/c8ff49e74f95/fastmcp-v4-2-9/?k=repo) | FastMCP v4.2.9 adds a default Host/Origin guard on loopback servers returning 421, an Authplane auth provider, a feedback tool, and security fixes. | [FastMCP, FastMCP v4.2.9](https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.9) |

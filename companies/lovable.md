@@ -1,6 +1,6 @@
 # Lovable in The Deploy Log
 
-34 rows in The Deploy Log are filed under Lovable. Every one carries a publisher's date, from September 27, 2026 to December 11, 2026.
+36 rows in The Deploy Log are filed under Lovable. Every one carries a publisher's date, from September 27, 2026 to December 15, 2026.
 
 The same rows are on [the Lovable page of the record](https://deployedbyai.com/log/company/00260c69b4d7/lovable/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Lovable page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-15 | [Gemini 3.8 Flash TTS in Lovable](https://deployedbyai.com/log/310a424f0c2b/gemini-3-8-flash-tts-in-lovable/?k=repo) | Lovable apps can now use Gemini 3.8 Flash TTS and Flash-Lite TTS, with more than 2,000 voices from Google's voice library, by naming the model in the project chat. | [Lovable, Gemini 3.8 Flash TTS in Lovable](https://docs.lovable.dev/changelog#dec-13-2026) |
+| 2026-12-15 | [Lovable iOS Lock Screen chat](https://deployedbyai.com/log/93c57faa41d1/lovable-ios-lock-screen-chat/?k=repo) | The Lovable iPhone app can start a new chat from a Lock Screen widget, an iOS 18 Control Center control or Action button, and a Shortcuts action. | [Lovable, Lovable iOS Lock Screen chat](https://docs.lovable.dev/changelog#dec-14-2026) |
 | 2026-12-11 | [Lovable agent browser](https://deployedbyai.com/log/8d859ba9f6ec/lovable-agent-browser/?k=repo) | Lovable's agent browser lets the agent use websites and the user's accounts in a cloud browser or the user's own Chrome-based browser, with no separate browser charge. | [Lovable, Lovable agent browser](https://docs.lovable.dev/changelog#dec-11-2026) |
 | 2026-12-11 | [Nano Banana 3 in Lovable](https://deployedbyai.com/log/c9689b436253/nano-banana-3-in-lovable/?k=repo) | Lovable apps can use google/gemini-nano-banana-3 to generate and edit images up to 8K, with transparent backgrounds at 1K or 2K, except while EU inference is enabled. | [Lovable, Nano Banana 3 in Lovable](https://docs.lovable.dev/changelog#dec-9-2026) |
 | 2026-12-04 | [Lovable Google Workspace add-on](https://deployedbyai.com/log/44733939b7d4/lovable-google-workspace-add-on/?k=repo) | The Lovable add-on for Google Workspace is installable from the Marketplace and builds a new Lovable project from the content of the Sheets, Docs, or Slides file you are in. | [Lovable, Lovable Google Workspace add-on](https://docs.lovable.dev/changelog#dec-3-2026) |

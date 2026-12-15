@@ -1,6 +1,6 @@
 # GitHub in The Deploy Log
 
-153 rows in The Deploy Log are filed under GitHub. Every one carries a publisher's date, from September 17, 2026 to December 12, 2026.
+154 rows in The Deploy Log are filed under GitHub. Every one carries a publisher's date, from September 17, 2026 to December 14, 2026.
 
 The same rows are on [the GitHub page of the record](https://deployedbyai.com/log/company/057e2e5f0d0b/github/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the GitHub page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-14 | [Copilot CLI 1.0.126](https://deployedbyai.com/log/492fe7b1eb1c/copilot-cli-1-0-126/?k=repo) | Copilot CLI v1.0.126 adds GPT-6.3 Astra to the model picker and a reasoningSummary setting for automatic, concise, detailed, or no reasoning summaries. | [GitHub, Copilot CLI 1.0.126](https://github.com/github/copilot-cli/releases/tag/v1.0.126) |
 | 2026-12-12 | [Copilot decision models](https://deployedbyai.com/log/3bea79d2635c/copilot-decision-models/?k=repo) | Decision models are in public preview across the Copilot SDK and all clients, answering up to 32 structured yes-no, multiple-choice and scoring questions in one request. | [GitHub, Copilot decision models](https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/) |
 | 2026-12-11 | [Copilot CLI 1.0.125](https://deployedbyai.com/log/e8986459b5a1/copilot-cli-1-0-125/?k=repo) | Copilot CLI v1.0.125 lets ACP clients send follow-up messages mid-turn, adds copilot sessions list with --json, and shows MCP connector docs in /config mcp. | [GitHub, Copilot CLI 1.0.125](https://github.com/github/copilot-cli/releases/tag/v1.0.125) |
 | 2026-12-10 | [Copilot image generation](https://deployedbyai.com/log/612f21b59b6e/copilot-image-generation/?k=repo) | Image generation in GitHub Copilot is generally available, using GPT Image 2.5 Flare and billed separately from your session's model against your AI credits. | [GitHub, Image generation in GitHub Copilot is generally available](https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/) |

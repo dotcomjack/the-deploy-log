@@ -1,8 +1,14 @@
 # CoreWeave in The Deploy Log
 
-7 rows in The Deploy Log are filed under CoreWeave. Every one carries a publisher's date, from October 1, 2026 to November 10, 2026.
+8 rows in The Deploy Log are filed under CoreWeave. Every one carries a publisher's date, from October 1, 2026 to December 14, 2026.
 
 The same rows are on [the CoreWeave page of the record](https://deployedbyai.com/log/company/2b7c4e611a04/coreweave/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-14 | [CoreWeave DDTL 4.5 facility](https://deployedbyai.com/log/0ba5138dba88/coreweave-ddtl-4-5-facility/?k=repo) | CoreWeave closed a $4.3 billion investment-grade delayed draw term loan facility priced at SOFR + 300 basis points, maturing December 2032, to expand AI infrastructure. | [CoreWeave, CoreWeave DDTL 4.5 facility](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex991ddtl45.htm) |
 
 ## November 2026
 

@@ -1,6 +1,6 @@
 # LiteLLM in The Deploy Log
 
-74 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to December 12, 2026.
+76 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to December 14, 2026.
 
 The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/log/company/e6e88af05f6d/litellm/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-14 | [LiteLLM v1.112.7](https://deployedbyai.com/log/1e2b62325c80/litellm-v1-112-7/?k=repo) | LiteLLM v1.112.7 adds use\_spend\_logs\_ledger for SpendLogs cost tracking, reads MICROSOFT\_CLIENT\_SECRET from the secret manager, and fixes virtual-key 401s and database pool startup. | [LiteLLM, LiteLLM v1.112.7](https://github.com/BerriAI/litellm/releases/tag/v1.112.7) |
+| 2026-12-14 | [LiteLLM v1.113.5](https://deployedbyai.com/log/f13aed0fe0be/litellm-v1-113-5/?k=repo) | LiteLLM v1.113.5 adds use\_spend\_logs\_ledger for per-request SpendLogs tracking and silent\_model mirroring for /v1/messages and /v1/responses, with caching and auth fixes. | [LiteLLM, LiteLLM v1.113.5](https://github.com/BerriAI/litellm/releases/tag/v1.113.5) |
 | 2026-12-12 | [LiteLLM v1.108.31](https://deployedbyai.com/log/de453495c6c5/litellm-v1-108-31/?k=repo) | LiteLLM v1.108.31 fixes preserving native chat content cache checkpoints for Bedrock on the 1.108.x LTS branch and bumps versions, published as ghcr.io/berriai/litellm:v1.108.31. | [LiteLLM, LiteLLM v1.108.31](https://github.com/BerriAI/litellm/releases/tag/v1.108.31) |
 | 2026-12-12 | [LiteLLM v1.112.6](https://deployedbyai.com/log/6d54723b2d91/litellm-v1-112-6/?k=repo) | LiteLLM v1.112.6 runs spend ledger delivery on one pod at once, with LITELLM\_ACCOUNTING\_DELIVERY\_ENABLED=false to opt a pod out. | [LiteLLM, LiteLLM v1.112.6](https://github.com/BerriAI/litellm/releases/tag/v1.112.6) |
 | 2026-12-12 | [LiteLLM v1.113.4](https://deployedbyai.com/log/8802e8cb89bf/litellm-v1-113-4/?k=repo) | LiteLLM v1.113.4 changes spend ledger delivery to run on one pod at once, adds LITELLM\_ACCOUNTING\_DELIVERY\_ENABLED opt-out, and seals FIPS session and MCP state tokens. | [LiteLLM, LiteLLM v1.113.4](https://github.com/BerriAI/litellm/releases/tag/v1.113.4) |

@@ -1,6 +1,6 @@
 # OpenAI in The Deploy Log
 
-434 rows in The Deploy Log are filed under OpenAI. 330 carry a publisher's date, from September 25, 2025 to December 11, 2026, and 104 are placed by their edition.
+440 rows in The Deploy Log are filed under OpenAI. 336 carry a publisher's date, from September 25, 2025 to December 14, 2026, and 104 are placed by their edition.
 
 The same rows are on [the OpenAI page of the record](https://deployedbyai.com/log/company/8e31fcb84155/openai/?k=repo).
 
@@ -8,6 +8,12 @@ The same rows are on [the OpenAI page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-14 | [openai-go v4.8.0](https://deployedbyai.com/log/9523c814f5fe/openai-go-v4-8-0/?k=repo) | openai-go 4.8.0 adds agent session items and video cache breakpoints to the API, and documents two deprecated Responses model aliases. | [OpenAI, openai-go v4.8.0](https://github.com/openai/openai-go/releases/tag/v4.8.0) |
+| 2026-12-14 | [openai-java 5.4.0](https://deployedbyai.com/log/bdb35db7ca2b/openai-java-5-4-0/?k=repo) | openai-java 5.4.0 adds organization and project text watermarking settings to the API and documents two deprecated Responses model aliases. | [OpenAI, openai-java 5.4.0](https://github.com/openai/openai-java/releases/tag/v5.4.0) |
+| 2026-12-14 | [openai-java v5.3.0](https://deployedbyai.com/log/52a739cb2223/openai-java-v5-3-0/?k=repo) | openai-java 5.3.0 observes retry waits and final call outcomes in Java. | [OpenAI, openai-java v5.3.0](https://github.com/openai/openai-java/releases/tag/v5.3.0) |
+| 2026-12-14 | [openai-python 3.69.1](https://deployedbyai.com/log/b7d229128071/openai-python-3-69-1/?k=repo) | Version 3.69.1 of the OpenAI Python SDK documents two deprecated Responses model aliases and switches to native constants for fixed schema values. | [OpenAI, openai-python 3.69.1](https://github.com/openai/openai-python/releases/tag/v3.69.1) |
+| 2026-12-14 | [openai-python v3.69.0](https://deployedbyai.com/log/0eedc424bcf0/openai-python-v3-69-0/?k=repo) | openai-python 3.69.0 exposes retry waits and call summaries in Python. | [OpenAI, openai-python v3.69.0](https://github.com/openai/openai-python/releases/tag/v3.69.0) |
+| 2026-12-14 | [openai-ruby 1.12.0](https://deployedbyai.com/log/293708f92160/openai-ruby-1-12-0/?k=repo) | openai-ruby 1.12.0 adds retry-wait and final call outcome observation plus fixes for diagnostics redaction, stream handling and WebSocket connection behavior. | [OpenAI, openai-ruby 1.12.0](https://github.com/openai/openai-ruby/releases/tag/v1.12.0) |
 | 2026-12-11 | [Codex 0.177.3](https://deployedbyai.com/log/2590cbb5865e/codex-0-177-3/?k=repo) | Codex release 0.177.3 makes GPT-6.3 Astra the default model in the bundled catalog and adds it on Amazon Bedrock and Google Vertex AI. | [OpenAI, rust-v0.177.3](https://github.com/openai/codex/releases/tag/rust-v0.177.3) |
 | 2026-12-11 | [GPT-6.3 Astra](https://deployedbyai.com/log/a307344e2c70/gpt-6-3-astra/?k=repo) | OpenAI's new flagship model scores 67.3% on Terminal-Bench 4.1 at <span>$</span>4.40 per task, against 65.8% at <span>$</span>49.98 for Claude Fable 5.2. It reaches 89.6% on Vals Code Migration v1.1 and 71.7% on Vals Index v2.3 professional work. | [OpenAI, GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) |
 | 2026-12-11 | [openai-go v4.5.0](https://deployedbyai.com/log/0060376cb038/openai-go-v4-5-0/?k=repo) | openai-go v4.5.0 adds Embedding.Float32 numeric vectors, image model IDs in responses, and structured output decoding from the final answer. | [OpenAI, openai-go v4.5.0](https://github.com/openai/openai-go/releases/tag/v4.5.0) |

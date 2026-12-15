@@ -1,8 +1,14 @@
 # Apple in The Deploy Log
 
-15 rows in The Deploy Log are filed under Apple. Every one carries a publisher's date, from July 23, 2026 to November 19, 2026.
+16 rows in The Deploy Log are filed under Apple. Every one carries a publisher's date, from July 23, 2026 to December 14, 2026.
 
 The same rows are on [the Apple page of the record](https://deployedbyai.com/log/company/ecedc9023fa1/apple/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-14 | [Siri AI in 27.3](https://deployedbyai.com/log/2c8a55d09d23/siri-ai-in-27-3/?k=repo) | The 27.3 software updates ship Siri AI with complex task handling across Apple apps and support for four new languages: Chinese (Traditional), Norwegian, Turkish and Vietnamese. | [Apple, Siri AI in 27.3](https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/) |
 
 ## November 2026
 

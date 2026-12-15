@@ -1,6 +1,6 @@
 # Netlify in The Deploy Log
 
-32 rows in The Deploy Log are filed under Netlify. Every one carries a publisher's date, from September 28, 2026 to December 11, 2026.
+33 rows in The Deploy Log are filed under Netlify. Every one carries a publisher's date, from September 28, 2026 to December 14, 2026.
 
 The same rows are on [the Netlify page of the record](https://deployedbyai.com/log/company/7adffd5ee2c8/netlify/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Netlify page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-14 | [DeepSeek V4.1 Flash 1214](https://deployedbyai.com/log/13256682641f/deepseek-v4-1-flash-1214/?k=repo) | DeepSeek V4.1 Flash 1214 is available through Netlify's AI Gateway and Agent Runners with zero configuration, usable in Functions and Edge Functions. | [Netlify, DeepSeek V4.1 Flash 1214](https://www.netlify.com/changelog/deepseek-v4-1-flash-1214-ai-gateway-agent-runners/) |
 | 2026-12-11 | [GPT-6.3 Astra on Netlify AI Gateway](https://deployedbyai.com/log/5f3f88721c93/gpt-6-3-astra-on-netlify-ai-gateway/?k=repo) | OpenAI's GPT-6.3 Astra is available through Netlify's AI Gateway and Agent Runners with zero configuration, usable via the OpenAI SDK in Functions without managing API keys. | [Netlify, GPT-6.3 Astra on Netlify AI Gateway](https://www.netlify.com/changelog/gpt-6-3-astra-ai-gateway-agent-runners/) |
 | 2026-12-09 | [Netlify MCP Observability](https://deployedbyai.com/log/1b4e4d80d7c4/netlify-mcp-observability/?k=repo) | The Netlify MCP server now gives agents read-only access to a project's Observability data, including request breakdowns, top URLs, latency percentiles and individual request logs. | [Netlify, Netlify MCP Observability](https://www.netlify.com/changelog/2026-12-09-observability-in-netlify-mcp/) |
 | 2026-12-08 | [Gemini Nano Banana 3 on AI Gateway](https://deployedbyai.com/log/a4c0a55e7ec9/gemini-nano-banana-3-on-ai-gateway/?k=repo) | Google's Gemini Nano Banana 3 model is available through Netlify's AI Gateway with zero configuration, usable via the Google GenAI SDK in all Function types. | [Netlify, Gemini Nano Banana 3 on AI Gateway](https://www.netlify.com/changelog/gemini-nano-banana-3-ai-gateway/) |
