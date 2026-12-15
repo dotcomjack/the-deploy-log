@@ -9,12 +9,12 @@ Of the 179 companies the record files a row under, 119 have a page there, and ea
 | [Vercel](vercel.md) | 373 | 372 | 2025-09-15 | 2026-12-14 | [page](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/?k=repo) |
 | [Anthropic](anthropic.md) | 350 | 349 | 2025-09-15 | 2026-12-14 | [page](https://deployedbyai.com/log/company/38efbad8cd2a/anthropic/?k=repo) |
 | [LangChain](langchain.md) | 204 | 204 | 2026-09-18 | 2026-12-14 | [page](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo) |
-| [GitHub](github.md) | 154 | 154 | 2026-09-17 | 2026-12-14 | [page](https://deployedbyai.com/log/company/057e2e5f0d0b/github/?k=repo) |
+| [GitHub](github.md) | 155 | 155 | 2026-09-17 | 2026-12-15 | [page](https://deployedbyai.com/log/company/057e2e5f0d0b/github/?k=repo) |
 | [Google](google.md) | 122 | 121 | 2026-09-23 | 2026-12-14 | [page](https://deployedbyai.com/log/company/4b181d6cc893/google/?k=repo) |
 | [Hugging Face](hugging-face.md) | 122 | 122 | 2025-09-16 | 2026-12-11 | [page](https://deployedbyai.com/log/company/45f89a539985/hugging-face/?k=repo) |
 | [Databricks](databricks.md) | 120 | 120 | 2026-09-22 | 2026-12-11 | [page](https://deployedbyai.com/log/company/9def70023d9f/databricks/?k=repo) |
 | [Google Cloud](google-cloud.md) | 115 | 115 | 2026-09-17 | 2026-12-14 | [page](https://deployedbyai.com/log/company/0cea73712411/google-cloud/?k=repo) |
-| [Cloudflare](cloudflare.md) | 111 | 111 | 2026-08-13 | 2026-12-14 | [page](https://deployedbyai.com/log/company/a248aed96312/cloudflare/?k=repo) |
+| [Cloudflare](cloudflare.md) | 114 | 114 | 2026-08-13 | 2026-12-15 | [page](https://deployedbyai.com/log/company/a248aed96312/cloudflare/?k=repo) |
 | [LiteLLM](litellm.md) | 76 | 76 | 2026-09-22 | 2026-12-14 | [page](https://deployedbyai.com/log/company/e6e88af05f6d/litellm/?k=repo) |
 | [NVIDIA](nvidia.md) | 75 | 75 | 2026-08-20 | 2026-12-12 | [page](https://deployedbyai.com/log/company/c0c1c2efa10a/nvidia/?k=repo) |
 | [Qwen](qwen.md) | 73 | 73 | 2026-09-29 | 2026-12-15 | [page](https://deployedbyai.com/log/company/abb905e81511/qwen/?k=repo) |
