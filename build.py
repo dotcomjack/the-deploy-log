@@ -924,6 +924,12 @@ def company_files(companies, by_company, hub=HUB, kind=("company", "companies"))
     return files
 
 
+def named_firms(rows):
+    """Rows by the company they are filed under, leaving out a company whose name carries a dash: no page here can
+    name it. A month page's opening and table of companies and the month index's Companies cell all count by this."""
+    return Counter(r["company"] for r in rows if not any(d in r["company"] for d in DASHES))
+
+
 def table(cols, lines, right=()):
     rule = "".join("---:|" if i in right else "---|" for i in range(len(cols)))
     return ["| " + " | ".join(cols) + " |", "|" + rule, *lines, ""]
@@ -937,10 +943,20 @@ def table_lines(text):
             if s.startswith("|") and not rule(s) and not (i + 1 < len(lines) and rule(lines[i + 1]))]
 
 
+# Each index's count beside its Rows cell, as (column, what it counts, how to count it from a page's rows).
+INDEX_COUNTS = {
+    "weeks": (3, "rows with a publisher's date", lambda mine: sum(1 for r in mine if r.get("published_date"))),
+    "months": (2, "companies", lambda mine: len(named_firms(mine))),
+    "companies": (2, "rows with a publisher's date", lambda mine: sum(1 for r in mine if r.get("published_date"))),
+    "models": (2, "companies", lambda mine: len({r["company"] for r in mine})),
+}
+
+
 def reconcile(out, rows, cfile, today, mfile=None):
     """Every sum the pages print, read back off their text before a file is written: a page prints each of its
     rows once or names it as left out, an index's Rows cell is its page's count, a model page's table of companies
-    counts the rows it prints, a month page's tables by week and by company each sum to the month's rows, a link
+    counts the rows it prints, a month page's tables by week and by company each sum to the month's rows, each count
+    in those tables, in a month's opening and in an index's other column is the record's own, a link
     between pages lands on a page this build wrote, nothing carries a dash, and no day that has not come in New York
     is printed as a day heading, in a date cell or in a company's or a model's opening."""
     for path in out:
@@ -955,6 +971,18 @@ def reconcile(out, rows, cfile, today, mfile=None):
     mown = {p: [r for r in rows if row_day(r)[:7] == p[7:-3]]
             for p in out if p.startswith("months/") and p != "months/README.md"}
     late = sorted({r["published_date"] for r in rows if ahead(r, today)})
+    # A company as a page's table of companies prints it: linked where it has a page here.
+    firm = lambda c: plink(c, f"../companies/{cfile[c]}") if c in cfile else prose(c)
+
+    def each(path, said, want, what):
+        """A table's lines against the record, one key at a time, stopping on the first that is off: said is
+        {key: line}, want is {key: (name, count)}, and the count is a line's last cell."""
+        for key in [*said, *(k for k in want if k not in said)]:
+            got = re.split(r"(?<!\\)\|", said[key].strip("|"))[-1].strip() if key in said else "no"
+            name, n = want.get(key, (key, 0))
+            if got != num(n):
+                sys.exit(f"{path} counts {got} {what.format(name)}, the record holds {num(n)}")
+
     for path, text in out.items():
         if any(d in text for d in DASHES):
             sys.exit(f"{path} would carry an em dash or an en dash")
@@ -982,6 +1010,21 @@ def reconcile(out, rows, cfile, today, mfile=None):
                         int(c.replace(",", "")) for c in counted) + extra != n:
                     sys.exit(f"{path} counts {', '.join(counted) or 'no'} rows by {by}"
                              f"{f' and leaves out {extra}' if extra else ''}, the record holds {n}")
+            # Then each count on its own, so two miscounts that cancel still stop the build.
+            wks = Counter(iso_week(row_day(r)) for r in mown[path])
+            weeks_part = text.partition("\n## Weeks\n")[2].partition("\n## ")[0]
+            each(path, {re.search(r"\d{4}-W\d{2}", s.split("|")[1]).group(0): s for s in table_lines(weeks_part)},
+                 {wk: (wk, n) for wk, n in wks.items()}, "rows in {}")
+            wc = named_firms(mown[path])
+            firms_part = text.partition("\n## Companies\n")[2].partition("\n## ")[0]
+            each(path, {re.split(r"(?<!\\)\|", s.strip("|"))[0].strip(): s for s in table_lines(firms_part)},
+                 {firm(c): (c, n) for c, n in wc.items()}, "rows for {}")
+            m = re.match(r"([\d,]+) rows? (?:is|are) listed for .+? in The Deploy Log, from ([\d,]+) compan",
+                         text.split("\n")[2])
+            opens, holds = ((m.group(1), m.group(2)) if m else None), (num(sum(wc.values())), num(len(wc)))
+            if opens != holds:
+                sys.exit(f"{path} opens with {' rows from '.join(opens) if opens else 'no count'} companies, the "
+                         f"record holds {holds[0]} from {holds[1]}")
             continue
         printed = table_lines(text)
         if path in own and folder == "models":
@@ -993,21 +1036,31 @@ def reconcile(out, rows, cfile, today, mfile=None):
             if not all(re.fullmatch(r"[\d,]+", n) for n in counted) or sum(
                     int(n.replace(",", "")) for n in counted) != len(printed):
                 sys.exit(f"{path} counts {', '.join(counted) or 'no'} rows by company and prints {len(printed)}")
+            each(path, {re.split(r"(?<!\\)\|", s.strip("|"))[0].strip(): s for s in table_lines(by)},
+                 {firm(c): (c, n) for c, n in Counter(r["company"] for r in own[path] if not dashed(r)).items()},
+                 "rows for {}")
         if path in own:
             gone = sum(1 for r in own[path] if dashed(r))
             if len(printed) + gone != len(own[path]):
                 sys.exit(f"{path} prints {len(printed)} rows and leaves out {gone}, the record holds "
                          f"{len(own[path])}")
             continue
-        said = {}
+        said, also = {}, {}
+        col, what, count = INDEX_COUNTS[folder]
         for line in printed:
             cells = [c.strip() for c in re.split(r"(?<!\\)\|", line.strip("|"))]
             m = re.match(r"\[.*\]\(([^):\s]+\.md)\)", cells[0])
             said[f"{folder}/{m.group(1)}" if m else line] = cells[2 if folder == "weeks" else 1]
-        want = {p: num(len(mine)) for p, mine in {**own, **mown}.items() if p.startswith(folder + "/")}
+            also[f"{folder}/{m.group(1)}" if m else line] = cells[col] if col < len(cells) else None
+        mine_of = {p: mine for p, mine in {**own, **mown}.items() if p.startswith(folder + "/")}
+        want = {p: num(len(mine)) for p, mine in mine_of.items()}
         if said != want:
             off = sorted(p for p in set(said) | set(want) if said.get(p) != want.get(p))
             sys.exit(f"{path} and its pages disagree on the rows of {len(off)}: {', '.join(off[:5])}")
+        # The index's other count, each line on its own: rows with a publisher's date, or companies.
+        for p, got in also.items():
+            if got != num(count(mine_of[p])):
+                sys.exit(f"{path} counts {got} {what} for {p}, the record holds {num(count(mine_of[p]))}")
 
 
 def pages(rows, locs, companies, today, models=None):
@@ -1095,7 +1148,7 @@ def pages(rows, locs, companies, today, models=None):
         every = [r for r in rows if row_day(r)[:7] == mo]
         mine = [r for r in every if nameable(r)]
         more = [r["row_key"] for r in every if not nameable(r)]
-        wc = Counter(r["company"] for r in mine)
+        wc = named_firms(every)
         text = [f"# What shipped in AI, {first:%B %Y}", "",
                 month_paragraph(len(mine), sum(1 for r in mine if r.get("published_date")),
                                 Counter(prose(r["company"]) for r in mine), first, last,
@@ -1211,7 +1264,7 @@ def pages(rows, locs, companies, today, models=None):
         lines = []
         for mo in reversed(months):
             first, last = month_days(mo)
-            firms = len({r["company"] for r in rows if row_day(r)[:7] == mo})
+            firms = len(named_firms(r for r in rows if row_day(r)[:7] == mo))
             lines.append(f"| {plink(mo, mo + '.md')}{' (in progress)' if first <= today <= last else ''} | "
                          f"{num(by_month[mo])} | {num(firms)} |")
         n, paged = len(by_month), len(months)
@@ -1481,6 +1534,18 @@ def selftest_pages():
          stops(lambda: reconcile({**made, "weeks/README.md": off}, rows, cfile, today))
          == "weeks/README.md and its pages disagree on the rows of 1: weeks/2026-W45.md",
          stops(lambda: reconcile({**made, "weeks/README.md": off}, rows, cfile, today))),
+        ("a week index whose dated rows cell is not its week's count stops the build",
+         stops(lambda: reconcile({**made, "weeks/README.md": made["weeks/README.md"].replace("| 5 | 4 |", "| 5 | 3 |")},
+                                 rows, cfile, today))
+         == "weeks/README.md counts 3 rows with a publisher's date for weeks/2026-W45.md, the record holds 4",
+         stops(lambda: reconcile({**made, "weeks/README.md": made["weeks/README.md"].replace("| 5 | 4 |", "| 5 | 3 |")},
+                                 rows, cfile, today))),
+        ("a company index whose dated rows cell is not its company's count stops the build",
+         stops(lambda: reconcile({**made, "companies/README.md": companies_index.replace(
+             "[Alpha](alpha.md) | 6 | 4 |", "[Alpha](alpha.md) | 6 | 3 |")}, rows, cfile, today))
+         == "companies/README.md counts 3 rows with a publisher's date for companies/alpha.md, the record holds 4",
+         stops(lambda: reconcile({**made, "companies/README.md": companies_index.replace(
+             "[Alpha](alpha.md) | 6 | 4 |", "[Alpha](alpha.md) | 6 | 3 |")}, rows, cfile, today))),
         ("a link to a page this build did not write stops the build",
          stops(lambda: reconcile({**made, "weeks/2026-W45.md": lost}, rows, cfile, today))
          == "weeks/2026-W45.md links 2026-W43.md, a page this build did not write",
@@ -1770,10 +1835,16 @@ def selftest_months(row, stops, made):
         "# The Deploy Log, month by month", "",
         "Each of the 3 calendar months that hold a row in the record has a page here, newest first.", "",
         "| Month | Rows | Companies |", "|---|---:|---:|",
-        "| [2026-11](2026-11.md) | 1 | 1 |", "| [2026-10](2026-10.md) | 12 | 5 |", "| [2026-09](2026-09.md) | 1 | 1 |",
+        "| [2026-11](2026-11.md) | 1 | 1 |", "| [2026-10](2026-10.md) | 12 | 4 |", "| [2026-09](2026-09.md) | 1 | 1 |",
         ""])
     sept, nov = got.get("months/2026-09.md", ""), made.get("months/2026-11.md", "")
     redo = lambda path, text: stops(lambda: reconcile({**got, path: text}, rows, cfile, today))
+    firms = re.search(r"^\| \[2026-10\]\(2026-10\.md\) \| [\d,]+ \| ([\d,]+) \|$", got.get("months/README.md", ""),
+                      re.M)
+    listed = len(table_lines(got.get("months/2026-10.md", "").partition("\n## Companies\n")[2]))
+    swapped_weeks = october.replace("| 6 |", "| 7 |").replace("2026-10-04 | 2 |", "2026-10-04 | 1 |")
+    swapped_firms = october.replace("(../companies/beta.md) | 4 |", "(../companies/beta.md) | 3 |").replace(
+        "| Delta | 1 |", "| Delta | 2 |")
     return [
         ("a month page counts its rows by week and by company, links each week page and each company page here, "
          "names a week with no page and a company with none in plain text, and links the record's month page at 10 "
@@ -1798,9 +1869,26 @@ def selftest_months(row, stops, made):
          == "months/2026-10.md counts 4, 3, 3 rows by company and leaves out 1, the record holds 12",
          redo("months/2026-10.md", october.replace("| Delta | 1 |\n", ""))),
         ("a month index whose Rows cell is not its month's count stops the build",
-         redo("months/README.md", index.replace("| 12 | 5 |", "| 11 | 5 |"))
+         redo("months/README.md", index.replace("| 12 | 4 |", "| 11 | 4 |"))
          == "months/README.md and its pages disagree on the rows of 1: months/2026-10.md",
-         redo("months/README.md", index.replace("| 12 | 5 |", "| 11 | 5 |"))),
+         redo("months/README.md", index.replace("| 12 | 4 |", "| 11 | 4 |"))),
+        ("the month index counts a month's companies as its page lists them, leaving out a company whose name carries "
+         "a dash", firms is not None and firms.group(1) == str(listed) == "4"
+         and "from 4 companies" in got.get("months/2026-10.md", "").split("\n")[2], (firms and firms.group(0), listed)),
+        ("a month page whose weeks sum to the month's rows but miscount one stops the build",
+         redo("months/2026-10.md", swapped_weeks) == "months/2026-10.md counts 7 rows in 2026-W41, the record holds 6",
+         redo("months/2026-10.md", swapped_weeks)),
+        ("a month page whose companies sum to the month's rows but miscount one stops the build",
+         redo("months/2026-10.md", swapped_firms) == "months/2026-10.md counts 3 rows for Beta, the record holds 4",
+         redo("months/2026-10.md", swapped_firms)),
+        ("a month page whose opening miscounts its companies stops the build",
+         redo("months/2026-10.md", october.replace("from 4 companies", "from 5 companies"))
+         == "months/2026-10.md opens with 11 rows from 5 companies, the record holds 11 from 4",
+         redo("months/2026-10.md", october.replace("from 4 companies", "from 5 companies"))),
+        ("a month index whose Companies cell is not its month's count stops the build",
+         redo("months/README.md", index.replace("| 12 | 4 |", "| 12 | 5 |"))
+         == "months/README.md counts 5 companies for months/2026-10.md, the record holds 4",
+         redo("months/README.md", index.replace("| 12 | 4 |", "| 12 | 5 |"))),
     ]
 
 
@@ -1855,7 +1943,16 @@ def selftest_models(row, stops, hubs_, locs, today):
     redo = lambda path, text: stops(lambda: reconcile({**made, path: text}, rows, cfile, today, mfile))
     site = [u for text in made.values() for u in re.findall(r"\]\((https://deployedbyai\.com/[^)\s]*)\)", text)
             if "/model/" in u or text in (kimi, index)]
+    swapped = kimi.replace(f"| {aws} | 2026-10-27 | 2 |", f"| {aws} | 2026-10-27 | 1 |").replace(
+        "| RunPod | 2026-11-03 | 1 |", "| RunPod | 2026-11-03 | 2 |")
     return [
+        ("a model index whose Companies cell is not its model's count stops the build",
+         redo("models/README.md", models_index.replace("| 6 | 4 |", "| 6 | 3 |"))
+         == "models/README.md counts 3 companies for models/kimi-k3.md, the record holds 4",
+         redo("models/README.md", models_index.replace("| 6 | 4 |", "| 6 | 3 |"))),
+        ("a model page whose companies sum to its printed rows but miscount one stops the build",
+         redo("models/kimi-k3.md", swapped) == "models/kimi-k3.md counts 1 rows for Amazon Web Services, the record "
+         "holds 2", redo("models/kimi-k3.md", swapped)),
         ("a model the record lists gets a page named by its URL, and one listed with a dash in its name, one listed "
          "with no row and one whose rows name it with no page listed get none",
          sorted(p for p in made if p.startswith("models/")) == ["models/README.md", "models/gamma-2.md",
