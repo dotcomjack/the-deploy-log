@@ -1,6 +1,6 @@
 # OpenRouter in The Deploy Log
 
-61 rows in The Deploy Log are filed under OpenRouter. Every one carries a publisher's date, from September 25, 2026 to December 14, 2026.
+63 rows in The Deploy Log are filed under OpenRouter. Every one carries a publisher's date, from September 25, 2026 to December 15, 2026.
 
 The same rows are on [the OpenRouter page of the record](https://deployedbyai.com/log/company/2cc19bb941af/openrouter/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the OpenRouter page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-15 | [Google Lyria 4 on OpenRouter](https://deployedbyai.com/log/616080c39314/google-lyria-4-on-openrouter/?k=repo) | Google Lyria 4 is available on OpenRouter through Google AI Studio at $0.10 per song, with 1.0M context. | [OpenRouter, Google Lyria 4 on OpenRouter](https://openrouter.ai/google/lyria-4) |
+| 2026-12-15 | [Qwen3.8 Flash Next](https://deployedbyai.com/log/4a9ea8097467/qwen3-8-flash-next/?k=repo) | Qwen3.8 Flash Next, a roughly 180B-parameter open-weight multimodal reasoning model with a native 262K-token context, is available on OpenRouter at <span>$</span>0.15/<span>$</span>0.50 per 1M tokens. | [OpenRouter, Qwen3.8 Flash Next](https://openrouter.ai/qwen/qwen3.8-flash-next) |
 | 2026-12-14 | [DeepSeek V4.1 Flash 1214](https://deployedbyai.com/log/74672080c089/deepseek-v4-1-flash-1214/?k=repo) | DeepSeek V4.1 Flash 1214 is available on OpenRouter at <span>$</span>0.15/<span>$</span>0.60 per 1M tokens with a 1.0M context window. | [OpenRouter, DeepSeek V4.1 Flash 1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) |
 | 2026-12-11 | [GPT-6.3 Astra on OpenRouter](https://deployedbyai.com/log/08a0aff4d687/gpt-6-3-astra-on-openrouter/?k=repo) | OpenAI's GPT-6.3 Astra is available on OpenRouter at <span>$</span>8/<span>$</span>40 per 1M tokens with 1.1M context, plus a fast tier at <span>$</span>16/<span>$</span>80. | [OpenRouter, GPT-6.3 Astra on OpenRouter](https://openrouter.ai/openai/gpt-6.3-astra) |
 | 2026-12-08 | [Nano Banana 3 on OpenRouter](https://deployedbyai.com/log/11b162cc2f4b/nano-banana-3-on-openrouter/?k=repo) | Google's Nano Banana 3 image generation and editing model is available on OpenRouter at <span>$</span>1.50 per 1M input and <span>$</span>30 per 1M output tokens, with 1K, 2K and 4K output. | [OpenRouter, Nano Banana 3 on OpenRouter](https://openrouter.ai/google/gemini-nano-banana-3) |

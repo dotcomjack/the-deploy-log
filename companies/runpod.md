@@ -1,6 +1,6 @@
 # RunPod in The Deploy Log
 
-35 rows in The Deploy Log are filed under RunPod. Every one carries a publisher's date, from September 25, 2026 to December 9, 2026.
+36 rows in The Deploy Log are filed under RunPod. Every one carries a publisher's date, from September 25, 2026 to December 15, 2026.
 
 The same rows are on [the RunPod page of the record](https://deployedbyai.com/log/company/3cc5d9cb66ef/runpod/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the RunPod page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-15 | [Pruna P-Video and Vidu Q3](https://deployedbyai.com/log/bc0f51729540/pruna-p-video-and-vidu-q3/?k=repo) | Pruna P-Video and Vidu Q3 are live on Runpod Model APIs, with P-Video at $0.02/sec at 720p and Vidu Q3 clips up to 16 seconds at 1080p. | [RunPod, Pruna P-Video and Vidu Q3](https://www.runpod.io/blog/two-new-public-endpoints-pruna-p-video-and-vidu-q3) |
 | 2026-12-09 | [Runpod Serverless batch inference](https://deployedbyai.com/log/b00a706d51f8/runpod-serverless-batch-inference/?k=repo) | Batch inference is now generally available on Runpod Serverless, and automatic inference optimization (Overdrive) is on by default for supported models on new Serverless endpoints. | [RunPod, Runpod Serverless batch inference](https://www.runpod.io/blog/ray-clusters-pod-lifecycle) |
 | 2026-12-08 | [Runpod Overdrive](https://deployedbyai.com/log/c50b42453000/runpod-overdrive/?k=repo) | Overdrive inference tuning (speculative decoding, caching, batching) is now applied by default to supported open-weight models on Runpod Serverless, at no extra charge for a limited time. | [RunPod, Runpod Overdrive](https://www.runpod.io/blog/overdrive-faster-llm-inference) |
 | 2026-12-06 | [Runpod Batch Inference](https://deployedbyai.com/log/df0abdc47d50/runpod-batch-inference/?k=repo) | Batch Inference is now generally available on Runpod Serverless, alongside NVIDIA B300 GPUs with 288 GB of memory per card. | [RunPod, Runpod Batch Inference](https://www.runpod.io/blog/5-practical-ways-to-use-nvidia-b300s-on-runpod) |

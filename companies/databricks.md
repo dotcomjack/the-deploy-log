@@ -1,6 +1,6 @@
 # Databricks in The Deploy Log
 
-120 rows in The Deploy Log are filed under Databricks. Every one carries a publisher's date, from September 22, 2026 to December 11, 2026.
+123 rows in The Deploy Log are filed under Databricks. Every one carries a publisher's date, from September 22, 2026 to December 15, 2026.
 
 The same rows are on [the Databricks page of the record](https://deployedbyai.com/log/company/9def70023d9f/databricks/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Databricks page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-15 | [AI Functions usage tracking](https://deployedbyai.com/log/13da36fa32a9/ai-functions-usage-tracking/?k=repo) | The system.ai\_gateway.usage system table now records AI Functions usage, including who ran each function, request latency and failures, and succeeded and failed page counts for ai\_parse\_document. | [Databricks, AI Functions usage tracking](https://docs.databricks.com/aws/en/release-notes/product/2026/december#ai-functions-usage-tracking) |
+| 2026-12-15 | [DeepSeek V4.1 Flash (1214)](https://deployedbyai.com/log/597874455ec2/deepseek-v4-1-flash-1214/?k=repo) | DeepSeek V4.1 Flash (1214) is available on Unity Gateway in us-west-2 with text and image inputs and parallel tool calling. | [Databricks, DeepSeek V4.1 Flash (1214)](https://docs.databricks.com/aws/en/release-notes/product/2026/december#deepseek-v41-flash-1214-is-now-available-on-unity-gateway) |
+| 2026-12-14 | [Genie One Memory page](https://deployedbyai.com/log/763e6f6e3af4/genie-one-memory-page/?k=repo) | The Genie One Memory page is rolling out to workspaces for browsing, searching and deleting memories, and cited memories open in the chat canvas. | [Databricks, Genie One Memory page](https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#view-and-delete-genie-one-memories-on-the-memory-page) |
 | 2026-12-11 | [GPT-6.3 Astra on Unity Gateway](https://deployedbyai.com/log/ecd1de2b2409/gpt-6-3-astra-on-unity-gateway/?k=repo) | OpenAI GPT-6.3 Astra is available on Unity Gateway via Foundation Model APIs, supporting text and image inputs, function calling, reasoning, and priority pay-per-token. | [Databricks, GPT-6.3 Astra on Unity Gateway](https://docs.databricks.com/aws/en/release-notes/product/2026/december#openai-gpt-63-astra-is-now-available-on-unity-gateway) |
 | 2026-12-11 | [Genie Agents Flash](https://deployedbyai.com/log/9dabbbf5965a/genie-agents-flash/?k=repo) | Flash, the faster Agent mode option in Genie Agents, is now generally available. | [Databricks, Genie Agents Flash](https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#flash-in-genie-agents-is-generally-available) |
 | 2026-12-11 | [Genie Code tasks in Lakeflow Jobs](https://deployedbyai.com/log/6eacbadd2abd/genie-code-tasks-in-lakeflow-jobs/?k=repo) | Genie Code tasks in Lakeflow Jobs are now available by default for workspaces with the compliance security profile enabled. | [Databricks, Genie Code tasks in Lakeflow Jobs](https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-code-tasks-in-lakeflow-jobs-are-now-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled) |

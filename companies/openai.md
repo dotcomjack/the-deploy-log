@@ -1,6 +1,6 @@
 # OpenAI in The Deploy Log
 
-440 rows in The Deploy Log are filed under OpenAI. 336 carry a publisher's date, from September 25, 2025 to December 14, 2026, and 104 are placed by their edition.
+442 rows in The Deploy Log are filed under OpenAI. 338 carry a publisher's date, from September 25, 2025 to December 15, 2026, and 104 are placed by their edition.
 
 The same rows are on [the OpenAI page of the record](https://deployedbyai.com/log/company/8e31fcb84155/openai/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the OpenAI page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-15 | [Codex 0.178.0](https://deployedbyai.com/log/b02f0e4b26ca/codex-0-178-0/?k=repo) | Codex 0.178.0 defaults new chats to GPT-6.3 Astra, adds /goal and /persistent modes, shows monthly spending with 70% and 85% warnings, and fixes exec resume and fork. | [OpenAI, Codex 0.178.0](https://github.com/openai/codex/releases/tag/rust-v0.178.0) |
+| 2026-12-15 | [OpenAI Go SDK](https://deployedbyai.com/log/7037f38b413a/openai-go-sdk/?k=repo) | openai-go v4.9.0 adds gpt-6.3-astra-law to Responses models and persistent agent reasoning effort, plus a smaller binary. | [OpenAI, OpenAI Go SDK](https://github.com/openai/openai-go/releases/tag/v4.9.0) |
 | 2026-12-14 | [openai-go v4.8.0](https://deployedbyai.com/log/9523c814f5fe/openai-go-v4-8-0/?k=repo) | openai-go 4.8.0 adds agent session items and video cache breakpoints to the API, and documents two deprecated Responses model aliases. | [OpenAI, openai-go v4.8.0](https://github.com/openai/openai-go/releases/tag/v4.8.0) |
 | 2026-12-14 | [openai-java 5.4.0](https://deployedbyai.com/log/bdb35db7ca2b/openai-java-5-4-0/?k=repo) | openai-java 5.4.0 adds organization and project text watermarking settings to the API and documents two deprecated Responses model aliases. | [OpenAI, openai-java 5.4.0](https://github.com/openai/openai-java/releases/tag/v5.4.0) |
 | 2026-12-14 | [openai-java v5.3.0](https://deployedbyai.com/log/52a739cb2223/openai-java-v5-3-0/?k=repo) | openai-java 5.3.0 observes retry waits and final call outcomes in Java. | [OpenAI, openai-java v5.3.0](https://github.com/openai/openai-java/releases/tag/v5.3.0) |

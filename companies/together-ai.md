@@ -1,6 +1,6 @@
 # Together AI in The Deploy Log
 
-21 rows in The Deploy Log are filed under Together AI. Every one carries a publisher's date, from September 29, 2026 to December 10, 2026.
+22 rows in The Deploy Log are filed under Together AI. Every one carries a publisher's date, from September 29, 2026 to December 15, 2026.
 
 The same rows are on [the Together AI page of the record](https://deployedbyai.com/log/company/e4dcca255aac/together-ai/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Together AI page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-15 | [DeepSeek-V4.1-Flash on Together](https://deployedbyai.com/log/efb624856591/deepseek-v4-1-flash-on-together/?k=repo) | deepseek-ai/DeepSeek-V4.1-Flash-1214 is now available on serverless with 1,000,000 context, FP4 quantization, function calling, structured outputs, at <span>$</span>0.24 input / <span>$</span>0.96 output / <span>$</span>0.0048 cached input per 1M tokens. | [Together AI, DeepSeek-V4.1-Flash on Together](https://docs.together.ai/docs/changelog#december-15-2026) |
 | 2026-12-10 | [DeepSeek-V4.1-Flash on serverless](https://deployedbyai.com/log/0b66651ea191/deepseek-v4-1-flash-on-serverless/?k=repo) | deepseek-ai/DeepSeek-V4.1-Flash-1017-spot is now available on serverless with 1,000,000 context length, NVFP4 quantization, function calling, structured outputs, at <span>$</span>0.20 input / <span>$</span>0.80 output / <span>$</span>0.004 cached input per 1M tokens. | [Together AI, DeepSeek-V4.1-Flash on serverless](https://docs.together.ai/docs/changelog#december-10-2026) |
 | 2026-12-07 | [Together post-training LoRA rank 64](https://deployedbyai.com/log/56b132c2189c/together-post-training-lora-rank-64/?k=repo) | Post-training for DeepSeek V4.1 Flash now allows LoRA rank up to 64, up from 32, and each generator replica uses 4 GPUs instead of 8, billed at the lower count. | [Together AI, Together post-training LoRA rank 64](https://docs.together.ai/docs/changelog#december-7-2026) |
 | 2026-12-05 | [StepFun Step 5 on Together](https://deployedbyai.com/log/0c960b96fcac/stepfun-step-5-on-together/?k=repo) | Step 5 is available on Together Serverless Inference as stepfun-ai/Step-5 with a 1M-token context at <span>$</span>1.00 per 1M input, <span>$</span>0.10 cached input and <span>$</span>2.70 per 1M output tokens. | [Together AI, StepFun Step 5 on Together](https://www.together.ai/blog/step-5-api) |

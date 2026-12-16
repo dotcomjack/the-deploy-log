@@ -1,8 +1,14 @@
 # Pinecone in The Deploy Log
 
-3 rows in The Deploy Log are filed under Pinecone. Every one carries a publisher's date, from October 15, 2026 to October 27, 2026.
+4 rows in The Deploy Log are filed under Pinecone. Every one carries a publisher's date, from October 15, 2026 to December 15, 2026.
 
 The same rows are on [the Pinecone page of the record](https://deployedbyai.com/log/company/7b80213d1622/pinecone/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-15 | [Pinecone Nexus OKF support](https://deployedbyai.com/log/d3ce23c21ea1/pinecone-nexus-okf-support/?k=repo) | Pinecone Nexus now supports importing and exporting curated knowledge in Open Knowledge Format, plain Markdown files, so teams can move knowledge between Nexus deployments. | [Pinecone, Pinecone Nexus OKF support](https://www.pinecone.io/blog/nexus-okf/) |
 
 ## October 2026
 

@@ -1,6 +1,6 @@
 # FastMCP in The Deploy Log
 
-24 rows in The Deploy Log are filed under FastMCP. Every one carries a publisher's date, from September 25, 2026 to December 14, 2026.
+27 rows in The Deploy Log are filed under FastMCP. Every one carries a publisher's date, from September 25, 2026 to December 15, 2026.
 
 The same rows are on [the FastMCP page of the record](https://deployedbyai.com/log/company/11b827318913/fastmcp/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the FastMCP page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-15 | [FastMCP v3.4.16](https://deployedbyai.com/log/d14b3d1b07a1/fastmcp-v3-4-16/?k=repo) | FastMCP v3.4.16 backports the OpenAPI path parameter slash rejection and the dev apps host frame fix to the 3.x line. | [FastMCP, FastMCP v3.4.16](https://github.com/PrefectHQ/fastmcp/releases/tag/v3.4.16) |
+| 2026-12-15 | [FastMCP v4.2.10](https://deployedbyai.com/log/ece5379d17d0/fastmcp-v4-2-10/?k=repo) | FastMCP v4.2.10 rejects slashes in OpenAPI path parameter values unless allow\_path\_slashes=True, moves email-validator to the client extra, and adds fastmcp install codex-cli. | [FastMCP, FastMCP v4.2.10](https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.10) |
+| 2026-12-15 | [fastmcp-ts 1.19.1](https://deployedbyai.com/log/423c6a3eb717/fastmcp-ts-1-19-1/?k=repo) | fastmcp-ts 1.19.1 makes introspectionVerifier's timeoutMs bound the response body read as well as the request. | [FastMCP, fastmcp-ts 1.19.1](https://github.com/PrefectHQ/fastmcp/releases/tag/%40prefecthq%2Ffastmcp-ts%401.19.1) |
 | 2026-12-14 | [fastmcp-ts 1.19.0](https://deployedbyai.com/log/fe9e72b0f321/fastmcp-ts-1-19-0/?k=repo) | FastMCP TypeScript 1.19.0 adds server title, description, websiteUrl and icons in serverInfo, OAuth issuer pinning, and moves GenerativeUI to QuickJS in WebAssembly. | [FastMCP, fastmcp-ts 1.19.0](https://github.com/PrefectHQ/fastmcp/releases/tag/%40prefecthq%2Ffastmcp-ts%401.19.0) |
 | 2026-12-12 | [FastMCP v3.4.15](https://deployedbyai.com/log/31d15d5c7ad1/fastmcp-v3-4-15/?k=repo) | An authenticated 3.x proxy stops forwarding the client's Authorization header to the backend; set auth or headers on the backend transport instead. | [FastMCP, FastMCP v3.4.15](https://github.com/PrefectHQ/fastmcp/releases/tag/v3.4.15) |
 | 2026-12-11 | [FastMCP v3.4.14](https://deployedbyai.com/log/f95a58f255f5/fastmcp-v3-4-14/?k=repo) | FastMCP v3.4.14 backports the loopback Host/Origin guard returning 421, bounded resource-template matching, and OpenAPI object-argument rejection to the 3.x line. | [FastMCP, FastMCP v3.4.14](https://github.com/PrefectHQ/fastmcp/releases/tag/v3.4.14) |

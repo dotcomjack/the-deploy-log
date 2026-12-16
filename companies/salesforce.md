@@ -1,6 +1,6 @@
 # Salesforce in The Deploy Log
 
-8 rows in The Deploy Log are filed under Salesforce. Every one carries a publisher's date, from October 27, 2026 to December 2, 2026.
+9 rows in The Deploy Log are filed under Salesforce. Every one carries a publisher's date, from October 27, 2026 to December 15, 2026.
 
 The same rows are on [the Salesforce page of the record](https://deployedbyai.com/log/company/abcc8887570a/salesforce/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Salesforce page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-15 | [Salesforce in Claude](https://deployedbyai.com/log/4b4e5e68d44f/salesforce-in-claude/?k=repo) | Salesforce in Claude is generally available with 37 prebuilt sales skills plus new marketing, revenue and commerce skills and per-agent identity, included with existing Salesforce editions. | [Salesforce, Salesforce in Claude](https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/) |
 | 2026-12-02 | [ChatGPTforce](https://deployedbyai.com/log/627a8bcd0639/chatgptforce/?k=repo) | Salesforce CRM data, permissions and actions are available inside ChatGPT, with Tableau and Marketing Cloud integrations and proactive agents in Slack. | [Salesforce, ChatGPTforce](https://www.salesforce.com/news/linked-content/chatgptforce-the-ai-you-love-the-crm-you-trust/) |
 | 2026-12-02 | [Salesforce MCP agent access](https://deployedbyai.com/log/c13c3c9829f6/salesforce-mcp-agent-access/?k=repo) | Salesforce gives users on Starter, Pro Suite, Enterprise, Unlimited, Core, Advanced and Max editions no-charge connection of their accounts to personal agents via the Salesforce MCP Server. | [Salesforce, Salesforce MCP agent access](https://www.salesforce.com/news/stories/agents-pricing-packaging-update/) |
 | 2026-12-02 | [Salesforce Q3 FY27 results](https://deployedbyai.com/log/111544d85eb6/salesforce-q3-fy27-results/?k=repo) | Salesforce reported Q3 FY27 revenue of <span>$</span>11.6 billion, up 13% Y/Y, and raised the midpoint of FY27 revenue guidance by <span>$</span>75 million. | [Salesforce, Salesforce Q3 FY27 results](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm) |

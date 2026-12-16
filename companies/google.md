@@ -1,6 +1,6 @@
 # Google in The Deploy Log
 
-122 rows in The Deploy Log are filed under Google. 121 carry a publisher's date, from September 23, 2026 to December 14, 2026, and 1 is placed by its edition.
+128 rows in The Deploy Log are filed under Google. 127 carry a publisher's date, from September 23, 2026 to December 15, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Google page of the record](https://deployedbyai.com/log/company/4b181d6cc893/google/?k=repo).
 
@@ -8,6 +8,12 @@ The same rows are on [the Google page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-15 | [Android CLI and skills](https://deployedbyai.com/log/ec5aaf7230fd/android-cli-and-skills/?k=repo) | Android CLI adds Compose Preview rendering to PNG, Firebase Crashlytics crash and heap analysis, device mirroring, and official agent plugins for Antigravity, Claude Code and Codex, plus 40+ skills. | [Google, Android CLI and skills](https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling) |
+| 2026-12-15 | [Lyria 4](https://deployedbyai.com/log/a29bfd43e1b0/lyria-4/?k=repo) | Lyria 4 launched in Google Flow Music with audio references, stem editing, hummed-melody-to-instrument, and melody-preserving lyric translation, also in Gemini, AI Studio and YouTube Dream Track. | [Google, Lyria 4](https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/) |
+| 2026-12-15 | [gemini-cli v0.74.0](https://deployedbyai.com/log/0b89eb53bcf9/gemini-cli-v0-74-0/?k=repo) | gemini-cli v0.74.0 adds a time limit to web search, stops retries on abort, and ships the bundled CLI on a Node 22 runtime. | [Google, gemini-cli v0.74.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0) |
+| 2026-12-15 | [googleapis/js-genai v3.10.0](https://deployedbyai.com/log/6d032cf68f1e/googleapis-js-genai-v3-10-0/?k=repo) | js-genai 3.10.0 adds a MediaProcessing.AUTO enum value for video processing, updates the interactions SDK model enum, and regenerates SDKs from Speakeasy OpenAPI generator v2.973.0. | [Google, googleapis/js-genai v3.10.0](https://github.com/googleapis/js-genai/releases/tag/v3.10.0) |
+| 2026-12-15 | [googleapis/python-genai v3.10.0](https://deployedbyai.com/log/dda7dd05a417/googleapis-python-genai-v3-10-0/?k=repo) | Version 3.10.0 of the Google Gen AI Python SDK adds a MediaProcessing.AUTO enum value for video processing and updates the interactions SDK model enum. | [Google, googleapis/python-genai v3.10.0](https://github.com/googleapis/python-genai/releases/tag/v3.10.0) |
+| 2026-12-15 | [java-genai v2.10.0](https://deployedbyai.com/log/6fad579506c7/java-genai-v2-10-0/?k=repo) | Version 2.10.0 of the Google Gen AI Java SDK adds a MediaProcessing.AUTO enum value for video processing and regenerates SDKs from the Speakeasy OpenAPI generator v2.973.0. | [Google, java-genai v2.10.0](https://github.com/googleapis/java-genai/releases/tag/v2.10.0) |
 | 2026-12-14 | [ADK Java 2.0](https://deployedbyai.com/log/45500d78a0ae/adk-java-2-0/?k=repo) | ADK Java 2.0 adds graph workflows connecting agents, tools and code, with routing, parallel branches, loops, retries, timeouts and OpenTelemetry tracing. | [Google, ADK Java 2.0](https://github.com/google/adk-java/releases/tag/v2.0.0) |
 | 2026-12-11 | [Nano Banana 3](https://deployedbyai.com/log/da1c53350462/nano-banana-3/?k=repo) | Nano Banana 3 is available in Gemini with finer creative control: editing individual objects or text, splitting images into layers, transparent backgrounds, and consistent characters across edits. | [Google, Nano Banana 3](https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/) |
 | 2026-12-11 | [mcp-toolbox v1.20.0](https://deployedbyai.com/log/d69791049210/mcp-toolbox-v1-20-0/?k=repo) | mcp-toolbox 1.20.0 adds env-var restrictions on sources and tools, a prebuilt looker-agents configuration, and BigQuery list limit/prefix options. | [Google, mcp-toolbox v1.20.0](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.20.0) |

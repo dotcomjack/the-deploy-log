@@ -1,6 +1,6 @@
 # Ultralytics in The Deploy Log
 
-50 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 14, 2026.
+51 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 15, 2026.
 
 The same rows are on [the Ultralytics page of the record](https://deployedbyai.com/log/company/cc7ab7c8cefb/ultralytics/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Ultralytics page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-15 | [Ultralytics 8.4.240](https://deployedbyai.com/log/7a0b00128d6e/ultralytics-8-4-240/?k=repo) | Ultralytics 8.4.240 restores save=True video predictions in the Platform SDK and reports RT-DETR-L training steps about 11% faster. | [Ultralytics, Ultralytics 8.4.240](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.240) |
 | 2026-12-14 | [ultralytics 8.4.238](https://deployedbyai.com/log/9e5c1b669323/ultralytics-8-4-238/?k=repo) | Ultralytics 8.4.238 cuts single-image yolo predict time from 2.71 to 1.14 seconds on CPU and 3.22 to 1.85 on GPU, with 37-45% faster saved CLI video predictions. | [Ultralytics, ultralytics 8.4.238](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.238) |
 | 2026-12-14 | [ultralytics 8.4.239](https://deployedbyai.com/log/d7c362e5df1f/ultralytics-8-4-239/?k=repo) | ultralytics 8.4.239 makes exports quieter and reproducible, adds RTSPS, RTMPS, UDP and RTP stream support, and speeds up training and validation. | [Ultralytics, ultralytics 8.4.239](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.239) |
 | 2026-12-13 | [Ultralytics 8.4.237](https://deployedbyai.com/log/62040d1c9d07/ultralytics-8-4-237/?k=repo) | Ultralytics Tracker now honors lower new\_track\_thresh settings when confirming track IDs, empty-mask detections are filtered, and Platform adds D-Robotics RDK X5 export. | [Ultralytics, Ultralytics 8.4.237](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.237) |

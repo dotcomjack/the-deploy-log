@@ -1,6 +1,6 @@
 # Anthropic in The Deploy Log
 
-350 rows in The Deploy Log are filed under Anthropic. 349 carry a publisher's date, from September 15, 2025 to December 14, 2026, and 1 is placed by its edition.
+353 rows in The Deploy Log are filed under Anthropic. 352 carry a publisher's date, from September 15, 2025 to December 15, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Anthropic page of the record](https://deployedbyai.com/log/company/38efbad8cd2a/anthropic/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Anthropic page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-15 | [Claude Code v2.1.348](https://deployedbyai.com/log/e560944414f5/claude-code-v2-1-348/?k=repo) | Claude Code v2.1.348 adds attachments to UserPromptSubmit hook input, fullscreen text selection and link opening keys, and a config-restore-from-backup flag, plus fixes for MCP tools and gateway 403s. | [Anthropic, Claude Code v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348) |
+| 2026-12-15 | [anthropic-sdk-go v2.23.0](https://deployedbyai.com/log/6dabf7dd87fe/anthropic-sdk-go-v2-23-0/?k=repo) | Anthropic Go SDK v2.23.0 adds Bedrock token counting via CountTokens, IAM user and root caller types, plugin IDs in analytics, and cuts binary size overhead by 59%. | [Anthropic, anthropic-sdk-go v2.23.0](https://github.com/anthropics/anthropic-sdk-go/releases/tag/v2.23.0) |
+| 2026-12-15 | [claude-agent-sdk-typescript 0.3.348](https://deployedbyai.com/log/d0afe6a11c08/claude-agent-sdk-typescript-0-3-348/?k=repo) | v0.3.348 adds attachments to UserPromptSubmitHookInput and a usage\_limit field to SDKAPIRetryMessage, plus fixes for partial messages and Bedrock profile headers. | [Anthropic, claude-agent-sdk-typescript 0.3.348](https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.348) |
 | 2026-12-14 | [Anthropic TypeScript SDK 1.21.0](https://deployedbyai.com/log/ab60df9a25e8/anthropic-typescript-sdk-1-21-0/?k=repo) | SDK v1.21.0 adds skill\_id and message\_batch\_id fields, chat and session tags in usage reports, Admin API key read/update/delete, and plugins and plugin marketplaces outside beta. | [Anthropic, Anthropic TypeScript SDK 1.21.0](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.21.0) |
 | 2026-12-14 | [Claude Agent SDK v0.3.347](https://deployedbyai.com/log/ce73004ab99b/claude-agent-sdk-v0-3-347/?k=repo) | Claude Agent SDK v0.3.347 adds MCP tasks for subagents, task\_id in get\_task\_output responses, skippedForFailedBackup in rewindFiles(), and fixes for sessions, plugins and /model switching. | [Anthropic, Claude Agent SDK v0.3.347](https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.347) |
 | 2026-12-14 | [Claude Code v2.1.347](https://deployedbyai.com/log/fe0e59267f36/claude-code-v2-1-347/?k=repo) | Claude Code v2.1.347 adds /eval-builder beta on paid plans, MCP tasks in forks and subagents, MCP server skills beta on Bedrock, Vertex and Foundry, and device-management sign-in. | [Anthropic, Claude Code v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) |

@@ -1,6 +1,6 @@
 # DeepSeek V4.1 Flash
 
-13 rows in The Deploy Log from 7 companies name DeepSeek V4.1 Flash. Every one carries a publisher's date, from October 7, 2026 to December 14, 2026.
+15 rows in The Deploy Log from 7 companies name DeepSeek V4.1 Flash. Every one carries a publisher's date, from October 7, 2026 to December 15, 2026.
 
 The same rows are on [the DeepSeek V4.1 Flash page of the record](https://deployedbyai.com/log/model/2a4b7fb26960/deepseek-v4-1-flash/?k=repo).
 
@@ -10,18 +10,20 @@ A company is listed when one of its rows names the model, and each row says what
 
 | Company | First listed | Rows |
 |---|---|---:|
-| [Databricks](../companies/databricks.md) | 2026-10-07 | 3 |
+| [Databricks](../companies/databricks.md) | 2026-10-07 | 4 |
 | [Baseten](../companies/baseten.md) | 2026-10-08 | 1 |
 | [OpenRouter](../companies/openrouter.md) | 2026-10-17 | 2 |
 | [Vercel](../companies/vercel.md) | 2026-10-17 | 3 |
 | [Cloudflare](../companies/cloudflare.md) | 2026-10-19 | 2 |
-| [Together AI](../companies/together-ai.md) | 2026-12-10 | 1 |
+| [Together AI](../companies/together-ai.md) | 2026-12-10 | 2 |
 | [Netlify](../companies/netlify.md) | 2026-12-14 | 1 |
 
 ## December 2026
 
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
+| 2026-12-15 | [Databricks](../companies/databricks.md) | [DeepSeek V4.1 Flash (1214)](https://deployedbyai.com/log/597874455ec2/deepseek-v4-1-flash-1214/?k=repo) | DeepSeek V4.1 Flash (1214) is available on Unity Gateway in us-west-2 with text and image inputs and parallel tool calling. | [Databricks, DeepSeek V4.1 Flash (1214)](https://docs.databricks.com/aws/en/release-notes/product/2026/december#deepseek-v41-flash-1214-is-now-available-on-unity-gateway) |
+| 2026-12-15 | [Together AI](../companies/together-ai.md) | [DeepSeek-V4.1-Flash on Together](https://deployedbyai.com/log/efb624856591/deepseek-v4-1-flash-on-together/?k=repo) | deepseek-ai/DeepSeek-V4.1-Flash-1214 is now available on serverless with 1,000,000 context, FP4 quantization, function calling, structured outputs, at <span>$</span>0.24 input / <span>$</span>0.96 output / <span>$</span>0.0048 cached input per 1M tokens. | [Together AI, DeepSeek-V4.1-Flash on Together](https://docs.together.ai/docs/changelog#december-15-2026) |
 | 2026-12-14 | [Cloudflare](../companies/cloudflare.md) | [DeepSeek V4.1 Flash 1214](https://deployedbyai.com/log/815f6d3f9ff2/deepseek-v4-1-flash-1214/?k=repo) | DeepSeek V4.1 Flash 1214, a multimodal MoE model with a 1,048,576-token context, is available on Workers AI at <span>$</span>0.300 per million input and <span>$</span>1.200 per million output tokens. | [Cloudflare, DeepSeek V4.1 Flash 1214](https://developers.cloudflare.com/changelog/post/2026-12-14-deepseek-v4.1-flash-1214-workers-ai/) |
 | 2026-12-14 | [Netlify](../companies/netlify.md) | [DeepSeek V4.1 Flash 1214](https://deployedbyai.com/log/13256682641f/deepseek-v4-1-flash-1214/?k=repo) | DeepSeek V4.1 Flash 1214 is available through Netlify's AI Gateway and Agent Runners with zero configuration, usable in Functions and Edge Functions. | [Netlify, DeepSeek V4.1 Flash 1214](https://www.netlify.com/changelog/deepseek-v4-1-flash-1214-ai-gateway-agent-runners/) |
 | 2026-12-14 | [OpenRouter](../companies/openrouter.md) | [DeepSeek V4.1 Flash 1214](https://deployedbyai.com/log/74672080c089/deepseek-v4-1-flash-1214/?k=repo) | DeepSeek V4.1 Flash 1214 is available on OpenRouter at <span>$</span>0.15/<span>$</span>0.60 per 1M tokens with a 1.0M context window. | [OpenRouter, DeepSeek V4.1 Flash 1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) |

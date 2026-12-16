@@ -1,6 +1,6 @@
 # MLX-VLM in The Deploy Log
 
-10 rows in The Deploy Log are filed under MLX-VLM. Every one carries a publisher's date, from September 28, 2026 to December 7, 2026.
+11 rows in The Deploy Log are filed under MLX-VLM. Every one carries a publisher's date, from September 28, 2026 to December 15, 2026.
 
 The same rows are on [the MLX-VLM page of the record](https://deployedbyai.com/log/company/3d4b8352ba97/mlx-vlm/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the MLX-VLM page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-15 | [mlx-vlm v0.8.5](https://deployedbyai.com/log/6459753443d9/mlx-vlm-v0-8-5/?k=repo) | mlx-vlm v0.8.5 adds SmolVLA vision-language-action policy support and Nanbeige4.3-3B support, plus fixes for Qwen4-MoE checkpoint loading, moe\_offload repack and server memory handling. | [MLX-VLM, mlx-vlm v0.8.5](https://github.com/Neywa-Labs/mlx-vlm/releases/tag/v0.8.5) |
 | 2026-12-07 | [MLX-VLM v0.8.4](https://deployedbyai.com/log/808c583746d9/mlx-vlm-v0-8-4/?k=repo) | MLX-VLM v0.8.4 fixes Inkling 2 quantized KV attention, Gemma 3/3n prompt start tokens, and APC memory profiling, and keeps minicpm5\_moe router correction biases float32. | [MLX-VLM, MLX-VLM v0.8.4](https://github.com/Neywa-Labs/mlx-vlm/releases/tag/v0.8.4) |
 | 2026-12-04 | [MLX-VLM v0.8.3](https://deployedbyai.com/log/f9d81bc36c40/mlx-vlm-v0-8-3/?k=repo) | MLX-VLM v0.8.3 adds Amazon Ergo support with native MXFP4 experts, expert-parallel sharding and streaming tool-call parsing, plus Qwen4, Molmo3 and MiniCPM5-15B-A2.5B support. | [MLX-VLM, MLX-VLM v0.8.3](https://github.com/Neywa-Labs/mlx-vlm/releases/tag/v0.8.3) |
 | 2026-12-01 | [MLX-VLM v0.8.2](https://deployedbyai.com/log/d181c2ed95c2/mlx-vlm-v0-8-2/?k=repo) | MLX-VLM v0.8.2 adds Granite Docling, Mistral multimodal embed encoders, Qwen-Audio-3.1-Jev-Tiny, Omoikane, and many model and server fixes. | [MLX-VLM, MLX-VLM v0.8.2](https://github.com/Neywa-Labs/mlx-vlm/releases/tag/v0.8.2) |

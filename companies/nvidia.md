@@ -1,6 +1,6 @@
 # NVIDIA in The Deploy Log
 
-75 rows in The Deploy Log are filed under NVIDIA. Every one carries a publisher's date, from August 20, 2026 to December 12, 2026.
+76 rows in The Deploy Log are filed under NVIDIA. Every one carries a publisher's date, from August 20, 2026 to December 15, 2026.
 
 The same rows are on [the NVIDIA page of the record](https://deployedbyai.com/log/company/c0c1c2efa10a/nvidia/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the NVIDIA page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-15 | [Nemotron 3.5 Decision](https://deployedbyai.com/log/9880061a360f/nemotron-3-5-decision/?k=repo) | NVIDIA released Nemotron 3.5 Decision, an open customizable 8B model that returns probabilities for options you define, in fast and accurate modes. | [NVIDIA, Nemotron 3.5 Decision](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/) |
 | 2026-12-12 | [SceneFields v1](https://deployedbyai.com/log/36c03591a039/scenefields-v1/?k=repo) | NVIDIA released scenefields-model-v1, an 11.96M-parameter shared perception model for stereo disparity, object detection, instance segmentation, and robot detection and segmentation. | [NVIDIA, SceneFields v1](https://huggingface.co/nvidia/scenefields) |
 | 2026-12-11 | [NV-KERMT-70M-v2-1](https://deployedbyai.com/log/9067af115909/nv-kermt-70m-v2-1/?k=repo) | NVIDIA released the KERMT v2.1 checkpoint, a graph-transformer molecular encoder pretrained on 10,059,020 molecules with a graph-padding correction, available for commercial and non-commercial use. | [NVIDIA, NV-KERMT-70M-v2-1](https://huggingface.co/nvidia/NV-KERMT-70M-v2-1) |
 | 2026-12-09 | [ModelOpt 0.48.1](https://deployedbyai.com/log/b7c4bf514fb2/modelopt-0-48-1/?k=repo) | ModelOpt 0.48.1 fixes NVFP4 fake quantization with Triton 3.9 on GPUs of compute capability 8.9 or newer. | [NVIDIA, ModelOpt 0.48.1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.1) |
