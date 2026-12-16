@@ -6,7 +6,8 @@ its exact URL is in the record's live sitemap.
 
 The same build writes the record as pages a reader opens in the repository: weeks/<ISO week>.md,
 companies/<name>.md and models/<name>.md, each under an index. Every row on them is printed from data.json, with its
-source.
+source. months/<YYYY-MM>.md, under an index too, prints no row: a month holds too many for one page GitHub renders, so
+it counts the month's rows by week and by company, from data.json, and links each week's page.
 """
 import csv
 import datetime
@@ -72,7 +73,7 @@ DASHES = ("\u2014", "\u2013")
 # What a page under weeks/ or companies/ prints of a row: its text and its two links.
 PRINTED = ("company", "subject", "what_shipped", "source", "source_url", "record_url")
 ROW = ("Row", "What shipped", "Source")
-PAGE_FOLDERS = ("weeks", "companies", "models")
+PAGE_FOLDERS = ("weeks", "months", "companies", "models")
 ENCODED = {"|": "%7C", " ": "%20", "(": "%28", ")": "%29", "<": "%3C", ">": "%3E", "\\": "%5C"}
 HUB = re.compile(re.escape(BASE) + r"company/([0-9a-f]{12})/([a-z0-9][a-z0-9-]*)/")
 MODEL = re.compile(re.escape(BASE) + r"model/([0-9a-f]{12})/([a-z0-9][a-z0-9-]*)/")
@@ -80,6 +81,9 @@ MODEL = re.compile(re.escape(BASE) + r"model/([0-9a-f]{12})/([a-z0-9][a-z0-9-]*)
 # what is measured, a row naming the model, and nothing more: such a row may be a release, a retirement, a price or a
 # benchmark, so it is never headed as where the model is available (review round 1 of the model pages, 2026-11-25).
 NAMING = "Companies with rows naming it"
+# The record pages a month only when it holds this many rows or more (dcj-newsletter log.ts); below it, a month page
+# here links no page of the record, and at or above it, only when the live sitemap lists that page too.
+MONTH_BAR = 10
 
 
 def get(name):
@@ -689,15 +693,29 @@ def company_lead(wc):
     return f"{and_list(first)} shipped the most, {rows_word(tiers[0])}{each}, then {then}."
 
 
-def week_paragraph(n_rows, n_pub, wc, monday, sunday, built_on):
-    """The README's opening sentence for the newest week: every word a count, a company's name or a date."""
-    text = (f"{rows_word(n_rows)} {'is' if n_rows == 1 else 'are'} listed for {span(monday, sunday)} in The Deploy Log, from "
+def listed_lead(n_rows, n_pub, wc, when):
+    """The opening a week and a month share: every word a count, a company's name or the span they cover."""
+    return (f"{rows_word(n_rows)} {'is' if n_rows == 1 else 'are'} listed for {when} in The Deploy Log, from "
             f"{num(len(wc))} {'company' if len(wc) == 1 else 'companies'}. {company_lead(wc)} {num(n_pub)} "
             f"{'carries' if n_pub == 1 else 'carry'} a publisher's date and {num(n_rows - n_pub)} "
             f"{'is' if n_rows - n_pub == 1 else 'are'} placed by their edition.")
+
+
+def week_paragraph(n_rows, n_pub, wc, monday, sunday, built_on):
+    """The README's opening sentence for the newest week: every word a count, a company's name or a date."""
+    text = listed_lead(n_rows, n_pub, wc, span(monday, sunday))
     if built_on:
         text += (f" The week runs to Sunday, {long_date(sunday)}, and was still in progress when this file was "
                  f"built on {long_date(built_on)} (ET).")
+    return text
+
+
+def month_paragraph(n_rows, n_pub, wc, first, last, built_on):
+    """A month page's opening, worded as a week's: every word a count, a company's name or a date."""
+    text = listed_lead(n_rows, n_pub, wc, f"{first:%B %Y}")
+    if built_on:
+        text += (f" The month runs to {long_date(last)}, and was still in progress when this file was built on "
+                 f"{long_date(built_on)} (ET).")
     return text
 
 
@@ -833,6 +851,7 @@ def index_lead(n, paged, things, thing, order, rest):
 def pages_line(wk, paged):
     """The README's one paragraph about the pages beside it: each link only when this build wrote its file."""
     here = [f"[{label}]({path})" for label, path in (("week by week", "weeks/README.md"),
+                                                     ("month by month", "months/README.md"),
                                                      ("company by company", "companies/README.md"),
                                                      ("model by model", "models/README.md")) if path in paged]
     if not here:
@@ -843,12 +862,19 @@ def pages_line(wk, paged):
 
 
 def files_lines(paged):
-    """The README's Files bullets for the three folders, each only when this build wrote pages into it."""
+    """The README's Files bullets for the four folders, each only when this build wrote pages into it. A month page
+    prints no row, so its bullet says what it does print, and never stands for 'the same way'."""
     how = "every row with its source and its page in the record"
-    out = []
-    for folder, thing in (("weeks", "week"), ("companies", "company"), ("models", "model")):
-        if f"{folder}/README.md" in paged:
-            out.append(f"- `{folder}/`: one page per {thing} the record lists, {'the same way' if out else how}")
+    out, said = [], False
+    for folder, thing in (("weeks", "week"), ("months", "month"), ("companies", "company"), ("models", "model")):
+        if f"{folder}/README.md" not in paged:
+            continue
+        if folder == "months":
+            out.append("- `months/`: one page per month the record lists, its rows counted by week and by company, "
+                       "each week linked to its page")
+            continue
+        out.append(f"- `{folder}/`: one page per {thing} the record lists, {'the same way' if said else how}")
+        said = True
     return out
 
 
@@ -869,6 +895,12 @@ def indexes(locs, names):
 def week_days(wk):
     monday = datetime.date.fromisocalendar(int(wk[:4]), int(wk[6:]), 1)
     return monday, monday + datetime.timedelta(days=6)
+
+
+def month_days(mo):
+    """A month's first and last day, from its YYYY-MM."""
+    first = datetime.date.fromisoformat(mo + "-01")
+    return first, (first.replace(day=28) + datetime.timedelta(days=4)).replace(day=1) - datetime.timedelta(days=1)
 
 
 def company_files(companies, by_company, hub=HUB, kind=("company", "companies")):
@@ -908,17 +940,20 @@ def table_lines(text):
 def reconcile(out, rows, cfile, today, mfile=None):
     """Every sum the pages print, read back off their text before a file is written: a page prints each of its
     rows once or names it as left out, an index's Rows cell is its page's count, a model page's table of companies
-    counts the rows it prints, a link between pages lands on a page this build wrote, nothing carries a dash, and no
-    day that has not come in New York is printed as a day heading, in a date cell or in a company's or a model's
-    opening."""
+    counts the rows it prints, a month page's tables by week and by company each sum to the month's rows, a link
+    between pages lands on a page this build wrote, nothing carries a dash, and no day that has not come in New York
+    is printed as a day heading, in a date cell or in a company's or a model's opening."""
     for path in out:
-        # main() writes these paths and clears what it did not write, so none may reach outside the three folders.
-        if not re.fullmatch(r"(weeks|companies|models)/[A-Za-z0-9][A-Za-z0-9-]*\.md", path):
-            sys.exit(f"{path} is not a page under weeks/, companies/ or models/")
+        # main() writes these paths and clears what it did not write, so none may reach outside the four folders.
+        if not re.fullmatch(r"(weeks|months|companies|models)/[A-Za-z0-9][A-Za-z0-9-]*\.md", path):
+            sys.exit(f"{path} is not a page under weeks/, months/, companies/ or models/")
     own = {f"companies/{f}": [r for r in rows if r["company"] == c] for c, f in cfile.items()}
     own.update({f"models/{f}": [r for r in rows if i in (r.get("models") or [])] for i, f in (mfile or {}).items()})
     own.update({p: [r for r in rows if iso_week(row_day(r)) == p[6:-3]]
                 for p in out if p.startswith("weeks/") and p != "weeks/README.md"})
+    # A month page prints no row, only counts of them, so it is read back apart from the pages that print rows.
+    mown = {p: [r for r in rows if row_day(r)[:7] == p[7:-3]]
+            for p in out if p.startswith("months/") and p != "months/README.md"}
     late = sorted({r["published_date"] for r in rows if ahead(r, today)})
     for path, text in out.items():
         if any(d in text for d in DASHES):
@@ -935,6 +970,19 @@ def reconcile(out, rows, cfile, today, mfile=None):
         for target in re.findall(r"(?<!\\)\]\(([^):\s]+\.md)\)", text):
             if posixpath.normpath(f"{folder}/{target}") not in out:
                 sys.exit(f"{path} links {target}, a page this build did not write")
+        if path in mown:
+            # Its table of weeks counts every row of the month; its table of companies leaves out a company whose
+            # name carries a dash, and the page names those rows instead.
+            n = len(mown[path])
+            more = sum(1 for r in mown[path] if any(d in r["company"] for d in DASHES))
+            for head, by, extra in (("Weeks", "week", 0), ("Companies", "company", more)):
+                part = text.partition(f"\n## {head}\n")[2].partition("\n## ")[0]
+                counted = [re.split(r"(?<!\\)\|", s.strip("|"))[-1].strip() for s in table_lines(part)]
+                if not all(re.fullmatch(r"[\d,]+", c) for c in counted) or sum(
+                        int(c.replace(",", "")) for c in counted) + extra != n:
+                    sys.exit(f"{path} counts {', '.join(counted) or 'no'} rows by {by}"
+                             f"{f' and leaves out {extra}' if extra else ''}, the record holds {n}")
+            continue
         printed = table_lines(text)
         if path in own and folder == "models":
             # A model page's first table is a line per company, each with its rows here; the rows follow it.
@@ -956,7 +1004,7 @@ def reconcile(out, rows, cfile, today, mfile=None):
             cells = [c.strip() for c in re.split(r"(?<!\\)\|", line.strip("|"))]
             m = re.match(r"\[.*\]\(([^):\s]+\.md)\)", cells[0])
             said[f"{folder}/{m.group(1)}" if m else line] = cells[2 if folder == "weeks" else 1]
-        want = {p: num(len(mine)) for p, mine in own.items() if p.startswith(folder + "/")}
+        want = {p: num(len(mine)) for p, mine in {**own, **mown}.items() if p.startswith(folder + "/")}
         if said != want:
             off = sorted(p for p in set(said) | set(want) if said.get(p) != want.get(p))
             sys.exit(f"{path} and its pages disagree on the rows of {len(off)}: {', '.join(off[:5])}")
@@ -965,9 +1013,9 @@ def reconcile(out, rows, cfile, today, mfile=None):
 def pages(rows, locs, companies, today, models=None):
     """The record as pages a reader opens in the repository, as {path: text}, and the row_keys left out of them.
     One page per ISO week, one per company and one per model ({id: (name, url)}, model_hubs), each only where the
-    sitemap lists that page of the record, and an index of each. A row no publisher dated is never listed under a
-    day: it sits under its edition, apart. Nor is a row whose publisher's date has not come in New York: it sits
-    under the record's own words for it, undated."""
+    sitemap lists that page of the record, one per calendar month that holds a row, and an index of each. A row no
+    publisher dated is never listed under a day: it sits under its edition, apart. Nor is a row whose publisher's
+    date has not come in New York: it sits under the record's own words for it, undated."""
     models = models or {}
     by_company = Counter(r["company"] for r in rows)
     by_week = Counter(iso_week(row_day(r)) for r in rows)
@@ -1036,6 +1084,63 @@ def pages(rows, locs, companies, today, models=None):
                 ("Edition", "Company") + ROW, [f"| {edition(r)} | {firm(r)} | {cells(r)} |" for r in placed])
         out[f"weeks/{wk}.md"] = "\n".join(text)
 
+    # One page per calendar month, filed by the same day as the weeks (row_day). It prints no row: a month holds too
+    # many for one page GitHub renders, so it counts them by week and by company and links each week's page, where
+    # every row is printed with its source. A month with no row whose company can be named has no opening to print.
+    by_month = Counter(row_day(r)[:7] for r in rows)
+    months = sorted({row_day(r)[:7] for r in rows if nameable(r)})
+    firm_of = lambda c: plink(c, f"../companies/{cfile[c]}") if c in cfile else prose(c)
+    for i, mo in enumerate(months):
+        first, last = month_days(mo)
+        every = [r for r in rows if row_day(r)[:7] == mo]
+        mine = [r for r in every if nameable(r)]
+        more = [r["row_key"] for r in every if not nameable(r)]
+        wc = Counter(r["company"] for r in mine)
+        text = [f"# What shipped in AI, {first:%B %Y}", "",
+                month_paragraph(len(mine), sum(1 for r in mine if r.get("published_date")),
+                                Counter(prose(r["company"]) for r in mine), first, last,
+                                today if first <= today <= last else None), ""]
+        if more:
+            # Its table of weeks counts these rows; its opening and its table of companies cannot name their company.
+            text += [f"{'1 more row is' if len(more) == 1 else f'{num(len(more))} more rows are'} counted in the "
+                     f"weeks below but not in this opening or the companies below, for a dash in "
+                     f"{'its' if len(more) == 1 else 'their'} company's name, and {'is' if len(more) == 1 else 'are'} "
+                     f"in `data.csv` as {and_list([f'`{k}`' for k in more])}.", ""]
+        near = []
+        if len(every) >= MONTH_BAR and f"{BASE}month/{mo}/" in locs:
+            near.append("The same rows are on "
+                        + plink("this month's page of the record", keyed(f"{BASE}month/{mo}/")) + ".")
+        # The nearest month with a page here, which is not always the month next to this one.
+        for label, other in (("Before it", months[i - 1:i]), ("After it", months[i + 1:i + 2])):
+            if other:
+                near.append(f"{label}: {plink(f'{month_days(other[0])[0]:%B %Y}', other[0] + '.md')}.")
+        text += [" ".join(near), ""] if near else []
+        by_wk = Counter(iso_week(row_day(r)) for r in every)
+        days = {wk: week_days(wk) for wk in by_wk}
+        text += ["## Weeks", ""]
+        if any(m < first or s > last for m, s in days.values()):
+            text += ["A week that runs into another month is counted here by its rows filed in this month.", ""]
+        text += table(("Week", "Monday to Sunday", "Rows in this month"), [
+            f"| {plink(wk, f'../weeks/{wk}.md') if wk in weeks else wk} | {days[wk][0].isoformat()} to "
+            f"{days[wk][1].isoformat()} | {num(by_wk[wk])} |" for wk in sorted(by_wk, reverse=True)], (2,))
+        text += ["## Companies", "", "Ordered by rows in this month, then by name.", ""] + table(
+            ("Company", "Rows in this month"),
+            [f"| {firm_of(c)} | {num(wc[c])} |" for c in sorted(wc, key=lambda c: (-wc[c], c.casefold(), c))], (1,))
+        # Where each row is printed, said only as far as it is true: a week without a page here prints none, and a
+        # week page names, and does not print, a row whose text or company name carries a dash.
+        paged = [wk for wk in by_wk if wk in weeks]
+        named = any(dashed(r) or not nameable(r) for r in every if iso_week(row_day(r)) in paged)
+        tail = ", or named there where it is left out." if named else "."
+        if len(paged) == len(by_wk):
+            where = "Every row of this month, with its source, is listed on the week pages linked above" + tail
+        elif paged:
+            where = ("Every row of this month in a week linked above, with its source, is listed on that week's page"
+                     + tail + " A week named without a link has no page here, and its rows are in `data.csv`.")
+        else:
+            where = "No week of this month has a page here, and its rows are in `data.csv`."
+        text += [where, ""]
+        out[f"months/{mo}.md"] = "\n".join(text)
+
     for c, file in cfile.items():
         mine = [r for r in rows if r["company"] == c]
         dated, late, placed, left = parts(mine)
@@ -1102,6 +1207,26 @@ def pages(rows, locs, companies, today, models=None):
              index_lead(len(by_week), len(weeks), "ISO weeks that hold a row in the record",
                         "ISO week that holds a row in the record", "newest first", rest), ""]
             + table(("Week", "Monday to Sunday", "Rows", "With a publisher's date", "In the record"), lines, (2, 3)))
+    if months:
+        lines = []
+        for mo in reversed(months):
+            first, last = month_days(mo)
+            firms = len({r["company"] for r in rows if row_day(r)[:7] == mo})
+            lines.append(f"| {plink(mo, mo + '.md')}{' (in progress)' if first <= today <= last else ''} | "
+                         f"{num(by_month[mo])} | {num(firms)} |")
+        n, paged = len(by_month), len(months)
+        if n == 1:
+            lead = "The 1 calendar month that holds a row in the record has a page here."
+        elif paged == n:
+            lead = f"Each of the {num(n)} calendar months that hold a row in the record has a page here, newest first."
+        else:
+            rest = "the other month" if n - paged == 1 else "the other months"
+            has = "1 has a page here" if paged == 1 else f"{num(paged)} have a page here, newest first"
+            lead = (f"Of the {num(n)} calendar months that hold a row in the record, {has}. The rows of {rest} are "
+                    f"in `data.csv`.")
+        out["months/README.md"] = "\n".join(
+            ["# The Deploy Log, month by month", "", lead, ""]
+            + table(("Month", "Rows", "Companies"), lines, (1, 2)))
     if cfile:
         lines = []
         for c in sorted(cfile, key=lambda c: (-by_company[c], c.casefold(), c)):
@@ -1135,8 +1260,9 @@ def pages(rows, locs, companies, today, models=None):
 
 
 def write_pages(made, root="."):
-    """Writes the pages, then removes each .md in weeks/, companies/ and models/ that this build did not write: a
-    week, a company or a model that left the sitemap has no page here either. Nothing else is removed."""
+    """Writes the pages, then removes each .md in weeks/, months/, companies/ and models/ that this build did not
+    write: a week, a month, a company or a model that left the sitemap or the record has no page here either.
+    Nothing else is removed."""
     for folder in PAGE_FOLDERS:
         # Made even when empty: the workflow stages the folders by name, and git refuses one that is not there.
         os.makedirs(os.path.join(root, folder), exist_ok=True)
@@ -1269,8 +1395,9 @@ def selftest_pages():
         ("a week and a company the sitemap lists get a page, a company without a row or a hub and a week without a "
          "page get none, and two companies under one last segment both carry their hub's id",
          sorted(made) == ["companies/README.md", "companies/alpha.md", "companies/same-bbbbbbbbbbbb.md",
-                          "companies/same-cccccccccccc.md", "weeks/2026-W42.md", "weeks/2026-W45.md",
-                          "weeks/README.md"], sorted(made)),
+                          "companies/same-cccccccccccc.md", "months/2026-10.md", "months/2026-11.md",
+                          "months/README.md", "weeks/2026-W42.md", "weeks/2026-W45.md", "weeks/README.md"],
+         sorted(made)),
         ("a week's days run newest first and its undated rows sit apart, under their edition",
          heads(w45) == ["Wednesday, November 4, 2026", "Tuesday, November 3, 2026", "Placed by their edition"],
          heads(w45)),
@@ -1320,17 +1447,22 @@ def selftest_pages():
                       "The rows of the others are in `data.csv`.", one_paged),
         ("an index of a record that holds one week reads in the singular",
          one_week == "The 1 ISO week that holds a row in the record has a page there, and it is listed here.", one_week),
-        ("the README points at this week's page and both indexes when all three were written",
+        ("the README points at this week's page and the three indexes when all four were written",
          both == "Every row of this week, with its source: [weeks/2026-W45.md](weeks/2026-W45.md). The record "
-                 "[week by week](weeks/README.md) and [company by company](companies/README.md).", both),
+                 "[week by week](weeks/README.md), [month by month](months/README.md) and [company by company]"
+                 "(companies/README.md).", both),
         ("the README leaves out a week page that was not written, and the paragraph when no page was",
-         no_week == "The record [week by week](weeks/README.md) and [company by company](companies/README.md)."
+         no_week == "The record [week by week](weeks/README.md), [month by month](months/README.md) and [company by "
+                    "company](companies/README.md)."
          and pages_line("2026-W45", {}) is None and pages_line("2026-W45", {"companies/README.md"})
          == "The record [company by company](companies/README.md).", (no_week, pages_line("2026-W45", {}))),
         ("the README's Files list names each folder only when it holds pages",
          files_lines(made) == ["- `weeks/`: one page per week the record lists, every row with its source and its "
-                               "page in the record", "- `companies/`: one page per company the record lists, the "
-                               "same way"] and files_lines({}) == []
+                               "page in the record", "- `months/`: one page per month the record lists, its rows "
+                               "counted by week and by company, each week linked to its page", "- `companies/`: one "
+                               "page per company the record lists, the same way"] and files_lines({}) == []
+         and files_lines({"months/README.md", "companies/README.md"})[1] == "- `companies/`: one page per company "
+             "the record lists, every row with its source and its page in the record"
          and files_lines({"companies/README.md"}) == ["- `companies/`: one page per company the record lists, every "
                                                       "row with its source and its page in the record"],
          files_lines(made)),
@@ -1357,9 +1489,9 @@ def selftest_pages():
          stops(lambda: reconcile({**made, "weeks/2026-W45.md": w45 + DASHES[0]}, rows, cfile, today))
          == "weeks/2026-W45.md would carry an em dash or an en dash",
          stops(lambda: reconcile({**made, "weeks/2026-W45.md": w45 + DASHES[0]}, rows, cfile, today))),
-        ("a path outside weeks/, companies/ and models/ stops the build",
+        ("a path outside weeks/, months/, companies/ and models/ stops the build",
          stops(lambda: reconcile({**made, "weeks/../README.md": "x"}, rows, cfile, today))
-         == "weeks/../README.md is not a page under weeks/, companies/ or models/",
+         == "weeks/../README.md is not a page under weeks/, months/, companies/ or models/",
          stops(lambda: reconcile({**made, "weeks/../README.md": "x"}, rows, cfile, today))),
     ]
 
@@ -1585,9 +1717,91 @@ def selftest_pages():
                                       "weeks/keep.txt"], have))
     with tempfile.TemporaryDirectory() as root:
         write_pages({}, root)
-        checks.append(("a build with no page still leaves the three folders, which the workflow stages by name",
-                       sorted(os.listdir(root)) == ["companies", "models", "weeks"], sorted(os.listdir(root))))
-    return checks + selftest_models(row, stops, hubs_, locs, today)
+        checks.append(("a build with no page still leaves the four folders, which the workflow stages by name",
+                       sorted(os.listdir(root)) == ["companies", "models", "months", "weeks"],
+                       sorted(os.listdir(root))))
+    return checks + selftest_months(row, stops, made) + selftest_models(row, stops, hubs_, locs, today)
+
+
+def selftest_months(row, stops, made):
+    """The pages under months/, from rows made here, no network. October 2026 holds 12 rows: one on Wednesday 1
+    October in a week that began in September, one an edition placed, and one under a company whose name carries a
+    dash; its week 42 has no page here. The sitemap lists the record's pages for October and for September, which holds
+    1 row, under the record's bar of 10, so only October's is linked. made is the first fixture's pages: its November
+    is the month in progress, and its October has a week with no page."""
+    en = DASHES[1]
+    rows = [row(1, "Alpha", "A1", "2026-09-30"), row(2, "Alpha", "A2", "2026-10-01"),
+            row(3, "Beta", "B3", "2026-10-02"), *[row(n, "Beta", f"B{n}", "2026-10-05") for n in (4, 5, 6)],
+            row(7, "Gamma", "G7", "2026-10-06"), row(8, "Gamma", "G8", "2026-10-07"),
+            row(9, "Delta", "D9", "2026-10-08"), row(10, "Alpha", "A10", "2026-10-12"),
+            row(11, "Alpha", "A11", "2026-10-13"), row(12, "Gamma", "G12", ed=(56, "2026-10-17")),
+            row(13, f"Ze{en}ta", "Z13", "2026-10-14"), row(14, "Beta", "B14", "2026-11-02")]
+    hubs_ = {"Alpha": f"{BASE}company/aaaaaaaaaaaa/alpha/", "Beta": f"{BASE}company/bbbbbbbbbbbb/beta/",
+             "Gamma": f"{BASE}company/cccccccccccc/gamma/"}
+    locs = {BASE, f"{BASE}week/2026-W40/", f"{BASE}week/2026-W41/", f"{BASE}month/2026-10/",
+            f"{BASE}month/2026-09/"} | set(hubs_.values())
+    today = datetime.date(2026, 12, 15)
+    try:
+        got = pages(rows, locs, hubs_, today)[0]
+    except SystemExit as e:
+        return [("the month pages build from the rows made here and reconcile", False, str(e.code))]
+    cfile = company_files(hubs_, Counter(r["company"] for r in rows))
+    october = "\n".join([
+        "# What shipped in AI, October 2026", "",
+        "11 rows are listed for October 2026 in The Deploy Log, from 4 companies. Beta shipped the most, 4 rows, then "
+        "Alpha and Gamma with 3 each. 10 carry a publisher's date and 1 is placed by their edition.", "",
+        "1 more row is counted in the weeks below but not in this opening or the companies below, for a dash in its "
+        "company's name, and is in `data.csv` as `00000000000d`.", "",
+        f"The same rows are on [this month's page of the record]({BASE}month/2026-10/?k=repo). Before it: "
+        "[September 2026](2026-09.md). After it: [November 2026](2026-11.md).", "",
+        "## Weeks", "",
+        "A week that runs into another month is counted here by its rows filed in this month.", "",
+        "| Week | Monday to Sunday | Rows in this month |", "|---|---|---:|",
+        "| 2026-W42 | 2026-10-12 to 2026-10-18 | 4 |",
+        "| [2026-W41](../weeks/2026-W41.md) | 2026-10-05 to 2026-10-11 | 6 |",
+        "| [2026-W40](../weeks/2026-W40.md) | 2026-09-28 to 2026-10-04 | 2 |", "",
+        "## Companies", "", "Ordered by rows in this month, then by name.", "",
+        "| Company | Rows in this month |", "|---|---:|",
+        "| [Beta](../companies/beta.md) | 4 |", "| [Alpha](../companies/alpha.md) | 3 |",
+        "| [Gamma](../companies/gamma.md) | 3 |", "| Delta | 1 |", "",
+        "Every row of this month in a week linked above, with its source, is listed on that week's page. A week named "
+        "without a link has no page here, and its rows are in `data.csv`.", ""])
+    index = "\n".join([
+        "# The Deploy Log, month by month", "",
+        "Each of the 3 calendar months that hold a row in the record has a page here, newest first.", "",
+        "| Month | Rows | Companies |", "|---|---:|---:|",
+        "| [2026-11](2026-11.md) | 1 | 1 |", "| [2026-10](2026-10.md) | 12 | 5 |", "| [2026-09](2026-09.md) | 1 | 1 |",
+        ""])
+    sept, nov = got.get("months/2026-09.md", ""), made.get("months/2026-11.md", "")
+    redo = lambda path, text: stops(lambda: reconcile({**got, path: text}, rows, cfile, today))
+    return [
+        ("a month page counts its rows by week and by company, links each week page and each company page here, "
+         "names a week with no page and a company with none in plain text, and links the record's month page at 10 "
+         "rows or more", got.get("months/2026-10.md") == october, got.get("months/2026-10.md")),
+        ("the month index counts each month's rows and companies, newest first", got.get("months/README.md") == index,
+         got.get("months/README.md")),
+        ("a month under the record's bar of 10 rows links no page of the record, though the sitemap lists it",
+         sept.split("\n")[4] == "After it: [October 2026](2026-10.md)." and f"{BASE}month/" not in sept,
+         sept.split("\n")[4:5]),
+        ("a month in progress says so, and a page whose rows are all on linked weeks says every row is there, or named",
+         nov.split("\n")[2].endswith("The month runs to November 30, 2026, and was still in progress when this file "
+                                     "was built on November 4, 2026 (ET).")
+         and nov.split("\n")[-2] == "Every row of this month, with its source, is listed on the week pages linked "
+                                    "above, or named there where it is left out."
+         and "(in progress)" in made.get("months/README.md", ""), nov),
+        ("a month page whose weeks do not sum to the month's rows stops the build",
+         redo("months/2026-10.md", october.replace("| 6 |", "| 7 |"))
+         == "months/2026-10.md counts 4, 7, 2 rows by week, the record holds 12",
+         redo("months/2026-10.md", october.replace("| 6 |", "| 7 |"))),
+        ("a month page whose companies do not sum to the month's rows, with the row it leaves out, stops the build",
+         redo("months/2026-10.md", october.replace("| Delta | 1 |\n", ""))
+         == "months/2026-10.md counts 4, 3, 3 rows by company and leaves out 1, the record holds 12",
+         redo("months/2026-10.md", october.replace("| Delta | 1 |\n", ""))),
+        ("a month index whose Rows cell is not its month's count stops the build",
+         redo("months/README.md", index.replace("| 12 | 5 |", "| 11 | 5 |"))
+         == "months/README.md and its pages disagree on the rows of 1: months/2026-10.md",
+         redo("months/README.md", index.replace("| 12 | 5 |", "| 11 | 5 |"))),
+    ]
 
 
 def selftest_models(row, stops, hubs_, locs, today):
@@ -2264,7 +2478,8 @@ def main():
                            made.get("models/README.md", "")))
     unpaged = sorted(u for u in site[0] if MODEL.fullmatch(u) and u not in paged)
     gap = "none here for: " + ", ".join(unpaged) if unpaged else "each has one here"
-    print(f"{count('weeks/')} week pages, {count('companies/')} company pages, {count('models/')} model pages of the "
+    print(f"{count('weeks/')} week pages, {count('months/')} month pages, {count('companies/')} company pages, "
+          f"{count('models/')} model pages of the "
           f"{len(paged) + len(unpaged)} the record's sitemap lists ({gap}); left out of them for a dash in their "
           f"text: {', '.join(left) or 'no row'}")
 
