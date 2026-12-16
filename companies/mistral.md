@@ -1,6 +1,6 @@
 # Mistral in The Deploy Log
 
-47 rows in The Deploy Log are filed under Mistral. 46 carry a publisher's date, from October 24, 2025 to December 15, 2026, and 1 is placed by its edition.
+50 rows in The Deploy Log are filed under Mistral. 49 carry a publisher's date, from October 24, 2025 to December 16, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Mistral page of the record](https://deployedbyai.com/log/company/72d07fed89b4/mistral/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Mistral page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-16 | [mistralai Python SDK v3.10.0](https://deployedbyai.com/log/bf9157b3c69f/mistralai-python-sdk-v3-10-0/?k=repo) | mistralai Python SDK v3.10.0 adds fast and priority chat request enums, an embedding field on models list and retrieve, and new observability response fields. | [Mistral, mistralai Python SDK v3.10.0](https://github.com/mistralai/client-python/releases/tag/v3.10.0) |
+| 2026-12-16 | [mistralai Python SDK v3.11.0](https://deployedbyai.com/log/9c48e47d20d9/mistralai-python-sdk-v3-11-0/?k=repo) | mistralai Python SDK v3.11.0 adds sdk.watermarking.detect() and detect\_multipart(), a watermarking request field on chat and speech, and makes Mistral.watermarking required. | [Mistral, mistralai Python SDK v3.11.0](https://github.com/mistralai/client-python/releases/tag/v3.11.0) |
+| 2026-12-16 | [mistralai Python SDK v3.12.0](https://deployedbyai.com/log/3a6efa5a28c2/mistralai-python-sdk-v3-12-0/?k=repo) | mistralai Python SDK v3.12.0 deprecates backend\_spec and runtime\_principal\_type fields and removes 97 beta observability comparison types. | [Mistral, mistralai Python SDK v3.12.0](https://github.com/mistralai/client-python/releases/tag/v3.12.0) |
 | 2026-12-15 | [Mistral Vibe v3.2.4](https://deployedbyai.com/log/79c592f142f0/mistral-vibe-v3-2-4/?k=repo) | Vibe v3.2.4 adds MDM-deployed managed\_config.toml and hooks, OIDC organization and workspace selection, GitHub PR add/remove in sessions, and config.d/\*.toml splitting. | [Mistral, Mistral Vibe v3.2.4](https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.4) |
 | 2026-12-11 | [Mistral Vibe v3.2.3](https://deployedbyai.com/log/ad93c055bcae/mistral-vibe-v3-2-3/?k=repo) | Mistral Vibe v3.2.3 adds a native web\_search tool backed by the Mistral Conversations API and a hardened local web\_fetch tool with SSRF protection and DNS pinning. | [Mistral, Mistral Vibe v3.2.3](https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.3) |
 | 2026-12-09 | [Mistral Vibe v3.2.2](https://deployedbyai.com/log/3498d8ccec59/mistral-vibe-v3-2-2/?k=repo) | Mistral Vibe v3.2.2 adds /logout and vibe logout, OIDC sign-in by default, agent-initiated context compaction, and new x86\_64 musl and Windows ARM64 builds. | [Mistral, Mistral Vibe v3.2.2](https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.2) |

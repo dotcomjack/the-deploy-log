@@ -1,6 +1,6 @@
 # llama.cpp in The Deploy Log
 
-17 rows in The Deploy Log are filed under llama.cpp. Every one carries a publisher's date, from September 23, 2026 to December 4, 2026.
+18 rows in The Deploy Log are filed under llama.cpp. Every one carries a publisher's date, from September 23, 2026 to December 16, 2026.
 
 The same rows are on [the llama.cpp page of the record](https://deployedbyai.com/log/company/5b11e1c65bdb/llama-cpp/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the llama.cpp page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-16 | [llama.cpp v1.2.0](https://deployedbyai.com/log/0f70ce1a9413/llama-cpp-v1-2-0/?k=repo) | llama.cpp v1.2.0 adds clef-2, Cohere Transcribe 2.0 and NVIDIA Nemotron 3.5 Decision 8B, MoE cache changes, and llama-server service mode with a .sock control endpoint. | [llama.cpp, llama.cpp v1.2.0](https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0) |
 | 2026-12-04 | [llama.cpp v1.1.1](https://deployedbyai.com/log/0e9fd8f0d133/llama-cpp-v1-1-1/?k=repo) | llama.cpp v1.1.1 adds Qwen4-35B-A3B, Amazon-FMR/Ergo 1.1T MoE, clef-omni, Apertus v1.5 and MiniCPM5 MoE support, plus background tasks for the llama-server shell tool. | [llama.cpp, llama.cpp v1.1.1](https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1) |
 
 ## November 2026

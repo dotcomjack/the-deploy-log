@@ -1,6 +1,6 @@
 # Vercel in The Deploy Log
 
-374 rows in The Deploy Log are filed under Vercel. 373 carry a publisher's date, from September 15, 2025 to December 15, 2026, and 1 is placed by its edition.
+375 rows in The Deploy Log are filed under Vercel. 374 carry a publisher's date, from September 15, 2025 to December 15, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Vercel page of the record](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/?k=repo).
 
@@ -9,6 +9,7 @@ The same rows are on [the Vercel page of the record](https://deployedbyai.com/lo
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2026-12-15 | [Gemini Decision 2 on AI Gateway](https://deployedbyai.com/log/9668e8ec772a/gemini-decision-2-on-ai-gateway/?k=repo) | Gemini Decision 2, a multimodal decision model answering up to 1,000 typed questions per call over a 262,144-token context window, is now available on AI Gateway as google/gemini-decision-2. | [Vercel, Gemini Decision 2 on AI Gateway](https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway) |
+| 2026-12-15 | [Workflow SDK concurrency locks](https://deployedbyai.com/log/38112b2153bb/workflow-sdk-concurrency-locks/?k=repo) | experimental\_lock() in workflow 5.11.0 limits concurrent workflow runs per key, with concurrency from 1 to 256 on Vercel, Local and Postgres Worlds. | [Vercel, Workflow SDK concurrency locks](https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls) |
 | 2026-12-14 | [DeepSeek V4.1 Flash 1214](https://deployedbyai.com/log/1872952a2ee6/deepseek-v4-1-flash-1214/?k=repo) | DeepSeek V4.1 Flash 1214 is available on AI Gateway with parallel tool calls and improved coding, computer use, and multi-step agent workflows. | [Vercel, DeepSeek V4.1 Flash 1214](https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway) |
 | 2026-12-11 | [Astra on AI Gateway](https://deployedbyai.com/log/ab5a32f2bb14/astra-on-ai-gateway/?k=repo) | GPT-6.3 Astra is callable on AI Gateway as openai/gpt-6.3-astra, with a fast mode at openai/gpt-6.3-astra-fast and no platform fee on inference. | [Vercel, GPT-6.3 Astra from OpenAI is now available on AI Gateway](https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway) |
 | 2026-12-11 | [Vercel Connect connector requests](https://deployedbyai.com/log/1ba0f3f48583/vercel-connect-connector-requests/?k=repo) | Vercel Connect now supports connector requests on Pro and Enterprise plans, submittable from the dashboard, the CLI, or an agent via the Vercel MCP server. | [Vercel, Vercel Connect connector requests](https://vercel.com/changelog/request-vercel-connect-connectors-for-approval) |
