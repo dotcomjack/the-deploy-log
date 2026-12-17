@@ -1,6 +1,6 @@
 # Hugging Face in The Deploy Log
 
-125 rows in The Deploy Log are filed under Hugging Face. Every one carries a publisher's date, from September 16, 2025 to December 16, 2026.
+126 rows in The Deploy Log are filed under Hugging Face. Every one carries a publisher's date, from September 16, 2025 to December 17, 2026.
 
 The same rows are on [the Hugging Face page of the record](https://deployedbyai.com/log/company/45f89a539985/hugging-face/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Hugging Face page of the record](https://deployedbyai.
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-17 | [huggingface\_hub v2.8.0](https://deployedbyai.com/log/522112daa538/huggingface-hub-v2-8-0/?k=repo) | huggingface\_hub v2.8.0 resumes interrupted downloads with Range requests, falls back to cached files, streams binary uploads to Xet in 8 MB chunks, and paginates CLI output at 20,000 characters. | [Hugging Face, huggingface\_hub v2.8.0](https://github.com/huggingface/huggingface_hub/releases/tag/v2.8.0) |
 | 2026-12-16 | [huggingface/kernels v0.19.3](https://deployedbyai.com/log/6233d09bc093/huggingface-kernels-v0-19-3/?k=repo) | Version v0.19.3 of huggingface/kernels re-raises Hub server errors during the trust check instead of asking for trust\_remote\_code. | [Hugging Face, huggingface/kernels v0.19.3](https://github.com/huggingface/kernels/releases/tag/v0.19.3) |
 | 2026-12-16 | [tokenizers v1.0.0](https://deployedbyai.com/log/bb5f2971ef83/tokenizers-v1-0-0/?k=repo) | tokenizers v1.0.0 ships SIMD bitstreams, perfect-hashing vocabulary lookups, a SIMD added-token scan, BPE merge caching and zero hot-path allocations. | [Hugging Face, tokenizers v1.0.0](https://huggingface.co/blog/tokenizers-v1-release) |
 | 2026-12-11 | [Transformers v5.27.1](https://deployedbyai.com/log/7b52a41e4182/transformers-v5-27-1/?k=repo) | Transformers v5.27.1 fixes Inkling 2 quantization and attention masks for gpt-oss, AFMoE, GraniteMoeHybrid, OPT, XGLM and BioGPT, and a Trainer gradient leak. | [Hugging Face, Transformers v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) |
