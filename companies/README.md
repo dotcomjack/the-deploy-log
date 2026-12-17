@@ -10,7 +10,7 @@ Of the 181 companies the record files a row under, 121 have a page there, and ea
 | [Anthropic](anthropic.md) | 372 | 371 | 2025-09-15 | 2026-12-16 | [page](https://deployedbyai.com/log/company/38efbad8cd2a/anthropic/?k=repo) |
 | [LangChain](langchain.md) | 207 | 207 | 2026-09-18 | 2026-12-17 | [page](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo) |
 | [GitHub](github.md) | 165 | 165 | 2026-09-17 | 2026-12-16 | [page](https://deployedbyai.com/log/company/057e2e5f0d0b/github/?k=repo) |
-| [Google](google.md) | 142 | 141 | 2026-09-23 | 2026-12-16 | [page](https://deployedbyai.com/log/company/4b181d6cc893/google/?k=repo) |
+| [Google](google.md) | 143 | 142 | 2026-09-23 | 2026-12-16 | [page](https://deployedbyai.com/log/company/4b181d6cc893/google/?k=repo) |
 | [Databricks](databricks.md) | 130 | 130 | 2026-09-22 | 2026-12-16 | [page](https://deployedbyai.com/log/company/9def70023d9f/databricks/?k=repo) |
 | [Hugging Face](hugging-face.md) | 126 | 126 | 2025-09-16 | 2026-12-17 | [page](https://deployedbyai.com/log/company/45f89a539985/hugging-face/?k=repo) |
 | [Cloudflare](cloudflare.md) | 123 | 123 | 2026-08-13 | 2026-12-16 | [page](https://deployedbyai.com/log/company/a248aed96312/cloudflare/?k=repo) |
