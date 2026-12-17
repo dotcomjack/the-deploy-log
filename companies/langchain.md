@@ -1,6 +1,6 @@
 # LangChain in The Deploy Log
 
-204 rows in The Deploy Log are filed under LangChain. Every one carries a publisher's date, from September 18, 2026 to December 14, 2026.
+207 rows in The Deploy Log are filed under LangChain. Every one carries a publisher's date, from September 18, 2026 to December 17, 2026.
 
 The same rows are on [the LangChain page of the record](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the LangChain page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-17 | [deepagents-code 0.2.27](https://deployedbyai.com/log/9608d02cf6ee/deepagents-code-0-2-27/?k=repo) | deepagents-code 0.2.27 fixes thread agent lookup, thread-switch flicker and SQLite LIKE escaping, and bumps deepagents to 0.7.53 and langchain to 1.7.0. | [LangChain, deepagents-code 0.2.27](https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.27) |
+| 2026-12-16 | [LangGraph 1.3.4](https://deployedbyai.com/log/e025459aa630/langgraph-1-3-4/?k=repo) | LangGraph 1.3.4 deprecates step\_timeout on invoke() and stream(), with checkpoint 4.4.1 and checkpoint-conformance 0.0.3. | [LangChain, LangGraph 1.3.4](https://github.com/langchain-ai/langgraph/releases/tag/1.3.4) |
+| 2026-12-16 | [langgraph-checkpoint 4.4.1](https://deployedbyai.com/log/d9aabb4c6e3d/langgraph-checkpoint-4-4-1/?k=repo) | langgraph-checkpoint 4.4.1 applies allowed\_json\_modules to legacy lc=1 constructors and includes the 4.4.1 release commit. | [LangChain, langgraph-checkpoint 4.4.1](https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.1) |
 | 2026-12-14 | [deepagents 0.7.50](https://deployedbyai.com/log/afdbaaa84343/deepagents-0-7-50/?k=repo) | deepagents 0.7.50 enables prompt caching for Claude through LangSmith Gateway and raises minimum dependency versions to exclude orjson. | [LangChain, deepagents 0.7.50](https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.50) |
 | 2026-12-14 | [deepagents 0.7.51](https://deployedbyai.com/log/acd52da73bce/deepagents-0-7-51/?k=repo) | deepagents 0.7.51 fixes automatic summaries to reuse the agent's cached prompt and corrects SDK guidance for supporting files and scripts. | [LangChain, deepagents 0.7.51](https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.51) |
 | 2026-12-14 | [deepagents 0.7.52](https://deployedbyai.com/log/749cc46b09ec/deepagents-0-7-52/?k=repo) | deepagents 0.7.52 fixes the SDK to send no system message when the system prompt is empty. | [LangChain, deepagents 0.7.52](https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.52) |

@@ -1,8 +1,17 @@
 # Cline in The Deploy Log
 
-34 rows in The Deploy Log are filed under Cline. Every one carries a publisher's date, from September 25, 2026 to November 26, 2026.
+38 rows in The Deploy Log are filed under Cline. Every one carries a publisher's date, from September 25, 2026 to December 16, 2026.
 
 The same rows are on [the Cline page of the record](https://deployedbyai.com/log/company/eb2499072dab/cline/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-16 | [Cline CLI v3.0.77](https://deployedbyai.com/log/60ad3a62bff7/cline-cli-v3-0-77/?k=repo) | Cline CLI v3.0.77 adds a local command for running models on this machine with Ollama or LM Studio, showing hardware, runtimes, downloaded models and recommendations. | [Cline, Cline CLI v3.0.77](https://github.com/cline/cline/releases/tag/cli-v3.0.77) |
+| 2026-12-16 | [Cline Desktop v0.0.52](https://deployedbyai.com/log/3d6b81fa51a3/cline-desktop-v0-0-52/?k=repo) | Cline Desktop v0.0.52 puts downloaded local models first with a context length slider, adds runtime server URL and API key settings, and refreshes the model catalog. | [Cline, Cline Desktop v0.0.52](https://github.com/cline/cline/releases/tag/desktop-v0.0.52) |
+| 2026-12-16 | [Cline SDK v0.2.3](https://deployedbyai.com/log/3e521d5f7caf/cline-sdk-v0-2-3/?k=repo) | Cline SDK v0.2.3 adds local model management for Ollama and LM Studio, a trusted-folder allow list, and prompt caching through tool loops. | [Cline, Cline SDK v0.2.3](https://github.com/cline/cline/releases/tag/sdk%2Fsdk%2Fv0.2.3) |
+| 2026-12-16 | [Cline v4.1.29](https://deployedbyai.com/log/e370ced7863f/cline-v4-1-29/?k=repo) | Cline v4.1.29 adds a Local Models tab for running models on this machine with Ollama or LM Studio, with a context length slider and Hugging Face downloads. | [Cline, Cline v4.1.29](https://github.com/cline/cline/releases/tag/v4.1.29) |
 
 ## November 2026
 

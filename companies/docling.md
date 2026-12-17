@@ -1,6 +1,6 @@
 # Docling in The Deploy Log
 
-10 rows in The Deploy Log are filed under Docling. Every one carries a publisher's date, from November 19, 2026 to December 14, 2026.
+11 rows in The Deploy Log are filed under Docling. Every one carries a publisher's date, from November 19, 2026 to December 16, 2026.
 
 The same rows are on [the Docling page of the record](https://deployedbyai.com/log/company/efa988105744/docling/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Docling page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-16 | [Docling 2.159.1](https://deployedbyai.com/log/91421ef52739/docling-2-159-1/?k=repo) | Docling 2.159.1 fixes table cell grid alignment, mediawiki and asciidoc parsing, and VLM API response handling. | [Docling, Docling 2.159.1](https://github.com/docling-project/docling/releases/tag/v2.159.1) |
 | 2026-12-14 | [docling 2.159.0](https://deployedbyai.com/log/ddfb27b1eb2d/docling-2-159-0/?k=repo) | Docling 2.159.0 creates service models for extraction APIs and fixes LaTeX handling of ties, dashes, quotes, index entries and glossary macros. | [Docling, docling 2.159.0](https://github.com/docling-project/docling/releases/tag/v2.159.0) |
 | 2026-12-10 | [Docling v2.158.0](https://deployedbyai.com/log/9fa2deeb7d81/docling-v2-158-0/?k=repo) | Docling 2.158.0 adds an ASR preset registry with per-request ASR options and fixes across PDF, DOCX, PPTX, XLSX, ODF, LaTeX and OCR handling. | [Docling, Docling v2.158.0](https://github.com/docling-project/docling/releases/tag/v2.158.0) |
 | 2026-12-08 | [Docling v2.157.0](https://deployedbyai.com/log/2a573ff47e25/docling-v2-157-0/?k=repo) | Docling v2.157.0 adds keying of form fields with a trained classifier, a wikitext XML backend, elapsed-time number formats in xlsx, and loading of .docm, .dotx and .dotm files. | [Docling, Docling v2.157.0](https://github.com/docling-project/docling/releases/tag/v2.157.0) |

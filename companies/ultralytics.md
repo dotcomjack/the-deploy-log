@@ -1,6 +1,6 @@
 # Ultralytics in The Deploy Log
 
-51 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 15, 2026.
+55 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 16, 2026.
 
 The same rows are on [the Ultralytics page of the record](https://deployedbyai.com/log/company/cc7ab7c8cefb/ultralytics/?k=repo).
 
@@ -8,6 +8,10 @@ The same rows are on [the Ultralytics page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-16 | [Ultralytics 8.4.241](https://deployedbyai.com/log/87b5532412ee/ultralytics-8-4-241/?k=repo) | Ultralytics 8.4.241 makes batched prediction and validation plotting more efficient, saves training and validation charts as SVG, and removes Polars from dependencies. | [Ultralytics, Ultralytics 8.4.241](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.241) |
+| 2026-12-16 | [Ultralytics 8.4.242](https://deployedbyai.com/log/d5be481aea72/ultralytics-8-4-242/?k=repo) | Ultralytics 8.4.242 restores CLIP weight loading and NCNN and PaddlePaddle export on PyTorch 2.16, with CI coverage for Python 3.14. | [Ultralytics, Ultralytics 8.4.242](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.242) |
+| 2026-12-16 | [Ultralytics Plots](https://deployedbyai.com/log/4d27e235236e/ultralytics-plots/?k=repo) | Ultralytics 8.4.243 replaces Matplotlib with built-in Ultralytics Plots for training, validation, tuning and analytics charts, removing nine packages totaling 61.6 MiB in the reported environment. | [Ultralytics, Ultralytics Plots](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.243) |
+| 2026-12-16 | [Ultralytics v8.4.244](https://deployedbyai.com/log/9ffdf5e6eef9/ultralytics-v8-4-244/?k=repo) | Ultralytics 8.4.244 improves tracker confidence calibration and overlap recovery; at input size 640 HOTA rose from 37.81 to 42.16 and ID switches fell from 17.64 to 14.72. | [Ultralytics, Ultralytics v8.4.244](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.244) |
 | 2026-12-15 | [Ultralytics 8.4.240](https://deployedbyai.com/log/7a0b00128d6e/ultralytics-8-4-240/?k=repo) | Ultralytics 8.4.240 restores save=True video predictions in the Platform SDK and reports RT-DETR-L training steps about 11% faster. | [Ultralytics, Ultralytics 8.4.240](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.240) |
 | 2026-12-14 | [ultralytics 8.4.238](https://deployedbyai.com/log/9e5c1b669323/ultralytics-8-4-238/?k=repo) | Ultralytics 8.4.238 cuts single-image yolo predict time from 2.71 to 1.14 seconds on CPU and 3.22 to 1.85 on GPU, with 37-45% faster saved CLI video predictions. | [Ultralytics, ultralytics 8.4.238](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.238) |
 | 2026-12-14 | [ultralytics 8.4.239](https://deployedbyai.com/log/d7c362e5df1f/ultralytics-8-4-239/?k=repo) | ultralytics 8.4.239 makes exports quieter and reproducible, adds RTSPS, RTMPS, UDP and RTP stream support, and speeds up training and validation. | [Ultralytics, ultralytics 8.4.239](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.239) |

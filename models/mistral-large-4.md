@@ -1,6 +1,6 @@
 # Mistral Large 4
 
-7 rows in The Deploy Log from 5 companies name Mistral Large 4. Every one carries a publisher's date, from October 6, 2026 to October 29, 2026.
+8 rows in The Deploy Log from 6 companies name Mistral Large 4. Every one carries a publisher's date, from October 6, 2026 to December 15, 2026.
 
 The same rows are on [the Mistral Large 4 page of the record](https://deployedbyai.com/log/model/5f2749c5e6a7/mistral-large-4/?k=repo).
 
@@ -15,6 +15,13 @@ A company is listed when one of its rows names the model, and each row says what
 | [Netlify](../companies/netlify.md) | 2026-10-13 | 1 |
 | [Hugging Face](../companies/hugging-face.md) | 2026-10-29 | 2 |
 | [Mistral](../companies/mistral.md) | 2026-10-29 | 1 |
+| [Microsoft](../companies/microsoft.md) | 2026-12-15 | 1 |
+
+## December 2026
+
+| Date | Company | Row | What shipped | Source |
+|---|---|---|---|---|
+| 2026-12-15 | [Microsoft](../companies/microsoft.md) | [Mistral Large 4 and Grok in Copilot](https://deployedbyai.com/log/61b850706dfb/mistral-large-4-and-grok-in-copilot/?k=repo) | Mistral Large 4 starts rolling out in Copilot Cowork for Frontier program customers, and Grok models roll out generally across Copilot Chat, Cowork, Word, Excel, PowerPoint and Copilot Studio. | [Microsoft, Mistral Large 4 and Grok in Copilot](https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in/ba-p/4582112) |
 
 ## October 2026
 

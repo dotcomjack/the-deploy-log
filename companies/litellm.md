@@ -1,6 +1,6 @@
 # LiteLLM in The Deploy Log
 
-76 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to December 14, 2026.
+80 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to December 16, 2026.
 
 The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/log/company/e6e88af05f6d/litellm/?k=repo).
 
@@ -8,6 +8,10 @@ The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-16 | [LiteLLM 1.108.32 LTS](https://deployedbyai.com/log/7d1f3e5e9c37/litellm-1-108-32-lts/?k=repo) | LiteLLM 1.108.32 LTS with 23 PRs, fixing Responses and Messages API streams, vector store allowlists, guardrails and key auth. | [LiteLLM, LiteLLM 1.108.32 LTS](https://github.com/BerriAI/litellm/releases/tag/v1.108.32) |
+| 2026-12-16 | [LiteLLM v1.112.8](https://deployedbyai.com/log/1b13cec59f20/litellm-v1-112-8/?k=repo) | LiteLLM v1.112.8 backports spend-log ledger fixes, Azure Data Lake team and key folders, MCP catalog revision seeding, and date-based pricing switches to the stable branch. | [LiteLLM, LiteLLM v1.112.8](https://github.com/BerriAI/litellm/releases/tag/v1.112.8) |
+| 2026-12-16 | [LiteLLM v1.113.6](https://deployedbyai.com/log/1fc38b6029ba/litellm-v1-113-6/?k=repo) | LiteLLM v1.113.6 ships 23 PRs, including scheduled\_pricing for cost map prices and fixes to vector store allowlists, MCP debug URLs, guardrails, caching and auth. | [LiteLLM, LiteLLM v1.113.6](https://github.com/BerriAI/litellm/releases/tag/v1.113.6) |
+| 2026-12-16 | [LiteLLM v1.114.0](https://deployedbyai.com/log/6d5e2f98e4b6/litellm-v1-114-0/?k=repo) | LiteLLM v1.114.0 adds cost-map rows for Fireworks Inkling 2 Mini and Fal Seed Audio 1.5, a prompt caching analytics tab, and billing fixes. | [LiteLLM, LiteLLM v1.114.0](https://github.com/BerriAI/litellm/releases/tag/v1.114.0) |
 | 2026-12-14 | [LiteLLM v1.112.7](https://deployedbyai.com/log/1e2b62325c80/litellm-v1-112-7/?k=repo) | LiteLLM v1.112.7 adds use\_spend\_logs\_ledger for SpendLogs cost tracking, reads MICROSOFT\_CLIENT\_SECRET from the secret manager, and fixes virtual-key 401s and database pool startup. | [LiteLLM, LiteLLM v1.112.7](https://github.com/BerriAI/litellm/releases/tag/v1.112.7) |
 | 2026-12-14 | [LiteLLM v1.113.5](https://deployedbyai.com/log/f13aed0fe0be/litellm-v1-113-5/?k=repo) | LiteLLM v1.113.5 adds use\_spend\_logs\_ledger for per-request SpendLogs tracking and silent\_model mirroring for /v1/messages and /v1/responses, with caching and auth fixes. | [LiteLLM, LiteLLM v1.113.5](https://github.com/BerriAI/litellm/releases/tag/v1.113.5) |
 | 2026-12-12 | [LiteLLM v1.108.31](https://deployedbyai.com/log/de453495c6c5/litellm-v1-108-31/?k=repo) | LiteLLM v1.108.31 fixes preserving native chat content cache checkpoints for Bedrock on the 1.108.x LTS branch and bumps versions, published as ghcr.io/berriai/litellm:v1.108.31. | [LiteLLM, LiteLLM v1.108.31](https://github.com/BerriAI/litellm/releases/tag/v1.108.31) |

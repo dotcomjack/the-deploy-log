@@ -1,8 +1,14 @@
 # Stability AI in The Deploy Log
 
-4 rows in The Deploy Log are filed under Stability AI. Every one carries a publisher's date, from September 18, 2025 to August 18, 2026.
+5 rows in The Deploy Log are filed under Stability AI. Every one carries a publisher's date, from September 18, 2025 to December 17, 2026.
 
 The same rows are on [the Stability AI page of the record](https://deployedbyai.com/log/company/18c00ca74996/stability-ai/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-17 | [Stable Audio Signature Models](https://deployedbyai.com/log/89ab81d818e4/stable-audio-signature-models/?k=repo) | Signature Models let users train Stable Audio 3 on their own audio and blend multiple models, available now on StableAudio.com and via API. | [Stability AI, Stable Audio Signature Models](https://stability.ai/news-updates/introducing-stable-audio-signature-models) |
 
 ## August 2026
 

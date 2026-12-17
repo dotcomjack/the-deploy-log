@@ -1,6 +1,6 @@
 # Microsoft in The Deploy Log
 
-64 rows in The Deploy Log are filed under Microsoft. Every one carries a publisher's date, from September 28, 2026 to December 15, 2026.
+65 rows in The Deploy Log are filed under Microsoft. Every one carries a publisher's date, from September 28, 2026 to December 15, 2026.
 
 The same rows are on [the Microsoft page of the record](https://deployedbyai.com/log/company/28257922d62c/microsoft/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Microsoft page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-15 | [Mistral Large 4 and Grok in Copilot](https://deployedbyai.com/log/61b850706dfb/mistral-large-4-and-grok-in-copilot/?k=repo) | Mistral Large 4 starts rolling out in Copilot Cowork for Frontier program customers, and Grok models roll out generally across Copilot Chat, Cowork, Word, Excel, PowerPoint and Copilot Studio. | [Microsoft, Mistral Large 4 and Grok in Copilot](https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in/ba-p/4582112) |
 | 2026-12-15 | [agent-framework python 1.28.0](https://deployedbyai.com/log/5de6dc0e8128/agent-framework-python-1-28-0/?k=repo) | python-1.28.0 adds agent-framework-foundry and A2A hosting packages, preserves OpenAI search history for replay, and splits Foundry hosting into protocol-specific hosts. | [Microsoft, agent-framework python 1.28.0](https://github.com/microsoft/agent-framework/releases/tag/python-1.28.0) |
 | 2026-12-14 | [GitHub Copilot + Microsoft IQ](https://deployedbyai.com/log/aa90d1634d60/github-copilot-microsoft-iq/?k=repo) | GitHub Copilot can now bring requirements, conversations and decisions stored in Microsoft 365 into an AI-assisted development session through Work IQ, respecting existing permissions. | [Microsoft, GitHub Copilot + Microsoft IQ](https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq/) |
 | 2026-12-10 | [MoGe 3 ViT-L weights](https://deployedbyai.com/log/f68251d4c516/moge-3-vit-l-weights/?k=repo) | Microsoft released pretrained MoGe-3 ViT-L depth estimation weights on Hugging Face under CC BY-NC-SA 4.0, with source code under MIT. | [Microsoft, MoGe 3 ViT-L weights](https://huggingface.co/microsoft/moge-3-vitl) |

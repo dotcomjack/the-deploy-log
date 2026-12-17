@@ -1,6 +1,6 @@
 # Google Cloud in The Deploy Log
 
-116 rows in The Deploy Log are filed under Google Cloud. Every one carries a publisher's date, from September 17, 2026 to December 15, 2026.
+119 rows in The Deploy Log are filed under Google Cloud. Every one carries a publisher's date, from September 17, 2026 to December 16, 2026.
 
 The same rows are on [the Google Cloud page of the record](https://deployedbyai.com/log/company/0cea73712411/google-cloud/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Google Cloud page of the record](https://deployedbyai.
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-16 | [Agent Identity for GKE](https://deployedbyai.com/log/f8c9e4707085/agent-identity-for-gke/?k=repo) | Agent Identity for GKE is generally available, giving each AI agent workload its own identity with automatically rotated X.509 certificates and certificate-bound access and ID tokens. | [Google Cloud, Agent Identity for GKE](https://docs.cloud.google.com/kubernetes-engine/docs/release-notes#December_16_2026) |
+| 2026-12-16 | [Antigravity Swarm and Orchestrator](https://deployedbyai.com/log/b8c10edc3ef6/antigravity-swarm-and-orchestrator/?k=repo) | Swarm (/swarm) and Orchestrator are live for Google Cloud customers in Google Antigravity, alongside Gemini 4 Neon. | [Google Cloud, Antigravity Swarm and Orchestrator](https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/) |
+| 2026-12-16 | [BigQuery VECTOR\_SEARCH single query](https://deployedbyai.com/log/5aa2dab92756/bigquery-vector-search-single-query/?k=repo) | BigQuery VECTOR\_SEARCH single query syntax for searching a single vector is generally available. | [Google Cloud, BigQuery VECTOR\_SEARCH single query](https://docs.cloud.google.com/bigquery/docs/release-notes#December_16_2026) |
 | 2026-12-15 | [Apigee AI performance dashboard](https://deployedbyai.com/log/ba44e58b2864/apigee-ai-performance-dashboard/?k=repo) | Insights adds semantic cache hit rate and effectiveness plus Model Armor blocked, screened and filters-matched metrics to the AI performance dashboard, and renames API insights to Insights. | [Google Cloud, Apigee AI performance dashboard](https://docs.cloud.google.com/release-notes#December_15_2026) |
 | 2026-12-14 | [Gemini Enterprise mobile sessions](https://deployedbyai.com/log/bc740f03df2d/gemini-enterprise-mobile-sessions/?k=repo) | Gemini Enterprise mobile app sign-ins through Workforce Identity Federation third-party identity providers can now be configured for sessions up to 90 days, up from 12 hours, default 1 hour. | [Google Cloud, Gemini Enterprise mobile sessions](https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_14_2026) |
 | 2026-12-10 | [Compute Engine TPU v5e](https://deployedbyai.com/log/6752c6868d71/compute-engine-tpu-v5e/?k=repo) | Compute Engine now supports creating and managing TPU v5e instances and multi-host slices via its APIs, with Flex-start, calendar mode reservations, custom OS images, and Hyperdisk ML. | [Google Cloud, Compute Engine TPU v5e](https://docs.cloud.google.com/compute/docs/release-notes#December_10_2026) |

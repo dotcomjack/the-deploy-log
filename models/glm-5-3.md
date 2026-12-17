@@ -1,8 +1,8 @@
-# GLM 5.3
+# GLM-5.3
 
-3 rows in The Deploy Log from 3 companies name GLM 5.3. Every one carries a publisher's date, from August 18, 2026 to November 11, 2026.
+4 rows in The Deploy Log from 4 companies name GLM-5.3. Every one carries a publisher's date, from August 18, 2026 to December 14, 2026.
 
-The same rows are on [the GLM 5.3 page of the record](https://deployedbyai.com/log/model/bc980e3d8673/glm-5-3/?k=repo).
+The same rows are on [the GLM-5.3 page of the record](https://deployedbyai.com/log/model/bc980e3d8673/glm-5-3/?k=repo).
 
 ## Companies with rows naming it
 
@@ -13,6 +13,13 @@ A company is listed when one of its rows names the model, and each row says what
 | [Vercel](../companies/vercel.md) | 2026-08-18 | 1 |
 | [Amazon Web Services](../companies/amazon-web-services.md) | 2026-10-05 | 1 |
 | [SambaNova](../companies/sambanova.md) | 2026-11-11 | 1 |
+| [Oracle](../companies/oracle.md) | 2026-12-14 | 1 |
+
+## December 2026
+
+| Date | Company | Row | What shipped | Source |
+|---|---|---|---|---|
+| 2026-12-14 | [Oracle](../companies/oracle.md) | [GLM-5.3 H200\_X8 support](https://deployedbyai.com/log/390ab2990cd9/glm-5-3-h200-x8-support/?k=repo) | The FP8-quantized zai-org/GLM-5.3 model now supports the H200\_X8 unit shape, in addition to H100\_X16 and B200\_X8. | [Oracle, GLM-5.3 H200\_X8 support](https://docs.oracle.com/iaas/releasenotes/generative-ai/glm-5-3-fp8-h200.htm) |
 
 ## November 2026
 

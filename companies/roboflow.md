@@ -1,6 +1,6 @@
 # Roboflow in The Deploy Log
 
-23 rows in The Deploy Log are filed under Roboflow. Every one carries a publisher's date, from October 2, 2026 to December 14, 2026.
+26 rows in The Deploy Log are filed under Roboflow. Every one carries a publisher's date, from October 2, 2026 to December 16, 2026.
 
 The same rows are on [the Roboflow page of the record](https://deployedbyai.com/log/company/80d681b2d1d5/roboflow/?k=repo).
 
@@ -8,12 +8,15 @@ The same rows are on [the Roboflow page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-16 | [Roboflow inference v1.10.2](https://deployedbyai.com/log/29380520c7eb/roboflow-inference-v1-10-2/?k=repo) | Roboflow inference 1.10.2 adds CUDA 13 extras, TensorRT engine verification, GPT-6.3 Astra in the OpenAI block, and video preprocessing speedups. | [Roboflow, Roboflow inference v1.10.2](https://github.com/roboflow/inference/releases/tag/v1.10.2) |
+| 2026-12-16 | [supervision 0.34.0](https://deployedbyai.com/log/1575ee478dc4/supervision-0-34-0/?k=repo) | supervision 0.34.0 adds key-point/detection conversion, background blur and pixelate annotation, and mask pipelines 2x to 29x faster. | [Roboflow, supervision 0.34.0](https://github.com/roboflow/supervision/releases/tag/0.34.0) |
 | 2026-12-14 | [supervision 0.33.4](https://deployedbyai.com/log/925bda97bc1b/supervision-0-33-4/?k=repo) | supervision 0.33.4 makes dataset exports check destinations before writing, matches Pascal VOC labels across filename case, and raises on duplicate COCO IDs. | [Roboflow, supervision 0.33.4](https://github.com/roboflow/supervision/releases/tag/0.33.4) |
 | 2026-12-13 | [supervision 0.33.3](https://deployedbyai.com/log/01603e2824f7/supervision-0-33-3/?k=repo) | supervision 0.33.3 keeps smart-positioned labels inside the frame, computes exact edge distances in filter\_segments\_by\_distance, and fixes JSON, YAML and dataset export crashes. | [Roboflow, supervision 0.33.3](https://github.com/roboflow/supervision/releases/tag/0.33.3) |
 | 2026-12-11 | [Roboflow inference v1.10.1](https://deployedbyai.com/log/603225647bc6/roboflow-inference-v1-10-1/?k=repo) | Inference server v1.10.1 adds Python 3.14 support, an experimental 3.14 GPU image, oriented object detection in OpenAI v9 and Gemini v8 blocks, and SAM3 mask and RLE optimizations. | [Roboflow, Roboflow inference v1.10.1](https://github.com/roboflow/inference/releases/tag/v1.10.1) |
 | 2026-12-10 | [supervision 0.33.2](https://deployedbyai.com/log/958f9fa08d74/supervision-0-33-2/?k=repo) | supervision 0.33.2 blocks path traversal in classification export, makes per-class LineZone counts JSON-serialisable, and fixes annotator and metric crashes. | [Roboflow, supervision 0.33.2](https://github.com/roboflow/supervision/releases/tag/0.33.2) |
 | 2026-12-09 | [supervision 0.33.1](https://deployedbyai.com/log/040d9d994c78/supervision-0-33-1/?k=repo) | supervision 0.33.1 fixes video writing to raise on mismatched frames and overwriting input, adds Pillow La image annotation, and loads more oriented-box responses. | [Roboflow, supervision 0.33.1](https://github.com/roboflow/supervision/releases/tag/0.33.1) |
 | 2026-12-06 | [supervision 0.33.0](https://deployedbyai.com/log/c7da8cba39d0/supervision-0-33-0/?k=repo) | supervision 0.33.0 adds weighted box fusion on sv.Detections and Inference parsing that resizes compact masks 2.7x to 37x faster in a 20-mask benchmark. | [Roboflow, supervision 0.33.0](https://github.com/roboflow/supervision/releases/tag/0.33.0) |
+| 2026-12-04 | [Roboflow inference v1.10.0](https://deployedbyai.com/log/1957f32e2e90/roboflow-inference-v1-10-0/?k=repo) | Roboflow inference v1.10.0 adds oriented-box detection, video clip recording on Vision Events, and DINOv2, SigLIP2 and CLIP embeddings, and drops Python 3.10. | [Roboflow, Roboflow inference v1.10.0](https://github.com/roboflow/inference/releases/tag/v1.10.0) |
 | 2026-12-01 | [Roboflow Inference v1.9.1](https://deployedbyai.com/log/da94e4b01658/roboflow-inference-v1-9-1/?k=repo) | Inference v1.9.1 adds Rate Limiter v2, new Stabilize Detections, Detections Merge and Time in Zone blocks, an Ubuntu 24.04 CUDA 12.6.3 GPU image, and rfdetr-atto/femto/pico aliases. | [Roboflow, Roboflow Inference v1.9.1](https://github.com/roboflow/inference/releases/tag/v1.9.1) |
 
 ## November 2026

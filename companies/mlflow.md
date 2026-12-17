@@ -1,6 +1,6 @@
 # MLflow in The Deploy Log
 
-6 rows in The Deploy Log are filed under MLflow. Every one carries a publisher's date, from October 7, 2026 to December 14, 2026.
+7 rows in The Deploy Log are filed under MLflow. Every one carries a publisher's date, from October 7, 2026 to December 16, 2026.
 
 The same rows are on [the MLflow page of the record](https://deployedbyai.com/log/company/c2fe27b9863b/mlflow/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the MLflow page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-16 | [MLflow 3.13.1](https://deployedbyai.com/log/c91be704e5c6/mlflow-3-13-1/?k=repo) | MLflow 3.13.1 is a patch release fixing mlflow.pyfunc.spark\_udf raising InvalidVersion on Databricks Serverless {major}.x runtime image strings. | [MLflow, MLflow 3.13.1](https://github.com/mlflow/mlflow/releases/tag/v3.13.1) |
 | 2026-12-14 | [MLflow 3.12.2](https://deployedbyai.com/log/9cb2f39e907c/mlflow-3-12-2/?k=repo) | MLflow 3.12.2 is a patch release that fixes spark\_udf environment archives being rejected on Databricks Serverless. | [MLflow, MLflow 3.12.2](https://github.com/mlflow/mlflow/releases/tag/v3.12.2) |
 | 2026-12-14 | [MLflow 3.8.3](https://deployedbyai.com/log/3a8bba0a65ef/mlflow-3-8-3/?k=repo) | MLflow 3.8.3 is a patch release with a bug fix for spark\_udf environment packaging on Databricks Serverless. | [MLflow, MLflow 3.8.3](https://github.com/mlflow/mlflow/releases/tag/v3.8.3) |
 | 2026-12-09 | [MLflow 3.18.1](https://deployedbyai.com/log/07435263a4be/mlflow-3-18-1/?k=repo) | MLflow 3.18.1 is a patch release adding an experimental inference.batchable argument to log\_model plus security, dependency and bug fixes. | [MLflow, MLflow 3.18.1](https://github.com/mlflow/mlflow/releases/tag/v3.18.1) |

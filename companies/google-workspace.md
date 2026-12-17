@@ -1,6 +1,6 @@
 # Google Workspace in The Deploy Log
 
-69 rows in The Deploy Log are filed under Google Workspace. 51 carry a publisher's date, from August 28, 2026 to December 15, 2026, and 18 are placed by their edition.
+71 rows in The Deploy Log are filed under Google Workspace. 53 carry a publisher's date, from August 28, 2026 to December 16, 2026, and 18 are placed by their edition.
 
 The same rows are on [the Google Workspace page of the record](https://deployedbyai.com/log/company/d690a81815c8/google-workspace/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Google Workspace page of the record](https://deployedb
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-16 | [Gemini for business in Workspace](https://deployedbyai.com/log/bf5a43d63101/gemini-for-business-in-workspace/?k=repo) | Gemini for business is included in Google Workspace Business Standard, Business Plus and Business Starter plans, with per-user usage limits and admin opt-in controls. | [Google Workspace, Gemini for business in Workspace](http://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html) |
+| 2026-12-16 | [Google Chat agent streaming](https://deployedbyai.com/log/bb8442e26a62/google-chat-agent-streaming/?k=repo) | Google Chat API adds real-time message streaming and conversation sessions for AI agents across web, Android and iOS. | [Google Workspace, Google Chat agent streaming](http://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html) |
 | 2026-12-15 | [Google Antigravity for Workspace](https://deployedbyai.com/log/c55c3919cf81/google-antigravity-for-workspace/?k=repo) | Workspace Business and Enterprise customers can enable Google Antigravity with existing Workspace accounts, no separate Google Cloud project, plus a new AI discovery hub. | [Google Workspace, Google Antigravity for Workspace](http://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html) |
 | 2026-12-09 | [Gemini Notebook usage metrics](https://deployedbyai.com/log/54ac17f7a67b/gemini-notebook-usage-metrics/?k=repo) | Admins can now view Gemini Notebook usage at org and user level in the Gemini reports dashboard, with Admin SDK Reports API and BigQuery export. | [Google Workspace, Gemini Notebook usage metrics](http://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html) |
 | 2026-12-08 | [Meet notes in 25 languages](https://deployedbyai.com/log/85b6cdba0b5e/meet-notes-in-25-languages/?k=repo) | Google Meet's Take notes for me, transcripts and recorded captions expand from 8 to 25 spoken languages across web, mobile and Meet hardware. | [Google Workspace, Meet notes in 25 languages](http://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html) |

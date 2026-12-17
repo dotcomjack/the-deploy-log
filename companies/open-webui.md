@@ -1,6 +1,6 @@
 # Open WebUI in The Deploy Log
 
-14 rows in The Deploy Log are filed under Open WebUI. Every one carries a publisher's date, from September 21, 2026 to December 7, 2026.
+15 rows in The Deploy Log are filed under Open WebUI. Every one carries a publisher's date, from September 21, 2026 to December 17, 2026.
 
 The same rows are on [the Open WebUI page of the record](https://deployedbyai.com/log/company/d493030271cb/open-webui/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Open WebUI page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-17 | [Open WebUI v0.14.1](https://deployedbyai.com/log/b9bc3daf4c3a/open-webui-v0-14-1/?k=repo) | Open WebUI v0.14.1 adds saved artifacts, shared canvases, home widgets, audio and video input, selective image edits, image markup, and a sidebar Library. | [Open WebUI, Open WebUI v0.14.1](https://github.com/open-webui/open-webui/releases/tag/v0.14.1) |
 | 2026-12-07 | [Open WebUI v0.14.0](https://deployedbyai.com/log/1b5c7c0925ce/open-webui-v0-14-0/?k=repo) | Open WebUI v0.14.0 adds team sharing of folders, models and knowledge bases, scheduled automations that call a model only on change, and personal project memories. | [Open WebUI, Open WebUI v0.14.0](https://github.com/open-webui/open-webui/releases/tag/v0.14.0) |
 
 ## November 2026

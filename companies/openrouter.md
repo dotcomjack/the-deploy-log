@@ -1,6 +1,6 @@
 # OpenRouter in The Deploy Log
 
-63 rows in The Deploy Log are filed under OpenRouter. Every one carries a publisher's date, from September 25, 2026 to December 15, 2026.
+64 rows in The Deploy Log are filed under OpenRouter. Every one carries a publisher's date, from September 25, 2026 to December 15, 2026.
 
 The same rows are on [the OpenRouter page of the record](https://deployedbyai.com/log/company/2cc19bb941af/openrouter/?k=repo).
 
@@ -9,6 +9,7 @@ The same rows are on [the OpenRouter page of the record](https://deployedbyai.co
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2026-12-15 | [Google Lyria 4 on OpenRouter](https://deployedbyai.com/log/616080c39314/google-lyria-4-on-openrouter/?k=repo) | Google Lyria 4 is available on OpenRouter through Google AI Studio at $0.10 per song, with 1.0M context. | [OpenRouter, Google Lyria 4 on OpenRouter](https://openrouter.ai/google/lyria-4) |
+| 2026-12-15 | [Juice 1](https://deployedbyai.com/log/1017244485b0/juice-1/?k=repo) | Juice 1, a design model that returns a complete HTML document from a prompt and up to four reference images, is available on OpenRouter at <span>$</span>4/<span>$</span>22 per 1M tokens with 32K context. | [OpenRouter, Juice 1](https://openrouter.ai/juice/juice-1) |
 | 2026-12-15 | [Qwen3.8 Flash Next](https://deployedbyai.com/log/4a9ea8097467/qwen3-8-flash-next/?k=repo) | Qwen3.8 Flash Next, a roughly 180B-parameter open-weight multimodal reasoning model with a native 262K-token context, is available on OpenRouter at <span>$</span>0.15/<span>$</span>0.50 per 1M tokens. | [OpenRouter, Qwen3.8 Flash Next](https://openrouter.ai/qwen/qwen3.8-flash-next) |
 | 2026-12-14 | [DeepSeek V4.1 Flash 1214](https://deployedbyai.com/log/74672080c089/deepseek-v4-1-flash-1214/?k=repo) | DeepSeek V4.1 Flash 1214 is available on OpenRouter at <span>$</span>0.15/<span>$</span>0.60 per 1M tokens with a 1.0M context window. | [OpenRouter, DeepSeek V4.1 Flash 1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) |
 | 2026-12-11 | [GPT-6.3 Astra on OpenRouter](https://deployedbyai.com/log/08a0aff4d687/gpt-6-3-astra-on-openrouter/?k=repo) | OpenAI's GPT-6.3 Astra is available on OpenRouter at <span>$</span>8/<span>$</span>40 per 1M tokens with 1.1M context, plus a fast tier at <span>$</span>16/<span>$</span>80. | [OpenRouter, GPT-6.3 Astra on OpenRouter](https://openrouter.ai/openai/gpt-6.3-astra) |

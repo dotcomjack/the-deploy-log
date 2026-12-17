@@ -1,6 +1,6 @@
 # Kimi K3.1
 
-11 rows in The Deploy Log from 7 companies name Kimi K3.1. Every one carries a publisher's date, from October 23, 2026 to December 4, 2026.
+12 rows in The Deploy Log from 8 companies name Kimi K3.1. Every one carries a publisher's date, from October 23, 2026 to December 15, 2026.
 
 The same rows are on [the Kimi K3.1 page of the record](https://deployedbyai.com/log/model/ee78bb2e64c3/kimi-k3-1/?k=repo).
 
@@ -17,11 +17,13 @@ A company is listed when one of its rows names the model, and each row says what
 | [Amazon Web Services](../companies/amazon-web-services.md) | 2026-11-06 | 2 |
 | [Neon](../companies/neon.md) | 2026-11-13 | 1 |
 | [Together AI](../companies/together-ai.md) | 2026-12-04 | 1 |
+| [GitHub](../companies/github.md) | 2026-12-15 | 1 |
 
 ## December 2026
 
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
+| 2026-12-15 | [GitHub](../companies/github.md) | [Kimi K3.1 Pro in Copilot](https://deployedbyai.com/log/ad5329060aaa/kimi-k3-1-pro-in-copilot/?k=repo) | Kimi K3.1 Pro, Moonshot AI's open-weight coding model hosted on Fireworks AI, is generally available in GitHub Copilot, metered in AI Credits at list rates. | [GitHub, Kimi K3.1 Pro in Copilot](https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/) |
 | 2026-12-04 | [Together AI](../companies/together-ai.md) | [Kimi K3.1 Pro on Together](https://deployedbyai.com/log/22afb209a7a2/kimi-k3-1-pro-on-together/?k=repo) | moonshotai/Kimi-K3.1-Pro is now supported on serverless inference through the Messages API and Responses API. | [Together AI, Kimi K3.1 Pro on Together](https://docs.together.ai/docs/changelog#december-4-2026) |
 
 ## November 2026

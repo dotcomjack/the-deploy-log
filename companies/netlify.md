@@ -1,6 +1,6 @@
 # Netlify in The Deploy Log
 
-33 rows in The Deploy Log are filed under Netlify. Every one carries a publisher's date, from September 28, 2026 to December 14, 2026.
+35 rows in The Deploy Log are filed under Netlify. Every one carries a publisher's date, from September 28, 2026 to December 17, 2026.
 
 The same rows are on [the Netlify page of the record](https://deployedbyai.com/log/company/7adffd5ee2c8/netlify/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Netlify page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-17 | [Muse Image 2 on AI Gateway](https://deployedbyai.com/log/47ecbabb0221/muse-image-2-on-ai-gateway/?k=repo) | Meta's Muse Image 2 is available through Netlify's AI Gateway as muse-image-2.0, generating and editing images from text and up to 10 input images. | [Netlify, Muse Image 2 on AI Gateway](https://www.netlify.com/changelog/meta-muse-image-2-ai-gateway/) |
+| 2026-12-16 | [Grok Build and Grok in AI Gateway](https://deployedbyai.com/log/e64161e8b53b/grok-build-and-grok-in-ai-gateway/?k=repo) | Grok Build joins Agent Runners with Grok 4.7 or 4.6, and Grok models including grok-4.7 work in AI Gateway with zero configuration and XAI\_API\_KEY set for you. | [Netlify, Grok Build and Grok in AI Gateway](https://www.netlify.com/changelog/xai-grok-models-ai-gateway/) |
 | 2026-12-14 | [DeepSeek V4.1 Flash 1214](https://deployedbyai.com/log/13256682641f/deepseek-v4-1-flash-1214/?k=repo) | DeepSeek V4.1 Flash 1214 is available through Netlify's AI Gateway and Agent Runners with zero configuration, usable in Functions and Edge Functions. | [Netlify, DeepSeek V4.1 Flash 1214](https://www.netlify.com/changelog/deepseek-v4-1-flash-1214-ai-gateway-agent-runners/) |
 | 2026-12-11 | [GPT-6.3 Astra on Netlify AI Gateway](https://deployedbyai.com/log/5f3f88721c93/gpt-6-3-astra-on-netlify-ai-gateway/?k=repo) | OpenAI's GPT-6.3 Astra is available through Netlify's AI Gateway and Agent Runners with zero configuration, usable via the OpenAI SDK in Functions without managing API keys. | [Netlify, GPT-6.3 Astra on Netlify AI Gateway](https://www.netlify.com/changelog/gpt-6-3-astra-ai-gateway-agent-runners/) |
 | 2026-12-09 | [Netlify MCP Observability](https://deployedbyai.com/log/1b4e4d80d7c4/netlify-mcp-observability/?k=repo) | The Netlify MCP server now gives agents read-only access to a project's Observability data, including request breakdowns, top URLs, latency percentiles and individual request logs. | [Netlify, Netlify MCP Observability](https://www.netlify.com/changelog/2026-12-09-observability-in-netlify-mcp/) |

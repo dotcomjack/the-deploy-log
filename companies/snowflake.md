@@ -1,6 +1,6 @@
 # Snowflake in The Deploy Log
 
-14 rows in The Deploy Log are filed under Snowflake. Every one carries a publisher's date, from October 2, 2026 to December 2, 2026.
+15 rows in The Deploy Log are filed under Snowflake. Every one carries a publisher's date, from October 2, 2026 to December 2, 2026.
 
 The same rows are on [the Snowflake page of the record](https://deployedbyai.com/log/company/2aea06ccb0d8/snowflake/?k=repo).
 
@@ -9,6 +9,7 @@ The same rows are on [the Snowflake page of the record](https://deployedbyai.com
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2026-12-02 | [Snowflake Q3 FY2027 results](https://deployedbyai.com/log/6442ee5cbc1f/snowflake-q3-fy2027-results/?k=repo) | Snowflake reported Q3 FY2027 product revenue of $1.68 billion, up 45% year-over-year, with CoWork in over 8,500 accounts and a multi-billion dollar Azure commitment. | [Snowflake, Snowflake Q3 FY2027 results](https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm) |
+| 2026-12-01 | [Snowflake M365 Copilot connector](https://deployedbyai.com/log/1d6697b0891d/snowflake-m365-copilot-connector/?k=repo) | The Microsoft 365 Copilot federated connector for Snowflake lets users query Snowflake Cortex Agents through MCP in Teams and Copilot, generally available in all regions where Snowflake can be deployed. | [Snowflake, Snowflake M365 Copilot connector](https://www.snowflake.com/content/snowflake-site/global/en/blog/snowflake-microsoft-ignite-2026-recap) |
 
 ## November 2026
 

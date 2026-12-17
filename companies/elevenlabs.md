@@ -1,6 +1,6 @@
 # ElevenLabs in The Deploy Log
 
-12 rows in The Deploy Log are filed under ElevenLabs. Every one carries a publisher's date, from September 28, 2026 to December 14, 2026.
+14 rows in The Deploy Log are filed under ElevenLabs. Every one carries a publisher's date, from September 28, 2026 to December 16, 2026.
 
 The same rows are on [the ElevenLabs page of the record](https://deployedbyai.com/log/company/e208273cd56a/elevenlabs/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the ElevenLabs page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-16 | [elevenlabs-python v2.84.0](https://deployedbyai.com/log/b07a46f10177/elevenlabs-python-v2-84-0/?k=repo) | Version 2.84.0 of the ElevenLabs Python SDK, an SDK regeneration, is published on GitHub. | [ElevenLabs, elevenlabs-python v2.84.0](https://github.com/elevenlabs/elevenlabs-python/releases/tag/v2.84.0) |
+| 2026-12-14 | [Voice Changer v2](https://deployedbyai.com/log/f9a0713dc7c8/voice-changer-v2/?k=repo) | Voice Changer v2 (eleven\_voice\_changer\_v2) is available to every workspace at 48kHz, default in the app and Flows, with six optional controls and SDK support. | [ElevenLabs, Voice Changer v2](https://elevenlabs.io/docs/changelog/2026/12/14) |
 | 2026-12-14 | [elevenlabs-python v2.83.0](https://deployedbyai.com/log/43d3dc4d83a1/elevenlabs-python-v2-83-0/?k=repo) | elevenlabs-python v2.83.0 lets SpeechEngineSession.off cancel pending once handlers and includes an SDK regeneration. | [ElevenLabs, elevenlabs-python v2.83.0](https://github.com/elevenlabs/elevenlabs-python/releases/tag/v2.83.0) |
 | 2026-12-01 | [elevenlabs-python v2.81.0](https://deployedbyai.com/log/b8e92bab567e/elevenlabs-python-v2-81-0/?k=repo) | elevenlabs-python v2.81.0 makes conversations single-use and replaces the microphone stream on audio restart, plus an SDK regeneration. | [ElevenLabs, elevenlabs-python v2.81.0](https://github.com/elevenlabs/elevenlabs-python/releases/tag/v2.81.0) |
 

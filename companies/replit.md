@@ -1,8 +1,14 @@
 # Replit in The Deploy Log
 
-3 rows in The Deploy Log are filed under Replit. Every one carries a publisher's date, from October 16, 2026 to November 18, 2026.
+4 rows in The Deploy Log are filed under Replit. Every one carries a publisher's date, from October 16, 2026 to December 16, 2026.
 
 The same rows are on [the Replit page of the record](https://deployedbyai.com/log/company/d1f4a7a5104e/replit/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-16 | [Replit Code Review](https://deployedbyai.com/log/bbdb1bbc6ecb/replit-code-review/?k=repo) | Replit Cloud Agents can now review GitHub pull requests, including those written outside Replit, and fix flagged issues with a new commit. | [Replit, Replit Code Review](https://replit.com/blog/cloud-agents-code-review) |
 
 ## November 2026
 
