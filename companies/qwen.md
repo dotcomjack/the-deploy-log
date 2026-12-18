@@ -1,6 +1,6 @@
 # Qwen in The Deploy Log
 
-82 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 16, 2026.
+84 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 17, 2026.
 
 The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/company/abb905e81511/qwen/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-17 | [Qwen Code TypeScript SDK 0.1.57](https://deployedbyai.com/log/db4aa4300a44/qwen-code-typescript-sdk-0-1-57/?k=repo) | Qwen Code TypeScript SDK v0.1.57 bundles CLI version 0.30.6, built from source on the same branch as the SDK. | [Qwen, Qwen Code TypeScript SDK 0.1.57](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.57) |
+| 2026-12-17 | [qwen-code v0.30.6](https://deployedbyai.com/log/198711d06140/qwen-code-v0-30-6/?k=repo) | qwen-code v0.30.6 adds web-shell context-usage popover, sub-session grouping, daemon status usage charts, and an auto-compaction threshold setting. | [Qwen, qwen-code v0.30.6](https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6) |
 | 2026-12-16 | [Qwen Code TypeScript SDK v0.1.56](https://deployedbyai.com/log/4f4292108957/qwen-code-typescript-sdk-v0-1-56/?k=repo) | TypeScript SDK v0.1.56 bundles Qwen Code CLI version 0.30.5, built from the same branch as the SDK. | [Qwen, Qwen Code TypeScript SDK v0.1.56](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.56) |
 | 2026-12-16 | [Qwen Code v0.30.5](https://deployedbyai.com/log/af6253ffd1b9/qwen-code-v0-30-5/?k=repo) | Qwen Code v0.30.5 adds in-app pull request review with merge and auto-merge, proactive read-only Plan mode, MCP pagination, and pinned models in Web Shell. | [Qwen, Qwen Code v0.30.5](https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5) |
 | 2026-12-15 | [Qwen Code Desktop v0.30.1](https://deployedbyai.com/log/66caef691ce5/qwen-code-desktop-v0-30-1/?k=repo) | Qwen Code Desktop v0.30.1 adds approval-policy changes on idle-suspended sessions, stacked sub-session worktrees with lineage display, and streaming directory fingerprints in serve. | [Qwen, Qwen Code Desktop v0.30.1](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.1) |

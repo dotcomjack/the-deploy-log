@@ -1,6 +1,6 @@
 # Lovable in The Deploy Log
 
-36 rows in The Deploy Log are filed under Lovable. Every one carries a publisher's date, from September 27, 2026 to December 15, 2026.
+37 rows in The Deploy Log are filed under Lovable. Every one carries a publisher's date, from September 27, 2026 to December 17, 2026.
 
 The same rows are on [the Lovable page of the record](https://deployedbyai.com/log/company/00260c69b4d7/lovable/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Lovable page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-17 | [Lovable security map](https://deployedbyai.com/log/fec165849944/lovable-security-map/?k=repo) | Lovable's security map shows which projects use each connection and who can open each app; it is in beta. | [Lovable, Lovable security map](https://docs.lovable.dev/changelog#dec-16-2026) |
 | 2026-12-15 | [Gemini 3.8 Flash TTS in Lovable](https://deployedbyai.com/log/310a424f0c2b/gemini-3-8-flash-tts-in-lovable/?k=repo) | Lovable apps can now use Gemini 3.8 Flash TTS and Flash-Lite TTS, with more than 2,000 voices from Google's voice library, by naming the model in the project chat. | [Lovable, Gemini 3.8 Flash TTS in Lovable](https://docs.lovable.dev/changelog#dec-13-2026) |
 | 2026-12-15 | [Lovable iOS Lock Screen chat](https://deployedbyai.com/log/93c57faa41d1/lovable-ios-lock-screen-chat/?k=repo) | The Lovable iPhone app can start a new chat from a Lock Screen widget, an iOS 18 Control Center control or Action button, and a Shortcuts action. | [Lovable, Lovable iOS Lock Screen chat](https://docs.lovable.dev/changelog#dec-14-2026) |
 | 2026-12-11 | [Lovable agent browser](https://deployedbyai.com/log/8d859ba9f6ec/lovable-agent-browser/?k=repo) | Lovable's agent browser lets the agent use websites and the user's accounts in a cloud browser or the user's own Chrome-based browser, with no separate browser charge. | [Lovable, Lovable agent browser](https://docs.lovable.dev/changelog#dec-11-2026) |

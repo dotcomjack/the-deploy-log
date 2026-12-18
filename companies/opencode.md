@@ -1,6 +1,6 @@
 # OpenCode in The Deploy Log
 
-13 rows in The Deploy Log are filed under OpenCode. Every one carries a publisher's date, from November 17, 2026 to December 17, 2026.
+14 rows in The Deploy Log are filed under OpenCode. Every one carries a publisher's date, from November 17, 2026 to December 17, 2026.
 
 The same rows are on [the OpenCode page of the record](https://deployedbyai.com/log/company/61be19f0a9f0/opencode/?k=repo).
 
@@ -10,6 +10,7 @@ The same rows are on [the OpenCode page of the record](https://deployedbyai.com/
 |---|---|---|---|
 | 2026-12-17 | [OpenCode v2.6.0](https://deployedbyai.com/log/149b9f83c443/opencode-v2-6-0/?k=repo) | OpenCode v2.6.0 replaces Electron with Rust on Rune, adds GUI plugins, automations workbench, auto-compaction at 367k tokens for 1M-context Claude models, and subagent nesting to 2. | [OpenCode, OpenCode v2.6.0](https://github.com/anomalyco/opencode/releases/tag/v2.6.0) |
 | 2026-12-17 | [OpenCode v2.6.1](https://deployedbyai.com/log/25466e7569d5/opencode-v2-6-1/?k=repo) | OpenCode v2.6.1 fixes Web UI, WSL and Linux startup, browser cookies, dictation and input bugs, and splits settings and MCP overlays into on-demand Wasm chunks. | [OpenCode, OpenCode v2.6.1](https://github.com/anomalyco/opencode/releases/tag/v2.6.1) |
+| 2026-12-17 | [OpenCode v2.6.3](https://deployedbyai.com/log/71fefeadf059/opencode-v2-6-3/?k=repo) | OpenCode v2.6.3 restores Home in the Desktop sidebar and titlebar, re-enables experimental MCP Apps, and fixes Web UI auth, Wayland, and macOS theme issues. | [OpenCode, OpenCode v2.6.3](https://github.com/anomalyco/opencode/releases/tag/v2.6.3) |
 | 2026-12-09 | [OpenCode v2.5.0](https://deployedbyai.com/log/7385b848eb01/opencode-v2-5-0/?k=repo) | OpenCode v2.5.0 pools remote MCP servers to one connection per config across directories, adds Copilot Auto Efficiency, Balance and Intelligence tiers, and tightens plugin.use policy. | [OpenCode, OpenCode v2.5.0](https://github.com/anomalyco/opencode/releases/tag/v2.5.0) |
 | 2026-12-09 | [OpenCode v2.5.1](https://deployedbyai.com/log/a13c2986dda8/opencode-v2-5-1/?k=repo) | OpenCode v2.5.1 ships a faster desktop tab strip, model picker sync across clients, Claude Agent plan limits reported as quota errors, and several bug fixes. | [OpenCode, OpenCode v2.5.1](https://github.com/anomalyco/opencode/releases/tag/v2.5.1) |
 | 2026-12-08 | [OpenCode v2.4.6](https://deployedbyai.com/log/dc033f1051e4/opencode-v2-4-6/?k=repo) | OpenCode v2.4.6 reads supported audio and video files on Gemini native APIs with rolling media budgets of 60 MiB/4 clips down to 30 MiB/2 clips, plus automatic media recovery. | [OpenCode, OpenCode v2.4.6](https://github.com/anomalyco/opencode/releases/tag/v2.4.6) |

@@ -1,6 +1,6 @@
 # BAAI in The Deploy Log
 
-8 rows in The Deploy Log are filed under BAAI. Every one carries a publisher's date, from October 25, 2026 to December 10, 2026.
+9 rows in The Deploy Log are filed under BAAI. Every one carries a publisher's date, from October 25, 2026 to December 18, 2026.
 
 The same rows are on [the BAAI page of the record](https://deployedbyai.com/log/company/8f9e26f345b3/baai/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the BAAI page of the record](https://deployedbyai.com/log/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-18 | [Innata-0-Hand](https://deployedbyai.com/log/015d0e218026/innata-0-hand/?k=repo) | Innata-0-Hand, a 3B-parameter model estimating camera-space hand joints, shape, placement and camera intrinsics from video, is released on Hugging Face. | [BAAI, Innata-0-Hand](https://huggingface.co/BAAI/Innata-0-Hand) |
 | 2026-12-10 | [VerdiWM](https://deployedbyai.com/log/0d8407edd90f/verdiwm/?k=repo) | VerdiWM 1.0.4, a local workbench and CLI for world-model research projects, requires Linux or WSL2, Python 3.12 and uv, and installs via uv sync --locked. | [BAAI, VerdiWM](https://huggingface.co/BAAI/VerdiWM) |
 | 2026-12-09 | [HAI world model](https://deployedbyai.com/log/d4e6ed410822/hai-world-model/?k=repo) | BAAI released HAI, a Cosmos-Predict2.5-2B-based action-conditioned multiview world model generating synchronized head and wrist videos, with setup, data prep and training code. | [BAAI, HAI world model](https://huggingface.co/BAAI/HAI) |
 

@@ -1,6 +1,6 @@
 # Vercel in The Deploy Log
 
-385 rows in The Deploy Log are filed under Vercel. 384 carry a publisher's date, from September 15, 2025 to December 16, 2026, and 1 is placed by its edition.
+389 rows in The Deploy Log are filed under Vercel. 388 carry a publisher's date, from September 15, 2025 to December 17, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Vercel page of the record](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/?k=repo).
 
@@ -8,6 +8,10 @@ The same rows are on [the Vercel page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-17 | [AI Gateway Audited ZDR](https://deployedbyai.com/log/85e3aceccc2d/ai-gateway-audited-zdr/?k=repo) | Vercel AI Gateway adds an Audited ZDR tier with Standard and Strict modes routing only to providers with published independent zero data retention audits; Baseten and Modal are first. | [Vercel, AI Gateway Audited ZDR](https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway) |
+| 2026-12-17 | [Mistral 5 Flash and Nano](https://deployedbyai.com/log/bedd1b6bdbf5/mistral-5-flash-and-nano/?k=repo) | Mistral 5 Flash and Mistral 5 Nano, mixture-of-experts reasoning models with a 1M-token context window, are available on AI Gateway in preview. | [Vercel, Mistral 5 Flash and Nano](https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway) |
+| 2026-12-17 | [Muse Realtime Voice 1.0](https://deployedbyai.com/log/13ebb27ce72e/muse-realtime-voice-1-0/?k=repo) | Meta's Muse Realtime Voice 1.0 speech-to-speech model is available on AI Gateway with 200+ voices, 11 verified languages, and per-second session billing. | [Vercel, Muse Realtime Voice 1.0](https://vercel.com/changelog/muse-realtime-voice-1-0-now-available-on-ai-gateway) |
+| 2026-12-17 | [Workflow SDK QuickJS runtime](https://deployedbyai.com/log/076388f6e055/workflow-sdk-quickjs-runtime/?k=repo) | Workflow SDK runs can opt into the QuickJS runtime, which snapshots and restores run state, removing the default 25,000-event limit on Vercel. | [Vercel, Workflow SDK QuickJS runtime](https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run) |
 | 2026-12-16 | [Agent Plugins 1.1](https://deployedbyai.com/log/27a2f83aca54/agent-plugins-1-1/?k=repo) | Agent Plugins 1.1 adds portable hooks and tool profiles, supported in ChatGPT and Codex, GitHub Copilot, Google Antigravity, Grok Build and Kiro. | [Vercel, Agent Plugins 1.1](https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents) |
 | 2026-12-16 | [Gemini Live 1 on AI Gateway](https://deployedbyai.com/log/4cbafc2f24fa/gemini-live-1-on-ai-gateway/?k=repo) | Gemini Live 1 and Gemini Live Duplex 1 from Google are now available on AI Gateway, with 2,000+ voices, live camera and screen understanding, and 70+ languages. | [Vercel, Gemini Live 1 on AI Gateway](https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway) |
 | 2026-12-16 | [Jev 1.16 on AI Gateway](https://deployedbyai.com/log/c9788c48f966/jev-1-16-on-ai-gateway/?k=repo) | TypeSafe AI's Jev 1.16 is available on AI Gateway at $0.021 per million input tokens through December 31, 2026, with 262K-token long context and image input. | [Vercel, Jev 1.16 on AI Gateway](https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway) |

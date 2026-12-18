@@ -1,6 +1,6 @@
 # OpenRouter in The Deploy Log
 
-64 rows in The Deploy Log are filed under OpenRouter. Every one carries a publisher's date, from September 25, 2026 to December 15, 2026.
+66 rows in The Deploy Log are filed under OpenRouter. Every one carries a publisher's date, from September 25, 2026 to December 17, 2026.
 
 The same rows are on [the OpenRouter page of the record](https://deployedbyai.com/log/company/2cc19bb941af/openrouter/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the OpenRouter page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-17 | [Mistral 5 Flash](https://deployedbyai.com/log/a1ae1a841122/mistral-5-flash/?k=repo) | Mistral 5 Flash, a 422B-total mixture-of-experts reasoning model with 24B active parameters and 1.0M context, is available on OpenRouter at <span>$</span>0.105/<span>$</span>0.30 per 1M tokens. | [OpenRouter, Mistral 5 Flash](https://openrouter.ai/mistralai/mistral-5-flash) |
+| 2026-12-17 | [Mistral 5 Nano](https://deployedbyai.com/log/a894fb4e82a1/mistral-5-nano/?k=repo) | Mistral 5 Nano, a 95B-total mixture-of-experts reasoning model with 7B active parameters and 1.0M context, is available on OpenRouter at <span>$</span>0.0525/<span>$</span>0.15 per 1M tokens. | [OpenRouter, Mistral 5 Nano](https://openrouter.ai/mistralai/mistral-5-nano) |
 | 2026-12-15 | [Google Lyria 4 on OpenRouter](https://deployedbyai.com/log/616080c39314/google-lyria-4-on-openrouter/?k=repo) | Google Lyria 4 is available on OpenRouter through Google AI Studio at $0.10 per song, with 1.0M context. | [OpenRouter, Google Lyria 4 on OpenRouter](https://openrouter.ai/google/lyria-4) |
 | 2026-12-15 | [Juice 1](https://deployedbyai.com/log/1017244485b0/juice-1/?k=repo) | Juice 1, a design model that returns a complete HTML document from a prompt and up to four reference images, is available on OpenRouter at <span>$</span>4/<span>$</span>22 per 1M tokens with 32K context. | [OpenRouter, Juice 1](https://openrouter.ai/juice/juice-1) |
 | 2026-12-15 | [Qwen3.8 Flash Next](https://deployedbyai.com/log/4a9ea8097467/qwen3-8-flash-next/?k=repo) | Qwen3.8 Flash Next, a roughly 180B-parameter open-weight multimodal reasoning model with a native 262K-token context, is available on OpenRouter at <span>$</span>0.15/<span>$</span>0.50 per 1M tokens. | [OpenRouter, Qwen3.8 Flash Next](https://openrouter.ai/qwen/qwen3.8-flash-next) |

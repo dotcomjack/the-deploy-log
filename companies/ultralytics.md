@@ -1,6 +1,6 @@
 # Ultralytics in The Deploy Log
 
-55 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 16, 2026.
+57 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 18, 2026.
 
 The same rows are on [the Ultralytics page of the record](https://deployedbyai.com/log/company/cc7ab7c8cefb/ultralytics/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Ultralytics page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-18 | [Ultralytics YOLO-OCR defaults](https://deployedbyai.com/log/41ae5c7d2214/ultralytics-yolo-ocr-defaults/?k=repo) | Ultralytics 8.4.246 makes YOLO26m-Text at up to 1600 pixels with PP-OCRv6 medium the default OCR setup, cutting the detector download from 126 MB to about 47 MB. | [Ultralytics, Ultralytics YOLO-OCR defaults](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.246) |
+| 2026-12-17 | [Ultralytics 8.4.245](https://deployedbyai.com/log/a4bb922df855/ultralytics-8-4-245/?k=repo) | Ultralytics 8.4.245 centralizes GFLOPs profiling, skips quiet-mode model summaries, and fixes Intel GPU, OpenVINO, TensorRT and tracking issues. | [Ultralytics, Ultralytics 8.4.245](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.245) |
 | 2026-12-16 | [Ultralytics 8.4.241](https://deployedbyai.com/log/87b5532412ee/ultralytics-8-4-241/?k=repo) | Ultralytics 8.4.241 makes batched prediction and validation plotting more efficient, saves training and validation charts as SVG, and removes Polars from dependencies. | [Ultralytics, Ultralytics 8.4.241](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.241) |
 | 2026-12-16 | [Ultralytics 8.4.242](https://deployedbyai.com/log/d5be481aea72/ultralytics-8-4-242/?k=repo) | Ultralytics 8.4.242 restores CLIP weight loading and NCNN and PaddlePaddle export on PyTorch 2.16, with CI coverage for Python 3.14. | [Ultralytics, Ultralytics 8.4.242](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.242) |
 | 2026-12-16 | [Ultralytics Plots](https://deployedbyai.com/log/4d27e235236e/ultralytics-plots/?k=repo) | Ultralytics 8.4.243 replaces Matplotlib with built-in Ultralytics Plots for training, validation, tuning and analytics charts, removing nine packages totaling 61.6 MiB in the reported environment. | [Ultralytics, Ultralytics Plots](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.243) |

@@ -1,6 +1,6 @@
 # Claude Opus 5.5
 
-8 rows in The Deploy Log from 6 companies name Claude Opus 5.5. Every one carries a publisher's date, from September 22, 2026 to October 9, 2026.
+9 rows in The Deploy Log from 6 companies name Claude Opus 5.5. Every one carries a publisher's date, from September 22, 2026 to December 17, 2026.
 
 The same rows are on [the Claude Opus 5.5 page of the record](https://deployedbyai.com/log/model/2ad9765b2b79/claude-opus-5-5/?k=repo).
 
@@ -15,7 +15,13 @@ A company is listed when one of its rows names the model, and each row says what
 | [GitHub](../companies/github.md) | 2026-09-22 | 1 |
 | [Vercel](../companies/vercel.md) | 2026-09-22 | 1 |
 | [Retool](../companies/retool.md) | 2026-10-01 | 1 |
-| [Google Cloud](../companies/google-cloud.md) | 2026-10-08 | 1 |
+| [Google Cloud](../companies/google-cloud.md) | 2026-10-08 | 2 |
+
+## December 2026
+
+| Date | Company | Row | What shipped | Source |
+|---|---|---|---|---|
+| 2026-12-17 | [Google Cloud](../companies/google-cloud.md) | [Claude Opus 5.5 in AlphaEvolve](https://deployedbyai.com/log/6ae3606dd9fb/claude-opus-5-5-in-alphaevolve/?k=repo) | Anthropic Claude Opus 5.5 and Claude Sonnet 5.5 are available in AlphaEvolve in alpha. | [Google Cloud, Claude Opus 5.5 in AlphaEvolve](https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_17_2026) |
 
 ## October 2026
 

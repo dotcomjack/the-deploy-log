@@ -1,6 +1,6 @@
 # LiveKit in The Deploy Log
 
-12 rows in The Deploy Log are filed under LiveKit. Every one carries a publisher's date, from October 1, 2026 to December 16, 2026.
+13 rows in The Deploy Log are filed under LiveKit. Every one carries a publisher's date, from October 1, 2026 to December 17, 2026.
 
 The same rows are on [the LiveKit page of the record](https://deployedbyai.com/log/company/1586f3da8be9/livekit/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the LiveKit page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-17 | [livekit-agents 1.9.5](https://deployedbyai.com/log/dd1aa671e281/livekit-agents-1-9-5/?k=repo) | livekit-agents 1.9.5 adds Gemini Decision 2 and Meta Muse Realtime Voice providers, defaults google.DecisionModel() to gemini-decision-2, and redacts nested PII keys in telemetry. | [LiveKit, livekit-agents 1.9.5](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.5) |
 | 2026-12-16 | [livekit-agents 1.9.4](https://deployedbyai.com/log/0007237f801d/livekit-agents-1-9-4/?k=repo) | livekit-agents 1.9.4 adds custom interruption detectors, Krisp turn prediction, and new STT/TTS providers including FonadaLabs, Typecast, Plivo, Soniox, Fish Audio and Google Gemini models. | [LiveKit, livekit-agents 1.9.4](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.4) |
 | 2026-12-14 | [livekit-agents 1.9.3](https://deployedbyai.com/log/ee77fe970ec7/livekit-agents-1-9-3/?k=repo) | livekit-agents 1.9.3 adds the beta DecisionGuardrail for checking user turns and agent turns with a decision model, plus Fish Audio realtime-1-mini and Gemini Live avatars. | [LiveKit, livekit-agents 1.9.3](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.3) |
 | 2026-12-10 | [livekit-agents 1.9.2](https://deployedbyai.com/log/8af8ea4256bd/livekit-agents-1-9-2/?k=repo) | livekit-agents 1.9.2 adds Gemini Live Translate through LiveKit Inference, StepFun, AssemblyAI TTS, and new Google and OpenAI models. | [LiveKit, livekit-agents 1.9.2](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.2) |

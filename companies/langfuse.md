@@ -1,6 +1,6 @@
 # Langfuse in The Deploy Log
 
-51 rows in The Deploy Log are filed under Langfuse. Every one carries a publisher's date, from September 25, 2026 to December 17, 2026.
+52 rows in The Deploy Log are filed under Langfuse. Every one carries a publisher's date, from September 25, 2026 to December 17, 2026.
 
 The same rows are on [the Langfuse page of the record](https://deployedbyai.com/log/company/52628f607201/langfuse/?k=repo).
 
@@ -9,6 +9,7 @@ The same rows are on [the Langfuse page of the record](https://deployedbyai.com/
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2026-12-17 | [Langfuse v4.100.0](https://deployedbyai.com/log/0698f6699cc9/langfuse-v4-100-0/?k=repo) | Langfuse v4.100.0 adds AI gateway MCP server OAuth 2.1 and client\_credentials auth, a gallery of 37 remote MCP presets, and per-request RPM rate limits. | [Langfuse, Langfuse v4.100.0](https://github.com/langfuse/langfuse/releases/tag/v4.100.0) |
+| 2026-12-17 | [Langfuse v4.101.0](https://deployedbyai.com/log/1f3f205e166f/langfuse-v4-101-0/?k=repo) | Langfuse v4.101.0 adds MCP access policies and gateway tool enforcement, on-demand MCP tool loading, Markdown report export, and IN as a Cloud region. | [Langfuse, Langfuse v4.101.0](https://github.com/langfuse/langfuse/releases/tag/v4.101.0) |
 | 2026-12-15 | [Langfuse v4.99.0](https://deployedbyai.com/log/5ae9ecd90c85/langfuse-v4-99-0/?k=repo) | Langfuse v4.99.0 adds a stateless MCP 2026-07-28 gateway foundation for public servers and updates pricing to add gpt-6.3-astra and remove retired gpt-5/o3 models. | [Langfuse, Langfuse v4.99.0](https://github.com/langfuse/langfuse/releases/tag/v4.99.0) |
 | 2026-12-11 | [Langfuse v4.98.0](https://deployedbyai.com/log/43c57667520f/langfuse-v4-98-0/?k=repo) | Langfuse v4.98.0 adds plan-lock banners, a single Traces tracing setup, grouped topics, and an option to silence alert recovery notifications. | [Langfuse, Langfuse v4.98.0](https://github.com/langfuse/langfuse/releases/tag/v4.98.0) |
 | 2026-12-10 | [Langfuse v4.96.0](https://deployedbyai.com/log/b462222c51f5/langfuse-v4-96-0/?k=repo) | Langfuse v4.96.0 adds AI gateway virtual models with fallback steps and session-based weighted routing, plus configurable trace transcript max characters. | [Langfuse, Langfuse v4.96.0](https://github.com/langfuse/langfuse/releases/tag/v4.96.0) |

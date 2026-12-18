@@ -1,6 +1,6 @@
 # Google Cloud in The Deploy Log
 
-119 rows in The Deploy Log are filed under Google Cloud. Every one carries a publisher's date, from September 17, 2026 to December 16, 2026.
+122 rows in The Deploy Log are filed under Google Cloud. Every one carries a publisher's date, from September 17, 2026 to December 17, 2026.
 
 The same rows are on [the Google Cloud page of the record](https://deployedbyai.com/log/company/0cea73712411/google-cloud/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Google Cloud page of the record](https://deployedbyai.
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-17 | [AI.TRANSLATE in conversational analytics](https://deployedbyai.com/log/ce56a49f6f94/ai-translate-in-conversational-analytics/?k=repo) | Conversational analytics now supports the AI.TRANSLATE function to translate text strings between languages, and the function is generally available. | [Google Cloud, AI.TRANSLATE in conversational analytics](https://docs.cloud.google.com/bigquery/docs/release-notes#December_17_2026) |
+| 2026-12-17 | [Claude Opus 5.5 in AlphaEvolve](https://deployedbyai.com/log/6ae3606dd9fb/claude-opus-5-5-in-alphaevolve/?k=repo) | Anthropic Claude Opus 5.5 and Claude Sonnet 5.5 are available in AlphaEvolve in alpha. | [Google Cloud, Claude Opus 5.5 in AlphaEvolve](https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_17_2026) |
+| 2026-12-17 | [Knowledge Catalog lineage MCP server](https://deployedbyai.com/log/fe970aa60f1c/knowledge-catalog-lineage-mcp-server/?k=repo) | A remote Model Context Protocol server for Knowledge Catalog data lineage is generally available, letting users query lineage graphs, provenance, downstream impact and process runs. | [Google Cloud, Knowledge Catalog lineage MCP server](https://docs.cloud.google.com/release-notes#December_17_2026) |
 | 2026-12-16 | [Agent Identity for GKE](https://deployedbyai.com/log/f8c9e4707085/agent-identity-for-gke/?k=repo) | Agent Identity for GKE is generally available, giving each AI agent workload its own identity with automatically rotated X.509 certificates and certificate-bound access and ID tokens. | [Google Cloud, Agent Identity for GKE](https://docs.cloud.google.com/kubernetes-engine/docs/release-notes#December_16_2026) |
 | 2026-12-16 | [Antigravity Swarm and Orchestrator](https://deployedbyai.com/log/b8c10edc3ef6/antigravity-swarm-and-orchestrator/?k=repo) | Swarm (/swarm) and Orchestrator are live for Google Cloud customers in Google Antigravity, alongside Gemini 4 Neon. | [Google Cloud, Antigravity Swarm and Orchestrator](https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/) |
 | 2026-12-16 | [BigQuery VECTOR\_SEARCH single query](https://deployedbyai.com/log/5aa2dab92756/bigquery-vector-search-single-query/?k=repo) | BigQuery VECTOR\_SEARCH single query syntax for searching a single vector is generally available. | [Google Cloud, BigQuery VECTOR\_SEARCH single query](https://docs.cloud.google.com/bigquery/docs/release-notes#December_16_2026) |

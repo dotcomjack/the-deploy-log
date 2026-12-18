@@ -1,6 +1,6 @@
 # Raycast in The Deploy Log
 
-8 rows in The Deploy Log are filed under Raycast. Every one carries a publisher's date, from September 25, 2026 to December 2, 2026.
+9 rows in The Deploy Log are filed under Raycast. Every one carries a publisher's date, from September 25, 2026 to December 17, 2026.
 
 The same rows are on [the Raycast page of the record](https://deployedbyai.com/log/company/44e0db819832/raycast/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Raycast page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-17 | [Raycast Agents](https://deployedbyai.com/log/744590366287/raycast-agents/?k=repo) | Raycast Agents, a separate Mac app for coding and longer tasks, free with an existing Claude or ChatGPT subscription, working in its own worktree to a merged pull request. | [Raycast, Raycast Agents](https://www.raycast.com/changelog/macos/2-18) |
 | 2026-12-02 | [Raycast Dictation free tier](https://deployedbyai.com/log/ce8086ef9dad/raycast-dictation-free-tier/?k=repo) | Every account not on a trial or paid plan gets a one-time 2,000 free words of Dictation, trackable in Dictation settings. | [Raycast, Raycast Dictation free tier](https://www.raycast.com/changelog/macos/2-15) |
 
 ## November 2026

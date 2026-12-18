@@ -1,6 +1,6 @@
 # GitHub in The Deploy Log
 
-165 rows in The Deploy Log are filed under GitHub. Every one carries a publisher's date, from September 17, 2026 to December 16, 2026.
+168 rows in The Deploy Log are filed under GitHub. Every one carries a publisher's date, from September 17, 2026 to December 17, 2026.
 
 The same rows are on [the GitHub page of the record](https://deployedbyai.com/log/company/057e2e5f0d0b/github/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the GitHub page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-17 | [Copilot cloud dotfiles sync](https://deployedbyai.com/log/49f1f32a3189/copilot-cloud-dotfiles-sync/?k=repo) | Copilot in the cloud now syncs personal skills, custom agents and custom instructions from a dotfiles repository, available on github.com and GitHub Enterprise Cloud. | [GitHub, Copilot cloud dotfiles sync](https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/) |
+| 2026-12-17 | [GitHub MCP Server 2.4.1](https://deployedbyai.com/log/316e83c1d26a/github-mcp-server-2-4-1/?k=repo) | GitHub MCP Server 2.4.1 adds a pull request auto-merge tool, code quality findings, and Copilot task status tools. | [GitHub, GitHub MCP Server 2.4.1](https://github.com/github/github-mcp-server/releases/tag/v2.4.1) |
+| 2026-12-17 | [GitHub MCP code quality tool](https://deployedbyai.com/log/3c3015a89223/github-mcp-code-quality-tool/?k=repo) | The GitHub MCP server adds a list\_code\_quality\_findings tool so agents can list, sort and page through a repository's open or dismissed code quality findings. | [GitHub, GitHub MCP code quality tool](https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/) |
 | 2026-12-16 | [Code scanning agentic autofix API](https://deployedbyai.com/log/cf70588dd2ad/code-scanning-agentic-autofix-api/?k=repo) | A REST API endpoint to assign up to 25 code scanning alerts from one repository to a single agentic autofix session, returning 202 when queued. | [GitHub, Code scanning agentic autofix API](https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/) |
 | 2026-12-16 | [Copilot CLI 1.0.128](https://deployedbyai.com/log/55258201fbfe/copilot-cli-1-0-128/?k=repo) | Copilot CLI 1.0.128 adds Agent Plugins 1.1 support with portable hooks and skills, MCP profiles and extensions, and WAV, MP3, M4A, WebM and Ogg attachments for GPT-6.3 Astra. | [GitHub, Copilot CLI 1.0.128](https://github.com/github/copilot-cli/releases/tag/v1.0.128) |
 | 2026-12-16 | [GitHub Copilot in Xcode](https://deployedbyai.com/log/cb2a6bcda0d7/github-copilot-in-xcode/?k=repo) | GitHub Copilot is generally available in Xcode 27.3's built-in coding assistant, with all Copilot plans supported and no beta Xcode required. | [GitHub, GitHub Copilot in Xcode](https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/) |

@@ -1,6 +1,6 @@
 # Charm in The Deploy Log
 
-8 rows in The Deploy Log are filed under Charm. Every one carries a publisher's date, from October 8, 2026 to December 10, 2026.
+9 rows in The Deploy Log are filed under Charm. Every one carries a publisher's date, from October 8, 2026 to December 17, 2026.
 
 The same rows are on [the Charm page of the record](https://deployedbyai.com/log/company/8c7fbb398e28/charm/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Charm page of the record](https://deployedbyai.com/log
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-17 | [Crush v1.1.0](https://deployedbyai.com/log/1d141176c925/crush-v1-1-0/?k=repo) | Crush v1.1.0 redacts secrets from tool output before the model sees them, shows viewed images in chat, and adds attachment previews and a --sysadmin flag. | [Charm, Crush v1.1.0](https://github.com/charmbracelet/crush/releases/tag/v1.1.0) |
 | 2026-12-10 | [Crush v1.0.0](https://deployedbyai.com/log/f7cc08bbea33/crush-v1-0-0/?k=repo) | Crush 1.0.0 adds an interactive terminal the agent can drive or hand to the user, and compaction that keeps recent conversation verbatim while summarizing earlier turns. | [Charm, Crush v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0) |
 | 2026-12-03 | [Crush v0.105.0 plugins](https://deployedbyai.com/log/489cd8fbd37a/crush-v0-105-0-plugins/?k=repo) | Crush v0.105.0 adds Bash plugins that add providers and tools, installable from GitHub, plus background job tracking and cache warming. | [Charm, Crush v0.105.0 plugins](https://github.com/charmbracelet/crush/releases/tag/v0.105.0) |
 

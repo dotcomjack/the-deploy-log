@@ -1,8 +1,14 @@
 # Tencent in The Deploy Log
 
-12 rows in The Deploy Log are filed under Tencent. Every one carries a publisher's date, from October 15, 2026 to November 30, 2026.
+13 rows in The Deploy Log are filed under Tencent. Every one carries a publisher's date, from October 15, 2026 to December 17, 2026.
 
 The same rows are on [the Tencent page of the record](https://deployedbyai.com/log/company/ea750d3cf789/tencent/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-17 | [Qwen4-35B-A3B-DSpine2-b8](https://deployedbyai.com/log/64f5738c7d0c/qwen4-35b-a3b-dspine2-b8/?k=repo) | A 0.6B draft model for speculative decoding with Qwen4-35B-A3B, averaging 4.02 tokens per verification step and 5.12 at 64K-128K contexts. | [Tencent, Qwen4-35B-A3B-DSpine2-b8](https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8) |
 
 ## November 2026
 

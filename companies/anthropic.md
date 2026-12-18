@@ -1,6 +1,6 @@
 # Anthropic in The Deploy Log
 
-372 rows in The Deploy Log are filed under Anthropic. 371 carry a publisher's date, from September 15, 2025 to December 16, 2026, and 1 is placed by its edition.
+376 rows in The Deploy Log are filed under Anthropic. 375 carry a publisher's date, from September 15, 2025 to December 17, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Anthropic page of the record](https://deployedbyai.com/log/company/38efbad8cd2a/anthropic/?k=repo).
 
@@ -8,6 +8,10 @@ The same rows are on [the Anthropic page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-17 | [Claude Agent SDK TypeScript 0.3.352](https://deployedbyai.com/log/434220d022c3/claude-agent-sdk-typescript-0-3-352/?k=repo) | Claude Agent SDK TypeScript v0.3.352 adds SESSION\_NOT\_FOUND errors, fast mode on Google Cloud, and fixes for resumed sessions and subagents. | [Anthropic, Claude Agent SDK TypeScript 0.3.352](https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.352) |
+| 2026-12-17 | [Claude Code v2.1.352](https://deployedbyai.com/log/0f9b48b16ff9/claude-code-v2-1-352/?k=repo) | Claude Code v2.1.352 adds /code-review --stack, per-parameter MCP tool deny rules, pluginRedirects, /diff tabs, sandbox local port access, and fast mode on Google Cloud. | [Anthropic, Claude Code v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) |
+| 2026-12-17 | [Enterprise Frontier Safeguards](https://deployedbyai.com/log/a11772877294/enterprise-frontier-safeguards/?k=repo) | Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers, in beta, on the listed platforms. | [Anthropic, Enterprise Frontier Safeguards](https://platform.claude.com/docs/en/release-notes/overview#enterprise-frontier-safeguards-for-your-customers) |
+| 2026-12-17 | [claude-agent-sdk-python 0.2.199](https://deployedbyai.com/log/89280699f8f9/claude-agent-sdk-python-0-2-199/?k=repo) | Version 0.2.199 of the claude-agent-sdk Python package is published on PyPI, installable with pip install claude-agent-sdk==0.2.199. | [Anthropic, claude-agent-sdk-python 0.2.199](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.199) |
 | 2026-12-16 | [Anthropic AWS SDK 1.2.2](https://deployedbyai.com/log/bc37bae31949/anthropic-aws-sdk-1-2-2/?k=repo) | AWS SDK v1.2.2 stops reusing fallback credentials in place of a named profile's and keeps temporary AWS credentials across requests until five minutes before expiry. | [Anthropic, Anthropic AWS SDK 1.2.2](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.2) |
 | 2026-12-16 | [Anthropic Bedrock SDK 1.4.0](https://deployedbyai.com/log/ef89e28abbc6/anthropic-bedrock-sdk-1-4-0/?k=repo) | Bedrock SDK v1.4.0 adds token counting on the Bedrock client and reuses temporary AWS credentials across requests until five minutes before expiry. | [Anthropic, Anthropic Bedrock SDK 1.4.0](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.0) |
 | 2026-12-16 | [Anthropic Ruby SDK 2.22.0](https://deployedbyai.com/log/247885ad6507/anthropic-ruby-sdk-2-22-0/?k=repo) | Anthropic Ruby SDK 2.22.0 adds Bedrock token counting, IAM user and root caller types, and fixes token usage reported for server-side and streamed fallbacks. | [Anthropic, Anthropic Ruby SDK 2.22.0](https://github.com/anthropics/anthropic-sdk-ruby/releases/tag/v2.22.0) |

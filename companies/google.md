@@ -1,6 +1,6 @@
 # Google in The Deploy Log
 
-143 rows in The Deploy Log are filed under Google. 142 carry a publisher's date, from September 23, 2026 to December 16, 2026, and 1 is placed by its edition.
+147 rows in The Deploy Log are filed under Google. 146 carry a publisher's date, from September 23, 2026 to December 17, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Google page of the record](https://deployedbyai.com/log/company/4b181d6cc893/google/?k=repo).
 
@@ -8,6 +8,10 @@ The same rows are on [the Google page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-17 | [google/adk-python v1.40.0](https://deployedbyai.com/log/1e6e028130a6/google-adk-python-v1-40-0/?k=repo) | ADK Python 1.40.0 adds SSRF and SQL injection guards to tools, YAML agent config hardening, and Gemini 3+ server-side tool combination fixes. | [Google, google/adk-python v1.40.0](https://github.com/google/adk-python/releases/tag/v1.40.0) |
+| 2026-12-17 | [google/adk-python v2.17.1](https://deployedbyai.com/log/acb2541e44e0/google-adk-python-v2-17-1/?k=repo) | ADK 2.17.1 forwards session IDs to LiteLLM proxies and supports unversioned Gemini model names. | [Google, google/adk-python v2.17.1](https://github.com/google/adk-python/releases/tag/v2.17.1) |
+| 2026-12-17 | [mcp-toolbox v1.21.0](https://deployedbyai.com/log/d577cdb0ca8f/mcp-toolbox-v1-21-0/?k=repo) | mcp-toolbox v1.21.0 adds Secret Manager integration and an allowlist file for filtering tools, plus security and parameter fixes. | [Google, mcp-toolbox v1.21.0](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.21.0) |
+| 2026-12-16 | [EmbeddingGemma for Biomedicine](https://deployedbyai.com/log/6ebaea2882db/embeddinggemma-for-biomedicine/?k=repo) | Google released EmbeddingGemma for Biomedicine, an open lightweight multimodal embedding model mapping medical images, clinical text and single-cell data into one embedding space. | [Google, EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/) |
 | 2026-12-16 | [GLR v4.0 landmark regressor](https://deployedbyai.com/log/980cd906f9ed/glr-v4-0-landmark-regressor/?k=repo) | Google released GLR v4.0, a ViT model predicting 729 dense 2D facial landmarks with per-point uncertainty, in Small (\~33 MB) and Large (\~1.59 GB) TFLite variants. | [Google, GLR v4.0 landmark regressor](https://huggingface.co/google/glr-v4) |
 | 2026-12-16 | [GMR v4.0 mesh regressor](https://deployedbyai.com/log/ec13725fa1d5/gmr-v4-0-mesh-regressor/?k=repo) | Google released GMR v4.0, a ViT-L TFLite model (\~1.87 GB) predicting GNM v4.0 head identity, expression, joint rotations and camera-space translation from one face image. | [Google, GMR v4.0 mesh regressor](https://huggingface.co/google/gmr-v4) |
 | 2026-12-16 | [Gemini Live 1 / Duplex 1](https://deployedbyai.com/log/b7288310bcaf/gemini-live-1-duplex-1/?k=repo) | Gemini Live 1 and Gemini Live Duplex 1, models for real-time audio and video conversation, with Duplex able to see, listen and talk at once. | [Google, Gemini Live 1 / Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) |

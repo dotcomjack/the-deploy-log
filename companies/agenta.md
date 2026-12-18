@@ -1,6 +1,6 @@
 # Agenta in The Deploy Log
 
-10 rows in The Deploy Log are filed under Agenta. Every one carries a publisher's date, from November 18, 2026 to December 17, 2026.
+12 rows in The Deploy Log are filed under Agenta. Every one carries a publisher's date, from November 18, 2026 to December 17, 2026.
 
 The same rows are on [the Agenta page of the record](https://deployedbyai.com/log/company/98739d9246ae/agenta/?k=repo).
 
@@ -9,6 +9,8 @@ The same rows are on [the Agenta page of the record](https://deployedbyai.com/lo
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2026-12-17 | [Agenta 0.133.5](https://deployedbyai.com/log/cf6d27045cdd/agenta-0-133-5/?k=repo) | Agenta 0.133.5 fixes three self-hosted security advisories, requires a SuperTokens API key, and pins litellm 1.109.1. | [Agenta, Agenta 0.133.5](https://github.com/Agenta-AI/agenta/releases/tag/v0.133.5) |
+| 2026-12-17 | [Agenta v0.133.6](https://deployedbyai.com/log/034d46cfc2f5/agenta-v0-133-6/?k=repo) | Agenta 0.133.6 fixes a security issue in self-hosted installs: saved keys are sent only to the address they were saved with, covering provider, model endpoint and MCP tool connections. | [Agenta, Agenta v0.133.6](https://github.com/Agenta-AI/agenta/releases/tag/v0.133.6) |
+| 2026-12-17 | [Agenta v0.133.7](https://deployedbyai.com/log/94961e1fe395/agenta-v0-133-7/?k=repo) | Agenta v0.133.7 hardens self-hosted deployments: admin routes return 404 without a valid admin key, ten vendor and callback routes leave the API description, and AGENTA\_API\_DOCS\_ENABLED turns off the docs pages. | [Agenta, Agenta v0.133.7](https://github.com/Agenta-AI/agenta/releases/tag/v0.133.7) |
 | 2026-12-16 | [Agenta 0.133.4](https://deployedbyai.com/log/2fbac46eeafd/agenta-0-133-4/?k=repo) | Agenta 0.133.4 fixes security issues in self-hosted Agenta: custom LLM provider connections accept only literal values and sessions are re-confirmed on each request. | [Agenta, Agenta 0.133.4](https://github.com/Agenta-AI/agenta/releases/tag/v0.133.4) |
 | 2026-12-05 | [Agenta v0.133.1](https://deployedbyai.com/log/5373b43e25ef/agenta-v0-133-1/?k=repo) | Agenta v0.133.1 adds an Automations page for agents, a session tree in the sidebar, and faster Daytona turn starts. | [Agenta, Agenta v0.133.1](https://github.com/Agenta-AI/agenta/releases/tag/v0.133.1) |
 | 2026-12-02 | [Agenta v0.133.0](https://deployedbyai.com/log/71ad4081d080/agenta-v0-133-0/?k=repo) | Agenta v0.133.0 adds shared drives for agents, makes the builder agent the default for new agents, and splits API keys into personal keys and service accounts. | [Agenta, Agenta v0.133.0](https://github.com/Agenta-AI/agenta/releases/tag/v0.133.0) |

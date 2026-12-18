@@ -1,6 +1,6 @@
 # Cloudflare in The Deploy Log
 
-123 rows in The Deploy Log are filed under Cloudflare. Every one carries a publisher's date, from August 13, 2026 to December 16, 2026.
+125 rows in The Deploy Log are filed under Cloudflare. Every one carries a publisher's date, from August 13, 2026 to December 17, 2026.
 
 The same rows are on [the Cloudflare page of the record](https://deployedbyai.com/log/company/a248aed96312/cloudflare/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Cloudflare page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-17 | [@cloudflare/codemode 0.5.10](https://deployedbyai.com/log/a3a61de30c80/cloudflare-codemode-0-5-10/?k=repo) | Patch release of @cloudflare/codemode fixing DynamicWorkerExecutor failing on the first call to a provider named result. | [Cloudflare, @cloudflare/codemode 0.5.10](https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fcodemode%400.5.10) |
+| 2026-12-17 | [Cloudflare agents 0.37.1](https://deployedbyai.com/log/80e2d9c7f8da/cloudflare-agents-0-37-1/?k=repo) | Patch release of the agents SDK making Think turns traced with tracing one invoke\_agent span in one trace across recovery attempts and retries. | [Cloudflare, Cloudflare agents 0.37.1](https://github.com/cloudflare/agents/releases/tag/agents%400.37.1) |
 | 2026-12-16 | [Workers federated credential bindings](https://deployedbyai.com/log/1ea81e9e90fe/workers-federated-credential-bindings/?k=repo) | Federated credential bindings are in beta for Cloudflare Workers, authenticating outbound requests to AWS, Google Cloud, Anthropic and OpenAI without storing long-lived API keys. | [Cloudflare, Workers federated credential bindings](https://developers.cloudflare.com/changelog/post/2026-12-16-federated-credential-bindings/) |
 | 2026-12-15 | [AI Gateway custom domains](https://deployedbyai.com/log/c2ae6aa33b9f/ai-gateway-custom-domains/?k=repo) | AI Gateway custom domains now serve the REST API endpoints POST /run, /v1/chat/completions, /v1/responses and /v1/messages, so the account ID and gateway header are no longer needed. | [Cloudflare, AI Gateway custom domains](https://developers.cloudflare.com/changelog/post/2026-12-15-custom-domains-rest-api/) |
 | 2026-12-15 | [Cloudflare agents 0.37.0](https://deployedbyai.com/log/3b9c93fe346b/cloudflare-agents-0-37-0/?k=repo) | agents@0.37.0 sends GenAI spans from the AI SDK, AIChatAgent and Think through the otlp binding, with content recorded by default and per-kind switches. | [Cloudflare, Cloudflare agents 0.37.0](https://github.com/cloudflare/agents/releases/tag/agents%400.37.0) |

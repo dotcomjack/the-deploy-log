@@ -1,6 +1,6 @@
 # Gradio in The Deploy Log
 
-20 rows in The Deploy Log are filed under Gradio. Every one carries a publisher's date, from October 8, 2026 to December 15, 2026.
+21 rows in The Deploy Log are filed under Gradio. Every one carries a publisher's date, from October 8, 2026 to December 17, 2026.
 
 The same rows are on [the Gradio page of the record](https://deployedbyai.com/log/company/263d01028438/gradio/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Gradio page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-17 | [Gradio 6.34.0](https://deployedbyai.com/log/e8614da3f101/gradio-6-34-0/?k=repo) | Gradio 6.34.0 requires safehttpx 0.1.9 and caps the workflow media download while reading. | [Gradio, Gradio 6.34.0](https://github.com/gradio-app/gradio/releases/tag/gradio%406.34.0) |
 | 2026-12-15 | [Gradio 6.33.1](https://deployedbyai.com/log/ece3819900c8/gradio-6-33-1/?k=repo) | Gradio 6.33.1 patches share-link frpc output reading, Node SSR port checking, replaces orjson with a meteorjson fork, and fixes input parameter placement near gr.Header and gr.EventData. | [Gradio, Gradio 6.33.1](https://github.com/gradio-app/gradio/releases/tag/gradio%406.33.1) |
 | 2026-12-01 | [Gradio 6.33.0](https://deployedbyai.com/log/864b5c174f6b/gradio-6-33-0/?k=repo) | Gradio 6.33.0 adds an embedded inference token to workflow, trusted\_origins handling for cross-site requests, and file-access checks for apps mounted with mount\_gradio\_app. | [Gradio, Gradio 6.33.0](https://github.com/gradio-app/gradio/releases/tag/gradio%406.33.0) |
 | 2026-12-01 | [Gradio client 2.9.0](https://deployedbyai.com/log/9178f665a4ad/gradio-client-2-9-0/?k=repo) | Gradio client 2.9.0 adds an embedded inference token for workflows and redacts the password field in run history. | [Gradio, Gradio client 2.9.0](https://github.com/gradio-app/gradio/releases/tag/%40gradio%2Fclient%402.9.0) |
