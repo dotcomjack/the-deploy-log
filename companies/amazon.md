@@ -1,6 +1,6 @@
 # Amazon in The Deploy Log
 
-8 rows in The Deploy Log are filed under Amazon. Every one carries a publisher's date, from October 8, 2026 to December 3, 2026.
+9 rows in The Deploy Log are filed under Amazon. Every one carries a publisher's date, from October 8, 2026 to December 18, 2026.
 
 The same rows are on [the Amazon page of the record](https://deployedbyai.com/log/company/971dcd92d7ff/amazon/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Amazon page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-18 | [Chronos-3-Synth](https://deployedbyai.com/log/0b4a3c4d6707/chronos-3-synth/?k=repo) | Amazon released five Chronos-3-Synth time-series forecasting models, from tiny to large, trained only on synthetic data, on Hugging Face. | [Amazon, Chronos-3-Synth](https://huggingface.co/amazon/chronos-3-synth-base) |
 | 2026-12-03 | [ivus\_ddpm\_generation](https://deployedbyai.com/log/af674e6531bd/ivus-ddpm-generation/?k=repo) | An unconditional DDPM U-Net (113.7M parameters) generating 256x256 porcine IVUS B-mode frames, released as a MONAI bundle with DDIM sampling at 100 steps. | [Amazon, ivus\_ddpm\_generation](https://huggingface.co/amazon/ivus_ddpm_generation) |
 | 2026-12-01 | [AWS Context](https://deployedbyai.com/log/41847cbe8dcb/aws-context/?k=repo) | AWS Context is generally available with free context graph creation and storage for supported AWS data services; Ontologies and Snowflake and Databricks catalog support are in preview. | [Amazon, AWS Context](https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation?utm_source=rss) |
 

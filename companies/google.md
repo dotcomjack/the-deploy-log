@@ -1,6 +1,6 @@
 # Google in The Deploy Log
 
-147 rows in The Deploy Log are filed under Google. 146 carry a publisher's date, from September 23, 2026 to December 17, 2026, and 1 is placed by its edition.
+153 rows in The Deploy Log are filed under Google. 152 carry a publisher's date, from September 23, 2026 to December 18, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Google page of the record](https://deployedbyai.com/log/company/4b181d6cc893/google/?k=repo).
 
@@ -8,6 +8,12 @@ The same rows are on [the Google page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-18 | [ADK Java v2.0.1](https://deployedbyai.com/log/695c518184eb/adk-java-v2-0-1/?k=repo) | ADK Java 2.0.1 fixes session tracking, SQLite migration, protobuf Duration codec, JAR skill discovery and Gemini model-name handling. | [Google, ADK Java v2.0.1](https://github.com/google/adk-java/releases/tag/v2.0.1) |
+| 2026-12-18 | [ATIF v2.0](https://deployedbyai.com/log/824df55a164d/atif-v2-0/?k=repo) | Harbor published ATIF v2.0, an open source specification for AI agent trajectories, co-authored with Google engineers, available at atif.harborframework.com. | [Google, ATIF v2.0](https://opensource.googleblog.com/2026/12/one-open-format-for-ai-agent-trajectories-why-were-building-atif-v2-0-with-harbor.html) |
+| 2026-12-18 | [Gemini Helium](https://deployedbyai.com/log/4571b5e97724/gemini-helium/?k=repo) | Gemini Helium uses over 40% fewer output tokens than Gemini Hydrogen and cuts live coding costs by up to 30%, available today in the Gemini API, Google AI Studio and the Gemini app. | [Google, Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) |
+| 2026-12-18 | [googleapis/java-genai v2.12.0](https://deployedbyai.com/log/85964b41e6eb/googleapis-java-genai-v2-12-0/?k=repo) | Version 2.12.0 of the Google Gen AI Java SDK updates the SDK model enum for interactions. | [Google, googleapis/java-genai v2.12.0](https://github.com/googleapis/java-genai/releases/tag/v2.12.0) |
+| 2026-12-18 | [js-genai 3.12.0](https://deployedbyai.com/log/c2fc9cba88b1/js-genai-3-12-0/?k=repo) | v3.12.0 of the Google Gen AI JavaScript SDK updates the interactions SDK model enum. | [Google, js-genai 3.12.0](https://github.com/googleapis/js-genai/releases/tag/v3.12.0) |
+| 2026-12-18 | [python-genai 3.12.0](https://deployedbyai.com/log/219ce1a2fc6b/python-genai-3-12-0/?k=repo) | python-genai 3.12.0 updates the interactions SDK model enum and authenticates file downloads that use Google Cloud credentials. | [Google, python-genai 3.12.0](https://github.com/googleapis/python-genai/releases/tag/v3.12.0) |
 | 2026-12-17 | [google/adk-python v1.40.0](https://deployedbyai.com/log/1e6e028130a6/google-adk-python-v1-40-0/?k=repo) | ADK Python 1.40.0 adds SSRF and SQL injection guards to tools, YAML agent config hardening, and Gemini 3+ server-side tool combination fixes. | [Google, google/adk-python v1.40.0](https://github.com/google/adk-python/releases/tag/v1.40.0) |
 | 2026-12-17 | [google/adk-python v2.17.1](https://deployedbyai.com/log/acb2541e44e0/google-adk-python-v2-17-1/?k=repo) | ADK 2.17.1 forwards session IDs to LiteLLM proxies and supports unversioned Gemini model names. | [Google, google/adk-python v2.17.1](https://github.com/google/adk-python/releases/tag/v2.17.1) |
 | 2026-12-17 | [mcp-toolbox v1.21.0](https://deployedbyai.com/log/d577cdb0ca8f/mcp-toolbox-v1-21-0/?k=repo) | mcp-toolbox v1.21.0 adds Secret Manager integration and an allowlist file for filtering tools, plus security and parameter fixes. | [Google, mcp-toolbox v1.21.0](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.21.0) |

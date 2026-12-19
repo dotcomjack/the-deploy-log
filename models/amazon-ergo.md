@@ -1,6 +1,6 @@
 # Amazon Ergo
 
-6 rows in The Deploy Log from 4 companies name Amazon Ergo. Every one carries a publisher's date, from December 1, 2026 to December 4, 2026.
+7 rows in The Deploy Log from 5 companies name Amazon Ergo. Every one carries a publisher's date, from December 1, 2026 to December 18, 2026.
 
 The same rows are on [the Amazon Ergo page of the record](https://deployedbyai.com/log/model/c27cc3e74b54/amazon-ergo/?k=repo).
 
@@ -14,11 +14,13 @@ A company is listed when one of its rows names the model, and each row says what
 | [OpenRouter](../companies/openrouter.md) | 2026-12-01 | 1 |
 | [Vercel](../companies/vercel.md) | 2026-12-01 | 2 |
 | [Netlify](../companies/netlify.md) | 2026-12-03 | 1 |
+| [GitLab](../companies/gitlab.md) | 2026-12-18 | 1 |
 
 ## December 2026
 
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
+| 2026-12-18 | [GitLab](../companies/gitlab.md) | [Amazon Ergo on GitLab Duo](https://deployedbyai.com/log/100180aa7cd5/amazon-ergo-on-gitlab-duo/?k=repo) | Amazon Ergo is now available as a GitLab-managed model on GitLab Duo Agent Platform, an open weight model for software engineering and agentic workflows. | [GitLab, Amazon Ergo on GitLab Duo](https://about.gitlab.com/blog/amazon-ergo-on-duo-agent-platform/) |
 | 2026-12-04 | [Vercel](../companies/vercel.md) | [Amazon Ergo 1.0 on Token Pass](https://deployedbyai.com/log/1d864e4ceec5/amazon-ergo-1-0-on-token-pass/?k=repo) | Amazon Ergo 1.0 is a featured model in Vercel Token Pass, an Early Access subscription at <span>$</span>30 per team per month for <span>$</span>150 in monthly AI Gateway credit. | [Vercel, Amazon Ergo 1.0 on Token Pass](https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass) |
 | 2026-12-03 | [Netlify](../companies/netlify.md) | [Amazon Ergo in Agent Runners](https://deployedbyai.com/log/2e1026311e15/amazon-ergo-in-agent-runners/?k=repo) | Amazon Ergo, an open-weight reasoning model with a 1M-token context window and tool calling, is selectable in Netlify Agent Runners through OpenCode. | [Netlify, Amazon Ergo in Agent Runners](https://www.netlify.com/changelog/2026-12-03-amazon-ergo-agent-runners/) |
 | 2026-12-01 | [Amazon Web Services](../companies/amazon-web-services.md) | [AgentCore harness + Ergo](https://deployedbyai.com/log/8be7c989d8eb/agentcore-harness-ergo/?k=repo) | The AgentCore managed harness on Bedrock supports amazon.ergo-1.0 as a default or single-invocation model via cross-Region inference profiles in US Geo and Global. | [Amazon Web Services, AgentCore harness + Ergo](https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/) |

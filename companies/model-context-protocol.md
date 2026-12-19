@@ -1,6 +1,6 @@
 # Model Context Protocol in The Deploy Log
 
-47 rows in The Deploy Log are filed under Model Context Protocol. Every one carries a publisher's date, from September 28, 2026 to December 18, 2026.
+48 rows in The Deploy Log are filed under Model Context Protocol. Every one carries a publisher's date, from September 28, 2026 to December 18, 2026.
 
 The same rows are on [the Model Context Protocol page of the record](https://deployedbyai.com/log/company/088b60189c15/model-context-protocol/?k=repo).
 
@@ -9,6 +9,7 @@ The same rows are on [the Model Context Protocol page of the record](https://dep
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2026-12-18 | [MCP Inspector 2.20.0](https://deployedbyai.com/log/5f0b8520ca4d/mcp-inspector-2-20-0/?k=repo) | MCP Inspector 2.20.0 requires approval for an MCP App's file download in the requesting view and fixes OAuth token refresh and session handling across connects. | [Model Context Protocol, MCP Inspector 2.20.0](https://github.com/modelcontextprotocol/inspector/releases/tag/2.20.0) |
+| 2026-12-18 | [MCP Python SDK v2.4.0](https://deployedbyai.com/log/da68a5ebdd3a/mcp-python-sdk-v2-4-0/?k=repo) | v2.4.0 adds an OAuth client with BrowserAuth and OAuthApp, Agent Skills publishing, an expanded extensions API, and client and server middleware. | [Model Context Protocol, MCP Python SDK v2.4.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0) |
 | 2026-12-17 | [MCP TypeScript SDK 1.32.3](https://deployedbyai.com/log/72b5324faf11/mcp-typescript-sdk-1-32-3/?k=repo) | MCP TypeScript SDK 1.32.3 changes EventStore stream IDs, shortens protocol validation errors, and returns 415 for compressed request bodies on JSON routes. | [Model Context Protocol, MCP TypeScript SDK 1.32.3](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/1.32.3) |
 | 2026-12-17 | [MCP TypeScript SDK 2.6.0](https://deployedbyai.com/log/a5bf57c5d27e/mcp-typescript-sdk-2-6-0/?k=repo) | MCP TypeScript SDK 2.6.0 adds experimental server events via polling, push or webhook, tools that return pollable tasks, and skills served with extensions: \[skills\]. | [Model Context Protocol, MCP TypeScript SDK 2.6.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0) |
 | 2026-12-17 | [MCP client 2.6.0 Events](https://deployedbyai.com/log/d4c834e31fc6/mcp-client-2-6-0-events/?k=repo) | MCP TypeScript SDK client 2.6.0 adds an experimental Events extension with events/list, poll, stream, subscribe and unsubscribe, plus webhook delivery and retry. | [Model Context Protocol, MCP client 2.6.0 Events](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fclient%402.6.0) |

@@ -1,6 +1,6 @@
 # Kilo Code in The Deploy Log
 
-12 rows in The Deploy Log are filed under Kilo Code. Every one carries a publisher's date, from September 25, 2026 to December 15, 2026.
+13 rows in The Deploy Log are filed under Kilo Code. Every one carries a publisher's date, from September 25, 2026 to December 18, 2026.
 
 The same rows are on [the Kilo Code page of the record](https://deployedbyai.com/log/company/37f4d5aefb1a/kilo-code/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Kilo Code page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-18 | [Kilo Code v7.10.0](https://deployedbyai.com/log/fc50d1371b31/kilo-code-v7-10-0/?k=repo) | Kilo Code v7.10.0 adds Tinker Serving as a built-in provider, enforces organization MCP and shell permissions, and preserves cloud session history in model context. | [Kilo Code, Kilo Code v7.10.0](https://github.com/Kilo-Org/kilocode/releases/tag/v7.10.0) |
 | 2026-12-15 | [Kilo Code v7.9.0](https://deployedbyai.com/log/4aecd8725e78/kilo-code-v7-9-0/?k=repo) | Kilo Code v7.9.0 adds organization selection for org-only accounts, organization policy enforcement in VS Code including Gateway models and billing, and removes autocomplete. | [Kilo Code, Kilo Code v7.9.0](https://github.com/Kilo-Org/kilocode/releases/tag/v7.9.0) |
 
 ## November 2026

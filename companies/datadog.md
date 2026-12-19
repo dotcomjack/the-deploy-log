@@ -1,6 +1,6 @@
 # Datadog in The Deploy Log
 
-10 rows in The Deploy Log are filed under Datadog. Every one carries a publisher's date, from November 2, 2026 to December 10, 2026.
+11 rows in The Deploy Log are filed under Datadog. Every one carries a publisher's date, from November 2, 2026 to December 18, 2026.
 
 The same rows are on [the Datadog page of the record](https://deployedbyai.com/log/company/4125f9a2dbe3/datadog/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Datadog page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-18 | [Datadog MCP Server ECS toolset](https://deployedbyai.com/log/06ff403cd077/datadog-mcp-server-ecs-toolset/?k=repo) | The ECS toolset in the Datadog MCP Server gives AI coding agents read-only access to ECS Explorer data for workloads on EC2, ECS Managed Instances, and Fargate. | [Datadog, Datadog MCP Server ECS toolset](https://www.datadoghq.com/blog/amazon-ecs-datadog-mcp-server/) |
 | 2026-12-10 | [Dogbase](https://deployedbyai.com/log/04b2d3ed60a7/dogbase/?k=repo) | Datadog introduced Dogbase, a managed database for real-time analytics built for agent and AI workloads with continuous ingestion and high query concurrency. | [Datadog, Dogbase](https://www.datadoghq.com/blog/introducing-dogbase/) |
 | 2026-12-09 | [Agentic Tracking Plans](https://deployedbyai.com/log/0aaee181b3bd/agentic-tracking-plans/?k=repo) | Agentic Tracking Plans is now generally available in Datadog Product Analytics, mapping a PRD to events and properties and having Bits Code open a pull request for missing instrumentation. | [Datadog, Agentic Tracking Plans](https://www.datadoghq.com/blog/agentic-tracking-plans-product-analytics/) |
 | 2026-12-08 | [Bits AI in Datadog RUM](https://deployedbyai.com/log/f0f9ddb2cabb/bits-ai-in-datadog-rum/?k=repo) | Bits AI in Datadog RUM analyzes sessions, resource timelines, and traces to surface hypotheses for frontend investigations and hand off fixes to Bits Code. | [Datadog, Bits AI in Datadog RUM](https://www.datadoghq.com/blog/rum-bits-ai/) |

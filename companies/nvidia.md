@@ -1,6 +1,6 @@
 # NVIDIA in The Deploy Log
 
-77 rows in The Deploy Log are filed under NVIDIA. Every one carries a publisher's date, from August 20, 2026 to December 18, 2026.
+79 rows in The Deploy Log are filed under NVIDIA. Every one carries a publisher's date, from August 20, 2026 to December 18, 2026.
 
 The same rows are on [the NVIDIA page of the record](https://deployedbyai.com/log/company/c0c1c2efa10a/nvidia/?k=repo).
 
@@ -9,6 +9,8 @@ The same rows are on [the NVIDIA page of the record](https://deployedbyai.com/lo
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2026-12-18 | [Dynamo v1.8.0](https://deployedbyai.com/log/aed78a449313/dynamo-v1-8-0/?k=repo) | Dynamo v1.8.0 graduates Sidecar from experimental for vLLM, SGLang and TensorRT-LLM, adds CPU-memory prefix routing and live Planner retuning, and publishes 64 Rust crates to crates.io. | [NVIDIA, Dynamo v1.8.0](https://github.com/ai-dynamo/dynamo/releases/tag/v1.8.0) |
+| 2026-12-18 | [NVIDIA Dynamo 1.8.0 sidecar](https://deployedbyai.com/log/7e14bb864b5a/nvidia-dynamo-1-8-0-sidecar/?k=repo) | NVIDIA Dynamo 1.8.0 adds a Rust sidecar that runs unmodified vLLM, SGLang and TensorRT-LLM containers, delivering 20% more tokens at high concurrency with 2 ms added latency. | [NVIDIA, NVIDIA Dynamo 1.8.0 sidecar](https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/) |
+| 2026-12-18 | [Nemotron-Labs-Cascade-3-30B-A3B](https://deployedbyai.com/log/e1bd9719cbb7/nemotron-labs-cascade-3-30b-a3b/?k=repo) | NVIDIA released Nemotron-Labs-Cascade-3-30B-A3B, an open 30B MoE model with 3B activated parameters and a 1,048,576-token context limit, on Hugging Face. | [NVIDIA, Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) |
 | 2026-12-15 | [Nemotron 3.5 Decision](https://deployedbyai.com/log/9880061a360f/nemotron-3-5-decision/?k=repo) | NVIDIA released Nemotron 3.5 Decision, an open customizable 8B model that returns probabilities for options you define, in fast and accurate modes. | [NVIDIA, Nemotron 3.5 Decision](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/) |
 | 2026-12-12 | [SceneFields v1](https://deployedbyai.com/log/36c03591a039/scenefields-v1/?k=repo) | NVIDIA released scenefields-model-v1, an 11.96M-parameter shared perception model for stereo disparity, object detection, instance segmentation, and robot detection and segmentation. | [NVIDIA, SceneFields v1](https://huggingface.co/nvidia/scenefields) |
 | 2026-12-11 | [NV-KERMT-70M-v2-1](https://deployedbyai.com/log/9067af115909/nv-kermt-70m-v2-1/?k=repo) | NVIDIA released the KERMT v2.1 checkpoint, a graph-transformer molecular encoder pretrained on 10,059,020 molecules with a graph-padding correction, available for commercial and non-commercial use. | [NVIDIA, NV-KERMT-70M-v2-1](https://huggingface.co/nvidia/NV-KERMT-70M-v2-1) |

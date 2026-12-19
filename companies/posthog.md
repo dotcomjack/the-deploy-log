@@ -1,6 +1,6 @@
 # PostHog in The Deploy Log
 
-20 rows in The Deploy Log are filed under PostHog. Every one carries a publisher's date, from September 25, 2026 to December 18, 2026.
+21 rows in The Deploy Log are filed under PostHog. Every one carries a publisher's date, from September 25, 2026 to December 18, 2026.
 
 The same rows are on [the PostHog page of the record](https://deployedbyai.com/log/company/97fc8c3bb9de/posthog/?k=repo).
 
@@ -9,6 +9,7 @@ The same rows are on [the PostHog page of the record](https://deployedbyai.com/l
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2026-12-18 | [PostHog MCP client capabilities](https://deployedbyai.com/log/ba4a3740dea3/posthog-mcp-client-capabilities/?k=repo) | MCP analytics events now record the capabilities a client declares for each request, in both the JavaScript and Python SDKs. | [PostHog, PostHog MCP client capabilities](https://posthog.com/changelog?id=3209) |
+| 2026-12-18 | [PostHog OpenTelemetry AI media](https://deployedbyai.com/log/b4b8487a1c2b/posthog-opentelemetry-ai-media/?k=repo) | PostHog's OpenTelemetry capture now includes media when full AI capture is enabled, and oversized spans are trimmed instead of failing the whole export request. | [PostHog, PostHog OpenTelemetry AI media](https://posthog.com/changelog?id=3210) |
 | 2026-12-10 | [PostHog Apple Foundation Models](https://deployedbyai.com/log/69b1a4cddb5e/posthog-apple-foundation-models/?k=repo) | The iOS SDK captures turns from Apple Foundation Models in AI observability, including token usage, latency, errors, and tool calls, via postHog: on LanguageModelSession creation. | [PostHog, PostHog Apple Foundation Models](https://posthog.com/changelog?id=3202) |
 | 2026-12-10 | [PostHog MCP input analytics](https://deployedbyai.com/log/8004d05a810a/posthog-mcp-input-analytics/?k=repo) | MCP analytics records the questions a tool asks and whether a user accepts, declines, or cancels, keeping typed responses and pre-filled values out of the event. | [PostHog, PostHog MCP input analytics](https://posthog.com/changelog?id=3198) |
 

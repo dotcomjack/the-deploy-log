@@ -1,6 +1,6 @@
 # Open WebUI in The Deploy Log
 
-16 rows in The Deploy Log are filed under Open WebUI. Every one carries a publisher's date, from September 21, 2026 to December 17, 2026.
+17 rows in The Deploy Log are filed under Open WebUI. Every one carries a publisher's date, from September 21, 2026 to December 18, 2026.
 
 The same rows are on [the Open WebUI page of the record](https://deployedbyai.com/log/company/d493030271cb/open-webui/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Open WebUI page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-18 | [Open WebUI v0.14.3](https://deployedbyai.com/log/c363bc02dd89/open-webui-v0-14-3/?k=repo) | Open WebUI v0.14.3 adds chat controls in the plus menu, faster large canvas edits, accessibility fixes, HTTP streaming fixes and security fixes. | [Open WebUI, Open WebUI v0.14.3](https://github.com/open-webui/open-webui/releases/tag/v0.14.3) |
 | 2026-12-17 | [Open WebUI v0.14.1](https://deployedbyai.com/log/b9bc3daf4c3a/open-webui-v0-14-1/?k=repo) | Open WebUI v0.14.1 adds saved artifacts, shared canvases, home widgets, audio and video input, selective image edits, image markup, and a sidebar Library. | [Open WebUI, Open WebUI v0.14.1](https://github.com/open-webui/open-webui/releases/tag/v0.14.1) |
 | 2026-12-17 | [Open WebUI v0.14.2](https://deployedbyai.com/log/51290cfb876e/open-webui-v0-14-2/?k=repo) | Open WebUI v0.14.2 speeds up folder and Notes loading, usage statistics, tool-call chats, skill loading and sidebar opening, with measured latency reductions. | [Open WebUI, Open WebUI v0.14.2](https://github.com/open-webui/open-webui/releases/tag/v0.14.2) |
 | 2026-12-07 | [Open WebUI v0.14.0](https://deployedbyai.com/log/1b5c7c0925ce/open-webui-v0-14-0/?k=repo) | Open WebUI v0.14.0 adds team sharing of folders, models and knowledge bases, scheduled automations that call a model only on change, and personal project memories. | [Open WebUI, Open WebUI v0.14.0](https://github.com/open-webui/open-webui/releases/tag/v0.14.0) |

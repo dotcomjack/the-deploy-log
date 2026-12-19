@@ -1,6 +1,6 @@
 # Ultralytics in The Deploy Log
 
-57 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 18, 2026.
+60 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 18, 2026.
 
 The same rows are on [the Ultralytics page of the record](https://deployedbyai.com/log/company/cc7ab7c8cefb/ultralytics/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Ultralytics page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-18 | [Ultralytics AXERA NPU export](https://deployedbyai.com/log/2549e34898aa/ultralytics-axera-npu-export/?k=repo) | Ultralytics 8.4.247 adds export to compiled .axmodel with Pulsar2 and inference on AXERA NPUs, INT8 for AX650 and BF16 on AX8860. | [Ultralytics, Ultralytics AXERA NPU export](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.247) |
+| 2026-12-18 | [Ultralytics Core AI INT8 export](https://deployedbyai.com/log/cc0fdf7d594e/ultralytics-core-ai-int8-export/?k=repo) | Ultralytics 8.4.249 adds calibrated INT8 (quantize=8) and weight-only W8A16 export for Apple Core AI, reported up to about 2x faster than FP16 on M5 Pro. | [Ultralytics, Ultralytics Core AI INT8 export](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.249) |
+| 2026-12-18 | [Ultralytics YOLO-OCR 8.4.248](https://deployedbyai.com/log/82d106e824af/ultralytics-yolo-ocr-8-4-248/?k=repo) | YOLO-OCR in Ultralytics 8.4.248 adds OpenVINO CPU recognition, reusable OCR instances, per-image detector overrides and detector timing, cutting CPU time from 1,322 ms to 900 ms per image. | [Ultralytics, Ultralytics YOLO-OCR 8.4.248](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.248) |
 | 2026-12-18 | [Ultralytics YOLO-OCR defaults](https://deployedbyai.com/log/41ae5c7d2214/ultralytics-yolo-ocr-defaults/?k=repo) | Ultralytics 8.4.246 makes YOLO26m-Text at up to 1600 pixels with PP-OCRv6 medium the default OCR setup, cutting the detector download from 126 MB to about 47 MB. | [Ultralytics, Ultralytics YOLO-OCR defaults](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.246) |
 | 2026-12-17 | [Ultralytics 8.4.245](https://deployedbyai.com/log/a4bb922df855/ultralytics-8-4-245/?k=repo) | Ultralytics 8.4.245 centralizes GFLOPs profiling, skips quiet-mode model summaries, and fixes Intel GPU, OpenVINO, TensorRT and tracking issues. | [Ultralytics, Ultralytics 8.4.245](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.245) |
 | 2026-12-16 | [Ultralytics 8.4.241](https://deployedbyai.com/log/87b5532412ee/ultralytics-8-4-241/?k=repo) | Ultralytics 8.4.241 makes batched prediction and validation plotting more efficient, saves training and validation charts as SVG, and removes Polars from dependencies. | [Ultralytics, Ultralytics 8.4.241](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.241) |

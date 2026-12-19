@@ -1,6 +1,6 @@
 # GitHub in The Deploy Log
 
-168 rows in The Deploy Log are filed under GitHub. Every one carries a publisher's date, from September 17, 2026 to December 17, 2026.
+171 rows in The Deploy Log are filed under GitHub. Every one carries a publisher's date, from September 17, 2026 to December 18, 2026.
 
 The same rows are on [the GitHub page of the record](https://deployedbyai.com/log/company/057e2e5f0d0b/github/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the GitHub page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-18 | [Copilot CLI 1.0.129](https://deployedbyai.com/log/1383f9378cc0/copilot-cli-1-0-129/?k=repo) | Copilot CLI 1.0.129 adds saved folder access via /add-dir --save, project skills and MCP config loading, and MCP sandboxing with Computer Use disabled by default. | [GitHub, Copilot CLI 1.0.129](https://github.com/github/copilot-cli/releases/tag/v1.0.129) |
+| 2026-12-18 | [Gemini Helium in Copilot](https://deployedbyai.com/log/29e1cc931ca6/gemini-helium-in-copilot/?k=repo) | Gemini Helium is generally available in GitHub Copilot on Pro, Pro+, Max, Business and Enterprise plans with usage-based billing, across the app, CLI, VS Code and other IDEs. | [GitHub, Gemini Helium in Copilot](https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/) |
+| 2026-12-18 | [GitHub AI Scan cryptography alerts](https://deployedbyai.com/log/af2a47d78c63/github-ai-scan-cryptography-alerts/?k=repo) | AI Scan in GitHub code scanning now flags weak and classical cryptography uses, in public preview on GitHub.com and enabled by default for repositories using AI Scan. | [GitHub, GitHub AI Scan cryptography alerts](https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/) |
 | 2026-12-17 | [Copilot cloud dotfiles sync](https://deployedbyai.com/log/49f1f32a3189/copilot-cloud-dotfiles-sync/?k=repo) | Copilot in the cloud now syncs personal skills, custom agents and custom instructions from a dotfiles repository, available on github.com and GitHub Enterprise Cloud. | [GitHub, Copilot cloud dotfiles sync](https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/) |
 | 2026-12-17 | [GitHub MCP Server 2.4.1](https://deployedbyai.com/log/316e83c1d26a/github-mcp-server-2-4-1/?k=repo) | GitHub MCP Server 2.4.1 adds a pull request auto-merge tool, code quality findings, and Copilot task status tools. | [GitHub, GitHub MCP Server 2.4.1](https://github.com/github/github-mcp-server/releases/tag/v2.4.1) |
 | 2026-12-17 | [GitHub MCP code quality tool](https://deployedbyai.com/log/3c3015a89223/github-mcp-code-quality-tool/?k=repo) | The GitHub MCP server adds a list\_code\_quality\_findings tool so agents can list, sort and page through a repository's open or dismissed code quality findings. | [GitHub, GitHub MCP code quality tool](https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/) |

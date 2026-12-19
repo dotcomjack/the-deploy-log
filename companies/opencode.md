@@ -1,6 +1,6 @@
 # OpenCode in The Deploy Log
 
-14 rows in The Deploy Log are filed under OpenCode. Every one carries a publisher's date, from November 17, 2026 to December 17, 2026.
+15 rows in The Deploy Log are filed under OpenCode. Every one carries a publisher's date, from November 17, 2026 to December 18, 2026.
 
 The same rows are on [the OpenCode page of the record](https://deployedbyai.com/log/company/61be19f0a9f0/opencode/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the OpenCode page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-18 | [OpenCode v2.6.4](https://deployedbyai.com/log/0208cac877b6/opencode-v2-6-4/?k=repo) | OpenCode v2.6.4 restores the sessions sidebar, adds Safari, Firefox and Chrome/Edge support on Web, unifies the model picker, and expands the GUI plugin SDK. | [OpenCode, OpenCode v2.6.4](https://github.com/anomalyco/opencode/releases/tag/v2.6.4) |
 | 2026-12-17 | [OpenCode v2.6.0](https://deployedbyai.com/log/149b9f83c443/opencode-v2-6-0/?k=repo) | OpenCode v2.6.0 replaces Electron with Rust on Rune, adds GUI plugins, automations workbench, auto-compaction at 367k tokens for 1M-context Claude models, and subagent nesting to 2. | [OpenCode, OpenCode v2.6.0](https://github.com/anomalyco/opencode/releases/tag/v2.6.0) |
 | 2026-12-17 | [OpenCode v2.6.1](https://deployedbyai.com/log/25466e7569d5/opencode-v2-6-1/?k=repo) | OpenCode v2.6.1 fixes Web UI, WSL and Linux startup, browser cookies, dictation and input bugs, and splits settings and MCP overlays into on-demand Wasm chunks. | [OpenCode, OpenCode v2.6.1](https://github.com/anomalyco/opencode/releases/tag/v2.6.1) |
 | 2026-12-17 | [OpenCode v2.6.3](https://deployedbyai.com/log/71fefeadf059/opencode-v2-6-3/?k=repo) | OpenCode v2.6.3 restores Home in the Desktop sidebar and titlebar, re-enables experimental MCP Apps, and fixes Web UI auth, Wayland, and macOS theme issues. | [OpenCode, OpenCode v2.6.3](https://github.com/anomalyco/opencode/releases/tag/v2.6.3) |

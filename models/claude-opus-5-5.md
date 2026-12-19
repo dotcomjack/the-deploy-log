@@ -1,6 +1,6 @@
 # Claude Opus 5.5
 
-9 rows in The Deploy Log from 6 companies name Claude Opus 5.5. Every one carries a publisher's date, from September 22, 2026 to December 17, 2026.
+10 rows in The Deploy Log from 6 companies name Claude Opus 5.5. Every one carries a publisher's date, from September 22, 2026 to December 18, 2026.
 
 The same rows are on [the Claude Opus 5.5 page of the record](https://deployedbyai.com/log/model/2ad9765b2b79/claude-opus-5-5/?k=repo).
 
@@ -10,7 +10,7 @@ A company is listed when one of its rows names the model, and each row says what
 
 | Company | First listed | Rows |
 |---|---|---:|
-| [Amazon Web Services](../companies/amazon-web-services.md) | 2026-09-22 | 3 |
+| [Amazon Web Services](../companies/amazon-web-services.md) | 2026-09-22 | 4 |
 | [Anthropic](../companies/anthropic.md) | 2026-09-22 | 1 |
 | [GitHub](../companies/github.md) | 2026-09-22 | 1 |
 | [Vercel](../companies/vercel.md) | 2026-09-22 | 1 |
@@ -21,6 +21,7 @@ A company is listed when one of its rows names the model, and each row says what
 
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
+| 2026-12-18 | [Amazon Web Services](../companies/amazon-web-services.md) | [Bedrock Claude Opus 5.5 Seoul](https://deployedbyai.com/log/01addbe3228c/bedrock-claude-opus-5-5-seoul/?k=repo) | Amazon Bedrock adds in-region inference support for Claude Opus 5.5 in the Asia Pacific (Seoul) Region, keeping inference and data within South Korea. | [Amazon Web Services, Bedrock Claude Opus 5.5 Seoul](https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/) |
 | 2026-12-17 | [Google Cloud](../companies/google-cloud.md) | [Claude Opus 5.5 in AlphaEvolve](https://deployedbyai.com/log/6ae3606dd9fb/claude-opus-5-5-in-alphaevolve/?k=repo) | Anthropic Claude Opus 5.5 and Claude Sonnet 5.5 are available in AlphaEvolve in alpha. | [Google Cloud, Claude Opus 5.5 in AlphaEvolve](https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_17_2026) |
 
 ## October 2026

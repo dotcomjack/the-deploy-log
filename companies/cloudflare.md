@@ -1,6 +1,6 @@
 # Cloudflare in The Deploy Log
 
-125 rows in The Deploy Log are filed under Cloudflare. Every one carries a publisher's date, from August 13, 2026 to December 17, 2026.
+128 rows in The Deploy Log are filed under Cloudflare. Every one carries a publisher's date, from August 13, 2026 to December 18, 2026.
 
 The same rows are on [the Cloudflare page of the record](https://deployedbyai.com/log/company/a248aed96312/cloudflare/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Cloudflare page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-18 | [AI Gateway scoped tokens](https://deployedbyai.com/log/062f455877a1/ai-gateway-scoped-tokens/?k=repo) | AI Gateway API tokens can now be scoped to specific gateways via three new permissions: Individual AI Gateway Run, Read, and Write. | [Cloudflare, AI Gateway scoped tokens](https://developers.cloudflare.com/changelog/post/2026-12-18-gateway-scoped-tokens/) |
+| 2026-12-18 | [MCP server portal EMA](https://deployedbyai.com/log/e1657e94083a/mcp-server-portal-ema/?k=repo) | Cloudflare Access MCP server portals now support Enterprise-Managed Authorization for compatible upstream MCP servers, with Okta Cross App Access through the Okta OIDC integration. | [Cloudflare, MCP server portal EMA](https://developers.cloudflare.com/changelog/post/2026-12-18-mcp-portals-ema/) |
+| 2026-12-18 | [MCP server portals Events](https://deployedbyai.com/log/5e30528045d0/mcp-server-portals-events/?k=repo) | MCP server portals now support push delivery through the MCP Events extension, with clients discovering event types via events/list and subscribing via events/stream. | [Cloudflare, MCP server portals Events](https://developers.cloudflare.com/changelog/post/2026-12-18-mcp-portals-events/) |
 | 2026-12-17 | [@cloudflare/codemode 0.5.10](https://deployedbyai.com/log/a3a61de30c80/cloudflare-codemode-0-5-10/?k=repo) | Patch release of @cloudflare/codemode fixing DynamicWorkerExecutor failing on the first call to a provider named result. | [Cloudflare, @cloudflare/codemode 0.5.10](https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fcodemode%400.5.10) |
 | 2026-12-17 | [Cloudflare agents 0.37.1](https://deployedbyai.com/log/80e2d9c7f8da/cloudflare-agents-0-37-1/?k=repo) | Patch release of the agents SDK making Think turns traced with tracing one invoke\_agent span in one trace across recovery attempts and retries. | [Cloudflare, Cloudflare agents 0.37.1](https://github.com/cloudflare/agents/releases/tag/agents%400.37.1) |
 | 2026-12-16 | [Workers federated credential bindings](https://deployedbyai.com/log/1ea81e9e90fe/workers-federated-credential-bindings/?k=repo) | Federated credential bindings are in beta for Cloudflare Workers, authenticating outbound requests to AWS, Google Cloud, Anthropic and OpenAI without storing long-lived API keys. | [Cloudflare, Workers federated credential bindings](https://developers.cloudflare.com/changelog/post/2026-12-16-federated-credential-bindings/) |

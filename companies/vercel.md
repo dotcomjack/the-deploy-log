@@ -1,6 +1,6 @@
 # Vercel in The Deploy Log
 
-389 rows in The Deploy Log are filed under Vercel. 388 carry a publisher's date, from September 15, 2025 to December 17, 2026, and 1 is placed by its edition.
+393 rows in The Deploy Log are filed under Vercel. 392 carry a publisher's date, from September 15, 2025 to December 18, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Vercel page of the record](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/?k=repo).
 
@@ -8,6 +8,10 @@ The same rows are on [the Vercel page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-18 | [Gemini Helium on AI Gateway](https://deployedbyai.com/log/d524c71c9329/gemini-helium-on-ai-gateway/?k=repo) | Gemini Helium (google/gemini-helium) is now available on AI Gateway with a 1M-token context window, multimodal input and minimal thinking levels. | [Vercel, Gemini Helium on AI Gateway](https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway) |
+| 2026-12-18 | [Seedance 2.6 on AI Gateway](https://deployedbyai.com/log/ca9c3b8d3ec5/seedance-2-6-on-ai-gateway/?k=repo) | ByteDance's Seedance 2.6 video model is available on AI Gateway as bytedance/seedance-2.6, producing 4 to 30 second clips at 24 fps in 720p, 1080p or 4K. | [Vercel, Seedance 2.6 on AI Gateway](https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway) |
+| 2026-12-18 | [Vercel Holiday Bundle](https://deployedbyai.com/log/99056ed31a88/vercel-holiday-bundle/?k=repo) | Eligible teams get their first month of Vercel Pro and Token Pass for <span>$</span>10, including up to <span>$</span>100 in tokens, <span>$</span>20 infrastructure credit and a free domain. | [Vercel, Vercel Holiday Bundle](https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass) |
+| 2026-12-18 | [Vercel Token Pass tiers](https://deployedbyai.com/log/191b6e03821a/vercel-token-pass-tiers/?k=repo) | Token Pass now offers a <span>$</span>5/month tier with up to <span>$</span>100 in monthly model usage capped at 20% per five-hour window, and a <span>$</span>20/month Plus tier with up to <span>$</span>200 and no cap. | [Vercel, Vercel Token Pass tiers](https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens) |
 | 2026-12-17 | [AI Gateway Audited ZDR](https://deployedbyai.com/log/85e3aceccc2d/ai-gateway-audited-zdr/?k=repo) | Vercel AI Gateway adds an Audited ZDR tier with Standard and Strict modes routing only to providers with published independent zero data retention audits; Baseten and Modal are first. | [Vercel, AI Gateway Audited ZDR](https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway) |
 | 2026-12-17 | [Mistral 5 Flash and Nano](https://deployedbyai.com/log/bedd1b6bdbf5/mistral-5-flash-and-nano/?k=repo) | Mistral 5 Flash and Mistral 5 Nano, mixture-of-experts reasoning models with a 1M-token context window, are available on AI Gateway in preview. | [Vercel, Mistral 5 Flash and Nano](https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway) |
 | 2026-12-17 | [Muse Realtime Voice 1.0](https://deployedbyai.com/log/13ebb27ce72e/muse-realtime-voice-1-0/?k=repo) | Meta's Muse Realtime Voice 1.0 speech-to-speech model is available on AI Gateway with 200+ voices, 11 verified languages, and per-second session billing. | [Vercel, Muse Realtime Voice 1.0](https://vercel.com/changelog/muse-realtime-voice-1-0-now-available-on-ai-gateway) |

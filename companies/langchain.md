@@ -1,6 +1,6 @@
 # LangChain in The Deploy Log
 
-209 rows in The Deploy Log are filed under LangChain. Every one carries a publisher's date, from September 18, 2026 to December 17, 2026.
+213 rows in The Deploy Log are filed under LangChain. Every one carries a publisher's date, from September 18, 2026 to December 18, 2026.
 
 The same rows are on [the LangChain page of the record](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo).
 
@@ -8,6 +8,10 @@ The same rows are on [the LangChain page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-18 | [LangSmith Connections](https://deployedbyai.com/log/6c6a203311fe/langsmith-connections/?k=repo) | Connections stores named credentials in the LangSmith workspace, with agent-owned or per-caller identity, available in Managed Agents v0.7.0+. | [LangChain, LangSmith Connections](https://www.langchain.com/blog/connections-managed-credentials-and-per-caller-identity-for-managed-deep-agents) |
+| 2026-12-18 | [langchain-fireworks 1.8.2](https://deployedbyai.com/log/25a7b9d33c24/langchain-fireworks-1-8-2/?k=repo) | langchain-fireworks 1.8.2, a patch release that sends LangSmith gateway identity headers and refreshes model profile data. | [LangChain, langchain-fireworks 1.8.2](https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.2) |
+| 2026-12-18 | [langgraph 1.3.5](https://deployedbyai.com/log/fe75432f2424/langgraph-1-3-5/?k=repo) | langgraph 1.3.5 is released, with prebuilt 1.2.0 and langgraph 1.3.5 changes since 1.3.4. | [LangChain, langgraph 1.3.5](https://github.com/langchain-ai/langgraph/releases/tag/1.3.5) |
+| 2026-12-18 | [langgraph-prebuilt 1.2.0](https://deployedbyai.com/log/1e7697261017/langgraph-prebuilt-1-2-0/?k=repo) | langgraph-prebuilt 1.2.0 names the tool call in the config ToolNode runs a tool with, and drops Python 3.10 support. | [LangChain, langgraph-prebuilt 1.2.0](https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0) |
 | 2026-12-17 | [deepagents-code 0.2.27](https://deployedbyai.com/log/9608d02cf6ee/deepagents-code-0-2-27/?k=repo) | deepagents-code 0.2.27 fixes thread agent lookup, thread-switch flicker and SQLite LIKE escaping, and bumps deepagents to 0.7.53 and langchain to 1.7.0. | [LangChain, deepagents-code 0.2.27](https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.27) |
 | 2026-12-17 | [langchain-openai 1.8.11](https://deployedbyai.com/log/250fd7145571/langchain-openai-1-8-11/?k=repo) | langchain-openai 1.8.11 adds streaming of Responses API custom tool call input deltas and support for persistent reasoning output items. | [LangChain, langchain-openai 1.8.11](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11) |
 | 2026-12-17 | [langchain-quickjs 0.4.3](https://deployedbyai.com/log/26a8ec5cd694/langchain-quickjs-0-4-3/?k=repo) | Patch release of langchain-quickjs clarifying eval errors when code is cut off, and raising minimums for deepagents, langchain, langchain-core and langgraph. | [LangChain, langchain-quickjs 0.4.3](https://github.com/langchain-ai/deepagents/releases/tag/langchain-quickjs%3D%3D0.4.3) |

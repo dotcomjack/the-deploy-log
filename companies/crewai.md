@@ -1,6 +1,6 @@
 # CrewAI in The Deploy Log
 
-21 rows in The Deploy Log are filed under CrewAI. Every one carries a publisher's date, from September 28, 2026 to December 11, 2026.
+23 rows in The Deploy Log are filed under CrewAI. Every one carries a publisher's date, from September 28, 2026 to December 18, 2026.
 
 The same rows are on [the CrewAI page of the record](https://deployedbyai.com/log/company/ba61ca23a00b/crewai/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the CrewAI page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-18 | [CrewAI 1.15.53](https://deployedbyai.com/log/18ef32d82870/crewai-1-15-53/?k=repo) | CrewAI 1.15.53 adds optional openpyxl and pdfplumber support, moves instructor into the litellm extra, and resumes conversational checkpoints as conversations. | [CrewAI, CrewAI 1.15.53](https://github.com/crewAIInc/crewAI/releases/tag/1.15.53) |
+| 2026-12-18 | [CrewAI 1.15.54](https://deployedbyai.com/log/228e16638f92/crewai-1-15-54/?k=repo) | CrewAI 1.15.54 fixes the import of crewai and crewai-tools on a default install and updates the snapshot and changelog. | [CrewAI, CrewAI 1.15.54](https://github.com/crewAIInc/crewAI/releases/tag/1.15.54) |
 | 2026-12-11 | [CrewAI 1.15.52](https://deployedbyai.com/log/71bff6d81f02/crewai-1-15-52/?k=repo) | CrewAI 1.15.52 adds native async execution to JevDecisionTool, a decision predicate guardrail, hosted tool search on Responses, and read-only inspection of persisted flow states. | [CrewAI, CrewAI 1.15.52](https://github.com/crewAIInc/crewAI/releases/tag/1.15.52) |
 | 2026-12-08 | [CrewAI 1.15.51](https://deployedbyai.com/log/a7bb9fac39aa/crewai-1-15-51/?k=repo) | CrewAI 1.15.51 adds paginated read-only SQLite state history and fixes provider-qualified catalog windows, arxiv and Serply result separation, and non-UTF-8 eval and user data handling. | [CrewAI, CrewAI 1.15.51](https://github.com/crewAIInc/crewAI/releases/tag/1.15.51) |
 | 2026-12-04 | [CrewAI 1.15.50](https://deployedbyai.com/log/084dc74730fd/crewai-1-15-50/?k=repo) | CrewAI 1.15.50 adds an approval stand-in to specify the reason for a resumed call, plus schema and arxiv ID fixes and a transformers &gt;=5.17.0 requirement. | [CrewAI, CrewAI 1.15.50](https://github.com/crewAIInc/crewAI/releases/tag/1.15.50) |

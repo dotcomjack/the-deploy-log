@@ -1,6 +1,6 @@
 # Mistral in The Deploy Log
 
-51 rows in The Deploy Log are filed under Mistral. 50 carry a publisher's date, from October 24, 2025 to December 18, 2026, and 1 is placed by its edition.
+53 rows in The Deploy Log are filed under Mistral. 52 carry a publisher's date, from October 24, 2025 to December 18, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Mistral page of the record](https://deployedbyai.com/log/company/72d07fed89b4/mistral/?k=repo).
 
@@ -9,6 +9,8 @@ The same rows are on [the Mistral page of the record](https://deployedbyai.com/l
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2026-12-18 | [Mistral Vibe v3.2.5](https://deployedbyai.com/log/5f61c2b263f6/mistral-vibe-v3-2-5/?k=repo) | Vibe v3.2.5 adds bash command output expansion, Vim visual modes, /btw side questions, /usage, /org switching, and a USD cost budget for /goal. | [Mistral, Mistral Vibe v3.2.5](https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.5) |
+| 2026-12-18 | [Mistral Vibe v3.2.6](https://deployedbyai.com/log/101f5dbb7188/mistral-vibe-v3-2-6/?k=repo) | Mistral Vibe v3.2.6 adds a /scratchpad panel to browse agent notes without a model call, Vim text objects, and one-at-a-time queued prompts. | [Mistral, Mistral Vibe v3.2.6](https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.6) |
+| 2026-12-18 | [mistral-vibe v3.2.7](https://deployedbyai.com/log/eccaeeeecc95/mistral-vibe-v3-2-7/?k=repo) | mistral-vibe 3.2.7 adds subagent stop keys, MCP sign-in list scrolling, Vim d/c/y motions with counts, and fixes MCP server working directories. | [Mistral, mistral-vibe v3.2.7](https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.7) |
 | 2026-12-16 | [mistralai Python SDK v3.10.0](https://deployedbyai.com/log/bf9157b3c69f/mistralai-python-sdk-v3-10-0/?k=repo) | mistralai Python SDK v3.10.0 adds fast and priority chat request enums, an embedding field on models list and retrieve, and new observability response fields. | [Mistral, mistralai Python SDK v3.10.0](https://github.com/mistralai/client-python/releases/tag/v3.10.0) |
 | 2026-12-16 | [mistralai Python SDK v3.11.0](https://deployedbyai.com/log/9c48e47d20d9/mistralai-python-sdk-v3-11-0/?k=repo) | mistralai Python SDK v3.11.0 adds sdk.watermarking.detect() and detect\_multipart(), a watermarking request field on chat and speech, and makes Mistral.watermarking required. | [Mistral, mistralai Python SDK v3.11.0](https://github.com/mistralai/client-python/releases/tag/v3.11.0) |
 | 2026-12-16 | [mistralai Python SDK v3.12.0](https://deployedbyai.com/log/3a6efa5a28c2/mistralai-python-sdk-v3-12-0/?k=repo) | mistralai Python SDK v3.12.0 deprecates backend\_spec and runtime\_principal\_type fields and removes 97 beta observability comparison types. | [Mistral, mistralai Python SDK v3.12.0](https://github.com/mistralai/client-python/releases/tag/v3.12.0) |

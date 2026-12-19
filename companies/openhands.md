@@ -1,6 +1,6 @@
 # OpenHands in The Deploy Log
 
-28 rows in The Deploy Log are filed under OpenHands. Every one carries a publisher's date, from September 25, 2026 to December 17, 2026.
+30 rows in The Deploy Log are filed under OpenHands. Every one carries a publisher's date, from September 25, 2026 to December 18, 2026.
 
 The same rows are on [the OpenHands page of the record](https://deployedbyai.com/log/company/3073c3e8ba0d/openhands/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the OpenHands page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-18 | [OpenHands](https://deployedbyai.com/log/5e9e04bebea0/openhands/?k=repo) | v1.57.0 adds a factories Overview page with run totals and a merged PRs metric card, and bumps agent-server to 1.73.1, automation to 2.1.0 and extensions to 0.46.0. | [OpenHands, OpenHands](https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0) |
+| 2026-12-18 | [OpenHands v1.56.0](https://deployedbyai.com/log/413954b297f6/openhands-v1-56-0/?k=repo) | OpenHands v1.56.0 adds tag editing for Cloud conversations and per-run budgets to prompt automations in Canvas. | [OpenHands, OpenHands v1.56.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.56.0) |
 | 2026-12-17 | [OpenHands v1.55.0](https://deployedbyai.com/log/e3f45fc057a4/openhands-v1-55-0/?k=repo) | OpenHands 1.55.0 adds DigitalOcean session control, org conversation sharing, a combined agent and model picker, and automation template setup. | [OpenHands, OpenHands v1.55.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.55.0) |
 | 2026-12-12 | [OpenHands v1.54.0](https://deployedbyai.com/log/ddf906f06b31/openhands-v1-54-0/?k=repo) | OpenHands 1.54.0 adds a default conversation budget on a new Conversation limits page, surfaces all SDK ACP providers, and uses self-hosted GitLab hosts for merge requests and links. | [OpenHands, OpenHands v1.54.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0) |
 | 2026-12-10 | [OpenHands v1.52.0](https://deployedbyai.com/log/d4badf01781e/openhands-v1-52-0/?k=repo) | OpenHands 1.52.0 adds a default LLM chooser for agent profiles, a consolidated Agents settings page, sidebar project listing, and browsing of the whole extensions catalog in one Marketplace. | [OpenHands, OpenHands v1.52.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.52.0) |
