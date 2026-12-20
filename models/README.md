@@ -1,6 +1,6 @@
 # The Deploy Log, model by model
 
-Of the 138 models the record's rows name, 75 have a page there, and each is listed here, by companies, then by rows, then by name. The rows of the others are in `data.csv`.
+Of the 138 models the record's rows name, 76 have a page there, and each is listed here, by companies, then by rows, then by name. The rows of the others are in `data.csv`.
 
 The record lists its model pages on [its model index](https://deployedbyai.com/log/model/?k=repo).
 
@@ -76,6 +76,7 @@ The record lists its model pages on [its model index](https://deployedbyai.com/l
 | [MiniMax M4](minimax-m4.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/898084cf1176/minimax-m4/?k=repo) |
 | [Muse Ember](muse-ember.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/5445ce070625/muse-ember/?k=repo) |
 | [Muse Ember 1.1](muse-ember-1-1.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/24cc150e1751/muse-ember-1-1/?k=repo) |
+| [Muse Glimmer 1.5](muse-glimmer-1-5.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/08e58c014114/muse-glimmer-1-5/?k=repo) |
 | [Muse Wonder](muse-wonder.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/8bcaef523a9b/muse-wonder/?k=repo) |
 | [Nano Banana Pro](nano-banana-pro.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/1ad163ea6107/nano-banana-pro/?k=repo) |
 | [Nemotron 3 Diarization](nemotron-3-diarization.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/43b3614d5817/nemotron-3-diarization/?k=repo) |

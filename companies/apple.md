@@ -1,6 +1,6 @@
 # Apple in The Deploy Log
 
-17 rows in The Deploy Log are filed under Apple. Every one carries a publisher's date, from July 23, 2026 to December 14, 2026.
+18 rows in The Deploy Log are filed under Apple. Every one carries a publisher's date, from July 23, 2026 to December 15, 2026.
 
 The same rows are on [the Apple page of the record](https://deployedbyai.com/log/company/ecedc9023fa1/apple/?k=repo).
 
@@ -8,8 +8,9 @@ The same rows are on [the Apple page of the record](https://deployedbyai.com/log
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-15 | [Mac mini Houston assembly](https://deployedbyai.com/log/d605911621cf/mac-mini-houston-assembly/?k=repo) | Apple began shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week, part of a <span>$</span>600 billion U.S. commitment and more than <span>$</span>60 billion planned for Texas between 2025 and 2028. | [Apple, Apple begins Mac mini final assembly in Houston](https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/) |
 | 2026-12-14 | [FLiTo](https://deployedbyai.com/log/7916db44a6fa/flito/?k=repo) | Apple released FLiTo one-step image-to-3D checkpoints on Hugging Face, generating 3D Gaussians in 0.2 s on B200 and 3.2 s on M5 Max. | [Apple, FLiTo](https://huggingface.co/apple/FLiTo) |
-| 2026-12-14 | [Siri AI in 27.3](https://deployedbyai.com/log/2c8a55d09d23/siri-ai-in-27-3/?k=repo) | The 27.3 software updates ship Siri AI with complex task handling across Apple apps and support for four new languages: Chinese (Traditional), Norwegian, Turkish and Vietnamese. | [Apple, Siri AI in 27.3](https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/) |
+| 2026-12-14 | [Siri AI 27.3](https://deployedbyai.com/log/2c8a55d09d23/siri-ai-27-3/?k=repo) | The 27.3 software updates add Siri AI support for four new languages across iPhone, iPad, Mac, Apple Watch and Apple Vision Pro, and more than 500,000 apps and games are optimized for iPhone Duo. | [Apple, Apple expands Siri AI to make it even more helpful, redesigns the Health app, brings new features to Safari, and more with the 27.3 software updates](https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/) |
 
 ## November 2026
 

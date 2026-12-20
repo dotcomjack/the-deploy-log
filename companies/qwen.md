@@ -1,6 +1,6 @@
 # Qwen in The Deploy Log
 
-84 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 17, 2026.
+87 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 19, 2026.
 
 The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/company/abb905e81511/qwen/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-19 | [Qwen Code Desktop](https://deployedbyai.com/log/b7f4147c0cc8/qwen-code-desktop/?k=repo) | Qwen Code Desktop v0.30.8 with managed-agent changes including a Spring Boot starter, embedded external Runtime and Workspace execution, and session fixes. | [Qwen, Qwen Code Desktop](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.8) |
+| 2026-12-19 | [Qwen Code TypeScript SDK](https://deployedbyai.com/log/84c01ce295af/qwen-code-typescript-sdk/?k=repo) | SDK TypeScript release v0.1.58, bundling CLI version 0.30.8 built from the same branch as the SDK. | [Qwen, Qwen Code TypeScript SDK](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.58) |
+| 2026-12-19 | [qwen-code v0.30.8](https://deployedbyai.com/log/3358b6d5fa69/qwen-code-v0-30-8/?k=repo) | qwen-code v0.30.8 adds a Spring Boot starter for embedded Managed Agent, external Runtime and Workspace execution, and a session-scoped deliverable artifact model. | [Qwen, qwen-code v0.30.8](https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8) |
 | 2026-12-17 | [Qwen Code TypeScript SDK 0.1.57](https://deployedbyai.com/log/db4aa4300a44/qwen-code-typescript-sdk-0-1-57/?k=repo) | Qwen Code TypeScript SDK v0.1.57 bundles CLI version 0.30.6, built from source on the same branch as the SDK. | [Qwen, Qwen Code TypeScript SDK 0.1.57](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.57) |
 | 2026-12-17 | [qwen-code v0.30.6](https://deployedbyai.com/log/198711d06140/qwen-code-v0-30-6/?k=repo) | qwen-code v0.30.6 adds web-shell context-usage popover, sub-session grouping, daemon status usage charts, and an auto-compaction threshold setting. | [Qwen, qwen-code v0.30.6](https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6) |
 | 2026-12-16 | [Qwen Code TypeScript SDK v0.1.56](https://deployedbyai.com/log/4f4292108957/qwen-code-typescript-sdk-v0-1-56/?k=repo) | TypeScript SDK v0.1.56 bundles Qwen Code CLI version 0.30.5, built from the same branch as the SDK. | [Qwen, Qwen Code TypeScript SDK v0.1.56](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.56) |

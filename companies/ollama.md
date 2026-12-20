@@ -1,6 +1,6 @@
 # Ollama in The Deploy Log
 
-19 rows in The Deploy Log are filed under Ollama. 15 carry a publisher's date, from September 1, 2026 to December 11, 2026, and 4 are placed by their edition.
+22 rows in The Deploy Log are filed under Ollama. 18 carry a publisher's date, from September 1, 2026 to December 19, 2026, and 4 are placed by their edition.
 
 The same rows are on [the Ollama page of the record](https://deployedbyai.com/log/company/f5b7c084312d/ollama/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Ollama page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-19 | [Ollama v0.40.25](https://deployedbyai.com/log/eb23d1fff923/ollama-v0-40-25/?k=repo) | Ollama v0.40.25 adds muse-glimmer-1.5, mlxrunner NemoChonk (Mistral 5) quantized trunk import, and a llama.cpp bump to b13494. | [Ollama, Ollama v0.40.25](https://github.com/ollama/ollama/releases/tag/v0.40.25) |
+| 2026-12-18 | [MolmoWeb2 in Ollama](https://deployedbyai.com/log/e3a92fc431fc/molmoweb2-in-ollama/?k=repo) | Ai2's MolmoWeb2 browser agents in 2B, 4B, 9B and 27B sizes now run locally in Ollama through Ai2's Chrome extension. | [Ollama, v0.40.24](https://github.com/ollama/ollama/releases/tag/v0.40.24) |
+| 2026-12-16 | [Nemotron 3.5 Decision 8B](https://deployedbyai.com/log/3af4d7ef0c81/nemotron-3-5-decision-8b/?k=repo) | NVIDIA's nemotron-3.5-decision, its first open decision model, is a 7.2 GB download in Ollama, alongside clef-2 at 35 GB and d3.1-nano at 2.6 GB. | [Ollama, v0.40.23](https://github.com/ollama/ollama/releases/tag/v0.40.23) |
 | 2026-12-11 | [Ollama v0.40.22](https://deployedbyai.com/log/3427a7a77ff9/ollama-v0-40-22/?k=repo) | Ollama v0.40.22 adds local support for DeepSeek V4.1 Flash on Apple hardware, a multimodal MoE model with a one-million-token context requiring at least 300 GB VRAM, plus MLX conversation paging. | [Ollama, Ollama v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22) |
 
 ## November 2026

@@ -1,6 +1,6 @@
 # Pydantic in The Deploy Log
 
-33 rows in The Deploy Log are filed under Pydantic. Every one carries a publisher's date, from September 25, 2026 to December 16, 2026.
+34 rows in The Deploy Log are filed under Pydantic. Every one carries a publisher's date, from September 25, 2026 to December 19, 2026.
 
 The same rows are on [the Pydantic page of the record](https://deployedbyai.com/log/company/49425b50f21d/pydantic/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Pydantic page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-19 | [pydantic-ai v2.83.0](https://deployedbyai.com/log/daa9a2d38177/pydantic-ai-v2-83-0/?k=repo) | pydantic-ai v2.83.0 adds guardrail and tool decision spans, durable AskUser waits, Workspace.read\_file, capability hooks, and Agent37Sandbox for persistent workspaces. | [Pydantic, pydantic-ai v2.83.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.83.0) |
 | 2026-12-16 | [Pydantic AI v2.82.0](https://deployedbyai.com/log/3099281296c7/pydantic-ai-v2-82-0/?k=repo) | Pydantic AI v2.82.0 adds OpenAI gpt-6.3-astra model support, a user\_id run argument, DynamicCapability(per\_run\_step=True), and a public DurableEngineSuite for third-party durable engines. | [Pydantic, Pydantic AI v2.82.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.82.0) |
 | 2026-12-11 | [Pydantic AI v2.81.0](https://deployedbyai.com/log/a4f53cee94d2/pydantic-ai-v2-81-0/?k=repo) | Pydantic AI v2.81.0 adds a BedrockAgentCoreSandbox workspace, compact transcript mode, SqliteIndexedHistorySource, and configurable Pax composer keys. | [Pydantic, Pydantic AI v2.81.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.81.0) |
 | 2026-12-08 | [Pydantic AI v2.80.0](https://deployedbyai.com/log/5ebfd6bd2eca/pydantic-ai-v2-80-0/?k=repo) | Pydantic AI v2.80.0 adds OpenRouter decision models, gemini-4-live support in GoogleRealtimeModel, a process\_history capability hook, ModelFallback(passes=N), and Pax UI tool-call display. | [Pydantic, Pydantic AI v2.80.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0) |

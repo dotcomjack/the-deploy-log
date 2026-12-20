@@ -1,6 +1,6 @@
 # Google Workspace in The Deploy Log
 
-75 rows in The Deploy Log are filed under Google Workspace. 57 carry a publisher's date, from August 28, 2026 to December 18, 2026, and 18 are placed by their edition.
+76 rows in The Deploy Log are filed under Google Workspace. 57 carry a publisher's date, from August 28, 2026 to December 18, 2026, and 19 are placed by their edition.
 
 The same rows are on [the Google Workspace page of the record](https://deployedbyai.com/log/company/d690a81815c8/google-workspace/?k=repo).
 
@@ -88,10 +88,11 @@ The same rows are on [the Google Workspace page of the record](https://deployedb
 
 ## Placed by their edition
 
-18 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
+19 rows carry no publisher's date in the record and are listed by the date of the edition that carried them, which is not the day they shipped.
 
 | Edition | Row | What shipped | Source |
 |---|---|---|---|
+| Edition 65, 2026-12-19 | [Gemini Helium in Workspace](https://deployedbyai.com/log/fe95106f6590/gemini-helium-in-workspace/?k=repo) | Gemini Helium arrives in the Gemini app and select features in Google Docs, Sheets, Slides and Apps Script, with the Gemini app available now and Workspace features rolling out from December 18, 2026. | [Google Workspace, Introducing Gemini Helium in Google Workspace](https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html) |
 | Edition 64, 2026-12-12 | [Gemini plugins](https://deployedbyai.com/log/c3532fd40096/gemini-plugins/?k=repo) | Three Gemini app plugins, Productivity suite, Travel planning and booking, and Business, are available now to users 18 and older across Workspace customers and personal accounts. | [Google Workspace, Get more out of the Gemini app with new plugins](https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html) |
 | Edition 64, 2026-12-12 | [Google Pics](https://deployedbyai.com/log/e56da1962a0a/google-pics/?k=repo) | Google Pics upgrades to Nano Banana 3 with layer editing, one-click background removal and an inspiration gallery, rolling out to Rapid Release domains in 1 to 3 days from December 8, 2026. | [Google Workspace, Google Pics upgrades to Nano Banana 3 with layer editing, one-click image tools, and visual inspiration](https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html) |
 | Edition 63, 2026-12-05 | [Meet speech translation](https://deployedbyai.com/log/8b6adc67ff2a/meet-speech-translation/?k=repo) | Google Meet speech translation moves to Gemini 4 Live Translate, cutting the wait before translated speech begins from over three seconds to under two seconds across 63 languages. | [Google Workspace, Faster, more accurate real-time speech translation in Google Meet with Gemini 4 Live Translate](https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html) |
