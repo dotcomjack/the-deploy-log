@@ -1,6 +1,6 @@
 # AG-UI in The Deploy Log
 
-8 rows in The Deploy Log are filed under AG-UI. Every one carries a publisher's date, from November 21, 2026 to December 18, 2026.
+9 rows in The Deploy Log are filed under AG-UI. Every one carries a publisher's date, from November 21, 2026 to December 20, 2026.
 
 The same rows are on [the AG-UI page of the record](https://deployedbyai.com/log/company/fe8541e540cc/ag-ui/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the AG-UI page of the record](https://deployedbyai.com/log
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-20 | [AG-UI release 2026-12-20](https://deployedbyai.com/log/d167629b06fd/ag-ui-release-2026-12-20/?k=repo) | Published @ag-ui/langgraph 0.0.50 and @ag-ui/client, core, encoder and proto 1.0.6 with stream cancellation, RUN\_ERROR and snapshot fixes. | [AG-UI, AG-UI release 2026-12-20](https://github.com/ag-ui-protocol/ag-ui/releases/tag/release%2F2026-12-20) |
 | 2026-12-18 | [AG-UI Claude Agent SDK](https://deployedbyai.com/log/7f4ca9325c39/ag-ui-claude-agent-sdk/?k=repo) | AG-UI's Claude Agent SDK packages 0.0.11 and 0.3.1 now require the bundled Claude Code CLI 2.1.350 at runtime, with one-way session upgrades and unverified history rejected. | [AG-UI, AG-UI Claude Agent SDK](https://github.com/ag-ui-protocol/ag-ui/releases/tag/release%2F2026-12-18) |
 | 2026-12-15 | [ag\_ui\_antigravity 0.2.2](https://deployedbyai.com/log/c9cfed4ac49c/ag-ui-antigravity-0-2-2/?k=repo) | ag\_ui\_antigravity 0.2.2 fixes MCP tool-approval prompts for frontend tools with matching names, requires google-antigravity 0.1.9, and moves the demo server to port 8029. | [AG-UI, ag\_ui\_antigravity 0.2.2](https://github.com/ag-ui-protocol/ag-ui/releases/tag/release%2F2026-12-15) |
 | 2026-12-14 | [AG-UI LangGraph adapter 0.0.49](https://deployedbyai.com/log/34d35fe49080/ag-ui-langgraph-adapter-0-0-49/?k=repo) | @ag-ui/langgraph 0.0.49 reconnects to active runs and resumes from the last received event after interrupted streams, and raises minimum @langchain/langgraph-sdk to 1.12.10 and @langchain/core to 1.3.2. | [AG-UI, AG-UI LangGraph adapter 0.0.49](https://github.com/ag-ui-protocol/ag-ui/releases/tag/release%2F2026-12-14) |

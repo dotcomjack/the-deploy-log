@@ -1,6 +1,6 @@
 # OpenAI in The Deploy Log
 
-480 rows in The Deploy Log are filed under OpenAI. 376 carry a publisher's date, from September 25, 2025 to December 19, 2026, and 104 are placed by their edition.
+481 rows in The Deploy Log are filed under OpenAI. 377 carry a publisher's date, from September 25, 2025 to December 20, 2026, and 104 are placed by their edition.
 
 The same rows are on [the OpenAI page of the record](https://deployedbyai.com/log/company/8e31fcb84155/openai/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the OpenAI page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-20 | [openai-go v4.15.0](https://deployedbyai.com/log/7e214c6ef543/openai-go-v4-15-0/?k=repo) | openai-go 4.15.0 adds usage, image edit and agent webhook support to the Go SDK. | [OpenAI, openai-go v4.15.0](https://github.com/openai/openai-go/releases/tag/v4.15.0) |
 | 2026-12-19 | [openai-node v7.80.0](https://deployedbyai.com/log/c8aac9924ee1/openai-node-v7-80-0/?k=repo) | openai-node 7.80.0 adds support for tool changes in Responses configuration updates and fixes streaming, timeout and schema-reference issues. | [OpenAI, openai-node v7.80.0](https://github.com/openai/openai-node/releases/tag/v7.80.0) |
 | 2026-12-18 | [GPT-Live-1.2](https://deployedbyai.com/log/da87ac8ff4bd/gpt-live-1-2/?k=repo) | GPT-Live-1.2 is the default voice model for Plus, Pro, Business and Enterprise users in ChatGPT, Codex and Dots, with live video and screen sharing on iOS and Android. It adds 15 new voices in ChatGPT for 41 voices across 11 languages, and 10 new API voices for 40 total. | [OpenAI, Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2) |
 | 2026-12-18 | [openai-agents-python 0.28.0](https://deployedbyai.com/log/8839649048e9/openai-agents-python-0-28-0/?k=repo) | openai-agents-python 0.28.0 adds an optional typed A2A client, optional speech synthesis limits in VoicePipeline, and opt-in renewal for expired Streamable HTTP MCP sessions. | [OpenAI, openai-agents-python 0.28.0](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0) |

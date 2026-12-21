@@ -1,6 +1,6 @@
 # The Deploy Log, model by model
 
-Of the 138 models the record's rows name, 76 have a page there, and each is listed here, by companies, then by rows, then by name. The rows of the others are in `data.csv`.
+Of the 139 models the record's rows name, 77 have a page there, and each is listed here, by companies, then by rows, then by name. The rows of the others are in `data.csv`.
 
 The record lists its model pages on [its model index](https://deployedbyai.com/log/model/?k=repo).
 
@@ -28,6 +28,7 @@ The record lists its model pages on [its model index](https://deployedbyai.com/l
 | [Nemotron 3.5 Super VL](nemotron-3-5-super-vl.md) | 7 | 7 | [page](https://deployedbyai.com/log/model/6ab574eda2e8/nemotron-3-5-super-vl/?k=repo) |
 | [Claude Opus 5.5](claude-opus-5-5.md) | 10 | 6 | [page](https://deployedbyai.com/log/model/2ad9765b2b79/claude-opus-5-5/?k=repo) |
 | [Mistral Large 4](mistral-large-4.md) | 8 | 6 | [page](https://deployedbyai.com/log/model/5f2749c5e6a7/mistral-large-4/?k=repo) |
+| [Gemini Helium](gemini-helium.md) | 7 | 6 | [page](https://deployedbyai.com/log/model/0b687f9ca325/gemini-helium/?k=repo) |
 | [Amazon Ergo](amazon-ergo.md) | 7 | 5 | [page](https://deployedbyai.com/log/model/c27cc3e74b54/amazon-ergo/?k=repo) |
 | [Gemini Omni](gemini-omni.md) | 6 | 5 | [page](https://deployedbyai.com/log/model/ab874304d6f3/gemini-omni/?k=repo) |
 | [Inkling 2 Small](inkling-2-small.md) | 5 | 5 | [page](https://deployedbyai.com/log/model/2334fce5c914/inkling-2-small/?k=repo) |

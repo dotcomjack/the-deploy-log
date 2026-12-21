@@ -1,6 +1,6 @@
 # LangChain in The Deploy Log
 
-213 rows in The Deploy Log are filed under LangChain. Every one carries a publisher's date, from September 18, 2026 to December 18, 2026.
+220 rows in The Deploy Log are filed under LangChain. Every one carries a publisher's date, from September 18, 2026 to December 21, 2026.
 
 The same rows are on [the LangChain page of the record](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo).
 
@@ -8,6 +8,13 @@ The same rows are on [the LangChain page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-21 | [deepagents 0.7.54](https://deployedbyai.com/log/d4586a31462c/deepagents-0-7-54/?k=repo) | deepagents 0.7.54 fixes CRLF file handling, forked agent subagent tools, oversized prompt offload, and grep/glob dot-file behavior, and raises dependency minimums. | [LangChain, deepagents 0.7.54](https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.54) |
+| 2026-12-21 | [deepagents-code 0.2.28](https://deployedbyai.com/log/89ce623e4844/deepagents-code-0-2-28/?k=repo) | deepagents-code 0.2.28 enables MCP tool dispatch by default except with Anthropic native search, and makes /context-doctor rank rows and list costly MCP servers' tools. | [LangChain, deepagents-code 0.2.28](https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.28) |
+| 2026-12-21 | [langchain 1.7.1](https://deployedbyai.com/log/02935a0eb1a7/langchain-1-7-1/?k=repo) | langchain 1.7.1 applies the default trace policy to the model node, fixes IPv6 detection and message checks in PIIMiddleware, and adds Python 3.15 support. | [LangChain, langchain 1.7.1](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1) |
+| 2026-12-21 | [langchain-anthropic 1.9.2](https://deployedbyai.com/log/5ba49e8347f5/langchain-anthropic-1-9-2/?k=repo) | langchain-anthropic 1.9.2, a patch release adding Python 3.15 support in partner packages and dropping profiles for models removed from models.dev. | [LangChain, langchain-anthropic 1.9.2](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.2) |
+| 2026-12-21 | [langchain-core 1.9.6](https://deployedbyai.com/log/2d4f53d79b1a/langchain-core-1-9-6/?k=repo) | langchain-core 1.9.6, a patch release that stops re-sending run inputs when a traced run ends, caches data content block types, and supports Python 3.15. | [LangChain, langchain-core 1.9.6](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.6) |
+| 2026-12-21 | [langchain-fireworks 1.8.3](https://deployedbyai.com/log/f4ff92b8e3ae/langchain-fireworks-1-8-3/?k=repo) | langchain-fireworks 1.8.3, a patch release refreshing model profile data and adding Python 3.15 support in partner packages. | [LangChain, langchain-fireworks 1.8.3](https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.3) |
+| 2026-12-21 | [langchain-openrouter 0.3.1](https://deployedbyai.com/log/2aa4695a4c22/langchain-openrouter-0-3-1/?k=repo) | langchain-openrouter 0.3.1, a patch release replacing a retired audio test model and refreshing model profile data. | [LangChain, langchain-openrouter 0.3.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-openrouter%3D%3D0.3.1) |
 | 2026-12-18 | [LangSmith Connections](https://deployedbyai.com/log/6c6a203311fe/langsmith-connections/?k=repo) | Connections stores named credentials in the LangSmith workspace, with agent-owned or per-caller identity, available in Managed Agents v0.7.0+. | [LangChain, LangSmith Connections](https://www.langchain.com/blog/connections-managed-credentials-and-per-caller-identity-for-managed-deep-agents) |
 | 2026-12-18 | [langchain-fireworks 1.8.2](https://deployedbyai.com/log/25a7b9d33c24/langchain-fireworks-1-8-2/?k=repo) | langchain-fireworks 1.8.2, a patch release that sends LangSmith gateway identity headers and refreshes model profile data. | [LangChain, langchain-fireworks 1.8.2](https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.2) |
 | 2026-12-18 | [langgraph 1.3.5](https://deployedbyai.com/log/fe75432f2424/langgraph-1-3-5/?k=repo) | langgraph 1.3.5 is released, with prebuilt 1.2.0 and langgraph 1.3.5 changes since 1.3.4. | [LangChain, langgraph 1.3.5](https://github.com/langchain-ai/langgraph/releases/tag/1.3.5) |

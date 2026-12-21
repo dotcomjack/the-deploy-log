@@ -1,6 +1,6 @@
 # FastMCP in The Deploy Log
 
-27 rows in The Deploy Log are filed under FastMCP. Every one carries a publisher's date, from September 25, 2026 to December 15, 2026.
+28 rows in The Deploy Log are filed under FastMCP. Every one carries a publisher's date, from September 25, 2026 to December 20, 2026.
 
 The same rows are on [the FastMCP page of the record](https://deployedbyai.com/log/company/11b827318913/fastmcp/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the FastMCP page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-20 | [FastMCP TS 1.20.0](https://deployedbyai.com/log/f2c7cb12d14b/fastmcp-ts-1-20-0/?k=repo) | FastMCP TypeScript 1.20.0 adds opt-in MCP Events extension support with listEvents() and subscribeEvents(), and requires MCP SDK 2.6.0 or later. | [FastMCP, FastMCP TS 1.20.0](https://github.com/PrefectHQ/fastmcp/releases/tag/%40prefecthq%2Ffastmcp-ts%401.20.0) |
 | 2026-12-15 | [FastMCP v3.4.16](https://deployedbyai.com/log/d14b3d1b07a1/fastmcp-v3-4-16/?k=repo) | FastMCP v3.4.16 backports the OpenAPI path parameter slash rejection and the dev apps host frame fix to the 3.x line. | [FastMCP, FastMCP v3.4.16](https://github.com/PrefectHQ/fastmcp/releases/tag/v3.4.16) |
 | 2026-12-15 | [FastMCP v4.2.10](https://deployedbyai.com/log/ece5379d17d0/fastmcp-v4-2-10/?k=repo) | FastMCP v4.2.10 rejects slashes in OpenAPI path parameter values unless allow\_path\_slashes=True, moves email-validator to the client extra, and adds fastmcp install codex-cli. | [FastMCP, FastMCP v4.2.10](https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.10) |
 | 2026-12-15 | [fastmcp-ts 1.19.1](https://deployedbyai.com/log/423c6a3eb717/fastmcp-ts-1-19-1/?k=repo) | fastmcp-ts 1.19.1 makes introspectionVerifier's timeoutMs bound the response body read as well as the request. | [FastMCP, fastmcp-ts 1.19.1](https://github.com/PrefectHQ/fastmcp/releases/tag/%40prefecthq%2Ffastmcp-ts%401.19.1) |

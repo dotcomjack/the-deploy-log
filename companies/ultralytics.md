@@ -1,6 +1,6 @@
 # Ultralytics in The Deploy Log
 
-61 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 19, 2026.
+62 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 20, 2026.
 
 The same rows are on [the Ultralytics page of the record](https://deployedbyai.com/log/company/cc7ab7c8cefb/ultralytics/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Ultralytics page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-20 | [Ultralytics 8.4.251 LiteRT INT8](https://deployedbyai.com/log/794555c5df02/ultralytics-8-4-251-litert-int8/?k=repo) | YOLO26 detection, segmentation, depth, classification, pose and OBB models now export as LiteRT INT8 graphs for Qualcomm Hexagon and MediaTek Neuron NPUs, with reported 8.9 ms detection on MediaTek NPU. | [Ultralytics, Ultralytics 8.4.251 LiteRT INT8](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.251) |
 | 2026-12-19 | [Ultralytics 8.4.250](https://deployedbyai.com/log/e870d094ca7c/ultralytics-8-4-250/?k=repo) | Ultralytics 8.4.250 selects the OS Core AI framework by default on macOS 27 and newer, fixing FP16 val and predict on macOS 27.3. | [Ultralytics, Ultralytics 8.4.250](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.250) |
 | 2026-12-18 | [Ultralytics AXERA NPU export](https://deployedbyai.com/log/2549e34898aa/ultralytics-axera-npu-export/?k=repo) | Ultralytics 8.4.247 adds export to compiled .axmodel with Pulsar2 and inference on AXERA NPUs, INT8 for AX650 and BF16 on AX8860. | [Ultralytics, Ultralytics AXERA NPU export](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.247) |
 | 2026-12-18 | [Ultralytics Core AI INT8 export](https://deployedbyai.com/log/cc0fdf7d594e/ultralytics-core-ai-int8-export/?k=repo) | Ultralytics 8.4.249 adds calibrated INT8 (quantize=8) and weight-only W8A16 export for Apple Core AI, reported up to about 2x faster than FP16 on M5 Pro. | [Ultralytics, Ultralytics Core AI INT8 export](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.249) |
