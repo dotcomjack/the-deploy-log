@@ -1,6 +1,6 @@
 # Google Cloud in The Deploy Log
 
-126 rows in The Deploy Log are filed under Google Cloud. Every one carries a publisher's date, from September 17, 2026 to December 18, 2026.
+127 rows in The Deploy Log are filed under Google Cloud. Every one carries a publisher's date, from September 17, 2026 to December 21, 2026.
 
 The same rows are on [the Google Cloud page of the record](https://deployedbyai.com/log/company/0cea73712411/google-cloud/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Google Cloud page of the record](https://deployedbyai.
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-21 | [Vertex AI Search EXISTS filter](https://deployedbyai.com/log/1529b40012b2/vertex-ai-search-exists-filter/?k=repo) | The EXISTS filter for Agent Search is generally available, returning a document only when the specified field has a non-default value. | [Google Cloud, Vertex AI Search EXISTS filter](https://docs.cloud.google.com/release-notes#December_21_2026) |
 | 2026-12-18 | [Agent Assist live chat translation](https://deployedbyai.com/log/277e17b1e8b4/agent-assist-live-chat-translation/?k=repo) | Agent Assist live chat translation is generally available for bi-directional real-time translation between agents and customers in chat conversations. | [Google Cloud, Agent Assist live chat translation](https://docs.cloud.google.com/release-notes#December_18_2026) |
 | 2026-12-18 | [BigQuery gemini-helium support](https://deployedbyai.com/log/965b51e26e79/bigquery-gemini-helium-support/?k=repo) | BigQuery generative AI functions now support the gemini-helium model, which is generally available. | [Google Cloud, BigQuery gemini-helium support](https://docs.cloud.google.com/bigquery/docs/release-notes#December_18_2026) |
 | 2026-12-18 | [Gemini Notebook Gemini 3.5 Flash](https://deployedbyai.com/log/3aa7bfa328f1/gemini-notebook-gemini-3-5-flash/?k=repo) | Gemini Notebook for business now uses Gemini 3.5 Flash for chat sessions in the global location and the us and eu multi-regions. | [Google Cloud, Gemini Notebook Gemini 3.5 Flash](https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_18_2026) |

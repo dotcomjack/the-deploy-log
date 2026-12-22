@@ -1,6 +1,6 @@
 # Netlify in The Deploy Log
 
-37 rows in The Deploy Log are filed under Netlify. Every one carries a publisher's date, from September 28, 2026 to December 17, 2026.
+38 rows in The Deploy Log are filed under Netlify. Every one carries a publisher's date, from September 28, 2026 to December 21, 2026.
 
 The same rows are on [the Netlify page of the record](https://deployedbyai.com/log/company/7adffd5ee2c8/netlify/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Netlify page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-21 | [Claude 5.6 on Netlify AI Gateway](https://deployedbyai.com/log/b75ad5552b37/claude-5-6-on-netlify-ai-gateway/?k=repo) | Claude Sonnet 5.6 and Claude Opus 5.6 are available in Netlify AI Gateway and Agent Runners with zero configuration, across Scheduled, Background and Edge Functions. | [Netlify, Claude 5.6 on Netlify AI Gateway](https://www.netlify.com/changelog/claude-sonnet-5-6-opus-5-6-ai-gateway-agent-runners/) |
 | 2026-12-17 | [Muse Image 2 on AI Gateway](https://deployedbyai.com/log/47ecbabb0221/muse-image-2-on-ai-gateway/?k=repo) | Meta's Muse Image 2 is available through Netlify's AI Gateway as muse-image-2.0, generating and editing images from text and up to 10 input images. | [Netlify, Muse Image 2 on AI Gateway](https://www.netlify.com/changelog/meta-muse-image-2-ai-gateway/) |
 | 2026-12-17 | [Netlify Agent Runners](https://deployedbyai.com/log/974ef31d82b6/netlify-agent-runners/?k=repo) | Netlify Agent Runners can now configure Identity login providers, Forms, build settings, rollbacks, HTTPS, Database, Observability, usage and project names. | [Netlify, Netlify Agent Runners](https://www.netlify.com/changelog/2026-12-17-agent-runners-just-became-more-powerful/) |
 | 2026-12-17 | [TypeSafe Jev 1.16.0](https://deployedbyai.com/log/66d37cc5ae8e/typesafe-jev-1-16-0/?k=repo) | TypeSafe's Jev 1.16.0 model is available through Netlify's AI Gateway with zero configuration, supported through at least December 16, 2028, input tokens half price and output free through December 31, 2026. | [Netlify, TypeSafe Jev 1.16.0](https://www.netlify.com/changelog/typesafe-jev-1-16-0-ai-gateway/) |

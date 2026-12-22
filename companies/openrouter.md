@@ -1,6 +1,6 @@
 # OpenRouter in The Deploy Log
 
-70 rows in The Deploy Log are filed under OpenRouter. Every one carries a publisher's date, from September 25, 2026 to December 18, 2026.
+74 rows in The Deploy Log are filed under OpenRouter. Every one carries a publisher's date, from September 25, 2026 to December 21, 2026.
 
 The same rows are on [the OpenRouter page of the record](https://deployedbyai.com/log/company/2cc19bb941af/openrouter/?k=repo).
 
@@ -8,6 +8,10 @@ The same rows are on [the OpenRouter page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-21 | [Claude Opus 5.6 on OpenRouter](https://deployedbyai.com/log/6aa4c0cd4900/claude-opus-5-6-on-openrouter/?k=repo) | Claude Opus 5.6 is available on OpenRouter at <span>$</span>4 input and <span>$</span>20 output per 1M tokens with a 1.0M context window. | [OpenRouter, Claude Opus 5.6 on OpenRouter](https://openrouter.ai/anthropic/claude-opus-5.6) |
+| 2026-12-21 | [Claude Sonnet 5.6 on OpenRouter](https://deployedbyai.com/log/f47cc9b12ece/claude-sonnet-5-6-on-openrouter/?k=repo) | Claude Sonnet 5.6 is available on OpenRouter at <span>$</span>2 input and <span>$</span>10 output per 1M tokens with a 1.0M context window. | [OpenRouter, Claude Sonnet 5.6 on OpenRouter](https://openrouter.ai/anthropic/claude-sonnet-5.6) |
+| 2026-12-21 | [GPT-6.2 Cyber on OpenRouter](https://deployedbyai.com/log/a740d106ecf6/gpt-6-2-cyber-on-openrouter/?k=repo) | OpenAI's GPT-6.2 Cyber reasoning model for authorized security research is available on OpenRouter at <span>$</span>40/<span>$</span>200 per 1M tokens with 1.1M context, BYOK only. | [OpenRouter, GPT-6.2 Cyber on OpenRouter](https://openrouter.ai/openai/gpt-6.2-cyber) |
+| 2026-12-21 | [SubQ Savant 1.5](https://deployedbyai.com/log/521fbd07195f/subq-savant-1-5/?k=repo) | Subquadratic's SubQ Savant 1.5 is available on OpenRouter at <span>$</span>0.05 per 1M input and <span>$</span>0.25 per 1M output tokens, with 4.2M context. | [OpenRouter, SubQ Savant 1.5](https://openrouter.ai/subquadratic/subq-savant-1.5) |
 | 2026-12-18 | [Gemini Helium on OpenRouter](https://deployedbyai.com/log/62a8d1a31d5b/gemini-helium-on-openrouter/?k=repo) | Google's Gemini Helium is available on OpenRouter at <span>$</span>1.50/<span>$</span>7.50 per 1M tokens with a 1.0M context window. | [OpenRouter, Gemini Helium on OpenRouter](https://openrouter.ai/google/gemini-helium) |
 | 2026-12-18 | [Meta Muse Glimmer 1.5](https://deployedbyai.com/log/ce64af28a8d7/meta-muse-glimmer-1-5/?k=repo) | Meta Muse Glimmer 1.5, a 30B dense open-weight multimodal model with 1M context, is available on OpenRouter at <span>$</span>0.30/<span>$</span>1.20 per 1M tokens. | [OpenRouter, Meta Muse Glimmer 1.5](https://openrouter.ai/meta/muse-glimmer-1.5) |
 | 2026-12-18 | [Prime Intellect INTELLECT-4](https://deployedbyai.com/log/9baa5c8064c4/prime-intellect-intellect-4/?k=repo) | INTELLECT-4, a 284B-parameter MoE model with 13B active parameters and 1M-token context, is available on OpenRouter at <span>$</span>0.10/<span>$</span>0.40 per 1M tokens. | [OpenRouter, Prime Intellect INTELLECT-4](https://openrouter.ai/prime-intellect/intellect-4) |

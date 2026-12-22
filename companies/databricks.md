@@ -1,6 +1,6 @@
 # Databricks in The Deploy Log
 
-144 rows in The Deploy Log are filed under Databricks. Every one carries a publisher's date, from September 22, 2026 to December 18, 2026.
+147 rows in The Deploy Log are filed under Databricks. Every one carries a publisher's date, from September 22, 2026 to December 21, 2026.
 
 The same rows are on [the Databricks page of the record](https://deployedbyai.com/log/company/9def70023d9f/databricks/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Databricks page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-21 | [Claude Opus 5.6 on Unity Gateway](https://deployedbyai.com/log/f5322c56ceda/claude-opus-5-6-on-unity-gateway/?k=repo) | Anthropic Claude Opus 5.6 is available on Unity Gateway, accessible through Foundation Model APIs. | [Databricks, Claude Opus 5.6 on Unity Gateway](https://docs.databricks.com/aws/en/release-notes/product/2026/december#anthropic-claude-opus-56-is-now-available-on-unity-gateway) |
+| 2026-12-21 | [Claude Sonnet 5.6 on Unity Gateway](https://deployedbyai.com/log/6cb0d0a0c5d8/claude-sonnet-5-6-on-unity-gateway/?k=repo) | Anthropic Claude Sonnet 5.6 is available on Unity Gateway, accessible through Foundation Model APIs. | [Databricks, Claude Sonnet 5.6 on Unity Gateway](https://docs.databricks.com/aws/en/release-notes/product/2026/december#anthropic-claude-sonnet-56-is-now-available-on-unity-gateway) |
+| 2026-12-21 | [Model Serving metrics export](https://deployedbyai.com/log/497392e10ea5/model-serving-metrics-export/?k=repo) | Model Serving endpoints can send health metrics such as request counts and latency directly to Datadog or New Relic, with the vendor key stored in a Unity Catalog connection. | [Databricks, Model Serving metrics export](https://docs.databricks.com/aws/en/release-notes/product/2026/december#send-model-serving-endpoint-metrics-to-datadog-or-new-relic) |
 | 2026-12-18 | [Databricks account-level MCP APIs](https://deployedbyai.com/log/fce16e359672/databricks-account-level-mcp-apis/?k=repo) | Account-level REST APIs can list and get MCPs in a Unity Catalog metastore and suspend or resume them, with no workspace needed. | [Databricks, Databricks account-level MCP APIs](https://docs.databricks.com/aws/en/release-notes/product/2026/december#manage-mcps-with-account-level-apis) |
 | 2026-12-18 | [Genie Agents API and MCP connectors](https://deployedbyai.com/log/41baaa655248/genie-agents-api-and-mcp-connectors/?k=repo) | The Genie Agents API is generally available, with a Terraform resource and Databricks-provided MCP connectors including Tableau, Moody's and FactSet. | [Databricks, Genie Agents API and MCP connectors](https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#live-data-in-genie-one-artifacts-beta) |
 | 2026-12-18 | [Genie Agents Agent Overview](https://deployedbyai.com/log/bffd61a7d6b0/genie-agents-agent-overview/?k=repo) | Agent Overview shows Genie Agent authors what remains before an agent can be shared and recommends next steps such as running benchmarks. | [Databricks, Genie Agents Agent Overview](https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#agent-overview-for-genie-agents) |

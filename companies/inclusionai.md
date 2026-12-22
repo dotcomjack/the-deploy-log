@@ -1,6 +1,6 @@
 # inclusionAI in The Deploy Log
 
-19 rows in The Deploy Log are filed under inclusionAI. Every one carries a publisher's date, from October 13, 2026 to December 6, 2026.
+20 rows in The Deploy Log are filed under inclusionAI. Every one carries a publisher's date, from October 13, 2026 to December 21, 2026.
 
 The same rows are on [the inclusionAI page of the record](https://deployedbyai.com/log/company/0bf2ab34cf07/inclusionai/?k=repo).
 
@@ -8,14 +8,15 @@ The same rows are on [the inclusionAI page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-21 | [LingSante-Pulse-RefineICL-2](https://deployedbyai.com/log/7ab45c1e0d90/lingsante-pulse-refineicl-2/?k=repo) | inclusionAI released LingSante-Pulse-RefineICL-2, a tabular foundation model for classification and regression, with Thinking enabled by default and a native mode using the same frozen checkpoint. | [inclusionAI, LingSante-Pulse-RefineICL-2](https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2) |
 | 2026-12-06 | [Ling-3.2-flash](https://deployedbyai.com/log/5d04d1aef2f1/ling-3-2-flash/?k=repo) | Ling-3.2-flash, a 560B-total/25B-active multimodal MoE with 1M-token context, is released on Hugging Face with SGLang inference recipes. | [inclusionAI, Ling-3.2-flash](https://huggingface.co/inclusionAI/Ling-3.2-flash) |
 | 2026-12-01 | [Qwen3.8-27B-UBTree-B16](https://deployedbyai.com/log/16e5101790b7/qwen3-8-27b-ubtree-b16/?k=repo) | A 1.842B-parameter BF16 draft checkpoint with a five-layer backbone and bigram selector, served with SGLang at a 32-node tree budget and 16K context. | [inclusionAI, Qwen3.8-27B-UBTree-B16](https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree) |
-| 2026-12-01 | [SingVL\_S1\_27B](https://deployedbyai.com/log/7ce0340d7b35/singvl-s1-27b/?k=repo) | SingVL\_S1\_27B, a 27B multimodal decision model built on Qwen3.5-27B that scores candidate labels over text or up to four images, is released with a downloadable inference adapter. | [inclusionAI, SingVL\_S1\_27B](https://huggingface.co/inclusionAI/SingVL_S1_27B) |
 
 ## November 2026
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-11-30 | [SingVL\_S1\_27B](https://deployedbyai.com/log/7ce0340d7b35/singvl-s1-27b/?k=repo) | SingVL\_S1\_27B, a 27B multimodal decision model built on Qwen3.5-27B that scores candidate labels over text or up to four images, is released with a downloadable inference adapter. | [inclusionAI, SingVL\_S1\_27B](https://huggingface.co/inclusionAI/SingVL_S1_27B) |
 | 2026-11-30 | [ZwZ2-27B-Qwen3.8](https://deployedbyai.com/log/adaa31f54933/zwz2-27b-qwen3-8/?k=repo) | ZwZ2-27B-Qwen3.8, a Qwen3.8-27B-based vision model trained on about 20K examples with GRPO, is released with weights and a chat template. | [inclusionAI, ZwZ2-27B-Qwen3.8](https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8) |
 | 2026-11-25 | [Ming-Image-0.2-Design](https://deployedbyai.com/log/6c26d16c3005/ming-image-0-2-design/?k=repo) | Ming-Image-0.2-Design is open-sourced on Hugging Face and ModelScope with improved composition, lighting and text rendering, default 2048x2048 output, and vLLM-Omni serving recipes. | [inclusionAI, Ming-Image-0.2-Design](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) |
 | 2026-11-23 | [Ling-3.2-air](https://deployedbyai.com/log/77e707058084/ling-3-2-air/?k=repo) | Ling-3.2-air, a 124B total / 5.5B active hybrid-linear MoE multimodal model, released open-weight with 256K context and day-0 SGLang support. | [inclusionAI, Ling-3.2-air](https://huggingface.co/inclusionAI/Ling-3.2-air) |

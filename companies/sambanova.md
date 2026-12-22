@@ -1,8 +1,14 @@
 # SambaNova in The Deploy Log
 
-3 rows in The Deploy Log are filed under SambaNova. Every one carries a publisher's date, from October 7, 2026 to November 11, 2026.
+4 rows in The Deploy Log are filed under SambaNova. Every one carries a publisher's date, from October 7, 2026 to December 21, 2026.
 
 The same rows are on [the SambaNova page of the record](https://deployedbyai.com/log/company/fa8a0cf52a9f/sambanova/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-21 | [Kimi K3.1 Pro on SambaRack SN50](https://deployedbyai.com/log/ef9c8444fffb/kimi-k3-1-pro-on-sambarack-sn50/?k=repo) | Kimi K3.1 Pro is now available on SambaRack SN50, served from 128- and 256-socket air-cooled systems at 218 tokens per second per user with 128 chips. | [SambaNova, Kimi K3.1 Pro on SambaRack SN50](https://sambanova.ai/blog/the-best-air-cooled-chip-for-ai-inference) |
 
 ## November 2026
 

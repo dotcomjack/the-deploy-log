@@ -1,6 +1,6 @@
 # Model Context Protocol in The Deploy Log
 
-48 rows in The Deploy Log are filed under Model Context Protocol. Every one carries a publisher's date, from September 28, 2026 to December 18, 2026.
+50 rows in The Deploy Log are filed under Model Context Protocol. Every one carries a publisher's date, from September 28, 2026 to December 21, 2026.
 
 The same rows are on [the Model Context Protocol page of the record](https://deployedbyai.com/log/company/088b60189c15/model-context-protocol/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Model Context Protocol page of the record](https://dep
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-21 | [MCP Python SDK v1.30.1](https://deployedbyai.com/log/453dfd77f14b/mcp-python-sdk-v1-30-1/?k=repo) | Maintenance release of the MCP Python SDK 1.x line: fail-fast validation, OAuth token binding to issuing server and client ID, and log truncation at 4,096 characters. | [Model Context Protocol, MCP Python SDK v1.30.1](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.30.1) |
+| 2026-12-21 | [MCP Python SDK v2.4.1](https://deployedbyai.com/log/2ab8d0f9ae9f/mcp-python-sdk-v2-4-1/?k=repo) | mcp 2.4.1 bounds ElicitResult multi-select lists at 1,000 items, uses pydantic\_core.from\_json for Streamable HTTP decoding, and truncates Rich log messages at 4096 characters. | [Model Context Protocol, MCP Python SDK v2.4.1](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1) |
 | 2026-12-18 | [MCP Inspector 2.20.0](https://deployedbyai.com/log/5f0b8520ca4d/mcp-inspector-2-20-0/?k=repo) | MCP Inspector 2.20.0 requires approval for an MCP App's file download in the requesting view and fixes OAuth token refresh and session handling across connects. | [Model Context Protocol, MCP Inspector 2.20.0](https://github.com/modelcontextprotocol/inspector/releases/tag/2.20.0) |
 | 2026-12-18 | [MCP Python SDK v2.4.0](https://deployedbyai.com/log/da68a5ebdd3a/mcp-python-sdk-v2-4-0/?k=repo) | v2.4.0 adds an OAuth client with BrowserAuth and OAuthApp, Agent Skills publishing, an expanded extensions API, and client and server middleware. | [Model Context Protocol, MCP Python SDK v2.4.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0) |
 | 2026-12-17 | [MCP TypeScript SDK 1.32.3](https://deployedbyai.com/log/72b5324faf11/mcp-typescript-sdk-1-32-3/?k=repo) | MCP TypeScript SDK 1.32.3 changes EventStore stream IDs, shortens protocol validation errors, and returns 415 for compressed request bodies on JSON routes. | [Model Context Protocol, MCP TypeScript SDK 1.32.3](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/1.32.3) |
@@ -31,7 +33,7 @@ The same rows are on [the Model Context Protocol page of the record](https://dep
 | 2026-11-27 | [MCP Inspector 2.17.0](https://deployedbyai.com/log/541153be08b8/mcp-inspector-2-17-0/?k=repo) | MCP Inspector 2.17.0 fixes an SSRF guard bypass for NAT64 and IPv4-embedding IPv6 addresses and adds the Events extension. | [Model Context Protocol, MCP Inspector 2.17.0](https://github.com/modelcontextprotocol/inspector/releases/tag/2.17.0) |
 | 2026-11-18 | [MCP Inspector 2.16.0](https://deployedbyai.com/log/3f764d8ce856/mcp-inspector-2-16-0/?k=repo) | MCP Inspector 2.16.0 adds per-server HTTP cookie jar, SSE line/event size caps, and schema validation fixes. | [Model Context Protocol, MCP Inspector 2.16.0](https://github.com/modelcontextprotocol/inspector/releases/tag/2.16.0) |
 | 2026-11-18 | [MCP Inspector v1.0.6](https://deployedbyai.com/log/027561afcdcb/mcp-inspector-v1-0-6/?k=repo) | MCP Inspector v1.0.6 caps upstream SSE stream buffering at 16 MiB per line or event. | [Model Context Protocol, MCP Inspector v1.0.6](https://github.com/modelcontextprotocol/inspector/releases/tag/1.0.6) |
-| 2026-11-12 | [MCP Inspector 2.15.0](https://deployedbyai.com/log/54cb911fe752/mcp-inspector-2-15-0/?k=repo) | MCP Inspector 2.15.0 fixes four vulnerabilities and adds per-tool run history, session management, and load testing features. | [Model Context Protocol, MCP Inspector 2.15.0](https://github.com/modelcontextprotocol/inspector/releases/tag/2.15.0) |
+| 2026-11-11 | [MCP Inspector 2.15.0](https://deployedbyai.com/log/54cb911fe752/mcp-inspector-2-15-0/?k=repo) | MCP Inspector 2.15.0 fixes four vulnerabilities and adds per-tool run history, session management, and load testing features. | [Model Context Protocol, MCP Inspector 2.15.0](https://github.com/modelcontextprotocol/inspector/releases/tag/2.15.0) |
 
 ## October 2026
 

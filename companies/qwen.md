@@ -1,6 +1,6 @@
 # Qwen in The Deploy Log
 
-88 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 20, 2026.
+90 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 22, 2026.
 
 The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/company/abb905e81511/qwen/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-22 | [qwen-code sdk-typescript 0.1.60](https://deployedbyai.com/log/a0bff05350bf/qwen-code-sdk-typescript-0-1-60/?k=repo) | SDK TypeScript release v0.1.60 bundles CLI version 0.31.0, built from source on the same branch as the SDK. | [Qwen, qwen-code sdk-typescript 0.1.60](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.60) |
+| 2026-12-22 | [qwen-code v0.31.0](https://deployedbyai.com/log/cba2beddc584/qwen-code-v0-31-0/?k=repo) | qwen-code v0.31.0 adds optional MySQL 8+ for qwen serve --managed, Aone and Microsoft Teams channel adapters, and a full-text session search endpoint. | [Qwen, qwen-code v0.31.0](https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0) |
 | 2026-12-20 | [qwen-code v0.30.9](https://deployedbyai.com/log/0620394f0af8/qwen-code-v0-30-9/?k=repo) | qwen-code v0.30.9 adds DingTalk OAuth login to qwen serve, an opt-in pre-warmed standby worker pool with 13.2 ms median handoff, and click-to-inspect diagnostics in Live Web Preview. | [Qwen, qwen-code v0.30.9](https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9) |
 | 2026-12-19 | [Qwen Code Desktop](https://deployedbyai.com/log/b7f4147c0cc8/qwen-code-desktop/?k=repo) | Qwen Code Desktop v0.30.8 with managed-agent changes including a Spring Boot starter, embedded external Runtime and Workspace execution, and session fixes. | [Qwen, Qwen Code Desktop](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.8) |
 | 2026-12-19 | [Qwen Code TypeScript SDK](https://deployedbyai.com/log/84c01ce295af/qwen-code-typescript-sdk/?k=repo) | SDK TypeScript release v0.1.58, bundling CLI version 0.30.8 built from the same branch as the SDK. | [Qwen, Qwen Code TypeScript SDK](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.58) |

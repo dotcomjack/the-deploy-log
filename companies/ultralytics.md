@@ -1,6 +1,6 @@
 # Ultralytics in The Deploy Log
 
-62 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 20, 2026.
+64 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 21, 2026.
 
 The same rows are on [the Ultralytics page of the record](https://deployedbyai.com/log/company/cc7ab7c8cefb/ultralytics/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Ultralytics page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-21 | [Ultralytics 8.4.252](https://deployedbyai.com/log/71907f204caa/ultralytics-8-4-252/?k=repo) | Ultralytics 8.4.252 drops onnx2tf for TensorFlow exports, cutting YOLO26n SavedModel export from about 12 seconds to 3, and improves Core AI INT8 quantization. | [Ultralytics, Ultralytics 8.4.252](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.252) |
+| 2026-12-21 | [YOLO26-OCR](https://deployedbyai.com/log/3bb3516d1a90/yolo26-ocr/?k=repo) | YOLO26-OCR in five sizes (yolo26n-ocr.pt to yolo26x-ocr.pt) covering nine scripts, plus direct PDF input and OpenVINO/TensorRT export, with the separate solutions.OCR API removed. | [Ultralytics, YOLO26-OCR](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.253) |
 | 2026-12-20 | [Ultralytics 8.4.251 LiteRT INT8](https://deployedbyai.com/log/794555c5df02/ultralytics-8-4-251-litert-int8/?k=repo) | YOLO26 detection, segmentation, depth, classification, pose and OBB models now export as LiteRT INT8 graphs for Qualcomm Hexagon and MediaTek Neuron NPUs, with reported 8.9 ms detection on MediaTek NPU. | [Ultralytics, Ultralytics 8.4.251 LiteRT INT8](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.251) |
 | 2026-12-19 | [Ultralytics 8.4.250](https://deployedbyai.com/log/e870d094ca7c/ultralytics-8-4-250/?k=repo) | Ultralytics 8.4.250 selects the OS Core AI framework by default on macOS 27 and newer, fixing FP16 val and predict on macOS 27.3. | [Ultralytics, Ultralytics 8.4.250](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.250) |
 | 2026-12-18 | [Ultralytics AXERA NPU export](https://deployedbyai.com/log/2549e34898aa/ultralytics-axera-npu-export/?k=repo) | Ultralytics 8.4.247 adds export to compiled .axmodel with Pulsar2 and inference on AXERA NPUs, INT8 for AX650 and BF16 on AX8860. | [Ultralytics, Ultralytics AXERA NPU export](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.247) |

@@ -1,6 +1,6 @@
 # Claude Haiku 5.5
 
-14 rows in The Deploy Log from 10 companies name Claude Haiku 5.5. Every one carries a publisher's date, from October 7, 2026 to December 15, 2026.
+17 rows in The Deploy Log from 10 companies name Claude Haiku 5.5. Every one carries a publisher's date, from October 7, 2026 to December 15, 2026.
 
 The same rows are on [the Claude Haiku 5.5 page of the record](https://deployedbyai.com/log/model/0b47278aeb76/claude-haiku-5-5/?k=repo).
 
@@ -10,7 +10,7 @@ A company is listed when one of its rows names the model, and each row says what
 
 | Company | First listed | Rows |
 |---|---|---:|
-| [Amazon Web Services](../companies/amazon-web-services.md) | 2026-10-07 | 5 |
+| [Amazon Web Services](../companies/amazon-web-services.md) | 2026-10-07 | 8 |
 | [Cognition](../companies/cognition.md) | 2026-10-07 | 1 |
 | [Databricks](../companies/databricks.md) | 2026-10-07 | 1 |
 | [GitHub](../companies/github.md) | 2026-10-07 | 1 |
@@ -27,6 +27,8 @@ A company is listed when one of its rows names the model, and each row says what
 |---|---|---|---|---|
 | 2026-12-15 | [Amazon Web Services](../companies/amazon-web-services.md) | [Claude Haiku 5.5 India CRIS](https://deployedbyai.com/log/83f1991458cc/claude-haiku-5-5-india-cris/?k=repo) | Amazon Bedrock offers Claude Haiku 5.5 through India geographic cross-Region inference in Asia Pacific (Mumbai) and Asia Pacific (Hyderabad), processing inference requests within India for data residency. | [Amazon Web Services, Claude Haiku 5.5 India CRIS](https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/) |
 | 2026-12-15 | [Amazon Web Services](../companies/amazon-web-services.md) | [Claude Haiku 5.5 India cross-Region](https://deployedbyai.com/log/2599ecd1eabc/claude-haiku-5-5-india-cross-region/?k=repo) | Claude Haiku 5.5 on Amazon Bedrock now supports India geographic cross-Region inference, with a 1M-token context window and 128K max output tokens. | [Amazon Web Services, Claude Haiku 5.5 India cross-Region](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-haiku-5-5.html) |
+| 2026-12-14 | [Amazon Web Services](../companies/amazon-web-services.md) | [Claude 5.5 in London](https://deployedbyai.com/log/c9b80d1132c7/claude-5-5-in-london/?k=repo) | Amazon Bedrock adds in-region inference for Claude Sonnet 5.5 and Claude Haiku 5.5 in the UK London Region, eu-west-2. | [Amazon Web Services, Claude 5.5 in London](https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/) |
+| 2026-12-13 | [Amazon Web Services](../companies/amazon-web-services.md) | [Claude 5.5 In-Region, London](https://deployedbyai.com/log/32603a51e93f/claude-5-5-in-region-london/?k=repo) | Claude Sonnet 5.5 and Claude Haiku 5.5 now support In-Region inference in Europe (London) on Amazon Bedrock, keeping requests within the specified AWS Region. | [Amazon Web Services, Claude 5.5 In-Region, London](https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html) |
 | 2026-12-08 | [Retool](../companies/retool.md) | [Claude Haiku 5.5 in Retool](https://deployedbyai.com/log/28c0b6085f97/claude-haiku-5-5-in-retool/?k=repo) | Claude Haiku 5.5 is now available in Retool via Anthropic and Amazon Bedrock, usable with AI resource queries and app building. | [Retool, Claude Haiku 5.5 in Retool](https://docs.retool.com/changelog/claude-haiku-5-5) |
 
 ## November 2026
@@ -34,6 +36,7 @@ A company is listed when one of its rows names the model, and each row says what
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
 | 2026-11-26 | [Lovable](../companies/lovable.md) | [Claude Haiku 5.5 in Lovable](https://deployedbyai.com/log/156453907b1e/claude-haiku-5-5-in-lovable/?k=repo) | Lovable apps' AI features can now use Claude Haiku 5.5 (anthropic/claude-haiku-5-5) at lower cost than Haiku 4.5, which retires December 2, 2026. | [Lovable, Claude Haiku 5.5 in Lovable](https://docs.lovable.dev/changelog#nov-26-2026) |
+| 2026-11-02 | [Amazon Web Services](../companies/amazon-web-services.md) | [Haiku 5.5 on Kiro in AWS GovCloud (US)](https://deployedbyai.com/log/349e434f6cbd/haiku-5-5-on-kiro-in-aws-govcloud-us/?k=repo) | Haiku 5.5 is now available on Kiro in AWS GovCloud (US). | [Amazon Web Services, Haiku 5.5 on Kiro in AWS GovCloud (US)](https://aws.amazon.com/about-aws/whats-new/2026/11/kiro-haiku-5-5-aws-govcloud-us/) |
 
 ## October 2026
 

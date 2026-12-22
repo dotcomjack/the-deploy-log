@@ -1,6 +1,6 @@
 # Claude Opus 4.6
 
-2 rows in The Deploy Log from 2 companies name Claude Opus 4.6. Every one carries a publisher's date, from February 5, 2026 to February 9, 2026.
+3 rows in The Deploy Log from 3 companies name Claude Opus 4.6. Every one carries a publisher's date, from February 5, 2026 to April 7, 2026.
 
 The same rows are on [the Claude Opus 4.6 page of the record](https://deployedbyai.com/log/model/3526d4ecfe6c/claude-opus-4-6/?k=repo).
 
@@ -12,6 +12,13 @@ A company is listed when one of its rows names the model, and each row says what
 |---|---|---:|
 | [Anthropic](../companies/anthropic.md) | 2026-02-05 | 1 |
 | [Notion](../companies/notion.md) | 2026-02-09 | 1 |
+| [Vercel](../companies/vercel.md) | 2026-04-07 | 1 |
+
+## April 2026
+
+| Date | Company | Row | What shipped | Source |
+|---|---|---|---|---|
+| 2026-04-07 | [Vercel](../companies/vercel.md) | [Opus 4.6 Fast Mode](https://deployedbyai.com/log/46f7734019eb/opus-4-6-fast-mode/?k=repo) | Claude Opus 4.6 Fast Mode is available on AI Gateway with 2.5x faster output token speeds at 6x standard Opus rates, <span>$</span>30 per 1M input tokens and <span>$</span>150 per 1M output tokens. | [Vercel, Fast mode support for Claude Opus 4.6](https://vercel.com/changelog/opus-4-6-fast-mode-available-on-ai-gateway) |
 
 ## February 2026
 

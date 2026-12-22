@@ -1,6 +1,6 @@
 # Claude Sonnet 5.5
 
-13 rows in The Deploy Log from 9 companies name Claude Sonnet 5.5. Every one carries a publisher's date, from September 28, 2026 to December 7, 2026.
+15 rows in The Deploy Log from 9 companies name Claude Sonnet 5.5. Every one carries a publisher's date, from September 28, 2026 to December 14, 2026.
 
 The same rows are on [the Claude Sonnet 5.5 page of the record](https://deployedbyai.com/log/model/f866b108c73a/claude-sonnet-5-5/?k=repo).
 
@@ -10,7 +10,7 @@ A company is listed when one of its rows names the model, and each row says what
 
 | Company | First listed | Rows |
 |---|---|---:|
-| [Amazon Web Services](../companies/amazon-web-services.md) | 2026-09-28 | 5 |
+| [Amazon Web Services](../companies/amazon-web-services.md) | 2026-09-28 | 7 |
 | [Cognition](../companies/cognition.md) | 2026-09-28 | 1 |
 | [DigitalOcean](../companies/digitalocean.md) | 2026-09-28 | 1 |
 | [GitHub](../companies/github.md) | 2026-09-28 | 1 |
@@ -24,6 +24,8 @@ A company is listed when one of its rows names the model, and each row says what
 
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
+| 2026-12-14 | [Amazon Web Services](../companies/amazon-web-services.md) | [Claude 5.5 in London](https://deployedbyai.com/log/c9b80d1132c7/claude-5-5-in-london/?k=repo) | Amazon Bedrock adds in-region inference for Claude Sonnet 5.5 and Claude Haiku 5.5 in the UK London Region, eu-west-2. | [Amazon Web Services, Claude 5.5 in London](https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/) |
+| 2026-12-13 | [Amazon Web Services](../companies/amazon-web-services.md) | [Claude 5.5 In-Region, London](https://deployedbyai.com/log/32603a51e93f/claude-5-5-in-region-london/?k=repo) | Claude Sonnet 5.5 and Claude Haiku 5.5 now support In-Region inference in Europe (London) on Amazon Bedrock, keeping requests within the specified AWS Region. | [Amazon Web Services, Claude 5.5 In-Region, London](https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html) |
 | 2026-12-07 | [Amazon Web Services](../companies/amazon-web-services.md) | [Claude Sonnet 5.5 Japan on Bedrock](https://deployedbyai.com/log/036e62867fd2/claude-sonnet-5-5-japan-on-bedrock/?k=repo) | Claude Sonnet 5.5 is available on Amazon Bedrock with Japan cross-Region inference in Asia Pacific (Tokyo) and Asia Pacific (Osaka), using inference profile ID jp.anthropic.claude-sonnet-5-5. | [Amazon Web Services, Claude Sonnet 5.5 Japan on Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/) |
 | 2026-12-07 | [Amazon Web Services](../companies/amazon-web-services.md) | [Claude Sonnet 5.5 on Bedrock](https://deployedbyai.com/log/1b31dbc71364/claude-sonnet-5-5-on-bedrock/?k=repo) | Claude Sonnet 5.5 is available on Amazon Bedrock with a 1M-token context window, 128K max output tokens, and adaptive thinking on by default. | [Amazon Web Services, Claude Sonnet 5.5 on Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html) |
 

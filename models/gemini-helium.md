@@ -1,6 +1,6 @@
 # Gemini Helium
 
-7 rows in The Deploy Log from 6 companies name Gemini Helium. 6 carry a publisher's date, all on December 18, 2026, and 1 is placed by its edition.
+8 rows in The Deploy Log from 7 companies name Gemini Helium. 7 carry a publisher's date, from December 18, 2026 to December 21, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Gemini Helium page of the record](https://deployedbyai.com/log/model/0b687f9ca325/gemini-helium/?k=repo).
 
@@ -16,11 +16,13 @@ A company is listed when one of its rows names the model, and each row says what
 | [Google Workspace](../companies/google-workspace.md) | 2026-12-18 | 2 |
 | [OpenRouter](../companies/openrouter.md) | 2026-12-18 | 1 |
 | [Vercel](../companies/vercel.md) | 2026-12-18 | 1 |
+| [Lovable](../companies/lovable.md) | 2026-12-21 | 1 |
 
 ## December 2026
 
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
+| 2026-12-21 | [Lovable](../companies/lovable.md) | [Gemini Helium in Lovable apps](https://deployedbyai.com/log/8f14fa20bf89/gemini-helium-in-lovable-apps/?k=repo) | Lovable apps' AI features can now use Gemini Helium (google/gemini-helium), a Google chat model for high-volume coding and document work, at the same price as Gemini 4 Hydrogen. | [Lovable, Gemini Helium in Lovable apps](https://docs.lovable.dev/changelog#dec-21-2026) |
 | 2026-12-18 | [GitHub](../companies/github.md) | [Gemini Helium in Copilot](https://deployedbyai.com/log/29e1cc931ca6/gemini-helium-in-copilot/?k=repo) | Gemini Helium is generally available in GitHub Copilot on Pro, Pro+, Max, Business and Enterprise plans with usage-based billing, across the app, CLI, VS Code and other IDEs. | [GitHub, Gemini Helium in Copilot](https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/) |
 | 2026-12-18 | [Google](../companies/google.md) | [Gemini Helium](https://deployedbyai.com/log/4571b5e97724/gemini-helium/?k=repo) | Gemini Helium matches Gemini Hydrogen's top intelligence score at default thinking while using over 40% fewer output tokens, and cuts live coding costs by 20% to 30% at medium thinking. It is priced at <span>$</span>1.50 per million input tokens and <span>$</span>7.50 per million output tokens with a 1 million-token context window. | [Google, Introducing Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) |
 | 2026-12-18 | [Google Cloud](../companies/google-cloud.md) | [BigQuery gemini-helium support](https://deployedbyai.com/log/965b51e26e79/bigquery-gemini-helium-support/?k=repo) | BigQuery generative AI functions now support the gemini-helium model, which is generally available. | [Google Cloud, BigQuery gemini-helium support](https://docs.cloud.google.com/bigquery/docs/release-notes#December_18_2026) |

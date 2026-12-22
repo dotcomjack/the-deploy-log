@@ -1,6 +1,6 @@
 # Deepgram in The Deploy Log
 
-19 rows in The Deploy Log are filed under Deepgram. Every one carries a publisher's date, from September 30, 2026 to December 16, 2026.
+20 rows in The Deploy Log are filed under Deepgram. Every one carries a publisher's date, from September 30, 2026 to December 21, 2026.
 
 The same rows are on [the Deepgram page of the record](https://deployedbyai.com/log/company/d875bddf276c/deepgram/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Deepgram page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-21 | [Nova-3 multilingual models](https://deployedbyai.com/log/22a7f586014f/nova-3-multilingual-models/?k=repo) | Updated Nova-3 monolingual models for thirteen existing languages, live for all users with no API request changes needed. | [Deepgram, Nova-3 multilingual models](https://developers.deepgram.com/changelog/2026/12/21) |
 | 2026-12-16 | [Deepgram Self-Hosted 261216](https://deployedbyai.com/log/3580077d90eb/deepgram-self-hosted-261216/?k=repo) | Deepgram self-hosted release 261216 ships api 1.203.0-1, engine 3.148.0-1, license-proxy 1.11.3-1 and billing 1.15.3-1 images, plus FIPS 140-3 variants, requiring NVIDIA driver 580 or later. | [Deepgram, Deepgram Self-Hosted 261216](https://developers.deepgram.com/changelog/2026/12/16) |
 | 2026-12-15 | [Nova-3 updated models, 13 languages](https://deployedbyai.com/log/e541dfa6ffde/nova-3-updated-models-13-languages/?k=repo) | Updated Nova-3 monolingual batch and streaming models for thirteen existing languages are live for all users with no API request changes. | [Deepgram, Nova-3 updated models, 13 languages](https://developers.deepgram.com/changelog/2026/12/15) |
 | 2026-12-10 | [Nova-3 multilingual models](https://deployedbyai.com/log/7579d00921de/nova-3-multilingual-models/?k=repo) | Fourteen improved Nova-3 monolingual models across eight languages, batch and streaming, live for all users with no API changes. | [Deepgram, Nova-3 multilingual models](https://developers.deepgram.com/changelog/2026/12/10) |

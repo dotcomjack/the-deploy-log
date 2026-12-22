@@ -1,6 +1,6 @@
 # GPT-Live
 
-5 rows in The Deploy Log from 3 companies name GPT-Live. 4 carry a publisher's date, from September 17, 2026 to November 27, 2026, and 1 is placed by its edition.
+6 rows in The Deploy Log from 3 companies name GPT-Live. 5 carry a publisher's date, from September 17, 2026 to December 21, 2026, and 1 is placed by its edition.
 
 The same rows are on [the GPT-Live page of the record](https://deployedbyai.com/log/model/387488942b84/gpt-live/?k=repo).
 
@@ -10,9 +10,15 @@ A company is listed when one of its rows names the model, and each row says what
 
 | Company | First listed | Rows |
 |---|---|---:|
-| [Vercel](../companies/vercel.md) | 2026-09-17 | 2 |
+| [Vercel](../companies/vercel.md) | 2026-09-17 | 3 |
 | [Lovable](../companies/lovable.md) | 2026-10-02 | 2 |
 | [OpenAI](../companies/openai.md) | Edition 42, 2026-07-11 | 1 |
+
+## December 2026
+
+| Date | Company | Row | What shipped | Source |
+|---|---|---|---|---|
+| 2026-12-21 | [Vercel](../companies/vercel.md) | [GPT-Live 1.2 on AI Gateway](https://deployedbyai.com/log/a689a16f3e17/gpt-live-1-2-on-ai-gateway/?k=repo) | GPT-Live 1.2, a full-duplex voice model, is available on AI Gateway over WebSocket with the same Live endpoint and per-second pricing as 1.1. | [Vercel, GPT-Live 1.2 on AI Gateway](https://vercel.com/changelog/gpt-live-1-2-now-available-on-ai-gateway) |
 
 ## November 2026
 

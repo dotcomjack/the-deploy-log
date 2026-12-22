@@ -1,6 +1,6 @@
 # Vercel in The Deploy Log
 
-395 rows in The Deploy Log are filed under Vercel. 394 carry a publisher's date, from September 15, 2025 to December 19, 2026, and 1 is placed by its edition.
+398 rows in The Deploy Log are filed under Vercel. 397 carry a publisher's date, from September 15, 2025 to December 21, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Vercel page of the record](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Vercel page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-21 | [Claude 5.6 on AI Gateway](https://deployedbyai.com/log/f3b7a615540c/claude-5-6-on-ai-gateway/?k=repo) | Claude Opus 5.6 and Claude Sonnet 5.6 are available on AI Gateway at the same per-token pricing as 5.5, with batch processing support at launch. | [Vercel, Claude 5.6 on AI Gateway](https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway) |
+| 2026-12-21 | [GPT-Live 1.2 on AI Gateway](https://deployedbyai.com/log/a689a16f3e17/gpt-live-1-2-on-ai-gateway/?k=repo) | GPT-Live 1.2, a full-duplex voice model, is available on AI Gateway over WebSocket with the same Live endpoint and per-second pricing as 1.1. | [Vercel, GPT-Live 1.2 on AI Gateway](https://vercel.com/changelog/gpt-live-1-2-now-available-on-ai-gateway) |
+| 2026-12-21 | [SubQ Savant 1.5 on AI Gateway](https://deployedbyai.com/log/0180cd64d891/subq-savant-1-5-on-ai-gateway/?k=repo) | SubQ Savant 1.5, a long-context reasoning model with a 4M-token context window, is available on AI Gateway at the Savant 1.4 list price. | [Vercel, SubQ Savant 1.5 on AI Gateway](https://vercel.com/changelog/subq-savant-1-5-now-available-on-ai-gateway) |
 | 2026-12-19 | [Muse Glimmer 1.5 on AI Gateway](https://deployedbyai.com/log/2ba9edc445da/muse-glimmer-1-5-on-ai-gateway/?k=repo) | Meta's Muse Glimmer 1.5, a 30B dense open-weight model with a 1M-token context window and native video input, is available on AI Gateway as meta/muse-glimmer-1.5. | [Vercel, Muse Glimmer 1.5 on AI Gateway](https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway) |
 | 2026-12-18 | [Gemini Helium on AI Gateway](https://deployedbyai.com/log/d524c71c9329/gemini-helium-on-ai-gateway/?k=repo) | Gemini Helium (google/gemini-helium) is now available on AI Gateway with a 1M-token context window, multimodal input and minimal thinking levels. | [Vercel, Gemini Helium on AI Gateway](https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway) |
 | 2026-12-18 | [Kling 4.5 Preview on AI Gateway](https://deployedbyai.com/log/0f20d264d4da/kling-4-5-preview-on-ai-gateway/?k=repo) | Kling 4.5 Preview is available on AI Gateway as klingai/kling-4.5-preview, generating video with native audio in 3 to 45 second clips at 24 fps, 1080p or 480p. | [Vercel, Kling 4.5 Preview on AI Gateway](https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway) |

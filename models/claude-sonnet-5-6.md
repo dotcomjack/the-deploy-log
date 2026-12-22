@@ -1,0 +1,36 @@
+# Claude Sonnet 5.6
+
+11 rows in The Deploy Log from 8 companies name Claude Sonnet 5.6. Every one carries a publisher's date, all on December 21, 2026.
+
+The same rows are on [the Claude Sonnet 5.6 page of the record](https://deployedbyai.com/log/model/0eae836588a9/claude-sonnet-5-6/?k=repo).
+
+## Companies with rows naming it
+
+A company is listed when one of its rows names the model, and each row says what shipped. First listed is the earliest publisher's date among the company's rows here that has come in New York.
+
+| Company | First listed | Rows |
+|---|---|---:|
+| [Amazon Web Services](../companies/amazon-web-services.md) | 2026-12-21 | 3 |
+| [Anthropic](../companies/anthropic.md) | 2026-12-21 | 2 |
+| [Databricks](../companies/databricks.md) | 2026-12-21 | 1 |
+| [DigitalOcean](../companies/digitalocean.md) | 2026-12-21 | 1 |
+| [GitHub](../companies/github.md) | 2026-12-21 | 1 |
+| [Netlify](../companies/netlify.md) | 2026-12-21 | 1 |
+| [OpenRouter](../companies/openrouter.md) | 2026-12-21 | 1 |
+| [Vercel](../companies/vercel.md) | 2026-12-21 | 1 |
+
+## December 2026
+
+| Date | Company | Row | What shipped | Source |
+|---|---|---|---|---|
+| 2026-12-21 | [Amazon Web Services](../companies/amazon-web-services.md) | [Claude 5.6 on Amazon Bedrock](https://deployedbyai.com/log/312d141e96c5/claude-5-6-on-amazon-bedrock/?k=repo) | Claude Opus 5.6 and Claude Sonnet 5.6 are available on Amazon Bedrock and Claude Platform on AWS, with IAM, CloudTrail, CloudWatch and Bedrock Guardrails controls. | [Amazon Web Services, Claude 5.6 on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/) |
+| 2026-12-21 | [Amazon Web Services](../companies/amazon-web-services.md) | [Claude 5.6 on Bedrock GovCloud](https://deployedbyai.com/log/ba8177130f35/claude-5-6-on-bedrock-govcloud/?k=repo) | Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in the AWS GovCloud (US-West) and AWS GovCloud (US-East) Regions. | [Amazon Web Services, Claude 5.6 on Bedrock GovCloud](https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/) |
+| 2026-12-21 | [Amazon Web Services](../companies/amazon-web-services.md) | [Claude Sonnet 5.6 / Opus 5.6 on AWS](https://deployedbyai.com/log/484207fdb340/claude-sonnet-5-6-opus-5-6-on-aws/?k=repo) | Claude Sonnet 5.6 and Claude Opus 5.6 are available on AWS via Amazon Bedrock and Claude Platform on AWS. | [Amazon Web Services, Claude Sonnet 5.6 / Opus 5.6 on AWS](https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/) |
+| 2026-12-21 | [Anthropic](../companies/anthropic.md) | [Claude Opus 5.6 and Sonnet 5.6](https://deployedbyai.com/log/f53a359819c1/claude-opus-5-6-and-sonnet-5-6/?k=repo) | Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 the new default on the Free plan. | [Anthropic, Claude Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6) |
+| 2026-12-21 | [Anthropic](../companies/anthropic.md) | [Claude Sonnet 5.6 thinking](https://deployedbyai.com/log/57c057203c88/claude-sonnet-5-6-thinking/?k=repo) | Thinking can't be turned off on Claude Sonnet 5.6; requests setting thinking.type to between\_tools return a 400 error, and thinking is billed as output tokens. | [Anthropic, Claude Sonnet 5.6 thinking](https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on) |
+| 2026-12-21 | [Databricks](../companies/databricks.md) | [Claude Sonnet 5.6 on Unity Gateway](https://deployedbyai.com/log/6cb0d0a0c5d8/claude-sonnet-5-6-on-unity-gateway/?k=repo) | Anthropic Claude Sonnet 5.6 is available on Unity Gateway, accessible through Foundation Model APIs. | [Databricks, Claude Sonnet 5.6 on Unity Gateway](https://docs.databricks.com/aws/en/release-notes/product/2026/december#anthropic-claude-sonnet-56-is-now-available-on-unity-gateway) |
+| 2026-12-21 | [DigitalOcean](../companies/digitalocean.md) | [Claude Sonnet 5.6 on DO Inference](https://deployedbyai.com/log/ce761d942bda/claude-sonnet-5-6-on-do-inference/?k=repo) | Anthropic's Claude Sonnet 5.6 is now available on DigitalOcean Inference for serverless inference. | [DigitalOcean, Claude Sonnet 5.6 on DO Inference](https://docs.digitalocean.com/notes/2026/inference-claude-sonnet-5-6-model/) |
+| 2026-12-21 | [GitHub](../companies/github.md) | [Claude Opus 5.6 / Sonnet 5.6 in Copilot](https://deployedbyai.com/log/4fd4f05d3963/claude-opus-5-6-sonnet-5-6-in-copilot/?k=repo) | Claude Opus 5.6 and Claude Sonnet 5.6 are generally available in GitHub Copilot, billed at provider list pricing under usage-based billing. | [GitHub, Claude Opus 5.6 / Sonnet 5.6 in Copilot](https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/) |
+| 2026-12-21 | [Netlify](../companies/netlify.md) | [Claude 5.6 on Netlify AI Gateway](https://deployedbyai.com/log/b75ad5552b37/claude-5-6-on-netlify-ai-gateway/?k=repo) | Claude Sonnet 5.6 and Claude Opus 5.6 are available in Netlify AI Gateway and Agent Runners with zero configuration, across Scheduled, Background and Edge Functions. | [Netlify, Claude 5.6 on Netlify AI Gateway](https://www.netlify.com/changelog/claude-sonnet-5-6-opus-5-6-ai-gateway-agent-runners/) |
+| 2026-12-21 | [OpenRouter](../companies/openrouter.md) | [Claude Sonnet 5.6 on OpenRouter](https://deployedbyai.com/log/f47cc9b12ece/claude-sonnet-5-6-on-openrouter/?k=repo) | Claude Sonnet 5.6 is available on OpenRouter at <span>$</span>2 input and <span>$</span>10 output per 1M tokens with a 1.0M context window. | [OpenRouter, Claude Sonnet 5.6 on OpenRouter](https://openrouter.ai/anthropic/claude-sonnet-5.6) |
+| 2026-12-21 | [Vercel](../companies/vercel.md) | [Claude 5.6 on AI Gateway](https://deployedbyai.com/log/f3b7a615540c/claude-5-6-on-ai-gateway/?k=repo) | Claude Opus 5.6 and Claude Sonnet 5.6 are available on AI Gateway at the same per-token pricing as 5.5, with batch processing support at launch. | [Vercel, Claude 5.6 on AI Gateway](https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway) |
