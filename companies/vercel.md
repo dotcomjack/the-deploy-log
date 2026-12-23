@@ -1,6 +1,6 @@
 # Vercel in The Deploy Log
 
-398 rows in The Deploy Log are filed under Vercel. 397 carry a publisher's date, from September 15, 2025 to December 21, 2026, and 1 is placed by its edition.
+400 rows in The Deploy Log are filed under Vercel. 399 carry a publisher's date, from September 15, 2025 to December 22, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Vercel page of the record](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Vercel page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-22 | [AI Gateway batch processing](https://deployedbyai.com/log/43e505ed82ab/ai-gateway-batch-processing/?k=repo) | Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs, with batches finishing within 24 hours at provider batch prices. | [Vercel, AI Gateway batch processing](https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway) |
+| 2026-12-22 | [Vercel Agent Investigations](https://deployedbyai.com/log/78b7be2f9959/vercel-agent-investigations/?k=repo) | For teams created on or after December 22, Observability Plus no longer includes 10 Vercel Agent Investigations per billing cycle; standard Vercel Agent pricing applies from the first investigation. | [Vercel, Vercel Agent Investigations](https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus) |
 | 2026-12-21 | [Claude 5.6 on AI Gateway](https://deployedbyai.com/log/f3b7a615540c/claude-5-6-on-ai-gateway/?k=repo) | Claude Opus 5.6 and Claude Sonnet 5.6 are available on AI Gateway at the same per-token pricing as 5.5, with batch processing support at launch. | [Vercel, Claude 5.6 on AI Gateway](https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway) |
 | 2026-12-21 | [GPT-Live 1.2 on AI Gateway](https://deployedbyai.com/log/a689a16f3e17/gpt-live-1-2-on-ai-gateway/?k=repo) | GPT-Live 1.2, a full-duplex voice model, is available on AI Gateway over WebSocket with the same Live endpoint and per-second pricing as 1.1. | [Vercel, GPT-Live 1.2 on AI Gateway](https://vercel.com/changelog/gpt-live-1-2-now-available-on-ai-gateway) |
 | 2026-12-21 | [SubQ Savant 1.5 on AI Gateway](https://deployedbyai.com/log/0180cd64d891/subq-savant-1-5-on-ai-gateway/?k=repo) | SubQ Savant 1.5, a long-context reasoning model with a 4M-token context window, is available on AI Gateway at the Savant 1.4 list price. | [Vercel, SubQ Savant 1.5 on AI Gateway](https://vercel.com/changelog/subq-savant-1-5-now-available-on-ai-gateway) |

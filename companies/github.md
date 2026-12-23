@@ -1,6 +1,6 @@
 # GitHub in The Deploy Log
 
-172 rows in The Deploy Log are filed under GitHub. Every one carries a publisher's date, from September 17, 2026 to December 21, 2026.
+173 rows in The Deploy Log are filed under GitHub. Every one carries a publisher's date, from September 17, 2026 to December 22, 2026.
 
 The same rows are on [the GitHub page of the record](https://deployedbyai.com/log/company/057e2e5f0d0b/github/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the GitHub page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-22 | [GitHub MCP Server 2.4.2](https://deployedbyai.com/log/d605f3f5af06/github-mcp-server-2-4-2/?k=repo) | GitHub MCP Server 2.4.2 makes get\_file\_blame available without Insiders mode and adds opt-in file downloads, alert field selection, and safe tool-call logging. | [GitHub, GitHub MCP Server 2.4.2](https://github.com/github/github-mcp-server/releases/tag/v2.4.2) |
 | 2026-12-21 | [Claude Opus 5.6 / Sonnet 5.6 in Copilot](https://deployedbyai.com/log/4fd4f05d3963/claude-opus-5-6-sonnet-5-6-in-copilot/?k=repo) | Claude Opus 5.6 and Claude Sonnet 5.6 are generally available in GitHub Copilot, billed at provider list pricing under usage-based billing. | [GitHub, Claude Opus 5.6 / Sonnet 5.6 in Copilot](https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/) |
 | 2026-12-18 | [Copilot CLI 1.0.129](https://deployedbyai.com/log/1383f9378cc0/copilot-cli-1-0-129/?k=repo) | Copilot CLI 1.0.129 adds saved folder access via /add-dir --save, project skills and MCP config loading, and MCP sandboxing with Computer Use disabled by default. | [GitHub, Copilot CLI 1.0.129](https://github.com/github/copilot-cli/releases/tag/v1.0.129) |
 | 2026-12-18 | [Gemini Helium in Copilot](https://deployedbyai.com/log/29e1cc931ca6/gemini-helium-in-copilot/?k=repo) | Gemini Helium is generally available in GitHub Copilot on Pro, Pro+, Max, Business and Enterprise plans with usage-based billing, across the app, CLI, VS Code and other IDEs. | [GitHub, Gemini Helium in Copilot](https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/) |

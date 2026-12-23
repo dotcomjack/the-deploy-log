@@ -1,6 +1,6 @@
 # Databricks in The Deploy Log
 
-147 rows in The Deploy Log are filed under Databricks. Every one carries a publisher's date, from September 22, 2026 to December 21, 2026.
+148 rows in The Deploy Log are filed under Databricks. Every one carries a publisher's date, from September 22, 2026 to December 22, 2026.
 
 The same rows are on [the Databricks page of the record](https://deployedbyai.com/log/company/9def70023d9f/databricks/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Databricks page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-22 | [AI Functions Async API](https://deployedbyai.com/log/1c73d477f139/ai-functions-async-api/?k=repo) | The AI Functions Asynchronous API is generally available and supports ai\_decide for running batch workloads from external applications and orchestrators. | [Databricks, AI Functions Async API](https://docs.databricks.com/aws/en/release-notes/product/2026/december#ai-functions-asynchronous-api-is-now-generally-available) |
 | 2026-12-21 | [Claude Opus 5.6 on Unity Gateway](https://deployedbyai.com/log/f5322c56ceda/claude-opus-5-6-on-unity-gateway/?k=repo) | Anthropic Claude Opus 5.6 is available on Unity Gateway, accessible through Foundation Model APIs. | [Databricks, Claude Opus 5.6 on Unity Gateway](https://docs.databricks.com/aws/en/release-notes/product/2026/december#anthropic-claude-opus-56-is-now-available-on-unity-gateway) |
 | 2026-12-21 | [Claude Sonnet 5.6 on Unity Gateway](https://deployedbyai.com/log/6cb0d0a0c5d8/claude-sonnet-5-6-on-unity-gateway/?k=repo) | Anthropic Claude Sonnet 5.6 is available on Unity Gateway, accessible through Foundation Model APIs. | [Databricks, Claude Sonnet 5.6 on Unity Gateway](https://docs.databricks.com/aws/en/release-notes/product/2026/december#anthropic-claude-sonnet-56-is-now-available-on-unity-gateway) |
 | 2026-12-21 | [Model Serving metrics export](https://deployedbyai.com/log/497392e10ea5/model-serving-metrics-export/?k=repo) | Model Serving endpoints can send health metrics such as request counts and latency directly to Datadog or New Relic, with the vendor key stored in a Unity Catalog connection. | [Databricks, Model Serving metrics export](https://docs.databricks.com/aws/en/release-notes/product/2026/december#send-model-serving-endpoint-metrics-to-datadog-or-new-relic) |

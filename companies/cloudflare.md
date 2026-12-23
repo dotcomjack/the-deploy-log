@@ -1,6 +1,6 @@
 # Cloudflare in The Deploy Log
 
-128 rows in The Deploy Log are filed under Cloudflare. Every one carries a publisher's date, from August 13, 2026 to December 18, 2026.
+133 rows in The Deploy Log are filed under Cloudflare. Every one carries a publisher's date, from August 13, 2026 to December 22, 2026.
 
 The same rows are on [the Cloudflare page of the record](https://deployedbyai.com/log/company/a248aed96312/cloudflare/?k=repo).
 
@@ -8,6 +8,11 @@ The same rows are on [the Cloudflare page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-22 | [@cloudflare/codemode 0.5.11](https://deployedbyai.com/log/23d596b4b855/cloudflare-codemode-0-5-11/?k=repo) | DynamicWorkerExecutor gains an optional limits option with cpuMs and subRequests to cap sandbox CPU time and subrequests. | [Cloudflare, @cloudflare/codemode 0.5.11](https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fcodemode%400.5.11) |
+| 2026-12-22 | [Cloudflare Agents SDK v0.38.0](https://deployedbyai.com/log/6c0bc3edb10c/cloudflare-agents-sdk-v0-38-0/?k=repo) | Agents SDK v0.38.0 runs PiHarness on Pi 1.11; session.abort() now returns withdrawn inputs, and Pi AI lists models including openai/gpt-6.3-astra and deepseek-v4.1-flash-1214. | [Cloudflare, Cloudflare Agents SDK v0.38.0](https://developers.cloudflare.com/changelog/post/2026-12-22-pi-harness-pi-1-11/) |
+| 2026-12-22 | [Cloudflare agents 0.38.0](https://deployedbyai.com/log/bbd2a4cf50ec/cloudflare-agents-0-38-0/?k=repo) | agents 0.38.0 moves Pi support to Pi 1.11, makes abort() return withdrawn queued messages, and widens MCP client and server peers to ^2.4.0. | [Cloudflare, Cloudflare agents 0.38.0](https://github.com/cloudflare/agents/releases/tag/agents%400.38.0) |
+| 2026-12-22 | [Cloudflare agents 0.38.1](https://deployedbyai.com/log/a32d487a3a74/cloudflare-agents-0-38-1/?k=repo) | agents@0.38.1 changes execute\_tool span attributes, sets error.type to tool\_error for getAITools() failures, and adds identifyTool and state to piTracing(). | [Cloudflare, Cloudflare agents 0.38.1](https://github.com/cloudflare/agents/releases/tag/agents%400.38.1) |
+| 2026-12-22 | [cloudflare/think 0.26.1](https://deployedbyai.com/log/18b4146602d3/cloudflare-think-0-26-1/?k=repo) | Think 0.26.1 requires agents &gt;=0.38.0 and shows onChatError text to connected tabs when a model call fails for good. | [Cloudflare, cloudflare/think 0.26.1](https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fthink%400.26.1) |
 | 2026-12-18 | [AI Gateway scoped tokens](https://deployedbyai.com/log/062f455877a1/ai-gateway-scoped-tokens/?k=repo) | AI Gateway API tokens can now be scoped to specific gateways via three new permissions: Individual AI Gateway Run, Read, and Write. | [Cloudflare, AI Gateway scoped tokens](https://developers.cloudflare.com/changelog/post/2026-12-18-gateway-scoped-tokens/) |
 | 2026-12-18 | [MCP server portal EMA](https://deployedbyai.com/log/e1657e94083a/mcp-server-portal-ema/?k=repo) | Cloudflare Access MCP server portals now support Enterprise-Managed Authorization for compatible upstream MCP servers, with Okta Cross App Access through the Okta OIDC integration. | [Cloudflare, MCP server portal EMA](https://developers.cloudflare.com/changelog/post/2026-12-18-mcp-portals-ema/) |
 | 2026-12-18 | [MCP server portals Events](https://deployedbyai.com/log/5e30528045d0/mcp-server-portals-events/?k=repo) | MCP server portals now support push delivery through the MCP Events extension, with clients discovering event types via events/list and subscribing via events/stream. | [Cloudflare, MCP server portals Events](https://developers.cloudflare.com/changelog/post/2026-12-18-mcp-portals-events/) |

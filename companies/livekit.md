@@ -1,6 +1,6 @@
 # LiveKit in The Deploy Log
 
-14 rows in The Deploy Log are filed under LiveKit. Every one carries a publisher's date, from October 1, 2026 to December 18, 2026.
+15 rows in The Deploy Log are filed under LiveKit. Every one carries a publisher's date, from October 1, 2026 to December 22, 2026.
 
 The same rows are on [the LiveKit page of the record](https://deployedbyai.com/log/company/1586f3da8be9/livekit/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the LiveKit page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-22 | [livekit-agents 1.9.7](https://deployedbyai.com/log/7056781d0088/livekit-agents-1-9-7/?k=repo) | livekit-agents 1.9.7 adds PolyAI Dialog-RSN-1, VLM Run realtime vision, and Gradium full-duplex TTS, with breaking changes to vlmrun.LLM and worker permissions. | [LiveKit, livekit-agents 1.9.7](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7) |
 | 2026-12-18 | [livekit-agents 1.9.6](https://deployedbyai.com/log/348df2ad3b70/livekit-agents-1-9-6/?k=repo) | livekit-agents 1.9.6 adds GPT-6.3 Astra and Gemini Helium through the OpenAI and Google plugins and LiveKit Inference, and fixes empty MCP allowed\_tools exposing every tool. | [LiveKit, livekit-agents 1.9.6](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.6) |
 | 2026-12-17 | [livekit-agents 1.9.5](https://deployedbyai.com/log/dd1aa671e281/livekit-agents-1-9-5/?k=repo) | livekit-agents 1.9.5 adds Gemini Decision 2 and Meta Muse Realtime Voice providers, defaults google.DecisionModel() to gemini-decision-2, and redacts nested PII keys in telemetry. | [LiveKit, livekit-agents 1.9.5](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.5) |
 | 2026-12-16 | [livekit-agents 1.9.4](https://deployedbyai.com/log/0007237f801d/livekit-agents-1-9-4/?k=repo) | livekit-agents 1.9.4 adds custom interruption detectors, Krisp turn prediction, and new STT/TTS providers including FonadaLabs, Typecast, Plivo, Soniox, Fish Audio and Google Gemini models. | [LiveKit, livekit-agents 1.9.4](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.4) |

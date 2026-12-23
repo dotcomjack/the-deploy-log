@@ -1,6 +1,6 @@
 # Hugging Face in The Deploy Log
 
-128 rows in The Deploy Log are filed under Hugging Face. Every one carries a publisher's date, from September 16, 2025 to December 17, 2026.
+131 rows in The Deploy Log are filed under Hugging Face. Every one carries a publisher's date, from September 16, 2025 to December 17, 2026.
 
 The same rows are on [the Hugging Face page of the record](https://deployedbyai.com/log/company/45f89a539985/hugging-face/?k=repo).
 
@@ -14,6 +14,7 @@ The same rows are on [the Hugging Face page of the record](https://deployedbyai.
 | 2026-12-15 | [Diffusers.js](https://deployedbyai.com/log/1aca58860962/diffusers-js/?k=repo) | Diffusers.js runs eight model families locally in the browser on WebGPU, including Qwen-Image 2.1, FLUX.3 Klein, Wan 2.1 and ACE-Step 1.5, with 257 optimized WebGPU kernels. | [Hugging Face, Introducing Diffusers.js: local image, video and music generation in your browser](https://huggingface.co/blog/diffusersjs) |
 | 2026-12-15 | [Phonon small TTS](https://deployedbyai.com/log/4dc509f0123a/phonon-small-tts/?k=repo) | Three new English Phonon models run from an 11.5 MB download for Phonon 4.5M with 9 built-in voices to 22.1 MB for Phonon 13M, with a codec decoder cut from 10.3M parameters to 2.7M. | [Hugging Face, Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](https://huggingface.co/blog/phonon-small) |
 | 2026-12-11 | [Transformers v5.27.1](https://deployedbyai.com/log/7b52a41e4182/transformers-v5-27-1/?k=repo) | Transformers v5.27.1 fixes Inkling 2 quantization and attention masks for gpt-oss, AFMoE, GraniteMoeHybrid, OPT, XGLM and BioGPT, and a Trainer gradient leak. | [Hugging Face, Transformers v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) |
+| 2026-12-10 | [LeRobot v0.7.1](https://deployedbyai.com/log/def047b183b3/lerobot-v0-7-1/?k=repo) | LeRobot v0.7.1 makes Trackio sync on by default, requires explicit consent for custom code, and removes Reachy2 support. | [Hugging Face, LeRobot v0.7.1](https://github.com/huggingface/lerobot/releases/tag/v0.7.1) |
 | 2026-12-10 | [huggingface\_hub v2.7.0](https://deployedbyai.com/log/4e4d1d1e003a/huggingface-hub-v2-7-0/?k=repo) | v2.7.0 rebuilds the hf-cli agent skill from 8.7k to 2.3k tokens, adds bucket descriptions and POSIX file modes, and parses hf jobs run arguments like docker run. | [Hugging Face, huggingface\_hub v2.7.0](https://github.com/huggingface/huggingface_hub/releases/tag/v2.7.0) |
 | 2026-12-09 | [TRL v1.20.0](https://deployedbyai.com/log/5a9a7943d886/trl-v1-20-0/?k=repo) | TRL v1.20.0 adds tree-packed Qwen4 and Qwen3.8-Flash-Next in AsyncGRPO, vLLM 0.35 support, and training speedups up to 56% per optimizer step. | [Hugging Face, TRL v1.20.0](https://github.com/huggingface/trl/releases/tag/v1.20.0) |
 | 2026-12-07 | [Transformers v5.27.0](https://deployedbyai.com/log/e4679977b45e/transformers-v5-27-0/?k=repo) | Transformers v5.27.0 adds Cohere ASR v2 in 2.15B and 0.45B sizes, transcribing 14 languages, plus MegaBlocks MoE kernel restoration and bugfixes. | [Hugging Face, Transformers v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0) |
@@ -44,6 +45,7 @@ The same rows are on [the Hugging Face page of the record](https://deployedbyai.
 | 2026-11-10 | [Decision Models in Hugging Face](https://deployedbyai.com/log/b62ddd07b443/decision-models-in-hugging-face/?k=repo) | Hugging Face now supports decision models across Transformers, llama.cpp, the Hub, and training tooling. | [Hugging Face, Decision Models in Hugging Face](https://huggingface.co/blog/decision) |
 | 2026-11-10 | [Hugging Face Hub Google Cloud billing](https://deployedbyai.com/log/089d9247fbb3/hugging-face-hub-google-cloud-billing/?k=repo) | Hugging Face Hub can now be paid through a Google Cloud account via the Google Cloud Marketplace. | [Hugging Face, Hugging Face Hub Google Cloud billing](https://huggingface.co/blog/hub-gcp-marketplace) |
 | 2026-11-06 | [Transformers v5.22.2](https://deployedbyai.com/log/74357e5e2364/transformers-v5-22-2/?k=repo) | Patch release v5.22.2 with security and distributed fixes. | [Hugging Face, Transformers v5.22.2](https://github.com/huggingface/transformers/releases/tag/v5.22.2) |
+| 2026-11-05 | [LeRobot v0.7.0](https://deployedbyai.com/log/8521009410a2/lerobot-v0-7-0/?k=repo) | LeRobot v0.7.0 replaces W&amp;B with Trackio, FSDP1 with FSDP2/HSDP, and removes lerobot.async\_inference in favor of lerobot-policy-server. | [Hugging Face, LeRobot v0.7.0](https://github.com/huggingface/lerobot/releases/tag/v0.7.0) |
 
 ## October 2026
 
@@ -85,6 +87,7 @@ The same rows are on [the Hugging Face page of the record](https://deployedbyai.
 |---|---|---|---|
 | 2026-08-10 | [Muse Glimmer 30B](https://deployedbyai.com/log/8f6c3779cc48/muse-glimmer-30b/?k=repo) | Meta released Muse Glimmer, a 30B multimodal model under Apache 2.0, with day-0 support in transformers, llama.cpp, vLLM, and Inference Endpoints. | [Hugging Face, Meta is back with Muse Glimmer: local, agentic, multimodal, and open source!](https://huggingface.co/blog/muse-glimmer) |
 | 2026-08-06 | [Baseten Inference Provider](https://deployedbyai.com/log/0b570baa3167/baseten-inference-provider/?k=repo) | Baseten is now a supported Inference Provider on the Hugging Face Hub, launching support for conversational and text-generation tasks with open-weight LLMs such as Kimi K3, DeepSeek V4 Flash, and GLM-5.2. | [Hugging Face, Baseten on Hugging Face Inference Providers](https://huggingface.co/blog/baseten) |
+| 2026-08-03 | [LeRobot v0.6.1](https://deployedbyai.com/log/6d7eac15abab/lerobot-v0-6-1/?k=repo) | LeRobot v0.6.1 renames lerobot.types to lerobot.lerobot\_types and refactors policies to reuse shared VLA components. | [Hugging Face, LeRobot v0.6.1](https://github.com/huggingface/lerobot/releases/tag/v0.6.1) |
 
 ## July 2026
 

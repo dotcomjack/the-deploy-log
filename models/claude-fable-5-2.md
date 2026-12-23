@@ -1,6 +1,6 @@
 # Claude Fable 5.2
 
-14 rows in The Deploy Log from 12 companies name Claude Fable 5.2. Every one carries a publisher's date, from November 9, 2026 to November 16, 2026.
+15 rows in The Deploy Log from 13 companies name Claude Fable 5.2. Every one carries a publisher's date, from November 9, 2026 to December 22, 2026.
 
 The same rows are on [the Claude Fable 5.2 page of the record](https://deployedbyai.com/log/model/5ab775ff4586/claude-fable-5-2/?k=repo).
 
@@ -22,6 +22,13 @@ A company is listed when one of its rows names the model, and each row says what
 | [Microsoft](../companies/microsoft.md) | 2026-11-11 | 1 |
 | [Retool](../companies/retool.md) | 2026-11-11 | 1 |
 | [Neon](../companies/neon.md) | 2026-11-13 | 1 |
+| [Lovable](../companies/lovable.md) | 2026-12-22 | 1 |
+
+## December 2026
+
+| Date | Company | Row | What shipped | Source |
+|---|---|---|---|---|
+| 2026-12-22 | [Lovable](../companies/lovable.md) | [Claude Fable 5.2 in Lovable](https://deployedbyai.com/log/55b1ad414abe/claude-fable-5-2-in-lovable/?k=repo) | AI features in newer TanStack Start apps can now use Claude Fable 5.2 (anthropic/claude-fable-5-2), an Anthropic chat model, at a lower cost than Claude Fable 5.1. | [Lovable, Claude Fable 5.2 in Lovable](https://docs.lovable.dev/changelog#dec-22-2026) |
 
 ## November 2026
 

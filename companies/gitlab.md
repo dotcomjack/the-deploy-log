@@ -1,6 +1,6 @@
 # GitLab in The Deploy Log
 
-11 rows in The Deploy Log are filed under GitLab. Every one carries a publisher's date, from October 2, 2026 to December 18, 2026.
+12 rows in The Deploy Log are filed under GitLab. Every one carries a publisher's date, from October 2, 2026 to December 22, 2026.
 
 The same rows are on [the GitLab page of the record](https://deployedbyai.com/log/company/3f8bdd05fc0e/gitlab/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the GitLab page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-22 | [Claude Sonnet 5.6 and Opus 5.6 on Duo](https://deployedbyai.com/log/e113cfbd316c/claude-sonnet-5-6-and-opus-5-6-on-duo/?k=repo) | GitLab Duo Agent Platform added Claude Sonnet 5.6 for everyday coding and Claude Opus 5.6 for complex, multi-file work, with admins controlling model availability. | [GitLab, Claude Sonnet 5.6 and Opus 5.6 on Duo](https://about.gitlab.com/blog/claude-opus-and-sonnet-5-6-on-gitlab/) |
 | 2026-12-18 | [Amazon Ergo on GitLab Duo](https://deployedbyai.com/log/100180aa7cd5/amazon-ergo-on-gitlab-duo/?k=repo) | Amazon Ergo is now available as a GitLab-managed model on GitLab Duo Agent Platform, an open weight model for software engineering and agentic workflows. | [GitLab, Amazon Ergo on GitLab Duo](https://about.gitlab.com/blog/amazon-ergo-on-duo-agent-platform/) |
 | 2026-12-01 | [GitLab Q3 FY2027 results](https://deployedbyai.com/log/738d62c0acc9/gitlab-q3-fy2027-results/?k=repo) | GitLab reported Q3 FY2027 revenue of <span>$</span>293.6 million, over <span>$</span>160 million paid CRR, and GitLab Orbit generally available with Credits. | [GitLab, GitLab Q3 FY2027 results](https://www.sec.gov/Archives/edgar/data/1653482/000162828026076476/gitlab-ex99120261031fy27.htm) |
 

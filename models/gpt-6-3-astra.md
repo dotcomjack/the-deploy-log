@@ -1,6 +1,6 @@
 # GPT-6.3 Astra
 
-11 rows in The Deploy Log from 9 companies name GPT-6.3 Astra. Every one carries a publisher's date, from December 11, 2026 to December 17, 2026.
+12 rows in The Deploy Log from 9 companies name GPT-6.3 Astra. Every one carries a publisher's date, from December 11, 2026 to December 21, 2026.
 
 The same rows are on [the GPT-6.3 Astra page of the record](https://deployedbyai.com/log/model/5db417af4b0f/gpt-6-3-astra/?k=repo).
 
@@ -18,12 +18,13 @@ A company is listed when one of its rows names the model, and each row says what
 | [OpenAI](../companies/openai.md) | 2026-12-11 | 3 |
 | [OpenRouter](../companies/openrouter.md) | 2026-12-11 | 1 |
 | [DigitalOcean](../companies/digitalocean.md) | 2026-12-12 | 1 |
-| [Microsoft](../companies/microsoft.md) | 2026-12-17 | 1 |
+| [Microsoft](../companies/microsoft.md) | 2026-12-17 | 2 |
 
 ## December 2026
 
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
+| 2026-12-21 | [Microsoft](../companies/microsoft.md) | [GPT-Ada and GPT-6.3 Astra](https://deployedbyai.com/log/8945c78a8662/gpt-ada-and-gpt-6-3-astra/?k=repo) | GPT-Ada and GPT-6.3 Astra are available in Microsoft Foundry, announced December 21. | [Microsoft, GPT-Ada and GPT-6.3 Astra](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/) |
 | 2026-12-17 | [Microsoft](../companies/microsoft.md) | [GPT-6.3 Astra in Copilot](https://deployedbyai.com/log/4c442fa2f41f/gpt-6-3-astra-in-copilot/?k=repo) | OpenAI's GPT-6.3 Astra is available in Copilot Cowork, Word, Excel, PowerPoint and Copilot Studio, with usage-based billing and admin-controlled access. | [Microsoft, GPT-6.3 Astra in Copilot](https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376) |
 | 2026-12-12 | [DigitalOcean](../companies/digitalocean.md) | [GPT-6.3 Astra on DigitalOcean](https://deployedbyai.com/log/0c4f3c208f54/gpt-6-3-astra-on-digitalocean/?k=repo) | OpenAI's GPT-6.3 Astra model is now available on DigitalOcean Inference. | [DigitalOcean, GPT-6.3 Astra on DigitalOcean](https://docs.digitalocean.com/notes/2026/inference-gpt-6-3-astra-model/) |
 | 2026-12-11 | [Amazon Web Services](../companies/amazon-web-services.md) | [OpenAI GPT-6.3 Astra on Bedrock](https://deployedbyai.com/log/9c54eb7732dc/openai-gpt-6-3-astra-on-bedrock/?k=repo) | OpenAI GPT-6.3 Astra, the successor to GPT-6.2 Astra, is generally available on Amazon Bedrock via the console and supported Bedrock APIs. | [Amazon Web Services, OpenAI GPT-6.3 Astra on Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/) |

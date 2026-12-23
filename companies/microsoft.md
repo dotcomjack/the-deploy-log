@@ -1,6 +1,6 @@
 # Microsoft in The Deploy Log
 
-68 rows in The Deploy Log are filed under Microsoft. Every one carries a publisher's date, from September 28, 2026 to December 18, 2026.
+69 rows in The Deploy Log are filed under Microsoft. Every one carries a publisher's date, from September 28, 2026 to December 21, 2026.
 
 The same rows are on [the Microsoft page of the record](https://deployedbyai.com/log/company/28257922d62c/microsoft/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Microsoft page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-21 | [GPT-Ada and GPT-6.3 Astra](https://deployedbyai.com/log/8945c78a8662/gpt-ada-and-gpt-6-3-astra/?k=repo) | GPT-Ada and GPT-6.3 Astra are available in Microsoft Foundry, announced December 21. | [Microsoft, GPT-Ada and GPT-6.3 Astra](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/) |
 | 2026-12-18 | [agent-framework python 1.29.0](https://deployedbyai.com/log/824d40209a93/agent-framework-python-1-29-0/?k=repo) | agent-framework python 1.29.0 adds token, cost and time budgets on AgentLoopMiddleware, MCP server identity on telemetry spans, and structured shell execution logs. | [Microsoft, agent-framework python 1.29.0](https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0) |
 | 2026-12-17 | [GPT-6.3 Astra in Copilot](https://deployedbyai.com/log/4c442fa2f41f/gpt-6-3-astra-in-copilot/?k=repo) | OpenAI's GPT-6.3 Astra is available in Copilot Cowork, Word, Excel, PowerPoint and Copilot Studio, with usage-based billing and admin-controlled access. | [Microsoft, GPT-6.3 Astra in Copilot](https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376) |
 | 2026-12-17 | [playwright-mcp v0.0.88](https://deployedbyai.com/log/f0b7549d6939/playwright-mcp-v0-0-88/?k=repo) | Patch release of the Playwright MCP server fixing session isolation, output directories, symlink checks and bounding tab request retention to 1,000 requests and 1,000 events. | [Microsoft, playwright-mcp v0.0.88](https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.88) |

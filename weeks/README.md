@@ -4,14 +4,14 @@ Of the 67 ISO weeks that hold a row in the record, 66 have a page there, and eac
 
 | Week | Monday to Sunday | Rows | With a publisher's date | In the record |
 |---|---|---:|---:|---|
-| [2026-W52](2026-W52.md) (in progress) | 2026-12-21 to 2026-12-27 | 77 | 77 | [page](https://deployedbyai.com/log/week/2026-W52/?k=repo) |
-| [2026-W51](2026-W51.md) | 2026-12-14 to 2026-12-20 | 523 | 522 | [page](https://deployedbyai.com/log/week/2026-W51/?k=repo) |
-| [2026-W50](2026-W50.md) | 2026-12-07 to 2026-12-13 | 375 | 373 | [page](https://deployedbyai.com/log/week/2026-W50/?k=repo) |
+| [2026-W52](2026-W52.md) (in progress) | 2026-12-21 to 2026-12-27 | 134 | 134 | [page](https://deployedbyai.com/log/week/2026-W52/?k=repo) |
+| [2026-W51](2026-W51.md) | 2026-12-14 to 2026-12-20 | 525 | 524 | [page](https://deployedbyai.com/log/week/2026-W51/?k=repo) |
+| [2026-W50](2026-W50.md) | 2026-12-07 to 2026-12-13 | 376 | 374 | [page](https://deployedbyai.com/log/week/2026-W50/?k=repo) |
 | [2026-W49](2026-W49.md) | 2026-11-30 to 2026-12-06 | 376 | 372 | [page](https://deployedbyai.com/log/week/2026-W49/?k=repo) |
-| [2026-W48](2026-W48.md) | 2026-11-23 to 2026-11-29 | 283 | 280 | [page](https://deployedbyai.com/log/week/2026-W48/?k=repo) |
+| [2026-W48](2026-W48.md) | 2026-11-23 to 2026-11-29 | 284 | 281 | [page](https://deployedbyai.com/log/week/2026-W48/?k=repo) |
 | [2026-W47](2026-W47.md) | 2026-11-16 to 2026-11-22 | 496 | 495 | [page](https://deployedbyai.com/log/week/2026-W47/?k=repo) |
 | [2026-W46](2026-W46.md) | 2026-11-09 to 2026-11-15 | 360 | 360 | [page](https://deployedbyai.com/log/week/2026-W46/?k=repo) |
-| [2026-W45](2026-W45.md) | 2026-11-02 to 2026-11-08 | 270 | 270 | [page](https://deployedbyai.com/log/week/2026-W45/?k=repo) |
+| [2026-W45](2026-W45.md) | 2026-11-02 to 2026-11-08 | 271 | 271 | [page](https://deployedbyai.com/log/week/2026-W45/?k=repo) |
 | [2026-W44](2026-W44.md) | 2026-10-26 to 2026-11-01 | 246 | 246 | [page](https://deployedbyai.com/log/week/2026-W44/?k=repo) |
 | [2026-W43](2026-W43.md) | 2026-10-19 to 2026-10-25 | 318 | 317 | [page](https://deployedbyai.com/log/week/2026-W43/?k=repo) |
 | [2026-W42](2026-W42.md) | 2026-10-12 to 2026-10-18 | 298 | 294 | [page](https://deployedbyai.com/log/week/2026-W42/?k=repo) |
@@ -24,7 +24,7 @@ Of the 67 ISO weeks that hold a row in the record, 66 have a page there, and eac
 | [2026-W35](2026-W35.md) | 2026-08-24 to 2026-08-30 | 17 | 16 | [page](https://deployedbyai.com/log/week/2026-W35/?k=repo) |
 | [2026-W34](2026-W34.md) | 2026-08-17 to 2026-08-23 | 12 | 10 | [page](https://deployedbyai.com/log/week/2026-W34/?k=repo) |
 | [2026-W33](2026-W33.md) | 2026-08-10 to 2026-08-16 | 15 | 12 | [page](https://deployedbyai.com/log/week/2026-W33/?k=repo) |
-| [2026-W32](2026-W32.md) | 2026-08-03 to 2026-08-09 | 9 | 8 | [page](https://deployedbyai.com/log/week/2026-W32/?k=repo) |
+| [2026-W32](2026-W32.md) | 2026-08-03 to 2026-08-09 | 10 | 9 | [page](https://deployedbyai.com/log/week/2026-W32/?k=repo) |
 | [2026-W31](2026-W31.md) | 2026-07-27 to 2026-08-02 | 10 | 7 | [page](https://deployedbyai.com/log/week/2026-W31/?k=repo) |
 | [2026-W30](2026-W30.md) | 2026-07-20 to 2026-07-26 | 16 | 14 | [page](https://deployedbyai.com/log/week/2026-W30/?k=repo) |
 | [2026-W29](2026-W29.md) | 2026-07-13 to 2026-07-19 | 6 | 6 | [page](https://deployedbyai.com/log/week/2026-W29/?k=repo) |

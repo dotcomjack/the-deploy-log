@@ -1,6 +1,6 @@
 # LiteLLM in The Deploy Log
 
-85 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to December 18, 2026.
+86 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to December 22, 2026.
 
 The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/log/company/e6e88af05f6d/litellm/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-22 | [LiteLLM v1.115.0](https://deployedbyai.com/log/d4d614a5dd6d/litellm-v1-115-0/?k=repo) | LiteLLM v1.115.0 adds OAuth identity binding for MCP management, guardrails on individual MCP servers, and Google Secret Manager virtual key writes. | [LiteLLM, LiteLLM v1.115.0](https://github.com/BerriAI/litellm/releases/tag/v1.115.0) |
 | 2026-12-18 | [LiteLLM v1.114.1](https://deployedbyai.com/log/6a2db1b67c7f/litellm-v1-114-1/?k=repo) | LiteLLM v1.114.1 backports fixes for A2A proxy startup, Fireworks response headers, proxy security checks, and Anthropic PDF link detection. | [LiteLLM, LiteLLM v1.114.1](https://github.com/BerriAI/litellm/releases/tag/v1.114.1) |
 | 2026-12-18 | [LiteLLM v1.114.2](https://deployedbyai.com/log/f430259df8d1/litellm-v1-114-2/?k=repo) | LiteLLM v1.114.2 ships 6 PRs, including experimental spend reconciliation and prompt cache alerts now off unless their LITELLM\_ENABLE\_EXPERIMENTAL\_\* flags are set. | [LiteLLM, LiteLLM v1.114.2](https://github.com/BerriAI/litellm/releases/tag/v1.114.2) |
 | 2026-12-17 | [LiteLLM 1.108.33 LTS](https://deployedbyai.com/log/771a8646019b/litellm-1-108-33-lts/?k=repo) | LiteLLM 1.108.33 LTS ships 4 PRs, 3 fixed and 5 changed, with 8 action items covering MCP OAuth, guardrails, cost tracking and auth. | [LiteLLM, LiteLLM 1.108.33 LTS](https://github.com/BerriAI/litellm/releases/tag/v1.108.33) |

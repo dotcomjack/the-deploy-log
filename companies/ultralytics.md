@@ -1,6 +1,6 @@
 # Ultralytics in The Deploy Log
 
-64 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 21, 2026.
+65 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 22, 2026.
 
 The same rows are on [the Ultralytics page of the record](https://deployedbyai.com/log/company/cc7ab7c8cefb/ultralytics/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Ultralytics page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-22 | [Ultralytics 8.4.254](https://deployedbyai.com/log/cafcd79aad81/ultralytics-8-4-254/?k=repo) | Ultralytics 8.4.254 adds YOLO export for Axelera Europa via Voyager SDK 1.10.0 and fixes RKNN INT8 mixed-precision quantization. | [Ultralytics, Ultralytics 8.4.254](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.254) |
 | 2026-12-21 | [Ultralytics 8.4.252](https://deployedbyai.com/log/71907f204caa/ultralytics-8-4-252/?k=repo) | Ultralytics 8.4.252 drops onnx2tf for TensorFlow exports, cutting YOLO26n SavedModel export from about 12 seconds to 3, and improves Core AI INT8 quantization. | [Ultralytics, Ultralytics 8.4.252](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.252) |
 | 2026-12-21 | [YOLO26-OCR](https://deployedbyai.com/log/3bb3516d1a90/yolo26-ocr/?k=repo) | YOLO26-OCR in five sizes (yolo26n-ocr.pt to yolo26x-ocr.pt) covering nine scripts, plus direct PDF input and OpenVINO/TensorRT export, with the separate solutions.OCR API removed. | [Ultralytics, YOLO26-OCR](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.253) |
 | 2026-12-20 | [Ultralytics 8.4.251 LiteRT INT8](https://deployedbyai.com/log/794555c5df02/ultralytics-8-4-251-litert-int8/?k=repo) | YOLO26 detection, segmentation, depth, classification, pose and OBB models now export as LiteRT INT8 graphs for Qualcomm Hexagon and MediaTek Neuron NPUs, with reported 8.9 ms detection on MediaTek NPU. | [Ultralytics, Ultralytics 8.4.251 LiteRT INT8](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.251) |

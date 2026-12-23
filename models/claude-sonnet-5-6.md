@@ -1,6 +1,6 @@
 # Claude Sonnet 5.6
 
-11 rows in The Deploy Log from 8 companies name Claude Sonnet 5.6. Every one carries a publisher's date, all on December 21, 2026.
+12 rows in The Deploy Log from 9 companies name Claude Sonnet 5.6. Every one carries a publisher's date, from December 21, 2026 to December 22, 2026.
 
 The same rows are on [the Claude Sonnet 5.6 page of the record](https://deployedbyai.com/log/model/0eae836588a9/claude-sonnet-5-6/?k=repo).
 
@@ -18,11 +18,13 @@ A company is listed when one of its rows names the model, and each row says what
 | [Netlify](../companies/netlify.md) | 2026-12-21 | 1 |
 | [OpenRouter](../companies/openrouter.md) | 2026-12-21 | 1 |
 | [Vercel](../companies/vercel.md) | 2026-12-21 | 1 |
+| [GitLab](../companies/gitlab.md) | 2026-12-22 | 1 |
 
 ## December 2026
 
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
+| 2026-12-22 | [GitLab](../companies/gitlab.md) | [Claude Sonnet 5.6 and Opus 5.6 on Duo](https://deployedbyai.com/log/e113cfbd316c/claude-sonnet-5-6-and-opus-5-6-on-duo/?k=repo) | GitLab Duo Agent Platform added Claude Sonnet 5.6 for everyday coding and Claude Opus 5.6 for complex, multi-file work, with admins controlling model availability. | [GitLab, Claude Sonnet 5.6 and Opus 5.6 on Duo](https://about.gitlab.com/blog/claude-opus-and-sonnet-5-6-on-gitlab/) |
 | 2026-12-21 | [Amazon Web Services](../companies/amazon-web-services.md) | [Claude 5.6 on Amazon Bedrock](https://deployedbyai.com/log/312d141e96c5/claude-5-6-on-amazon-bedrock/?k=repo) | Claude Opus 5.6 and Claude Sonnet 5.6 are available on Amazon Bedrock and Claude Platform on AWS, with IAM, CloudTrail, CloudWatch and Bedrock Guardrails controls. | [Amazon Web Services, Claude 5.6 on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/) |
 | 2026-12-21 | [Amazon Web Services](../companies/amazon-web-services.md) | [Claude 5.6 on Bedrock GovCloud](https://deployedbyai.com/log/ba8177130f35/claude-5-6-on-bedrock-govcloud/?k=repo) | Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in the AWS GovCloud (US-West) and AWS GovCloud (US-East) Regions. | [Amazon Web Services, Claude 5.6 on Bedrock GovCloud](https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/) |
 | 2026-12-21 | [Amazon Web Services](../companies/amazon-web-services.md) | [Claude Sonnet 5.6 / Opus 5.6 on AWS](https://deployedbyai.com/log/484207fdb340/claude-sonnet-5-6-opus-5-6-on-aws/?k=repo) | Claude Sonnet 5.6 and Claude Opus 5.6 are available on AWS via Amazon Bedrock and Claude Platform on AWS. | [Amazon Web Services, Claude Sonnet 5.6 / Opus 5.6 on AWS](https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/) |

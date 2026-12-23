@@ -1,6 +1,6 @@
 # Mistral in The Deploy Log
 
-54 rows in The Deploy Log are filed under Mistral. 53 carry a publisher's date, from October 24, 2025 to December 18, 2026, and 1 is placed by its edition.
+57 rows in The Deploy Log are filed under Mistral. 56 carry a publisher's date, from October 24, 2025 to December 22, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Mistral page of the record](https://deployedbyai.com/log/company/72d07fed89b4/mistral/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Mistral page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-22 | [Mistral Vibe v3.2.8](https://deployedbyai.com/log/2dc35082f59c/mistral-vibe-v3-2-8/?k=repo) | Vibe v3.2.8 adds an in-app /login slash command, weekly Vibe plan usage limits in /usage, and opt-in OpenTelemetry GenAI traces for sessions. | [Mistral, Mistral Vibe v3.2.8](https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.8) |
+| 2026-12-22 | [mistralai Python SDK 3.13.0](https://deployedbyai.com/log/2888996bd3ef/mistralai-python-sdk-3-13-0/?k=repo) | mistralai client-python v3.13.0 changes the SSE stream payload variant and adds beta observability destinations and evaluation scorer operations. | [Mistral, mistralai Python SDK 3.13.0](https://github.com/mistralai/client-python/releases/tag/v3.13.0) |
+| 2026-12-22 | [mistralai Python SDK 3.14.0](https://deployedbyai.com/log/d753f4b34f61/mistralai-python-sdk-3-14-0/?k=repo) | mistralai client-python v3.14.0 adds stable audio session delete and workflow run history streaming, plus beta context index and billing operations. | [Mistral, mistralai Python SDK 3.14.0](https://github.com/mistralai/client-python/releases/tag/v3.14.0) |
 | 2026-12-18 | [Mistral Vibe v3.2.5](https://deployedbyai.com/log/5f61c2b263f6/mistral-vibe-v3-2-5/?k=repo) | Vibe v3.2.5 adds bash command output expansion, Vim visual modes, /btw side questions, /usage, /org switching, and a USD cost budget for /goal. | [Mistral, Mistral Vibe v3.2.5](https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.5) |
 | 2026-12-18 | [Mistral Vibe v3.2.6](https://deployedbyai.com/log/101f5dbb7188/mistral-vibe-v3-2-6/?k=repo) | Mistral Vibe v3.2.6 adds a /scratchpad panel to browse agent notes without a model call, Vim text objects, and one-at-a-time queued prompts. | [Mistral, Mistral Vibe v3.2.6](https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.6) |
 | 2026-12-18 | [mistral-vibe v3.2.7](https://deployedbyai.com/log/eccaeeeecc95/mistral-vibe-v3-2-7/?k=repo) | mistral-vibe 3.2.7 adds subagent stop keys, MCP sign-in list scrolling, Vim d/c/y motions with counts, and fixes MCP server working directories. | [Mistral, mistral-vibe v3.2.7](https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.7) |

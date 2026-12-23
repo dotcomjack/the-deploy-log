@@ -1,6 +1,6 @@
 # DeepSeek V4.1 Flash
 
-18 rows in The Deploy Log from 9 companies name DeepSeek V4.1 Flash. Every one carries a publisher's date, from October 7, 2026 to December 18, 2026.
+19 rows in The Deploy Log from 9 companies name DeepSeek V4.1 Flash. Every one carries a publisher's date, from October 7, 2026 to December 22, 2026.
 
 The same rows are on [the DeepSeek V4.1 Flash page of the record](https://deployedbyai.com/log/model/2a4b7fb26960/deepseek-v4-1-flash/?k=repo).
 
@@ -15,7 +15,7 @@ A company is listed when one of its rows names the model, and each row says what
 | [OpenRouter](../companies/openrouter.md) | 2026-10-17 | 2 |
 | [Vercel](../companies/vercel.md) | 2026-10-17 | 3 |
 | [Cloudflare](../companies/cloudflare.md) | 2026-10-19 | 2 |
-| [Together AI](../companies/together-ai.md) | 2026-12-10 | 2 |
+| [Together AI](../companies/together-ai.md) | 2026-12-10 | 3 |
 | [Netlify](../companies/netlify.md) | 2026-12-14 | 1 |
 | [Oracle](../companies/oracle.md) | 2026-12-14 | 1 |
 | [DigitalOcean](../companies/digitalocean.md) | 2026-12-18 | 1 |
@@ -24,6 +24,7 @@ A company is listed when one of its rows names the model, and each row says what
 
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
+| 2026-12-22 | [Together AI](../companies/together-ai.md) | [DeepSeek V4.1 Flash multi-LoRA](https://deployedbyai.com/log/81bd5edefb99/deepseek-v4-1-flash-multi-lora/?k=repo) | LoRAs trained on DeepSeek V4.1 Flash 1214 now register against the MXFP4 model for multi-LoRA deployment, and single-node variants train on 131,072 tokens per sample. | [Together AI, DeepSeek V4.1 Flash multi-LoRA](https://docs.together.ai/docs/changelog#december-22-2026) |
 | 2026-12-18 | [DigitalOcean](../companies/digitalocean.md) | [DeepSeek V4.1 Flash 1214](https://deployedbyai.com/log/a5e6b9c8b669/deepseek-v4-1-flash-1214/?k=repo) | DeepSeek V4.1 Flash 1214 is now available on DigitalOcean Inference for serverless inference. | [DigitalOcean, DeepSeek V4.1 Flash 1214](https://docs.digitalocean.com/notes/2026/inference-deepseek-v4-1-flash-1214-model/) |
 | 2026-12-17 | [Databricks](../companies/databricks.md) | [DeepSeek V4.1 Flash 1214 Fast](https://deployedbyai.com/log/a59a4d9803e7/deepseek-v4-1-flash-1214-fast/?k=repo) | DeepSeek V4.1 Flash 1214 Fast is now queryable on Unity Gateway in us-east-1 as a pay-per-token endpoint with text and image inputs. | [Databricks, DeepSeek V4.1 Flash 1214 Fast](https://docs.databricks.com/aws/en/release-notes/product/2026/december#deepseek-v41-flash-1214-fast-on-unity-gateway) |
 | 2026-12-15 | [Databricks](../companies/databricks.md) | [DeepSeek V4.1 Flash (1214)](https://deployedbyai.com/log/597874455ec2/deepseek-v4-1-flash-1214/?k=repo) | DeepSeek V4.1 Flash (1214) is available on Unity Gateway in us-west-2 with text and image inputs and parallel tool calling. | [Databricks, DeepSeek V4.1 Flash (1214)](https://docs.databricks.com/aws/en/release-notes/product/2026/december#deepseek-v41-flash-1214-is-now-available-on-unity-gateway) |

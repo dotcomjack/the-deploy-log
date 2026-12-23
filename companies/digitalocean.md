@@ -1,6 +1,6 @@
 # DigitalOcean in The Deploy Log
 
-23 rows in The Deploy Log are filed under DigitalOcean. Every one carries a publisher's date, from September 25, 2026 to December 21, 2026.
+24 rows in The Deploy Log are filed under DigitalOcean. Every one carries a publisher's date, from September 25, 2026 to December 21, 2026.
 
 The same rows are on [the DigitalOcean page of the record](https://deployedbyai.com/log/company/b6b9ec924bad/digitalocean/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the DigitalOcean page of the record](https://deployedbyai.
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-21 | [Claude Opus 5.6 on DigitalOcean](https://deployedbyai.com/log/0108db129f8e/claude-opus-5-6-on-digitalocean/?k=repo) | Anthropic's Claude Opus 5.6 is now available on DigitalOcean Inference for serverless inference. | [DigitalOcean, Claude Opus 5.6 on DigitalOcean](https://docs.digitalocean.com/notes/2026/inference-claude-opus-5-6-model/) |
 | 2026-12-21 | [Claude Sonnet 5.6 on DO Inference](https://deployedbyai.com/log/ce761d942bda/claude-sonnet-5-6-on-do-inference/?k=repo) | Anthropic's Claude Sonnet 5.6 is now available on DigitalOcean Inference for serverless inference. | [DigitalOcean, Claude Sonnet 5.6 on DO Inference](https://docs.digitalocean.com/notes/2026/inference-claude-sonnet-5-6-model/) |
 | 2026-12-18 | [DeepSeek V4.1 Flash 1214](https://deployedbyai.com/log/a5e6b9c8b669/deepseek-v4-1-flash-1214/?k=repo) | DeepSeek V4.1 Flash 1214 is now available on DigitalOcean Inference for serverless inference. | [DigitalOcean, DeepSeek V4.1 Flash 1214](https://docs.digitalocean.com/notes/2026/inference-deepseek-v4-1-flash-1214-model/) |
 | 2026-12-12 | [GPT-6.3 Astra on DigitalOcean](https://deployedbyai.com/log/0c4f3c208f54/gpt-6-3-astra-on-digitalocean/?k=repo) | OpenAI's GPT-6.3 Astra model is now available on DigitalOcean Inference. | [DigitalOcean, GPT-6.3 Astra on DigitalOcean](https://docs.digitalocean.com/notes/2026/inference-gpt-6-3-astra-model/) |
