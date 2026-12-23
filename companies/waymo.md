@@ -1,6 +1,6 @@
 # Waymo in The Deploy Log
 
-22 rows in The Deploy Log are filed under Waymo. Every one carries a publisher's date, from September 17, 2025 to December 10, 2026.
+18 rows in The Deploy Log are filed under Waymo. Every one carries a publisher's date, from September 24, 2025 to December 10, 2026.
 
 The same rows are on [the Waymo page of the record](https://deployedbyai.com/log/company/70caf3ad4265/waymo/?k=repo).
 
@@ -15,7 +15,6 @@ The same rows are on [the Waymo page of the record](https://deployedbyai.com/log
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
-| 2026-09-17 | [Waymo Singapore](https://deployedbyai.com/log/9f97cf1c424b/waymo-singapore/?k=repo) | Waymo announced a partnership with Singapore's Ministry of Transport and Land Transport Authority to launch a fully autonomous, all-electric commercial ride-hailing service via the Waymo app in 2028, after serving more than 20 million fully autonomous rides. | [Waymo, Singapore, Next Stop: Bringing Scalable, Safe Autonomous Mobility to the Lion City](https://waymo.com/blog/2026/09/waymo-in-singapore) |
 | 2026-09-01 | [Waymo Denver San Diego Tampa](https://deployedbyai.com/log/839c48046c77/waymo-denver-san-diego-tampa/?k=repo) | Waymo began welcoming first public riders in Denver, San Diego, and Tampa on September 1, 2026, marking 14 cities with fully autonomous trips. Tens of thousands in each city have signed up. | [Waymo, Welcoming our first riders in Denver, San Diego, and Tampa](https://waymo.com/blog/2026/09/ride-in-denver-san-diego-tampa) |
 
 ## June 2026
@@ -28,14 +27,14 @@ The same rows are on [the Waymo page of the record](https://deployedbyai.com/log
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
-| 2026-05-28 | [Waymo Ojai](https://deployedbyai.com/log/9b7e518b7ff9/waymo-ojai/?k=repo) | Waymo is welcoming its first public riders to the Ojai, a rider-first vehicle built on the Waymo Driver that has served over 20 million fully autonomous trips across 11+ cities. | [Waymo, Same Driver, new vehicle: Welcoming our first riders trips in the Ojai](https://waymo.com/blog/2026/05/welcoming-riders-in-the-ojai) |
+| 2026-05-28 | [Waymo Ojai](https://deployedbyai.com/log/9b7e518b7ff9/waymo-ojai/?k=repo) | Waymo welcomed its first riders into the Ojai, a rider-first vehicle built on the Waymo Driver, on June 10, 2026. It names Phoenix, Los Angeles and San Francisco, with more cities to come. | [Waymo, Same Driver, new vehicle: Welcoming our first riders trips in the Ojai](https://waymo.com/blog/2026/05/welcoming-riders-in-the-ojai) |
 
 ## April 2026
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2026-04-15 | [Waymo Miami and Orlando](https://deployedbyai.com/log/30ec217bbea4/waymo-miami-and-orlando/?k=repo) | Waymo opened to everyone in Miami and Orlando after welcoming over 150,000 riders from the interest list, and is introducing highway travel in Miami. | [Waymo, Florida’s New Way to Ride: Waymo Opens to Everyone in Miami and Orlando](https://waymo.com/blog/2026/04/floridas-new-way-to-ride) |
-| 2026-04-09 | [Waze pothole pilot](https://deployedbyai.com/log/64e1b21afe62/waze-pothole-pilot/?k=repo) | Waymo and Waze launched a pilot that uses Waymo perception systems to detect potholes and shares the data through Waze for Cities, starting in five metro areas where Waymo has identified approximately 500 potholes. | [Waymo, Partnering with Waze to help cities patch their potholes](https://waymo.com/blog/2026/04/partnering-with-waze-to-help-cities-patch-their-potholes) |
+| 2026-04-09 | [Waze pothole pilot](https://deployedbyai.com/log/64e1b21afe62/waze-pothole-pilot/?k=repo) | Waymo's vehicles find potholes and share them with cities through Waze for Cities, in a pilot that starts in five metro areas. Waze says its city partners get the data directly from Waymo. | [Waymo, Partnering with Waze to help cities patch their potholes](https://waymo.com/blog/2026/04/partnering-with-waze-to-help-cities-patch-their-potholes) |
 | 2026-04-07 | [Waymo Nashville](https://deployedbyai.com/log/81172f150628/waymo-nashville/?k=repo) | Waymo opened its fully autonomous ride-hailing service to public riders in Nashville with an initial 60-square-mile service area covering Broadway, 12 South, Midtown, and East Nashville. | [Waymo, Your Waymo ride, now arriving in Nashville](https://waymo.com/blog/2026/04/your-waymo-ride-now-arriving-in-nashville) |
 
 ## February 2026
@@ -62,7 +61,6 @@ The same rows are on [the Waymo page of the record](https://deployedbyai.com/log
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
-| 2025-11-18 | [Waymo five new cities](https://deployedbyai.com/log/031586fa9c26/waymo-five-new-cities/?k=repo) | Waymo is introducing fully autonomous driving in five new cities: Miami, Dallas, Houston, San Antonio, and Orlando. Operations start today in Miami, and will begin in the remaining four cities over the coming weeks, ahead of opening doors to riders next year. | [Waymo, Safe, Routine, Ready: Autonomous driving in five new cities](https://waymo.com/blog/2025/11/safe-routine-ready-autonomous-driving-in-new-cities) |
 | 2025-11-12 | [Waymo freeways](https://deployedbyai.com/log/7d0e48d9ed7a/waymo-freeways/?k=repo) | Waymo begins freeway rides in San Francisco Bay Area, Phoenix, and Los Angeles, expanding to Austin and Atlanta later. | [Waymo, Taking riders further, safely with freeways](https://waymo.com/blog/2025/11/taking-riders-further-safely-with-freeways) |
 | 2025-11-05 | [Waymo safety audits](https://deployedbyai.com/log/b28d11646b94/waymo-safety-audits/?k=repo) | Waymo completed independent third-party audits of its remote assistance and safety case programs by TÜV SÜD, a first for autonomous driving. | [Waymo, Independent Audits of Waymo’s Safety Case and Remote Assistance Programs](https://waymo.com/blog/2025/11/independent-audits) |
 
@@ -71,12 +69,10 @@ The same rows are on [the Waymo page of the record](https://deployedbyai.com/log
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2025-10-27 | [Waymo all-weather Driver](https://deployedbyai.com/log/ebde532a18ec/waymo-all-weather-driver/?k=repo) | Waymo is advancing its Driver for snowier weather, having amassed tens of thousands of miles in snowy conditions and using a 6th-generation Driver informed by over 100 million autonomous miles. | [Waymo, Creating an all-weather Driver](https://waymo.com/blog/2025/10/creating-an-all-weather-driver) |
-| 2025-10-16 | [DoorDash delivery by Waymo](https://deployedbyai.com/log/31a22e29f6d5/doordash-delivery-by-waymo/?k=repo) | Waymo and DoorDash are partnering to match DoorDash customers with fully autonomous Waymo vehicles for deliveries from DashMart across a 315 square mile service area in Phoenix, with more local merchants planned over time. | [Waymo, Your DoorDash Order, Delivered by Waymo](https://waymo.com/blog/2025/10/your-doordash-order-delivered-by-waymo) |
-| 2025-10-15 | [Waymo in London](https://deployedbyai.com/log/1e422dcec8e9/waymo-in-london/?k=repo) | Waymo intends to launch its autonomous ride-hailing service in London in 2026, with the Waymo Driver having driven over 100 million miles. | [Waymo, Hello London! Your Waymo ride is arriving](https://waymo.com/blog/2025/10/hello-london-your-waymo-ride-is-arriving) |
+| 2025-10-16 | [DoorDash delivery by Waymo](https://deployedbyai.com/log/31a22e29f6d5/doordash-delivery-by-waymo/?k=repo) | Since December 2, 2025, fully autonomous Waymo vehicles have delivered DoorDash orders from DashMart stores in metro Phoenix. | [Waymo, Your DoorDash Order, Delivered by Waymo](https://waymo.com/blog/2025/10/your-doordash-order-delivered-by-waymo) |
 
 ## September 2025
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2025-09-24 | [Waymo for Business](https://deployedbyai.com/log/7cd7b8d7cd32/waymo-for-business/?k=repo) | Waymo for Business invites organizations to sign up after pilots, with over a million trips every month and nearly 1 in 6 local riders in San Francisco, Los Angeles, and Phoenix using Waymo to commute to work or school. | [Waymo, Waymo for Business: Trusted Daily Rides for Organizations](https://waymo.com/blog/2025/09/waymo-for-business) |
-| 2025-09-17 | [Waymo in Nashville](https://deployedbyai.com/log/714d20b088ef/waymo-in-nashville/?k=repo) | Waymo will launch fully autonomous rides in Nashville in partnership with Lyft, starting operations in the coming months and opening to public riders next year. | [Waymo, Waymo is coming to Nashville in partnership with Lyft](https://waymo.com/blog/2025/09/waymo-is-coming-to-nashville-in-partnership-with-lyft) |

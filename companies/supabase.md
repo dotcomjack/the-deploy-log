@@ -1,6 +1,6 @@
 # Supabase in The Deploy Log
 
-8 rows in The Deploy Log are filed under Supabase. Every one carries a publisher's date, from October 13, 2026 to December 16, 2026.
+8 rows in The Deploy Log are filed under Supabase. Every one carries a publisher's date, from October 13, 2026 to December 15, 2026.
 
 The same rows are on [the Supabase page of the record](https://deployedbyai.com/log/company/9ab23321c6a5/supabase/?k=repo).
 
@@ -8,7 +8,7 @@ The same rows are on [the Supabase page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
-| 2026-12-16 | [Supabase Antigravity plugin](https://deployedbyai.com/log/c74ca7c1720d/supabase-antigravity-plugin/?k=repo) | The official Supabase plugin is now in the Antigravity Plugin Marketplace, installing an MCP server and two Supabase skills for the agent. | [Supabase, Supabase Antigravity plugin](https://supabase.com/blog/supabase-plugin-antigravity-marketplace) |
+| 2026-12-15 | [Supabase Antigravity plugin](https://deployedbyai.com/log/c74ca7c1720d/supabase-antigravity-plugin/?k=repo) | The official Supabase plugin is now in the Antigravity Plugin Marketplace, installing an MCP server and two Supabase skills for the agent. | [Supabase, Supabase Antigravity plugin](https://supabase.com/blog/supabase-plugin-antigravity-marketplace) |
 | 2026-12-10 | [Supabase CLI v3](https://deployedbyai.com/log/6a7033022a17/supabase-cli-v3/?k=repo) | Supabase CLI v3 adds agentic debugging so AI coding agents can read logs and query the database read-only, with local targets by default and confirmation before remote changes. | [Supabase, Supabase CLI v3](https://supabase.com/blog/supabase-cli-v3-agentic-debugging) |
 | 2026-12-10 | [Supabase Connected Logs](https://deployedbyai.com/log/dc27f2723a33/supabase-connected-logs/?k=repo) | Supabase launched Connected Logs, attaching request, auth user, session and trace IDs to logs, exposed in the Dashboard, CLI, MCP server and agent skills. | [Supabase, Supabase Connected Logs](https://supabase.com/blog/connected-logs-find-the-root-cause-faster) |
 | 2026-12-08 | [Supabase MCP scoped access](https://deployedbyai.com/log/49a6b96716bb/supabase-mcp-scoped-access/?k=repo) | Supabase MCP can be limited to selected projects, runs with the connecting teammate's role permissions, and prompts before destructive SQL or paid resources. | [Supabase, Supabase MCP scoped access](https://supabase.com/blog/scoped-access-for-supabase-mcp) |

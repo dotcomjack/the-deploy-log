@@ -1,6 +1,6 @@
 # DeepSpeed in The Deploy Log
 
-4 rows in The Deploy Log are filed under DeepSpeed. Every one carries a publisher's date, from November 12, 2026 to December 10, 2026.
+5 rows in The Deploy Log are filed under DeepSpeed. Every one carries a publisher's date, from November 12, 2026 to December 22, 2026.
 
 The same rows are on [the DeepSpeed page of the record](https://deployedbyai.com/log/company/3f95602a862b/deepspeed/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the DeepSpeed page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-22 | [DeepSpeed v0.20.4](https://deployedbyai.com/log/12f4b4751995/deepspeed-v0-20-4/?k=repo) | DeepSpeed v0.20.4 with ZeRO-3 checkpoint and memory fixes, segKI cache fixes, and opt-in TorchAO HiFloat8 Linear and AutoEP training. | [DeepSpeed, DeepSpeed v0.20.4](https://github.com/deepspeedai/DeepSpeed/releases/tag/v0.20.4) |
 | 2026-12-10 | [DeepSpeed v0.20.3](https://deployedbyai.com/log/618621aaec8c/deepspeed-v0-20-3/?k=repo) | DeepSpeed v0.20.3 ships bug fixes and changes including ROCm Triton training op support, ZeRO-3 quantized storage fixes, and static rollout decode inside CUDA graphs. | [DeepSpeed, DeepSpeed v0.20.3](https://github.com/deepspeedai/DeepSpeed/releases/tag/v0.20.3) |
 
 ## November 2026

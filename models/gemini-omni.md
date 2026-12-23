@@ -1,6 +1,6 @@
 # Gemini Omni
 
-6 rows in The Deploy Log from 5 companies name Gemini Omni. Every one carries a publisher's date, from September 23, 2026 to November 5, 2026.
+5 rows in The Deploy Log from 4 companies name Gemini Omni. Every one carries a publisher's date, from September 23, 2026 to November 5, 2026.
 
 The same rows are on [the Gemini Omni page of the record](https://deployedbyai.com/log/model/ab874304d6f3/gemini-omni/?k=repo).
 
@@ -11,7 +11,6 @@ A company is listed when one of its rows names the model, and each row says what
 | Company | First listed | Rows |
 |---|---|---:|
 | [Google](../companies/google.md) | 2026-09-23 | 1 |
-| [Google Workspace](../companies/google-workspace.md) | 2026-09-23 | 1 |
 | [OpenRouter](../companies/openrouter.md) | 2026-11-04 | 2 |
 | [Google DeepMind](../companies/google-deepmind.md) | 2026-11-05 | 1 |
 | [Vercel](../companies/vercel.md) | 2026-11-05 | 1 |
@@ -30,4 +29,3 @@ A company is listed when one of its rows names the model, and each row says what
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
 | 2026-09-23 | [Google](../companies/google.md) | [Gemini Omni in Vids](https://deployedbyai.com/log/39618fdc9c59/gemini-omni-in-vids/?k=repo) | Google Vids now lets anyone with a Google or Google Workspace account generate 1080p HD videos at no cost using Gemini Omni 1.1 Flash, with scene extension, exact clip durations, and upscaling of existing AI clips. | [Google, Anyone can make stunning HD videos with Gemini Omni in Google Vids](https://blog.google/products-and-platforms/products/workspace/gemini-omni-in-google-vids/) |
-| 2026-09-23 | [Google Workspace](../companies/google-workspace.md) | [Gemini Omni 1.1 Flash in Vids](https://deployedbyai.com/log/9246fb9d6fce/gemini-omni-1-1-flash-in-vids/?k=repo) | Gemini Omni 1.1 Flash is now in Google Vids with 1080p generation and upscaling, rolling out starting September 23, 2026. | [Google Workspace, Gemini Omni 1.1 Flash in Vids](http://workspaceupdates.googleblog.com/2026/09/gemini-omni-11-flash-now-in-vids-with-improved-extension-quality-1080p-and-duration-control.html) |

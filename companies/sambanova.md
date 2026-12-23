@@ -20,5 +20,5 @@ The same rows are on [the SambaNova page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
-| 2026-10-24 | [MiniMax M3.1 Flash on SambaCloud](https://deployedbyai.com/log/5fa66b56803c/minimax-m3-1-flash-on-sambacloud/?k=repo) | MiniMax M3.1 Flash is available on SambaCloud at over 200 tokens/s. | [SambaNova, MiniMax M3.1 Flash on SambaCloud](https://sambanova.ai/blog/minimax-m3.1-flash-now-available-on-sambacloud) |
+| 2026-10-23 | [MiniMax M3.1 Flash on SambaCloud](https://deployedbyai.com/log/5fa66b56803c/minimax-m3-1-flash-on-sambacloud/?k=repo) | MiniMax M3.1 Flash is available on SambaCloud at over 200 tokens/s. | [SambaNova, MiniMax M3.1 Flash on SambaCloud](https://sambanova.ai/blog/minimax-m3.1-flash-now-available-on-sambacloud) |
 | 2026-10-07 | [MiniMax M3 Prompt Caching](https://deployedbyai.com/log/c2fdc6069ae4/minimax-m3-prompt-caching/?k=repo) | Prompt caching for MiniMax M3 on SambaCloud, cached tokens billed at $0.06 per million tokens, 90% below standard input rate. | [SambaNova, MiniMax M3 Prompt Caching](https://sambanova.ai/blog/introducing-prompt-caching-for-minimax-m3-on-sambacloud) |

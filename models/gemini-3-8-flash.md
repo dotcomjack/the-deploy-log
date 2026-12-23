@@ -1,17 +1,17 @@
 # Gemini 3.8 Flash
 
-4 rows in The Deploy Log from 2 companies name Gemini 3.8 Flash. 3 carry a publisher's date, from September 29, 2026 to November 12, 2026, and 1 is placed by its edition.
+4 rows in The Deploy Log from 2 companies name Gemini 3.8 Flash. Every one carries a publisher's date, from September 2, 2026 to November 12, 2026.
 
 The same rows are on [the Gemini 3.8 Flash page of the record](https://deployedbyai.com/log/model/1e7b51ddb44a/gemini-3-8-flash/?k=repo).
 
 ## Companies with rows naming it
 
-A company is listed when one of its rows names the model, and each row says what shipped. First listed is the earliest publisher's date among the company's rows here that has come in New York; a company whose rows carry none is listed by the earliest edition that carried one, which is not the day it shipped.
+A company is listed when one of its rows names the model, and each row says what shipped. First listed is the earliest publisher's date among the company's rows here that has come in New York.
 
 | Company | First listed | Rows |
 |---|---|---:|
+| [Google](../companies/google.md) | 2026-09-02 | 1 |
 | [Google Cloud](../companies/google-cloud.md) | 2026-09-29 | 3 |
-| [Google](../companies/google.md) | Edition 51, 2026-09-12 | 1 |
 
 ## November 2026
 
@@ -30,11 +30,4 @@ A company is listed when one of its rows names the model, and each row says what
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
 | 2026-09-29 | [Google Cloud](../companies/google-cloud.md) | [Gemini 3.8 Flash default for AlphaEvolve](https://deployedbyai.com/log/19da2603469b/gemini-3-8-flash-default-for-alphaevolve/?k=repo) | Gemini 3.8 Flash is now the default model for AlphaEvolve experiments, replacing Gemini 3.5 Flash. | [Google Cloud, Gemini 3.8 Flash default for AlphaEvolve](https://docs.cloud.google.com/release-notes#September_29_2026) |
-
-## Placed by their edition
-
-1 row carries no publisher's date in the record and is listed by the date of the edition that carried it, which is not the day it shipped.
-
-| Edition | Company | Row | What shipped | Source |
-|---|---|---|---|---|
-| Edition 51, 2026-09-12 | [Google](../companies/google.md) | [Gemini 3.8 Flash](https://deployedbyai.com/log/01616006f762/gemini-3-8-flash/?k=repo) | <span>$</span>0.75 per million input and <span>$</span>3.75 per million output until December 31, 2026, then <span>$</span>1.50 and <span>$</span>7.50 from January 1, 2027. | [Google, Introducing Gemini 3.8 Flash and 3.8 Flash Cyber](https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/) |
+| 2026-09-02 | [Google](../companies/google.md) | [Gemini 3.8 Flash](https://deployedbyai.com/log/01616006f762/gemini-3-8-flash/?k=repo) | <span>$</span>0.75 per million input and <span>$</span>3.75 per million output until December 31, 2026, then <span>$</span>1.50 and <span>$</span>7.50 from January 1, 2027. | [Google, Introducing Gemini 3.8 Flash and 3.8 Flash Cyber](https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/) |

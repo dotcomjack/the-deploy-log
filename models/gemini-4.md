@@ -23,7 +23,7 @@ A company is listed when one of its rows names the model, and each row says what
 | [Neon](../companies/neon.md) | 2026-10-30 | 2 |
 | [Google DeepMind](../companies/google-deepmind.md) | 2026-11-10 | 1 |
 | [OpenRouter](../companies/openrouter.md) | 2026-11-10 | 3 |
-| [Lovable](../companies/lovable.md) | 2026-12-02 | 1 |
+| [Lovable](../companies/lovable.md) | 2026-11-28 | 1 |
 
 ## December 2026
 
@@ -32,12 +32,12 @@ A company is listed when one of its rows names the model, and each row says what
 | 2026-12-09 | [Google](../companies/google.md) | [Gemini 4 in coding agents](https://deployedbyai.com/log/0ee70a82e721/gemini-4-in-coding-agents/?k=repo) | Google AI Ultra subscribers get a separate monthly allowance to use Gemini 4 models inside Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi through January 9, 2027. | [Google, Gemini 4 in coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) |
 | 2026-12-04 | [Neon](../companies/neon.md) | [Neon Durable Streams + Gemini 4](https://deployedbyai.com/log/6d4c87ef35f2/neon-durable-streams-gemini-4/?k=repo) | Neon shipped Durable Streams for resumable agent output, added Gemini 4 Neon and Gemini 4 Hydrogen (1M-token context) to its AI Gateway, and cut egress to $0.09/GB. | [Neon, Neon Durable Streams + Gemini 4](https://neon.com/docs/changelog/2026-12-04) |
 | 2026-12-02 | [Google Cloud](../companies/google-cloud.md) | [Gemini 4 in AlphaEvolve](https://deployedbyai.com/log/443f91649135/gemini-4-in-alphaevolve/?k=repo) | Gemini 4 Carbon and Gemini 4 Neon are available in AlphaEvolve, per the Gemini Enterprise release notes. | [Google Cloud, Gemini 4 in AlphaEvolve](https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_02_2026) |
-| 2026-12-02 | [Lovable](../companies/lovable.md) | [Gemini 4 on Lovable](https://deployedbyai.com/log/0c68f1efa31e/gemini-4-on-lovable/?k=repo) | Lovable apps can now use Gemini 4 Neon, Carbon and Hydrogen for AI features, with Neon and Carbon at premium price and Hydrogen at lower cost. | [Lovable, Gemini 4 on Lovable](https://docs.lovable.dev/changelog#nov-28-2026) |
 
 ## November 2026
 
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
+| 2026-11-28 | [Lovable](../companies/lovable.md) | [Gemini 4 on Lovable](https://deployedbyai.com/log/0c68f1efa31e/gemini-4-on-lovable/?k=repo) | Lovable apps can now use Gemini 4 Neon, Carbon and Hydrogen for AI features, with Neon and Carbon at premium price and Hydrogen at lower cost. | [Lovable, Gemini 4 on Lovable](https://docs.lovable.dev/changelog#nov-28-2026) |
 | 2026-11-25 | [Databricks](../companies/databricks.md) | [Gemini 4 Neon on Unity Gateway](https://deployedbyai.com/log/041ce213c97a/gemini-4-neon-on-unity-gateway/?k=repo) | Google Gemini 4 Neon is available on Unity Gateway under the model service name system.ai.gemini-4-neon. | [Databricks, Gemini 4 Neon on Unity Gateway](https://docs.databricks.com/aws/en/release-notes/product/2026/november#google-gemini-4-neon-is-now-available-on-unity-gateway) |
 | 2026-11-25 | [GitLab](../companies/gitlab.md) | [Gemini 4 Neon on GitLab Duo](https://deployedbyai.com/log/38f9188dcd9e/gemini-4-neon-on-gitlab-duo/?k=repo) | Google's Gemini 4 Neon is now available on GitLab Duo Agent Platform, joining Argon, Hydrogen and Carbon for agentic coding and multi-file changes. | [GitLab, Gemini 4 Neon on GitLab Duo](https://about.gitlab.com/blog/gemini-4-neon-on-gitlab/) |
 | 2026-11-23 | [Google Cloud](../companies/google-cloud.md) | [Gemini 4 Neon for cyber](https://deployedbyai.com/log/213bcf249459/gemini-4-neon-for-cyber/?k=repo) | Gemini 4 Neon for cyber is GA on Gemini Enterprise Agent Platform for allowlisted defensive cybersecurity workloads, with a 1,048,576-token input and output limit. | [Google Cloud, Gemini 4 Neon for cyber](https://docs.cloud.google.com/release-notes#November_23_2026) |

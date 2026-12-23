@@ -1,6 +1,6 @@
 # Mistral in The Deploy Log
 
-57 rows in The Deploy Log are filed under Mistral. 56 carry a publisher's date, from October 24, 2025 to December 22, 2026, and 1 is placed by its edition.
+57 rows in The Deploy Log are filed under Mistral. Every one carries a publisher's date, from October 24, 2025 to December 22, 2026.
 
 The same rows are on [the Mistral page of the record](https://deployedbyai.com/log/company/72d07fed89b4/mistral/?k=repo).
 
@@ -22,7 +22,8 @@ The same rows are on [the Mistral page of the record](https://deployedbyai.com/l
 | 2026-12-11 | [Mistral Vibe v3.2.3](https://deployedbyai.com/log/ad93c055bcae/mistral-vibe-v3-2-3/?k=repo) | Mistral Vibe v3.2.3 adds a native web\_search tool backed by the Mistral Conversations API and a hardened local web\_fetch tool with SSRF protection and DNS pinning. | [Mistral, Mistral Vibe v3.2.3](https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.3) |
 | 2026-12-09 | [Mistral Vibe v3.2.2](https://deployedbyai.com/log/3498d8ccec59/mistral-vibe-v3-2-2/?k=repo) | Mistral Vibe v3.2.2 adds /logout and vibe logout, OIDC sign-in by default, agent-initiated context compaction, and new x86\_64 musl and Windows ARM64 builds. | [Mistral, Mistral Vibe v3.2.2](https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.2) |
 | 2026-12-03 | [Mistral Vibe v3.2.1](https://deployedbyai.com/log/5b3e37307657/mistral-vibe-v3-2-1/?k=repo) | Vibe v3.2.1 adds an off-by-default herdr plugin, 5-minute default tool approval timeouts, a file-backed token store, and ACP session/delete and logout. | [Mistral, Mistral Vibe v3.2.1](https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.1) |
-| 2026-12-02 | [GLM-5.4](https://deployedbyai.com/log/9e9985a876c0/glm-5-4/?k=repo) | GLM-5.4 arrives on Mistral Cloud on day zero at <span>$</span>1.4 per million input tokens, <span>$</span>0.14 cached and <span>$</span>4.4 output, with a 1M token context window and image input. | [Mistral, GLM-5.4 is now available on Mistral Cloud, on day zero.](https://mistral.ai/news/glm-5-4/) |
+| 2026-12-02 | [GLM-5.4](https://deployedbyai.com/log/9e9985a876c0/glm-5-4/?k=repo) | Z.ai's GLM-5.4 arrives on Mistral Cloud on day zero at <span>$</span>1.4 per million input tokens, <span>$</span>0.14 cached and <span>$</span>4.4 output, with a 1M token context window and image input. | [Mistral, GLM-5.4 is now available on Mistral Cloud, on day zero.](https://mistral.ai/news/glm-5-4/) |
+| 2026-12-01 | [Mistral Vibe 3.2.0](https://deployedbyai.com/log/c5213779ede7/mistral-vibe-3-2-0/?k=repo) | Vibe 3.2.0 adds @ plugin mentions, /hooks management, --model and --thinking session flags, mTLS client certificates, clipboard image paste, and a Ctrl+X navigation mode. | [Mistral, Mistral Vibe 3.2.0](https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.0) |
 | 2026-12-01 | [Voxtral Transcribe 3](https://deployedbyai.com/log/ab05a3327d00/voxtral-transcribe-3/?k=repo) | Voxtral Transcribe 3 covers 53 languages and the Mini variant transcribes audio up to 60 minutes at $0.003/min, with Voxtral Small Transcribe 3 at 4.0% average WER on FLEURS. | [Mistral, Voxtral Transcribe 3: Under the hood.](https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/) |
 
 ## November 2026
@@ -54,6 +55,7 @@ The same rows are on [the Mistral page of the record](https://deployedbyai.com/l
 | 2026-10-20 | [Mistral Vibe v3.0.1](https://deployedbyai.com/log/3d870764be6f/mistral-vibe-v3-0-1/?k=repo) | Mistral Vibe v3.0.1 adds enable\_auto\_approve and compaction settings including compaction\_max\_output\_tokens 80000 and output\_token\_reserve 4096. | [Mistral, Mistral Vibe v3.0.1](https://github.com/mistralai/mistral-vibe/releases/tag/v3.0.1) |
 | 2026-10-20 | [Voxtral 3](https://deployedbyai.com/log/6141e14408a5/voxtral-3/?k=repo) | Voxtral 3 voice agent SDK and speech models in 50+ languages, available via EU-hosted API or self-deployment. | [Mistral, Voxtral 3](https://mistral.ai/news/voxtral-3/) |
 | 2026-10-19 | [Mistral Vibe v3.0.0](https://deployedbyai.com/log/b680ae3c1142/mistral-vibe-v3-0-0/?k=repo) | Mistral Vibe v3.0.0 adds model compaction threshold reporting, project/session import, Lean agent install commands, and curated model catalog support. | [Mistral, Mistral Vibe v3.0.0](https://github.com/mistralai/mistral-vibe/releases/tag/v3.0.0) |
+| 2026-10-15 | [Timestral](https://deployedbyai.com/log/f6d31ac7a10c/timestral/?k=repo) | Mistral released Timestral, a family of time-series foundation models from 5M to 209M parameters that ranks first on GIFT-Eval, TIME and fev-bench and runs on CPUs without a GPU. | [Mistral, Introducing Timestral](https://mistral.ai/news/timestral/) |
 | 2026-10-09 | [Mistral v2.26.1](https://deployedbyai.com/log/4f2362da1e3b/mistral-v2-26-1/?k=repo) | Mistral v2.26.1 adds session read-only status, proxy setup, narrator, and plugin commands. | [Mistral, Mistral v2.26.1](https://github.com/mistralai/mistral-vibe/releases/tag/v2.26.1) |
 | 2026-10-08 | [LIDstral-Arabic](https://deployedbyai.com/log/9c402f65db28/lidstral-arabic/?k=repo) | Mistral released a 51-class Arabic language and dialect classifier on Hugging Face with download and Python usage instructions. | [Mistral, LIDstral-Arabic](https://huggingface.co/mistralai/LIDstral-Arabic) |
 | 2026-10-08 | [Voxtral-Mini-4B-Realtime-Arabic](https://deployedbyai.com/log/4cbf1207bf30/voxtral-mini-4b-realtime-arabic/?k=repo) | Mistral released a 4.4B parameter streaming Arabic speech-to-text model with 8.82% average CER at 480 ms delay. | [Mistral, Voxtral-Mini-4B-Realtime-Arabic](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-Arabic) |
@@ -102,7 +104,6 @@ The same rows are on [the Mistral page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
-| 2026-03-31 | [Spaces CLI](https://deployedbyai.com/log/d22accb6c036/spaces-cli/?k=repo) | Mistral released Spaces, a CLI built for humans and agents, with every interactive input having a flag equivalent and context files for agent usability. | [Mistral, Spaces: A CLI Built for Humans and Agents](https://mistral.ai/news/spaces/) |
 | 2026-03-23 | [Voxtral TTS](https://deployedbyai.com/log/c518efcf6193/voxtral-tts/?k=repo) | A 4B-parameter text-to-speech model with 70ms latency for a 10-second sample, 9 languages, and voice adaptation from a 3-second reference. Priced at $0.016 per 1k characters. | [Mistral, Speaking of Voxtral](https://mistral.ai/news/voxtral-tts/) |
 | 2026-03-17 | [Forge](https://deployedbyai.com/log/706bb8ec4d5f/forge/?k=repo) | Forge introduced as a system for enterprises to build models grounded in proprietary knowledge. It supports pre-training, post-training, and reinforcement learning, plus dense and MoE architectures. | [Mistral, Introducing Forge](https://mistral.ai/news/forge/) |
 
@@ -129,11 +130,3 @@ The same rows are on [the Mistral page of the record](https://deployedbyai.com/l
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2025-10-24 | [Mistral AI Studio](https://deployedbyai.com/log/0c0aa3a34976/mistral-ai-studio/?k=repo) | Mistral AI Studio packages Observability, Agent Runtime, and AI Registry into one platform for building, evaluating, and running AI in production, with hybrid, dedicated, and self-hosted deployments. | [Mistral, Introducing Mistral AI Studio](https://mistral.ai/news/ai-studio/) |
-
-## Placed by their edition
-
-1 row carries no publisher's date in the record and is listed by the date of the edition that carried it, which is not the day it shipped.
-
-| Edition | Row | What shipped | Source |
-|---|---|---|---|
-| Edition 56, 2026-10-17 | [Timestral](https://deployedbyai.com/log/f6d31ac7a10c/timestral/?k=repo) | Mistral released Timestral, a family of time-series foundation models from 5M to 209M parameters that ranks first on GIFT-Eval, TIME and fev-bench and runs on CPUs without a GPU. | [Mistral, Introducing Timestral](https://mistral.ai/news/timestral/) |

@@ -1,6 +1,6 @@
 # Zed in The Deploy Log
 
-8 rows in The Deploy Log are filed under Zed. Every one carries a publisher's date, from September 2, 2026 to December 16, 2026.
+9 rows in The Deploy Log are filed under Zed. Every one carries a publisher's date, from September 2, 2026 to December 16, 2026.
 
 The same rows are on [the Zed page of the record](https://deployedbyai.com/log/company/0a5dec84a039/zed/?k=repo).
 
@@ -9,6 +9,7 @@ The same rows are on [the Zed page of the record](https://deployedbyai.com/log/c
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2026-12-16 | [Zed v1.33.0 agent features](https://deployedbyai.com/log/c51440c6b0c1/zed-v1-33-0-agent-features/?k=repo) | Zed v1.33.0 adds an agent.terminal\_output\_limit\_bytes setting and an agents sidebar import threads command, plus prompt safeguards for zed://agent imports. | [Zed, Zed v1.33.0 agent features](https://github.com/zed-industries/zed/releases/tag/v1.33.0) |
+| 2026-12-09 | [Zed v1.32.0](https://deployedbyai.com/log/239a60cf176d/zed-v1-32-0/?k=repo) | Zed v1.32.0 is released. Its notes include "Improved input latency on macOS 14 and later". | [Zed, Zed v1.32.0](https://github.com/zed-industries/zed/releases/tag/v1.32.0) |
 | 2026-12-02 | [Zed 1.31](https://deployedbyai.com/log/759ed81c667f/zed-1-31/?k=repo) | Zed v1.31.0 adds thread-only choices for agent models, profiles and thinking effort, an Ultrafast response speed for supported OpenAI models, and Extra High thinking effort for Gemini 4 Neon, across 174 commits. | [Zed, v1.31.0](https://github.com/zed-industries/zed/releases/tag/v1.31.0) |
 
 ## November 2026

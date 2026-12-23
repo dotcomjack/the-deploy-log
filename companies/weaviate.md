@@ -1,6 +1,6 @@
 # Weaviate in The Deploy Log
 
-10 rows in The Deploy Log are filed under Weaviate. Every one carries a publisher's date, from October 28, 2026 to December 10, 2026.
+14 rows in The Deploy Log are filed under Weaviate. Every one carries a publisher's date, from October 28, 2026 to December 10, 2026.
 
 The same rows are on [the Weaviate page of the record](https://deployedbyai.com/log/company/d55d3deea995/weaviate/?k=repo).
 
@@ -10,8 +10,12 @@ The same rows are on [the Weaviate page of the record](https://deployedbyai.com/
 |---|---|---|---|
 | 2026-12-10 | [Weaviate v1.40.12](https://deployedbyai.com/log/18b3eae48098/weaviate-v1-40-12/?k=repo) | Weaviate v1.40.12 backports the fix for filtered aggregation on references, speeding them up by up to 70%, plus RBAC and base URL fixes. | [Weaviate, Weaviate v1.40.12](https://github.com/weaviate/weaviate/releases/tag/v1.40.12) |
 | 2026-12-10 | [Weaviate v1.41.3](https://deployedbyai.com/log/fb3e32f2cfb1/weaviate-v1-41-3/?k=repo) | Weaviate v1.41.3 fixes filtered aggregation on references and speeds them up by up to 70%, with RBAC group prefix and base URL range fixes. | [Weaviate, Weaviate v1.41.3](https://github.com/weaviate/weaviate/releases/tag/v1.41.3) |
+| 2026-12-09 | [Weaviate v1.39.18](https://deployedbyai.com/log/ad594815d0e9/weaviate-v1-39-18/?k=repo) | Weaviate v1.39.18 ships fixes including a reindex tenant stall cut from 8.7 s to 58 µs at 1M tenants, plus a new DigitalOcean reranker module. | [Weaviate, Weaviate v1.39.18](https://github.com/weaviate/weaviate/releases/tag/v1.39.18) |
+| 2026-12-08 | [Weaviate v1.40.11](https://deployedbyai.com/log/e11a8a9af800/weaviate-v1-40-11/?k=repo) | Weaviate v1.40.11 adds a reranker-digitalocean module, requires read\_data on MCP hybrid filter collections, and cuts reindex scheduler pass from 14.5 s to 22 µs. | [Weaviate, Weaviate v1.40.11](https://github.com/weaviate/weaviate/releases/tag/v1.40.11) |
 | 2026-12-08 | [Weaviate v1.41.2](https://deployedbyai.com/log/0571f7b233e1/weaviate-v1-41-2/?k=repo) | Weaviate v1.41.2 adds a reranker-digitalocean module, with default models settable via env vars and the server key kept on allowed hosts. | [Weaviate, Weaviate v1.41.2](https://github.com/weaviate/weaviate/releases/tag/v1.41.2) |
-| 2026-12-03 | [Weaviate v1.40.9](https://deployedbyai.com/log/626f0e1845b0/weaviate-v1-40-9/?k=repo) | Weaviate v1.40.9 ships fixes only, including module base URL validation, ref2vec centroid recomputation on reference changes, and MCP tool-call refusal for forbidden operational modes. | [Weaviate, Weaviate v1.40.9](https://github.com/weaviate/weaviate/releases/tag/v1.40.9) |
+| 2026-12-04 | [Weaviate v1.40.10](https://deployedbyai.com/log/7cddee013431/weaviate-v1-40-10/?k=repo) | Weaviate v1.40.10 is released. Its notes include "fix(hfresh): keep tenants with the same name in different collections on their own task queues". | [Weaviate, Weaviate v1.40.10](https://github.com/weaviate/weaviate/releases/tag/v1.40.10) |
+| 2026-12-04 | [Weaviate v1.40.9](https://deployedbyai.com/log/626f0e1845b0/weaviate-v1-40-9/?k=repo) | Weaviate v1.40.9 ships fixes only, including module base URL validation, ref2vec centroid recomputation on reference changes, and MCP tool-call refusal for forbidden operational modes. | [Weaviate, Weaviate v1.40.9](https://github.com/weaviate/weaviate/releases/tag/v1.40.9) |
+| 2026-12-04 | [Weaviate v1.41.1](https://deployedbyai.com/log/8c512a2b469b/weaviate-v1-41-1/?k=repo) | Weaviate v1.41.1 ships fixes including surfacing caller-side vectorizer errors as 422 and shedding as 429, and dropping dimensions validation from text2vec-openai class settings. | [Weaviate, Weaviate v1.41.1](https://github.com/weaviate/weaviate/releases/tag/v1.41.1) |
 
 ## November 2026
 

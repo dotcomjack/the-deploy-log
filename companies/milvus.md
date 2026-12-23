@@ -1,8 +1,15 @@
 # Milvus in The Deploy Log
 
-6 rows in The Deploy Log are filed under Milvus. Every one carries a publisher's date, from September 28, 2026 to November 29, 2026.
+8 rows in The Deploy Log are filed under Milvus. Every one carries a publisher's date, from September 16, 2026 to December 15, 2026.
 
 The same rows are on [the Milvus page of the record](https://deployedbyai.com/log/company/5d86d7e2a8a8/milvus/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-15 | [Milvus v3.0.8](https://deployedbyai.com/log/320b029fc5fb/milvus-v3-0-8/?k=repo) | Milvus v3.0.8 adds TEXT\_MATCH, PHRASE\_MATCH and TEXT\_MATCH\_FUZZY on nullable VarChar StructArray subfields, opt-in Unicode UAX #29 segmentation, and enables latency-weighted replica selection by default. | [Milvus, Milvus v3.0.8](https://github.com/milvus-io/milvus/releases/tag/v3.0.8) |
+| 2026-12-08 | [Milvus v2.6.28](https://deployedbyai.com/log/6ae1a6ace601/milvus-v2-6-28/?k=repo) | Milvus v2.6.28 improves search performance under heavy workloads, accelerates recovery, and fixes WAL replay, query correctness, and collection loading issues. | [Milvus, Milvus v2.6.28](https://github.com/milvus-io/milvus/releases/tag/v2.6.28) |
 
 ## November 2026
 
@@ -17,5 +24,5 @@ The same rows are on [the Milvus page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
-| 2026-09-28 | [Milvus v2.6.24](https://deployedbyai.com/log/7aff02b2cfb2/milvus-v2-6-24/?k=repo) | Milvus v2.6.24 released with lower peak memory and faster filtered search. | [Milvus, Milvus v2.6.24](https://github.com/milvus-io/milvus/releases/tag/v2.6.24) |
-| 2026-09-28 | [Milvus v3.0.2](https://deployedbyai.com/log/f472f75fda82/milvus-v3-0-2/?k=repo) | Milvus v3.0.2 released with search and query performance improvements. | [Milvus, Milvus v3.0.2](https://github.com/milvus-io/milvus/releases/tag/v3.0.2) |
+| 2026-09-20 | [Milvus v3.0.2](https://deployedbyai.com/log/f472f75fda82/milvus-v3-0-2/?k=repo) | Milvus v3.0.2 released with search and query performance improvements. | [Milvus, Milvus v3.0.2](https://github.com/milvus-io/milvus/releases/tag/v3.0.2) |
+| 2026-09-16 | [Milvus v2.6.24](https://deployedbyai.com/log/7aff02b2cfb2/milvus-v2-6-24/?k=repo) | Milvus v2.6.24 released with lower peak memory and faster filtered search. | [Milvus, Milvus v2.6.24](https://github.com/milvus-io/milvus/releases/tag/v2.6.24) |
