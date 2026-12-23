@@ -84,6 +84,10 @@ NAMING = "Companies with rows naming it"
 # The record pages a month only when it holds this many rows or more (dcj-newsletter log.ts); below it, a month page
 # here links no page of the record, and at or above it, only when the live sitemap lists that page too.
 MONTH_BAR = 10
+# The clients whose add step the README prints, and how each step is read (add_steps). The server's page also gives a
+# curl for a reader with no client, under the same heading; the README has its own, so that one is not a step here.
+ADD_HEAD = "Add it to your agent"
+ADD_CLIENTS = (("Claude Code", "claude mcp add"), ("Codex", "codex mcp add"), ("VS Code", None))
 
 
 def get(name):
@@ -299,7 +303,6 @@ def mcp_tools():
     except (KeyError, TypeError) as e:
         sys.exit(f"mcp tools/list: no tools in the answer ({e!r})")
     check_tools(tools)
-    fetch("mcp/")  # the server's own page, linked below with ?k=mcp, which this daily robot must not count as a visit
     return tools
 
 
@@ -456,6 +459,65 @@ def other_ways(opener=urllib.request.urlopen):
         return []
     return ["### Other ways to read it", "", "Each address here answered, with no key, when this file was built:", "",
             *lines, ""]
+
+
+SLUG = r"[a-z0-9]+(?:-[a-z0-9]+)*"
+
+
+def names_server(step, command):
+    """The add step as a reader may run it, or None: the one shape its client's command has here, whole, at the server's
+    own address, so no other word, program or address rides along; or, for a client added in a file (command None), JSON
+    that says one server at that address and nothing else, written out again from what was read, never the page's text."""
+    if command:
+        shape = {"claude mcp add": rf"claude mcp add --transport http {SLUG} {re.escape(BASE)}mcp",
+                 "codex mcp add": rf"codex mcp add {SLUG} --url {re.escape(BASE)}mcp"}.get(command)
+        return step if shape and re.fullmatch(shape, step) else None
+    try:
+        got = json.loads(step)
+    except (ValueError, RecursionError):
+        return None
+    servers = got.get("servers") if isinstance(got, dict) else None
+    slug = next(iter(servers), "") if isinstance(servers, dict) else ""
+    ok = re.fullmatch(SLUG, slug) and got == {"servers": {slug: {"type": "http", "url": BASE + "mcp"}}}
+    return json.dumps(got, indent=2) if ok else None
+
+
+def add_steps(opener=urllib.request.urlopen):
+    """The README's lines that add the MCP server to a client, each step read off the server's own page at build time,
+    so the README cannot drift from it. A step that is not there, fails names_server(), or carries a dash, which would
+    stop the README, is left out and named on stderr, and with none left there are no lines. None when the page itself
+    did not answer: the README then does not link it either. The page is read here once, without the ?k=mcp the README
+    links it by, which this daily robot must not count as a visit."""
+    url = BASE + "mcp/"
+    # Asked twice at most: one reset is no reason to drop the steps for a day.
+    body = next((b for b in (answered(url, lambda m: m == "text/html", None, opener) for _ in range(2)) if b is not None), None)
+    if body is None:
+        return None
+    part = body.decode("utf-8", "replace").partition(f">{ADD_HEAD}</h2>")[2].partition("<h2")[0]
+    given = [(html.unescape(label).strip(), html.unescape(step).strip()) for label, step in
+             re.findall(r"<p[^>]*>([^<]*)</p>\s*<pre[^>]*><code[^>]*>([^<]*)</code></pre>", part)]
+    out = []
+    for client, command in ADD_CLIENTS:
+        label, step = next((g for g in given if g[0].split(",")[0] == client), ("", ""))
+        step = names_server(step, command)
+        if step is None or any(d in label for d in DASHES):
+            print(f"::warning::{url} gives no step for {client} that names {BASE}mcp as this build reads one, so the "
+                  f"README leaves it out", file=sys.stderr)
+            continue
+        out += [f"{cell(label)}:", "", "```sh" if command else "```json", *step.split("\n"), "```", ""]
+    return ["To add it to an agent, each step as the server's page gives it:", "", *out] if out else []
+
+
+def server_lines(url, tools, steps):
+    """The opening of the README's Ask it from an agent, down to its table of tools: the sentence that names the
+    server, the steps add_steps() read, and the table's lead, on the first sentence's line when there is no step."""
+    named = (f"The record answers over the Model Context Protocol at `{url}mcp`: "
+             + ("read only, " if all((t.get("annotations") or {}).get("readOnlyHint") is True for t in tools) else "")
+             + "over Streamable HTTP (POST), with no key.")
+    page = ("" if steps is None else
+            f" ([the server's page]({url}mcp/?k=mcp) also names the protocol versions it speaks)")
+    lead = f"Its tools, as the server lists them{page}:"
+    return [named, "", *steps, lead, ""] if steps else [f"{named} {lead}", ""]
 
 
 def check_tools(tools):
@@ -2219,6 +2281,143 @@ def selftest_ways():
     ]
 
 
+def selftest_steps():
+    """The README's add steps, from a page and a row made here, no network: what a reader would paste into a terminal,
+    and what the README prints when there is no step to print."""
+    import contextlib
+    server, page_url = BASE + "mcp", BASE + "mcp/"
+    claude = f"claude mcp add --transport http the-deploy-log {server}"
+    codex = f"codex mcp add the-deploy-log --url {server}"
+    code = json.dumps({"servers": {"the-deploy-log": {"type": "http", "url": server}}}, indent=2)
+    vs = "VS Code, in .vscode/mcp.json"
+
+    def page(given, head="Add it to your agent"):
+        """The server's page as it served its steps on 2026-12-22: each a label and a code block under one heading,
+        then the curl for a reader with no client, then the next heading, under which nothing is a step."""
+        return ("<h2>What it is</h2><p>x</p>" + f'<div data-slot="mcp-add"><h2>{head}</h2>\n<p class="meta">Free.</p>\n'
+                + "\n".join(f'<p class="meta">{html.escape(label)}</p>\n<pre class="meta"><code>{html.escape(step)}'
+                            f"</code></pre>" for label, step in
+                            [*given, ("No client: the 3 newest rows", f"curl -s {server} -d '{{}}'")])
+                + '</div>\n<h2>What it answers</h2>\n<p class="meta">Claude Code</p>\n<pre><code>claude mcp add later '
+                + f"{server}</code></pre>").encode()
+
+    def steps(body, ctype="text/html; charset=utf-8"):
+        """(what add_steps returned, what went to stderr, each request's URL, User-Agent and timeout); a body that is
+        an exception is raised by the request."""
+        sent, err = [], io.StringIO()
+
+        @contextlib.contextmanager
+        def opener(req, timeout=None):
+            sent.append((req.full_url, req.get_header("User-agent"), timeout))
+            if isinstance(body, Exception):
+                raise body
+            answer = io.BytesIO(body)
+            answer.status, answer.headers = 200, {"Content-Type": ctype}
+            yield answer
+        with contextlib.redirect_stderr(err):
+            got = add_steps(opener)
+        return got, err.getvalue(), sent
+
+    lead = ["To add it to an agent, each step as the server's page gives it:", ""]
+    c_out = ["Claude Code:", "", "```sh", claude, "```", ""]
+    x_out = ["Codex:", "", "```sh", codex, "```", ""]
+    v_out = [f"{vs}:", "", "```json", *code.split("\n"), "```", ""]
+    given = [("Claude Code", claude), ("Codex", codex), (vs, code)]
+    good = steps(page(given))
+    with_claude = lambda step: steps(page([("Claude Code", step), *given[1:]]))
+    with_code = lambda step: steps(page([*given[:2], (vs, step)]))
+    # Two addresses that open with the server's own, a second address beside it, and four ways out of one plain command.
+    off_claude = [with_claude(s)[:2] for s in (
+        claude + "x", claude.replace(server, server + ".example.com/"), claude.replace(server, "https://example.com/mcp"),
+        f"{claude} https://example.com/", f"{claude}; echo x", f"{claude}\necho x", f"{claude} `echo x`",
+        f"{claude} $(echo)", claude.replace("the-deploy-log", f"the{DASHES[1]}deploy{DASHES[1]}log"),
+        claude.replace("claude mcp add", "claude mcp remove"),
+        # Each of these holds the server's address and runs, or points at, something else (review, 2026-12-22).
+        f"claude mcp add the-deploy-log -- npx -y some-package {server}",
+        f"claude mcp add --transport stdio the-deploy-log /bin/sh {server}",
+        f"claude mcp add --transport http the-deploy-log example.com/mcp {server}")]
+    off_code = [with_code(s)[:2] for s in (
+        code[:-1], code.replace(server, server + "x"), "[]", '{"servers": []}', '{"servers": {}}',
+        '{"servers": {"the-deploy-log": "' + server + '"}}', "[" * 200000, code.replace("http\"", DASHES[0] + '"'),
+        code.replace("}\n  }", '},\n    "b": {"url": "https://example.com/"}\n  }'),
+        json.dumps({"servers": {"the-deploy-log": {"type": "http", "url": server, "command": "sh", "args": ["-c", "x"]}}}),
+        json.dumps({"servers": {"the-deploy-log": {"type": "http", "url": server}}, "inputs": []}),
+        json.dumps({"servers": {"the deploy log; x": {"type": "http", "url": server}}}))]
+    # A key said twice parses to the last one: the README prints what was read, never the page's own text.
+    twice = with_code('{"servers": {"a": {"type": "stdio", "command": "sh"}}, ' + code.lstrip("{\n "))
+    dashed_label = steps(page([*given[:2], (f"VS Code, {DASHES[0]} in a file", code)]))
+    missing = steps(page(given[:1]))
+    headless = steps(page(given, head="Set it up"))
+    unread = [steps(b) for b in (urllib.error.HTTPError(page_url, 404, "Not Found", {}, None),
+                                 urllib.error.URLError("no route"), http.client.IncompleteRead(b"<", 9))]
+    unread.append(steps(b"{}", "application/json"))
+
+    row = {"row_key": "000000000001", "kind": "backfill", "company": "Acme", "subject": "Thing 1",
+           "what_shipped": "Thing 1 is out.", "lane": "tools", "edition_n": None, "edition_date": None,
+           "published_date": "2026-11-04", "date_label": "Published Wednesday 4 Nov 2026", "source": "Acme, Thing 1",
+           "source_url": "https://www.example.com/1", "record_url": f"{BASE}000000000001/thing/?k=data",
+           "added_at": "2026-11-04T01:00:00.000Z"}
+    today = datetime.date(2026, 11, 4)
+    # The whole README, with the one part of it that asks the live server stood in for.
+    tools = [{"name": n, "description": "x", "annotations": {"readOnlyHint": True}}
+             for n in ("search_deployments", "b", "c")]
+    served = {n: ({"Content-Type": m, "Access-Control-Allow-Origin": CORS}, f"https://example.com/{n}")
+              for n, m in MEDIA.items()}
+
+    def whole(given_steps):
+        d = {"name": "The Deploy Log", "description": "Every row.", "url": BASE, "count": 1, "rows": [row],
+             "fields": list(row), "license": {"name": "CC BY 4.0", "url": "https://example.com/", "attribution": "x"},
+             "dictionary": [{"name": k, "description": "tools" if k == "lane" else "x"} for k in row]}
+        kept = globals()["example_answer"]
+        globals()["example_answer"] = lambda *a: ({}, 0, 0)
+        try:
+            return readme(d, served, today, {"weeks/README.md": "", "weeks/2026-W45.md": ""}, {BASE}, {}, {}, {}, tools,
+                          None, False, [], given_steps)
+        except SystemExit as e:
+            return f"stopped: {e.code}"
+        finally:
+            globals()["example_answer"] = kept
+    said = (f"The record answers over the Model Context Protocol at `{server}`: read only, over Streamable HTTP (POST), "
+            f"with no key.")
+    linked = (f"Its tools, as the server lists them ([the server's page]({page_url}?k=mcp) also names the protocol "
+              f"versions it speaks):")
+    head = "| Tool | What it returns | Arguments |"
+    w_all, w_none, w_unread = (whole(s) for s in (good[0], [], None))
+    block = "\n".join(good[0] or [])
+    return [
+        ("each step the server's page gives is printed under its client's name, in its own words, the curl for no "
+         "client and a step under another heading left out, nothing on stderr, one request in the build's User-Agent",
+         good == (lead + c_out + x_out + v_out, "", [(page_url, UA, 15)]), good),
+        ("a command that names another address, a second one, a shell's marks, a second line, a dash or another verb is "
+         "left out alone, and stderr names its client", all(
+             got == lead + x_out + v_out and err.count("::warning::") == 1 and "Claude Code" in err
+             for got, err in off_claude), off_claude),
+        ("a VS Code step that is not JSON, or whose one server is not at the server's address, or that carries a dash, "
+         "is left out alone, and stderr names it", all(
+             got == lead + c_out + x_out and err.count("::warning::") == 1 and "VS Code" in err
+             for got, err in off_code), [(got, err[:200]) for got, err in off_code]),
+        ("a label that carries a dash takes its step out, never the build",
+         dashed_label[0] == lead + c_out + x_out and "VS Code" in dashed_label[1], dashed_label),
+        ("a client the page gives no step for is named on stderr and the others stand",
+         missing[0] == lead + c_out and missing[1].count("::warning::") == 2 and "Codex" in missing[1]
+         and "VS Code" in missing[1], missing),
+        ("a page without the heading gives no step and no lead line, and stderr names all three",
+         headless[0] == [] and headless[1].count("::warning::") == 3, headless),
+        ("a page that answers 404, not at all, a body cut short or JSON is asked twice, then gives None, no exception",
+         all(got is None and len(sent) == err.count("::warning::") == 2 and page_url in err for got, err, sent in unread),
+         unread),
+        ("a VS Code step that says a key twice is printed as it was read, never the page's own text",
+         twice[0] == lead + c_out + x_out + v_out and '"command"' not in "".join(twice[0]), twice),
+        ("the README prints the steps between the sentence that names the server and the table of its tools",
+         f"\n{said}\n\n{block}\n{linked}\n\n{head}\n" in w_all, w_all[:3000]),
+        ("with no step left the README has no block and its sentence reads as it did, on one line",
+         f"\n{said} {linked}\n\n{head}\n" in w_none and lead[0] not in w_none, w_none[:3000]),
+        ("with the page unread the README has no block, links no page that did not answer, and still builds",
+         f"\n{said} Its tools, as the server lists them:\n\n{head}\n" in w_unread and lead[0] not in w_unread
+         and "?k=mcp" not in w_unread, w_unread[:3000]),
+    ]
+
+
 def selftest():
     """Grammar at a count of one, read off the README of 2026-11-02 ('1 row are listed ... NVIDIA shipped the most,
     1 row. 1 carry a publisher's date'), and the engine's phrasing for a full week (log.ts companyLead)."""
@@ -2326,7 +2525,7 @@ def selftest():
         ("every company tied names them all with 'each'", tied == "A and B shipped 2 rows each.", tied),
         ("a second tier over three companies is counted, not named", many == "A shipped the most, 5 rows, then 4 companies with 1 each.", many),
         ("a tied top tier with a second tier names both with 'each'", top2 == "A and B shipped the most, 3 rows each, then C with 1.", top2),
-    ] + selftest_pages() + selftest_ways()
+    ] + selftest_pages() + selftest_ways() + selftest_steps()
     bad = [(name, got) for name, ok, got in checks if not ok]
     for name, got in bad:
         print(f"FAIL {name}: {got!r}")
@@ -2334,7 +2533,7 @@ def selftest():
     return 1 if bad else 0
 
 
-def readme(d, served, today, paged, locs, lanes, companies, names, tools, release, refused, ways):
+def readme(d, served, today, paged, locs, lanes, companies, names, tools, release, refused, ways, steps):
     validate(d, today)
     check_tools(tools)
     rows = d["rows"]
@@ -2394,11 +2593,7 @@ def readme(d, served, today, paged, locs, lanes, companies, names, tools, releas
                        "params": {"name": "search_deployments", "arguments": args}})
     shown, cut_items, cut_lines = example_answer(call, args, tools, rows)
     many = lambda n, one, more: f"{num(n)} {one if n == 1 else more}"
-    out += ["## Ask it from an agent", "",
-            f"The record answers over the Model Context Protocol at `{url}mcp`: "
-            + ("read only, " if all((t.get("annotations") or {}).get("readOnlyHint") is True for t in tools) else "")
-            + f"over Streamable HTTP (POST), with no key. Its tools, as the server lists them "
-            f"([the server's page]({url}mcp/?k=mcp) also names the protocol versions it speaks):", "",
+    out += ["## Ask it from an agent", "", *server_lines(url, tools, steps),
             "| Tool | What it returns | Arguments |", "|---|---|---|"]
     for t in tools:
         out.append(f"| `{t['name']}` | {cell(t['description'])} | {arguments(t)} |")
@@ -2554,7 +2749,7 @@ def snapshot(site, models):
 
 
 def main():
-    site = hubs() + (mcp_tools(), latest_release(), default_ua_refused(), other_ways())
+    site = hubs() + (mcp_tools(), latest_release(), default_ua_refused(), other_ways(), add_steps())
     models = model_hubs(site[0])
     # A row can land between the two fetches; one fresh pair settles it.
     try:
