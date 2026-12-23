@@ -4,7 +4,7 @@ Of the 94 ISO weeks that hold a row in the record, 66 have a page there, and eac
 
 | Week | Monday to Sunday | Rows | With a publisher's date | In the record |
 |---|---|---:|---:|---|
-| [2026-W52](2026-W52.md) (in progress) | 2026-12-21 to 2026-12-27 | 151 | 151 | [page](https://deployedbyai.com/log/week/2026-W52/?k=repo) |
+| [2026-W52](2026-W52.md) (in progress) | 2026-12-21 to 2026-12-27 | 155 | 155 | [page](https://deployedbyai.com/log/week/2026-W52/?k=repo) |
 | [2026-W51](2026-W51.md) | 2026-12-14 to 2026-12-20 | 561 | 561 | [page](https://deployedbyai.com/log/week/2026-W51/?k=repo) |
 | [2026-W50](2026-W50.md) | 2026-12-07 to 2026-12-13 | 414 | 414 | [page](https://deployedbyai.com/log/week/2026-W50/?k=repo) |
 | [2026-W49](2026-W49.md) | 2026-11-30 to 2026-12-06 | 388 | 388 | [page](https://deployedbyai.com/log/week/2026-W49/?k=repo) |

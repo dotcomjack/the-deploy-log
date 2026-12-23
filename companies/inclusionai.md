@@ -1,6 +1,6 @@
 # inclusionAI in The Deploy Log
 
-20 rows in The Deploy Log are filed under inclusionAI. Every one carries a publisher's date, from October 13, 2026 to December 21, 2026.
+21 rows in The Deploy Log are filed under inclusionAI. Every one carries a publisher's date, from October 13, 2026 to December 22, 2026.
 
 The same rows are on [the inclusionAI page of the record](https://deployedbyai.com/log/company/0bf2ab34cf07/inclusionai/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the inclusionAI page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-22 | [Agent-Venus-35BA3B](https://deployedbyai.com/log/bc9079619488/agent-venus-35ba3b/?k=repo) | Agent-Venus-35BA3B, a 35B-parameter multimodal MoE agent model with 3B active parameters, released on Hugging Face under Apache 2.0. | [inclusionAI, Agent-Venus-35BA3B](https://huggingface.co/inclusionAI/Agent-Venus-35BA3B) |
 | 2026-12-21 | [LingSante-Pulse-RefineICL-2](https://deployedbyai.com/log/7ab45c1e0d90/lingsante-pulse-refineicl-2/?k=repo) | inclusionAI released LingSante-Pulse-RefineICL-2, a tabular foundation model for classification and regression, with Thinking enabled by default and a native mode using the same frozen checkpoint. | [inclusionAI, LingSante-Pulse-RefineICL-2](https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2) |
 | 2026-12-06 | [Ling-3.2-flash](https://deployedbyai.com/log/5d04d1aef2f1/ling-3-2-flash/?k=repo) | Ling-3.2-flash, a 560B-total/25B-active multimodal MoE with 1M-token context, is released on Hugging Face with SGLang inference recipes. | [inclusionAI, Ling-3.2-flash](https://huggingface.co/inclusionAI/Ling-3.2-flash) |
 | 2026-12-01 | [Qwen3.8-27B-UBTree-B16](https://deployedbyai.com/log/16e5101790b7/qwen3-8-27b-ubtree-b16/?k=repo) | A 1.842B-parameter BF16 draft checkpoint with a five-layer backbone and bigram selector, served with SGLang at a 32-node tree budget and 16K context. | [inclusionAI, Qwen3.8-27B-UBTree-B16](https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree) |

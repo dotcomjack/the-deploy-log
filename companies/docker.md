@@ -1,6 +1,6 @@
 # Docker in The Deploy Log
 
-22 rows in The Deploy Log are filed under Docker. Every one carries a publisher's date, from October 5, 2026 to December 18, 2026.
+23 rows in The Deploy Log are filed under Docker. Every one carries a publisher's date, from October 5, 2026 to December 23, 2026.
 
 The same rows are on [the Docker page of the record](https://deployedbyai.com/log/company/33dab0a853cb/docker/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Docker page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-23 | [docker-agent v1.174.0](https://deployedbyai.com/log/9cb81a6d7221/docker-agent-v1-174-0/?k=repo) | docker-agent v1.174.0 is released as a maintenance release with dependency updates. | [Docker, docker-agent v1.174.0](https://github.com/docker/docker-agent/releases/tag/v1.174.0) |
 | 2026-12-18 | [docker-agent v1.172.0](https://deployedbyai.com/log/f52f85bdab99/docker-agent-v1-172-0/?k=repo) | docker-agent v1.172.0 adds Agent Host Protocol serving, AG-UI 1.0 conformance, multimodal attachments, shared state and new built-in providers. | [Docker, docker-agent v1.172.0](https://github.com/docker/docker-agent/releases/tag/v1.172.0) |
 | 2026-12-10 | [docker-agent v1.171.0](https://deployedbyai.com/log/79b8a93c343b/docker-agent-v1-171-0/?k=repo) | Adds Infer and TrustedRouter as built-in providers, frontend tool support for AG-UI, and switches the Gemini provider to the Interactions API. | [Docker, docker-agent v1.171.0](https://github.com/docker/docker-agent/releases/tag/v1.171.0) |
 | 2026-12-04 | [docker-agent v1.170.0](https://deployedbyai.com/log/f91bbe352110/docker-agent-v1-170-0/?k=repo) | docker-agent v1.170.0 adds UncensoredLabs to the built-in provider catalog and answers MCP elicitations through AG-UI interrupts via an opt-in --elicitation flag. | [Docker, docker-agent v1.170.0](https://github.com/docker/docker-agent/releases/tag/v1.170.0) |
