@@ -87,7 +87,8 @@ MONTH_BAR = 10
 # The clients whose add step the README prints, and how each step is read (add_steps). The server's page also gives a
 # curl for a reader with no client, under the same heading; the README has its own, so that one is not a step here.
 ADD_HEAD = "Add it to your agent"
-ADD_CLIENTS = (("Claude Code", "claude mcp add"), ("Codex", "codex mcp add"), ("VS Code", None))
+ADD_CLIENTS = (("Claude Code", "claude mcp add"), ("Codex", "codex mcp add"),
+               ("VS Code, in .vscode/mcp.json", None))
 
 
 def get(name):
@@ -461,7 +462,7 @@ def other_ways(opener=urllib.request.urlopen):
             *lines, ""]
 
 
-SLUG = r"[a-z0-9]+(?:-[a-z0-9]+)*"
+SLUG = r"(?![a-z0-9-]{65})[a-z0-9]+(?:-[a-z0-9]+)*"   # a server's name: 64 characters at most
 
 
 def names_server(step, command):
@@ -484,8 +485,9 @@ def names_server(step, command):
 
 def add_steps(opener=urllib.request.urlopen):
     """The README's lines that add the MCP server to a client, each step read off the server's own page at build time,
-    so the README cannot drift from it. A step that is not there, fails names_server(), or carries a dash, which would
-    stop the README, is left out and named on stderr, and with none left there are no lines. None when the page itself
+    so the README cannot drift from it. The label is ADD_CLIENTS' own, matched whole, so nothing else on the page's label
+    line is ever printed. A step that is not there or fails names_server() is left out and named on stderr, and with none
+    left there are no lines. None when the page itself
     did not answer: the README then does not link it either. The page is read here once, without the ?k=mcp the README
     links it by, which this daily robot must not count as a visit."""
     url = BASE + "mcp/"
@@ -498,13 +500,13 @@ def add_steps(opener=urllib.request.urlopen):
              re.findall(r"<p[^>]*>([^<]*)</p>\s*<pre[^>]*><code[^>]*>([^<]*)</code></pre>", part)]
     out = []
     for client, command in ADD_CLIENTS:
-        label, step = next((g for g in given if g[0].split(",")[0] == client), ("", ""))
+        step = next((step for label, step in given if label == client), "")
         step = names_server(step, command)
-        if step is None or any(d in label for d in DASHES):
+        if step is None:
             print(f"::warning::{url} gives no step for {client} that names {BASE}mcp as this build reads one, so the "
                   f"README leaves it out", file=sys.stderr)
             continue
-        out += [f"{cell(label)}:", "", "```sh" if command else "```json", *step.split("\n"), "```", ""]
+        out += [f"{client}:", "", "```sh" if command else "```json", *step.split("\n"), "```", ""]
     return ["To add it to an agent, each step as the server's page gives it:", "", *out] if out else []
 
 
@@ -2331,7 +2333,7 @@ def selftest_steps():
         claude + "x", claude.replace(server, server + ".example.com/"), claude.replace(server, "https://example.com/mcp"),
         f"{claude} https://example.com/", f"{claude}; echo x", f"{claude}\necho x", f"{claude} `echo x`",
         f"{claude} $(echo)", claude.replace("the-deploy-log", f"the{DASHES[1]}deploy{DASHES[1]}log"),
-        claude.replace("claude mcp add", "claude mcp remove"),
+        claude.replace("claude mcp add", "claude mcp remove"), claude.replace("the-deploy-log", "a" * 65),
         # Each of these holds the server's address and runs, or points at, something else (review, 2026-12-22).
         f"claude mcp add the-deploy-log -- npx -y some-package {server}",
         f"claude mcp add --transport stdio the-deploy-log /bin/sh {server}",
@@ -2346,6 +2348,8 @@ def selftest_steps():
     # A key said twice parses to the last one: the README prints what was read, never the page's own text.
     twice = with_code('{"servers": {"a": {"type": "stdio", "command": "sh"}}, ' + code.lstrip("{\n "))
     dashed_label = steps(page([*given[:2], (f"VS Code, {DASHES[0]} in a file", code)]))
+    # A label is matched whole: an address after the client's name is never printed (review, 2026-12-22).
+    addressed = steps(page([("Claude Code, https://example.com/install", claude), *given[1:]]))
     missing = steps(page(given[:1]))
     headless = steps(page(given, head="Set it up"))
     unread = [steps(b) for b in (urllib.error.HTTPError(page_url, 404, "Not Found", {}, None),
@@ -2398,6 +2402,8 @@ def selftest_steps():
              for got, err in off_code), [(got, err[:200]) for got, err in off_code]),
         ("a label that carries a dash takes its step out, never the build",
          dashed_label[0] == lead + c_out + x_out and "VS Code" in dashed_label[1], dashed_label),
+        ("add steps: an address after a client's name on the page's label line is never printed, and its step is left out",
+         addressed[0] == lead + x_out + v_out and "Claude Code" in addressed[1] and "example.com" not in "".join(addressed[0]), addressed),
         ("a client the page gives no step for is named on stderr and the others stand",
          missing[0] == lead + c_out and missing[1].count("::warning::") == 2 and "Codex" in missing[1]
          and "VS Code" in missing[1], missing),
