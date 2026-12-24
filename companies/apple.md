@@ -1,6 +1,6 @@
 # Apple in The Deploy Log
 
-15 rows in The Deploy Log are filed under Apple. Every one carries a publisher's date, from July 28, 2026 to December 15, 2026.
+16 rows in The Deploy Log are filed under Apple. Every one carries a publisher's date, from July 28, 2026 to December 15, 2026.
 
 The same rows are on [the Apple page of the record](https://deployedbyai.com/log/company/ecedc9023fa1/apple/?k=repo).
 
@@ -9,6 +9,7 @@ The same rows are on [the Apple page of the record](https://deployedbyai.com/log
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2026-12-15 | [Mac mini Houston assembly](https://deployedbyai.com/log/d605911621cf/mac-mini-houston-assembly/?k=repo) | Apple began shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week, part of a <span>$</span>600 billion U.S. commitment and more than <span>$</span>60 billion planned for Texas between 2025 and 2028. | [Apple, Apple begins Mac mini final assembly in Houston](https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/) |
+| 2026-12-14 | [Apple Health app redesign](https://deployedbyai.com/log/e120fcfbecd1/apple-health-app-redesign/?k=repo) | Apple's redesigned Health app with Apple Intelligence insights and a new Insights tab is available today with iOS 27.3 and iPadOS 27.3. | [Apple, Apple Health app redesign](https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/) |
 | 2026-12-14 | [FLiTo](https://deployedbyai.com/log/7916db44a6fa/flito/?k=repo) | Apple released FLiTo one-step image-to-3D checkpoints on Hugging Face, generating 3D Gaussians in 0.2 s on B200 and 3.2 s on M5 Max. | [Apple, FLiTo](https://huggingface.co/apple/FLiTo) |
 | 2026-12-14 | [Siri AI 27.3](https://deployedbyai.com/log/2c8a55d09d23/siri-ai-27-3/?k=repo) | The 27.3 software updates add Siri AI support for Traditional Chinese, Norwegian, Turkish and Vietnamese across iPhone, iPad, Mac, Apple Watch and Apple Vision Pro, and more than 500,000 apps and games are optimized for iPhone Duo. Siri AI is still in beta, and in the EU it works only on Mac and Vision Pro. | [Apple, Apple expands Siri AI to make it even more helpful, redesigns the Health app, brings new features to Safari, and more with the 27.3 software updates](https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/) |
 

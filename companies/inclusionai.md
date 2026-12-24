@@ -1,6 +1,6 @@
 # inclusionAI in The Deploy Log
 
-21 rows in The Deploy Log are filed under inclusionAI. Every one carries a publisher's date, from October 13, 2026 to December 22, 2026.
+22 rows in The Deploy Log are filed under inclusionAI. Every one carries a publisher's date, from October 13, 2026 to December 22, 2026.
 
 The same rows are on [the inclusionAI page of the record](https://deployedbyai.com/log/company/0bf2ab34cf07/inclusionai/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the inclusionAI page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-22 | [Agent-Venus-125BA6B](https://deployedbyai.com/log/2060fe39d6ee/agent-venus-125ba6b/?k=repo) | Agent-Venus-125BA6B, a 125B-parameter multimodal MoE agent model with 6B active parameters, released with weights on Hugging Face under the Qwen Community License 1.0. | [inclusionAI, Agent-Venus-125BA6B](https://huggingface.co/inclusionAI/Agent-Venus-125BA6B) |
 | 2026-12-22 | [Agent-Venus-35BA3B](https://deployedbyai.com/log/bc9079619488/agent-venus-35ba3b/?k=repo) | Agent-Venus-35BA3B, a 35B-parameter multimodal MoE agent model with 3B active parameters, released on Hugging Face under Apache 2.0. | [inclusionAI, Agent-Venus-35BA3B](https://huggingface.co/inclusionAI/Agent-Venus-35BA3B) |
 | 2026-12-21 | [LingSante-Pulse-RefineICL-2](https://deployedbyai.com/log/7ab45c1e0d90/lingsante-pulse-refineicl-2/?k=repo) | inclusionAI released LingSante-Pulse-RefineICL-2, a tabular foundation model for classification and regression, with Thinking enabled by default and a native mode using the same frozen checkpoint. | [inclusionAI, LingSante-Pulse-RefineICL-2](https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2) |
 | 2026-12-06 | [Ling-3.2-flash](https://deployedbyai.com/log/5d04d1aef2f1/ling-3-2-flash/?k=repo) | Ling-3.2-flash, a 560B-total/25B-active multimodal MoE with 1M-token context, is released on Hugging Face with SGLang inference recipes. | [inclusionAI, Ling-3.2-flash](https://huggingface.co/inclusionAI/Ling-3.2-flash) |

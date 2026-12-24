@@ -1,6 +1,6 @@
 # Gemini Helium
 
-7 rows in The Deploy Log from 7 companies name Gemini Helium. Every one carries a publisher's date, from December 18, 2026 to December 21, 2026.
+9 rows in The Deploy Log from 8 companies name Gemini Helium. Every one carries a publisher's date, from December 18, 2026 to December 23, 2026.
 
 The same rows are on [the Gemini Helium page of the record](https://deployedbyai.com/log/model/0b687f9ca325/gemini-helium/?k=repo).
 
@@ -12,16 +12,19 @@ A company is listed when one of its rows names the model, and each row says what
 |---|---|---:|
 | [GitHub](../companies/github.md) | 2026-12-18 | 1 |
 | [Google](../companies/google.md) | 2026-12-18 | 1 |
-| [Google Cloud](../companies/google-cloud.md) | 2026-12-18 | 1 |
+| [Google Cloud](../companies/google-cloud.md) | 2026-12-18 | 2 |
 | [Google Workspace](../companies/google-workspace.md) | 2026-12-18 | 1 |
 | [OpenRouter](../companies/openrouter.md) | 2026-12-18 | 1 |
 | [Vercel](../companies/vercel.md) | 2026-12-18 | 1 |
 | [Lovable](../companies/lovable.md) | 2026-12-21 | 1 |
+| [Retool](../companies/retool.md) | 2026-12-23 | 1 |
 
 ## December 2026
 
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
+| 2026-12-23 | [Google Cloud](../companies/google-cloud.md) | [Gemini Helium for cyber](https://deployedbyai.com/log/387c4eee4e20/gemini-helium-for-cyber/?k=repo) | Gemini Helium for cyber, a Google Frontier Cyber Model for defensive cybersecurity workflows, is generally available via the Gemini platform API on the global and us endpoints through the Fairwind Program allowlist. | [Google Cloud, Gemini Helium for cyber](https://docs.cloud.google.com/release-notes#December_23_2026) |
+| 2026-12-23 | [Retool](../companies/retool.md) | [Gemini Helium in Retool](https://deployedbyai.com/log/70c2a23c3e66/gemini-helium-in-retool/?k=repo) | Gemini Helium is now available in Retool through Google and Google Vertex AI for AI resource queries and RetoolOS, for Enterprise organizations bringing their own key. | [Retool, Gemini Helium in Retool](https://docs.retool.com/changelog/gemini-helium) |
 | 2026-12-21 | [Lovable](../companies/lovable.md) | [Gemini Helium in Lovable apps](https://deployedbyai.com/log/8f14fa20bf89/gemini-helium-in-lovable-apps/?k=repo) | Lovable apps' AI features can now use Gemini Helium (google/gemini-helium), a Google chat model for high-volume coding and document work, at the same price as Gemini 4 Hydrogen. | [Lovable, Gemini Helium in Lovable apps](https://docs.lovable.dev/changelog#dec-21-2026) |
 | 2026-12-18 | [GitHub](../companies/github.md) | [Gemini Helium in Copilot](https://deployedbyai.com/log/29e1cc931ca6/gemini-helium-in-copilot/?k=repo) | Gemini Helium is generally available in GitHub Copilot on Pro, Pro+, Max, Business and Enterprise plans with usage-based billing, across the app, CLI, VS Code and other IDEs. | [GitHub, Gemini Helium in Copilot](https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/) |
 | 2026-12-18 | [Google](../companies/google.md) | [Gemini Helium](https://deployedbyai.com/log/4571b5e97724/gemini-helium/?k=repo) | Gemini Helium matches Gemini Hydrogen's top intelligence score at default thinking while using over 40% fewer output tokens, and cuts estimated live coding costs by 20% to 30% at medium thinking in Google's own tests. It is priced at <span>$</span>1.50 per million input tokens and <span>$</span>7.50 per million output tokens with a 1 million-token context window. | [Google, Introducing Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) |

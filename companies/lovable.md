@@ -1,6 +1,6 @@
 # Lovable in The Deploy Log
 
-40 rows in The Deploy Log are filed under Lovable. Every one carries a publisher's date, from September 25, 2026 to December 22, 2026.
+41 rows in The Deploy Log are filed under Lovable. Every one carries a publisher's date, from September 25, 2026 to December 23, 2026.
 
 The same rows are on [the Lovable page of the record](https://deployedbyai.com/log/company/00260c69b4d7/lovable/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Lovable page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-23 | [Claude Opus 5.6 / Sonnet 5.6 in Lovable](https://deployedbyai.com/log/8b2b21ac83a4/claude-opus-5-6-sonnet-5-6-in-lovable/?k=repo) | AI features in newer TanStack Start apps can now use Claude Opus 5.6 and Claude Sonnet 5.6 at the same cost as the 5.5 versions. | [Lovable, Claude Opus 5.6 / Sonnet 5.6 in Lovable](https://docs.lovable.dev/changelog#dec-23-2026) |
 | 2026-12-22 | [Claude Fable 5.2 in Lovable](https://deployedbyai.com/log/55b1ad414abe/claude-fable-5-2-in-lovable/?k=repo) | AI features in newer TanStack Start apps can now use Claude Fable 5.2 (anthropic/claude-fable-5-2), an Anthropic chat model, at a lower cost than Claude Fable 5.1. | [Lovable, Claude Fable 5.2 in Lovable](https://docs.lovable.dev/changelog#dec-22-2026) |
 | 2026-12-21 | [Gemini Helium in Lovable apps](https://deployedbyai.com/log/8f14fa20bf89/gemini-helium-in-lovable-apps/?k=repo) | Lovable apps' AI features can now use Gemini Helium (google/gemini-helium), a Google chat model for high-volume coding and document work, at the same price as Gemini 4 Hydrogen. | [Lovable, Gemini Helium in Lovable apps](https://docs.lovable.dev/changelog#dec-21-2026) |
 | 2026-12-20 | [Lovable Holded connector](https://deployedbyai.com/log/165165bdb594/lovable-holded-connector/?k=repo) | Lovable apps can now connect to Holded to look up, create and update contacts, list and create invoices, and read estimates and products. | [Lovable, Lovable Holded connector](https://docs.lovable.dev/changelog#dec-20-2026) |

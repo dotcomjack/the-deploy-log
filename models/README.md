@@ -7,9 +7,9 @@ The record lists its model pages on [its model index](https://deployedbyai.com/l
 | Model | Rows | Companies | In the record |
 |---|---:|---:|---|
 | [Gemini 4](gemini-4.md) | 46 | 14 | [page](https://deployedbyai.com/log/model/4dd7bce95daa/gemini-4/?k=repo) |
-| [Claude Fable 5.2](claude-fable-5-2.md) | 15 | 13 | [page](https://deployedbyai.com/log/model/5ab775ff4586/claude-fable-5-2/?k=repo) |
-| [Claude Opus 5.6](claude-opus-5-6.md) | 15 | 11 | [page](https://deployedbyai.com/log/model/a38518052a08/claude-opus-5-6/?k=repo) |
-| [Claude Sonnet 5.6](claude-sonnet-5-6.md) | 14 | 11 | [page](https://deployedbyai.com/log/model/0eae836588a9/claude-sonnet-5-6/?k=repo) |
+| [Claude Fable 5.2](claude-fable-5-2.md) | 16 | 13 | [page](https://deployedbyai.com/log/model/5ab775ff4586/claude-fable-5-2/?k=repo) |
+| [Claude Opus 5.6](claude-opus-5-6.md) | 16 | 12 | [page](https://deployedbyai.com/log/model/a38518052a08/claude-opus-5-6/?k=repo) |
+| [Claude Sonnet 5.6](claude-sonnet-5-6.md) | 15 | 12 | [page](https://deployedbyai.com/log/model/0eae836588a9/claude-sonnet-5-6/?k=repo) |
 | [Gemini 4 Argon](gemini-4-argon.md) | 12 | 11 | [page](https://deployedbyai.com/log/model/7411d53bc8f6/gemini-4-argon/?k=repo) |
 | [Claude Haiku 5.5](claude-haiku-5-5.md) | 17 | 10 | [page](https://deployedbyai.com/log/model/0b47278aeb76/claude-haiku-5-5/?k=repo) |
 | [Gemini 4 Carbon](gemini-4-carbon.md) | 11 | 10 | [page](https://deployedbyai.com/log/model/855d92c216b5/gemini-4-carbon/?k=repo) |
@@ -22,11 +22,11 @@ The record lists its model pages on [its model index](https://deployedbyai.com/l
 | [GPT-6.1](gpt-6-1.md) | 10 | 9 | [page](https://deployedbyai.com/log/model/cc1fc49df374/gpt-6-1/?k=repo) |
 | [Gemini 4 Hydrogen](gemini-4-hydrogen.md) | 10 | 8 | [page](https://deployedbyai.com/log/model/574998c1c9df/gemini-4-hydrogen/?k=repo) |
 | [Gemini 4 Neon](gemini-4-neon.md) | 9 | 8 | [page](https://deployedbyai.com/log/model/4d688e3a3ec1/gemini-4-neon/?k=repo) |
+| [Gemini Helium](gemini-helium.md) | 9 | 8 | [page](https://deployedbyai.com/log/model/0b687f9ca325/gemini-helium/?k=repo) |
 | [GPT-6.1 Terra](gpt-6-1-terra.md) | 9 | 8 | [page](https://deployedbyai.com/log/model/8ceb74094866/gpt-6-1-terra/?k=repo) |
 | [Nano Banana 3](nano-banana-3.md) | 12 | 7 | [page](https://deployedbyai.com/log/model/8f26b2a1cbee/nano-banana-3/?k=repo) |
 | [GPT-6.1 Sol](gpt-6-1-sol.md) | 8 | 7 | [page](https://deployedbyai.com/log/model/93e8b53bdb07/gpt-6-1-sol/?k=repo) |
 | [Muse Spark Open](muse-spark-open.md) | 8 | 7 | [page](https://deployedbyai.com/log/model/cf8d39ffbef8/muse-spark-open/?k=repo) |
-| [Gemini Helium](gemini-helium.md) | 7 | 7 | [page](https://deployedbyai.com/log/model/0b687f9ca325/gemini-helium/?k=repo) |
 | [Nano Banana 2.1](nano-banana-2-1.md) | 7 | 7 | [page](https://deployedbyai.com/log/model/f81c9a91e7d0/nano-banana-2-1/?k=repo) |
 | [Nemotron 3.5 Super VL](nemotron-3-5-super-vl.md) | 7 | 7 | [page](https://deployedbyai.com/log/model/6ab574eda2e8/nemotron-3-5-super-vl/?k=repo) |
 | [Claude Opus 5.5](claude-opus-5-5.md) | 10 | 6 | [page](https://deployedbyai.com/log/model/2ad9765b2b79/claude-opus-5-5/?k=repo) |
@@ -54,6 +54,7 @@ The record lists its model pages on [its model index](https://deployedbyai.com/l
 | [Inkling 2 Mini](inkling-2-mini.md) | 3 | 3 | [page](https://deployedbyai.com/log/model/09accfa087ee/inkling-2-mini/?k=repo) |
 | [Kimi K3](kimi-k3.md) | 3 | 3 | [page](https://deployedbyai.com/log/model/aabd1a8a869c/kimi-k3/?k=repo) |
 | [MiniMax M3.1](minimax-m3-1.md) | 3 | 3 | [page](https://deployedbyai.com/log/model/a8102f0295b7/minimax-m3-1/?k=repo) |
+| [MiniMax M4](minimax-m4.md) | 3 | 3 | [page](https://deployedbyai.com/log/model/898084cf1176/minimax-m4/?k=repo) |
 | [Muse Image 2](muse-image-2.md) | 3 | 3 | [page](https://deployedbyai.com/log/model/fbf0089cea73/muse-image-2/?k=repo) |
 | [Qwen4 Max](qwen4-max.md) | 3 | 3 | [page](https://deployedbyai.com/log/model/ef725edc06ed/qwen4-max/?k=repo) |
 | [StepFun Step 5](stepfun-step-5.md) | 3 | 3 | [page](https://deployedbyai.com/log/model/cba3f1858fdf/stepfun-step-5/?k=repo) |
@@ -81,7 +82,6 @@ The record lists its model pages on [its model index](https://deployedbyai.com/l
 | [GPT-6.2](gpt-6-2.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/85bfee30f0ec/gpt-6-2/?k=repo) |
 | [Grok 4.6](grok-4-6.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/e4d4500ffc4f/grok-4-6/?k=repo) |
 | [MiniMax M2.5](minimax-m2-5.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/5bea07317137/minimax-m2-5/?k=repo) |
-| [MiniMax M4](minimax-m4.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/898084cf1176/minimax-m4/?k=repo) |
 | [Muse Ember](muse-ember.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/5445ce070625/muse-ember/?k=repo) |
 | [Muse Ember 1.1](muse-ember-1-1.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/24cc150e1751/muse-ember-1-1/?k=repo) |
 | [Muse Glimmer 1.5](muse-glimmer-1-5.md) | 2 | 2 | [page](https://deployedbyai.com/log/model/08e58c014114/muse-glimmer-1-5/?k=repo) |

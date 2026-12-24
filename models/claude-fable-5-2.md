@@ -1,6 +1,6 @@
 # Claude Fable 5.2
 
-15 rows in The Deploy Log from 13 companies name Claude Fable 5.2. Every one carries a publisher's date, from November 9, 2026 to December 22, 2026.
+16 rows in The Deploy Log from 13 companies name Claude Fable 5.2. Every one carries a publisher's date, from November 9, 2026 to December 23, 2026.
 
 The same rows are on [the Claude Fable 5.2 page of the record](https://deployedbyai.com/log/model/5ab775ff4586/claude-fable-5-2/?k=repo).
 
@@ -10,7 +10,7 @@ A company is listed when one of its rows names the model, and each row says what
 
 | Company | First listed | Rows |
 |---|---|---:|
-| [Amazon Web Services](../companies/amazon-web-services.md) | 2026-11-09 | 2 |
+| [Amazon Web Services](../companies/amazon-web-services.md) | 2026-11-09 | 3 |
 | [Anthropic](../companies/anthropic.md) | 2026-11-09 | 1 |
 | [Cognition](../companies/cognition.md) | 2026-11-09 | 1 |
 | [Databricks](../companies/databricks.md) | 2026-11-09 | 1 |
@@ -28,6 +28,7 @@ A company is listed when one of its rows names the model, and each row says what
 
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
+| 2026-12-23 | [Amazon Web Services](../companies/amazon-web-services.md) | [Claude Fable 5.2 on Bedrock EU](https://deployedbyai.com/log/cd0f8c2b7301/claude-fable-5-2-on-bedrock-eu/?k=repo) | Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe geographic cross-Region inference, routing requests only to EU Regions. | [Amazon Web Services, Claude Fable 5.2 on Bedrock EU](https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/) |
 | 2026-12-22 | [Lovable](../companies/lovable.md) | [Claude Fable 5.2 in Lovable](https://deployedbyai.com/log/55b1ad414abe/claude-fable-5-2-in-lovable/?k=repo) | AI features in newer TanStack Start apps can now use Claude Fable 5.2 (anthropic/claude-fable-5-2), an Anthropic chat model, at a lower cost than Claude Fable 5.1. | [Lovable, Claude Fable 5.2 in Lovable](https://docs.lovable.dev/changelog#dec-22-2026) |
 
 ## November 2026
@@ -39,7 +40,7 @@ A company is listed when one of its rows names the model, and each row says what
 | 2026-11-11 | [Microsoft](../companies/microsoft.md) | [Claude Fable 5.2 in Copilot](https://deployedbyai.com/log/733ecf28cdfb/claude-fable-5-2-in-copilot/?k=repo) | Claude Fable 5.2 is rolling out to eligible users in Copilot Cowork and Copilot Studio. | [Microsoft, Claude Fable 5.2 in Copilot](https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-claude-fable-5-2-in-microsoft-copilot/ba-p/4571829) |
 | 2026-11-11 | [Retool](../companies/retool.md) | [Claude Fable 5.2 in Retool](https://deployedbyai.com/log/d31ecb4b6cc4/claude-fable-5-2-in-retool/?k=repo) | Claude Fable 5.2 is available in Retool through Anthropic and Amazon Bedrock. | [Retool, Claude Fable 5.2 in Retool](https://docs.retool.com/changelog/claude-fable-5-2) |
 | 2026-11-09 | [Amazon Web Services](../companies/amazon-web-services.md) | [Claude Fable 5.2 in AWS GovCloud](https://deployedbyai.com/log/01bfd95b9a5e/claude-fable-5-2-in-aws-govcloud/?k=repo) | Claude Fable 5.2 is now available on AWS GovCloud (US). | [Amazon Web Services, Claude Fable 5.2 in AWS GovCloud](https://aws.amazon.com/about-aws/whats-new/2026/11/claude-fable-5-2-aws-govcloud/) |
-| 2026-11-09 | [Amazon Web Services](../companies/amazon-web-services.md) | [Claude Fable 5.2 on AWS](https://deployedbyai.com/log/a3dfc924b091/claude-fable-5-2-on-aws/?k=repo) | Claude Fable 5.2 is now available on AWS. | [Amazon Web Services, Claude Fable 5.2 on AWS](https://aws.amazon.com/about-aws/whats-new/2026/11/claude-fable-5-2-aws/) |
+| 2026-11-09 | [Amazon Web Services](../companies/amazon-web-services.md) | [Claude Fable 5.2 on AWS](https://deployedbyai.com/log/a3dfc924b091/claude-fable-5-2-on-aws/?k=repo) | Claude Fable 5.2 is now available on AWS, through Amazon Bedrock and Claude Platform on AWS. | [Amazon Web Services, Claude Fable 5.2 on AWS](https://aws.amazon.com/about-aws/whats-new/2026/11/claude-fable-5-2-aws/) |
 | 2026-11-09 | [Anthropic](../companies/anthropic.md) | [Claude Fable 5.2 / Mythos 5.2](https://deployedbyai.com/log/0a7dbc7c0c8c/claude-fable-5-2-mythos-5-2/?k=repo) | Claude Fable 5.2 and Claude Mythos 5.2 ship at <span>$</span>8 per million input and <span>$</span>40 per million output tokens, with an optional fast mode at <span>$</span>16/<span>$</span>80. | [Anthropic, Claude Fable 5.2 / Mythos 5.2](https://www.anthropic.com/news/claude-fable-and-mythos-5-2) |
 | 2026-11-09 | [Cognition](../companies/cognition.md) | [Claude Fable 5.2 in Devin](https://deployedbyai.com/log/bf513f8f6aab/claude-fable-5-2-in-devin/?k=repo) | Claude Fable 5.2 is live in Devin with a FrontierCode 2.0 score of 49.1%. | [Cognition, Claude Fable 5.2 in Devin](https://devin.ai/blog/claude-fable-5-2) |
 | 2026-11-09 | [Databricks](../companies/databricks.md) | [Claude Fable 5.2 on Unity Gateway](https://deployedbyai.com/log/e2eaaefea693/claude-fable-5-2-on-unity-gateway/?k=repo) | Anthropic Claude Fable 5.2 is available on Unity Gateway via Foundation Model APIs. | [Databricks, Claude Fable 5.2 on Unity Gateway](https://docs.databricks.com/aws/en/release-notes/product/2026/november#anthropic-claude-fable-52-is-now-available-on-unity-gateway) |

@@ -1,6 +1,6 @@
 # Claude Opus 5.6
 
-15 rows in The Deploy Log from 11 companies name Claude Opus 5.6. Every one carries a publisher's date, from December 21, 2026 to December 22, 2026.
+16 rows in The Deploy Log from 12 companies name Claude Opus 5.6. Every one carries a publisher's date, from December 21, 2026 to December 23, 2026.
 
 The same rows are on [the Claude Opus 5.6 page of the record](https://deployedbyai.com/log/model/a38518052a08/claude-opus-5-6/?k=repo).
 
@@ -21,11 +21,13 @@ A company is listed when one of its rows names the model, and each row says what
 | [Vercel](../companies/vercel.md) | 2026-12-21 | 1 |
 | [GitLab](../companies/gitlab.md) | 2026-12-22 | 1 |
 | [Microsoft](../companies/microsoft.md) | 2026-12-22 | 1 |
+| [Lovable](../companies/lovable.md) | 2026-12-23 | 1 |
 
 ## December 2026
 
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
+| 2026-12-23 | [Lovable](../companies/lovable.md) | [Claude Opus 5.6 / Sonnet 5.6 in Lovable](https://deployedbyai.com/log/8b2b21ac83a4/claude-opus-5-6-sonnet-5-6-in-lovable/?k=repo) | AI features in newer TanStack Start apps can now use Claude Opus 5.6 and Claude Sonnet 5.6 at the same cost as the 5.5 versions. | [Lovable, Claude Opus 5.6 / Sonnet 5.6 in Lovable](https://docs.lovable.dev/changelog#dec-23-2026) |
 | 2026-12-22 | [GitLab](../companies/gitlab.md) | [Claude Sonnet 5.6 and Opus 5.6 on Duo](https://deployedbyai.com/log/e113cfbd316c/claude-sonnet-5-6-and-opus-5-6-on-duo/?k=repo) | GitLab Duo Agent Platform added Claude Sonnet 5.6 for everyday coding and Claude Opus 5.6 for complex, multi-file work, with admins controlling model availability. | [GitLab, Claude Sonnet 5.6 and Opus 5.6 on Duo](https://about.gitlab.com/blog/claude-opus-and-sonnet-5-6-on-gitlab/) |
 | 2026-12-22 | [Microsoft](../companies/microsoft.md) | [Claude Opus 5.6 and Sonnet 5.6 in Copilot](https://deployedbyai.com/log/04aa14b194dd/claude-opus-5-6-and-sonnet-5-6-in-copilot/?k=repo) | Claude Opus 5.6 and Claude Sonnet 5.6 are rolling out to eligible users in Copilot Cowork, Copilot Studio, Copilot Chat, Word, Excel and PowerPoint. | [Microsoft, Claude Opus 5.6 and Sonnet 5.6 in Copilot](https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239) |
 | 2026-12-21 | [Amazon Web Services](../companies/amazon-web-services.md) | [Claude 5.6 on Amazon Bedrock](https://deployedbyai.com/log/312d141e96c5/claude-5-6-on-amazon-bedrock/?k=repo) | Claude Opus 5.6 and Claude Sonnet 5.6 are available on Amazon Bedrock and Claude Platform on AWS, with IAM, CloudTrail, CloudWatch and Bedrock Guardrails controls. | [Amazon Web Services, Claude 5.6 on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/) |

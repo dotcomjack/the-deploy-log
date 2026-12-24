@@ -1,6 +1,6 @@
 # Retool in The Deploy Log
 
-19 rows in The Deploy Log are filed under Retool. Every one carries a publisher's date, from September 30, 2026 to December 16, 2026.
+20 rows in The Deploy Log are filed under Retool. Every one carries a publisher's date, from September 30, 2026 to December 23, 2026.
 
 The same rows are on [the Retool page of the record](https://deployedbyai.com/log/company/07a5ddfe307f/retool/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Retool page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-23 | [Gemini Helium in Retool](https://deployedbyai.com/log/70c2a23c3e66/gemini-helium-in-retool/?k=repo) | Gemini Helium is now available in Retool through Google and Google Vertex AI for AI resource queries and RetoolOS, for Enterprise organizations bringing their own key. | [Retool, Gemini Helium in Retool](https://docs.retool.com/changelog/gemini-helium) |
 | 2026-12-16 | [GPT 6.3 Astra in Retool](https://deployedbyai.com/log/4e9a6259bb67/gpt-6-3-astra-in-retool/?k=repo) | GPT 6.3 Astra is live on Retool cloud through OpenAI for AI resource queries, available to Enterprise organizations that bring their own key. | [Retool, GPT 6.3 Astra in Retool](https://docs.retool.com/changelog/gpt-6.3-astra) |
 | 2026-12-16 | [Retool AI usage by app](https://deployedbyai.com/log/aa0ecce39736/retool-ai-usage-by-app/?k=repo) | Admins can group AI credit and token usage by app in Settings &gt; AI monitoring, with app\_id and app\_name in CSV exports and API rows. | [Retool, Retool AI usage by app](https://docs.retool.com/changelog/ai-usage-by-app) |
 | 2026-12-08 | [Claude Haiku 5.5 in Retool](https://deployedbyai.com/log/28c0b6085f97/claude-haiku-5-5-in-retool/?k=repo) | Claude Haiku 5.5 is now available in Retool via Anthropic and Amazon Bedrock, usable with AI resource queries and app building. | [Retool, Claude Haiku 5.5 in Retool](https://docs.retool.com/changelog/claude-haiku-5-5) |

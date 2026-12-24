@@ -1,6 +1,6 @@
 # Agno in The Deploy Log
 
-18 rows in The Deploy Log are filed under Agno. Every one carries a publisher's date, from October 1, 2026 to December 18, 2026.
+19 rows in The Deploy Log are filed under Agno. Every one carries a publisher's date, from October 1, 2026 to December 23, 2026.
 
 The same rows are on [the Agno page of the record](https://deployedbyai.com/log/company/18c156da0579/agno/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Agno page of the record](https://deployedbyai.com/log/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-23 | [Agno v3.3.6](https://deployedbyai.com/log/3c6d6d4b15d0/agno-v3-3-6/?k=repo) | Agno v3.3.6 adds DocsKnowledge site indexing, per-turn context, typed tool results, AgentOS eval suites, background runs, and service account tokens. | [Agno, Agno v3.3.6](https://github.com/agno-agi/agno/releases/tag/v3.3.6) |
 | 2026-12-18 | [Agno v3.3.5](https://deployedbyai.com/log/5e708c67bf16/agno-v3-3-5/?k=repo) | Agno v3.3.5 adds decision models that answer typed questions with probabilities, plus MCP tasks, elicitation on pause and MCPTools in teams. | [Agno, Agno v3.3.5](https://github.com/agno-agi/agno/releases/tag/v3.3.5) |
 | 2026-12-14 | [Agno v3.3.4](https://deployedbyai.com/log/92dff3e1025a/agno-v3-3-4/?k=repo) | Agno 3.3.4 adds Goal findings reporting, pausing agent runs on MCP link requests, and native Slack charts and tables. | [Agno, Agno v3.3.4](https://github.com/agno-agi/agno/releases/tag/v3.3.4) |
 | 2026-12-11 | [Agno v3.3.3](https://deployedbyai.com/log/83299483932d/agno-v3-3-3/?k=repo) | Agno v3.3.3 adds MCP elicitation pausing with continue\_run, checkpoint-aware durable-queue retries, and an MSTeams interface installable via pip install "agno\[msteams\]" on Python 3.11+. | [Agno, Agno v3.3.3](https://github.com/agno-agi/agno/releases/tag/v3.3.3) |

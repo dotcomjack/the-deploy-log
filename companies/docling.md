@@ -1,6 +1,6 @@
 # Docling in The Deploy Log
 
-11 rows in The Deploy Log are filed under Docling. Every one carries a publisher's date, from November 19, 2026 to December 16, 2026.
+12 rows in The Deploy Log are filed under Docling. Every one carries a publisher's date, from November 19, 2026 to December 23, 2026.
 
 The same rows are on [the Docling page of the record](https://deployedbyai.com/log/company/efa988105744/docling/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Docling page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-23 | [Docling v2.159.2](https://deployedbyai.com/log/a44fedd009d2/docling-v2-159-2/?k=repo) | Docling v2.159.2 fixes xlsx currency codes and units, LaTeX macro and heading parsing, pptx Symbol font mapping, xbrl fact dimensions, and jats figure alt text and nested abstracts. | [Docling, Docling v2.159.2](https://github.com/docling-project/docling/releases/tag/v2.159.2) |
 | 2026-12-16 | [Docling 2.159.1](https://deployedbyai.com/log/91421ef52739/docling-2-159-1/?k=repo) | Docling 2.159.1 fixes table cell grid alignment, mediawiki and asciidoc parsing, and VLM API response handling. | [Docling, Docling 2.159.1](https://github.com/docling-project/docling/releases/tag/v2.159.1) |
 | 2026-12-14 | [docling 2.159.0](https://deployedbyai.com/log/ddfb27b1eb2d/docling-2-159-0/?k=repo) | Docling 2.159.0 creates service models for extraction APIs and fixes LaTeX handling of ties, dashes, quotes, index entries and glossary macros. | [Docling, docling 2.159.0](https://github.com/docling-project/docling/releases/tag/v2.159.0) |
 | 2026-12-10 | [Docling v2.158.0](https://deployedbyai.com/log/9fa2deeb7d81/docling-v2-158-0/?k=repo) | Docling 2.158.0 adds an ASR preset registry with per-request ASR options and fixes across PDF, DOCX, PPTX, XLSX, ODF, LaTeX and OCR handling. | [Docling, Docling v2.158.0](https://github.com/docling-project/docling/releases/tag/v2.158.0) |
