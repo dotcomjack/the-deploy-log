@@ -1,6 +1,6 @@
 # HeyGen in The Deploy Log
 
-57 rows in The Deploy Log are filed under HeyGen. Every one carries a publisher's date, from December 1, 2026 to December 23, 2026.
+58 rows in The Deploy Log are filed under HeyGen. Every one carries a publisher's date, from December 1, 2026 to December 24, 2026.
 
 The same rows are on [the HeyGen page of the record](https://deployedbyai.com/log/company/a6c983111408/heygen/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the HeyGen page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-24 | [HyperFrames v0.10.68](https://deployedbyai.com/log/b94fc6c78d73/hyperframes-v0-10-68/?k=repo) | HyperFrames v0.10.68 is released. Its release page is on GitHub. | [HeyGen, HyperFrames v0.10.68](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.68) |
 | 2026-12-23 | [HyperFrames v0.10.65](https://deployedbyai.com/log/1d940e72c90a/hyperframes-v0-10-65/?k=repo) | HyperFrames v0.10.65 fixes scene files with no composition id showing empty and shader transition snapshots showing black scenes. | [HeyGen, HyperFrames v0.10.65](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.65) |
 | 2026-12-23 | [HyperFrames v0.10.66](https://deployedbyai.com/log/0874e9f860cb/hyperframes-v0-10-66/?k=repo) | HyperFrames v0.10.66 fixes a black frame where a scene ends over a video and keeps Studio panels open across projects. | [HeyGen, HyperFrames v0.10.66](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.66) |
 | 2026-12-23 | [HyperFrames v0.10.67](https://deployedbyai.com/log/ccec8c4a70f8/hyperframes-v0-10-67/?k=repo) | HyperFrames v0.10.67 is released. Its release page is on GitHub. | [HeyGen, HyperFrames v0.10.67](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.67) |

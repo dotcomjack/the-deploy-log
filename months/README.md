@@ -4,7 +4,7 @@ Each of the 34 calendar months that hold a row in the record has a page here, ne
 
 | Month | Rows | Companies |
 |---|---:|---:|
-| [2026-12](2026-12.md) (in progress) | 1,755 | 163 |
+| [2026-12](2026-12.md) (in progress) | 1,771 | 163 |
 | [2026-11](2026-11.md) | 1,469 | 130 |
 | [2026-10](2026-10.md) | 1,237 | 123 |
 | [2026-09](2026-09.md) | 371 | 72 |

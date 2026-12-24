@@ -1,6 +1,6 @@
 # Deepgram in The Deploy Log
 
-21 rows in The Deploy Log are filed under Deepgram. Every one carries a publisher's date, from September 30, 2026 to December 23, 2026.
+22 rows in The Deploy Log are filed under Deepgram. Every one carries a publisher's date, from September 30, 2026 to December 24, 2026.
 
 The same rows are on [the Deepgram page of the record](https://deployedbyai.com/log/company/d875bddf276c/deepgram/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Deepgram page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-24 | [Nova-3 Estonian models](https://deployedbyai.com/log/9f100c332c7b/nova-3-estonian-models/?k=repo) | Deepgram updated its Nova-3 Estonian batch and streaming speech-to-text models, live for all users with no API request changes. | [Deepgram, Nova-3 Estonian models](https://developers.deepgram.com/changelog/2026/12/24) |
 | 2026-12-23 | [Nova-3 French, Georgian, German](https://deployedbyai.com/log/5771e0456894/nova-3-french-georgian-german/?k=repo) | Deepgram released updated Nova-3 monolingual models for German, French and Georgian, live for all users with no API request changes needed. | [Deepgram, Nova-3 French, Georgian, German](https://developers.deepgram.com/changelog/2026/12/23) |
 | 2026-12-21 | [Nova-3 multilingual models](https://deployedbyai.com/log/22a7f586014f/nova-3-multilingual-models/?k=repo) | Updated Nova-3 monolingual models for thirteen existing languages, live for all users with no API request changes needed. | [Deepgram, Nova-3 multilingual models](https://developers.deepgram.com/changelog/2026/12/21) |
 | 2026-12-16 | [Deepgram Self-Hosted 261216](https://deployedbyai.com/log/3580077d90eb/deepgram-self-hosted-261216/?k=repo) | Deepgram self-hosted release 261216 ships api 1.203.0-1, engine 3.148.0-1, license-proxy 1.11.3-1 and billing 1.15.3-1 images, plus FIPS 140-3 variants, requiring NVIDIA driver 580 or later. | [Deepgram, Deepgram Self-Hosted 261216](https://developers.deepgram.com/changelog/2026/12/16) |

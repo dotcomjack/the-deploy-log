@@ -1,6 +1,6 @@
 # Qwen in The Deploy Log
 
-101 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 22, 2026.
+102 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 24, 2026.
 
 The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/company/abb905e81511/qwen/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-24 | [qwen-code v0.31.1](https://deployedbyai.com/log/c13ec77e246d/qwen-code-v0-31-1/?k=repo) | qwen-code 0.31.1 delivers MCP events in ACP sessions, a managed Telegram adapter, per-session reasoning effort and video model configuration in the CLI. | [Qwen, qwen-code v0.31.1](https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1) |
 | 2026-12-22 | [qwen-code sdk-typescript 0.1.60](https://deployedbyai.com/log/a0bff05350bf/qwen-code-sdk-typescript-0-1-60/?k=repo) | SDK TypeScript release v0.1.60 bundles CLI version 0.31.0, built from source on the same branch as the SDK. | [Qwen, qwen-code sdk-typescript 0.1.60](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.60) |
 | 2026-12-22 | [qwen-code v0.31.0](https://deployedbyai.com/log/cba2beddc584/qwen-code-v0-31-0/?k=repo) | qwen-code v0.31.0 adds optional MySQL 8+ for qwen serve --managed, Aone and Microsoft Teams channel adapters, and a full-text session search endpoint. | [Qwen, qwen-code v0.31.0](https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0) |
 | 2026-12-20 | [Qwen Code Desktop v0.30.9](https://deployedbyai.com/log/75b54e5984b4/qwen-code-desktop-v0-30-9/?k=repo) | Qwen Code Desktop v0.30.9 with DingTalk OAuth login, managed-local daemon lifecycle, and web-shell diagnostics. | [Qwen, Qwen Code Desktop v0.30.9](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.9) |

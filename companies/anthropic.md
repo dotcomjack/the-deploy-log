@@ -1,6 +1,6 @@
 # Anthropic in The Deploy Log
 
-473 rows in The Deploy Log are filed under Anthropic. 472 carry a publisher's date, from September 15, 2025 to December 22, 2026, and 1 is placed by its edition.
+476 rows in The Deploy Log are filed under Anthropic. 475 carry a publisher's date, from September 15, 2025 to December 23, 2026, and 1 is placed by its edition.
 
 The same rows are on [the Anthropic page of the record](https://deployedbyai.com/log/company/38efbad8cd2a/anthropic/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Anthropic page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-23 | [claude-agent-sdk-python 0.2.205](https://deployedbyai.com/log/65ed9487778e/claude-agent-sdk-python-0-2-205/?k=repo) | Version 0.2.205 of the claude-agent-sdk Python package is published on PyPI, installable with pip install claude-agent-sdk==0.2.205. | [Anthropic, claude-agent-sdk-python 0.2.205](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.205) |
+| 2026-12-23 | [claude-agent-sdk-typescript 0.3.358](https://deployedbyai.com/log/30e3118c0e9c/claude-agent-sdk-typescript-0-3-358/?k=repo) | Version 0.3.358 of the TypeScript Claude Agent SDK, updated to parity with Claude Code v2.1.358, installable from npm. | [Anthropic, claude-agent-sdk-typescript 0.3.358](https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.358) |
+| 2026-12-23 | [claude-code v2.1.358](https://deployedbyai.com/log/583b43907140/claude-code-v2-1-358/?k=repo) | claude-code v2.1.358 improves Windows auto mode to check an rm in Git Bash whose target isn't written out, such as cd out &amp;&amp; rm -rf \*. | [Anthropic, claude-code v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) |
 | 2026-12-22 | [Claude Code v2.1.355](https://deployedbyai.com/log/2d443c16ba35/claude-code-v2-1-355/?k=repo) | Claude Code v2.1.355 is released. Its notes include "Bug fixes and reliability improvements". | [Anthropic, Claude Code v2.1.355](https://github.com/anthropics/claude-code/releases/tag/v2.1.355) |
 | 2026-12-22 | [Claude Code v2.1.356](https://deployedbyai.com/log/8db3ed6bab63/claude-code-v2-1-356/?k=repo) | Claude Code v2.1.356 is released. Its notes include "Bug fixes and reliability improvements". | [Anthropic, Claude Code v2.1.356](https://github.com/anthropics/claude-code/releases/tag/v2.1.356) |
 | 2026-12-22 | [Claude Code v2.1.357](https://deployedbyai.com/log/478c75b6de0a/claude-code-v2-1-357/?k=repo) | Claude Code v2.1.357 is released. Its notes include "Bug fixes and reliability improvements". | [Anthropic, Claude Code v2.1.357](https://github.com/anthropics/claude-code/releases/tag/v2.1.357) |

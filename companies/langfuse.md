@@ -1,6 +1,6 @@
 # Langfuse in The Deploy Log
 
-55 rows in The Deploy Log are filed under Langfuse. Every one carries a publisher's date, from September 25, 2026 to December 23, 2026.
+56 rows in The Deploy Log are filed under Langfuse. Every one carries a publisher's date, from September 25, 2026 to December 24, 2026.
 
 The same rows are on [the Langfuse page of the record](https://deployedbyai.com/log/company/52628f607201/langfuse/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Langfuse page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-24 | [Langfuse v4.105.0](https://deployedbyai.com/log/a0b35f07ccc3/langfuse-v4-105-0/?k=repo) | Langfuse v4.105.0 adds MCP task serving for batch evaluations and topic snapshots, an AI gateway guardrail fix, and dashboard and chart changes. | [Langfuse, Langfuse v4.105.0](https://github.com/langfuse/langfuse/releases/tag/v4.105.0) |
 | 2026-12-23 | [Langfuse v4.104.0](https://deployedbyai.com/log/5099a8dc5d71/langfuse-v4-104-0/?k=repo) | Langfuse v4.104.0 adds AI-gateway guardrails on MCP tool calls, MCP server setup from Overview, and org-level topic model and sampling limits. | [Langfuse, Langfuse v4.104.0](https://github.com/langfuse/langfuse/releases/tag/v4.104.0) |
 | 2026-12-22 | [Langfuse v4.102.0](https://deployedbyai.com/log/c4beba234fe1/langfuse-v4-102-0/?k=repo) | Langfuse v4.102.0 adds MCP execution stats to the AI gateway overview dashboard and supports 2025-11-25 MCP sessions with dual-era fallback. | [Langfuse, Langfuse v4.102.0](https://github.com/langfuse/langfuse/releases/tag/v4.102.0) |
 | 2026-12-22 | [Langfuse v4.103.0](https://deployedbyai.com/log/323621329287/langfuse-v4-103-0/?k=repo) | Langfuse v4.103.0 adds organization audit log export to blob storage, session and completion fields in code evaluators, and a configurable docs MCP server URL. | [Langfuse, Langfuse v4.103.0](https://github.com/langfuse/langfuse/releases/tag/v4.103.0) |

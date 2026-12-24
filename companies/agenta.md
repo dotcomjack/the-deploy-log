@@ -1,6 +1,6 @@
 # Agenta in The Deploy Log
 
-15 rows in The Deploy Log are filed under Agenta. Every one carries a publisher's date, from November 18, 2026 to December 21, 2026.
+16 rows in The Deploy Log are filed under Agenta. Every one carries a publisher's date, from November 18, 2026 to December 24, 2026.
 
 The same rows are on [the Agenta page of the record](https://deployedbyai.com/log/company/98739d9246ae/agenta/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Agenta page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-24 | [Agenta v0.133.9](https://deployedbyai.com/log/016f87d7a498/agenta-v0-133-9/?k=repo) | Agenta v0.133.9 adds per-user and per-organization paid action limits, API key refusal limits, and an Anthropic prompt caching token fix in the Vercel AI SDK adapter. | [Agenta, Agenta v0.133.9](https://github.com/Agenta-AI/agenta/releases/tag/v0.133.9) |
 | 2026-12-21 | [Agenta v0.133.8](https://deployedbyai.com/log/9739a26f052d/agenta-v0-133-8/?k=repo) | Agenta v0.133.8 hardens sign-in, API keys and run credentials, with installation-wide sign-up limits and a 12-hour default run credential deadline. | [Agenta, Agenta v0.133.8](https://github.com/Agenta-AI/agenta/releases/tag/v0.133.8) |
 | 2026-12-17 | [Agenta 0.133.5](https://deployedbyai.com/log/cf6d27045cdd/agenta-0-133-5/?k=repo) | Agenta 0.133.5 fixes three self-hosted security advisories, requires a SuperTokens API key, and pins litellm 1.109.1. | [Agenta, Agenta 0.133.5](https://github.com/Agenta-AI/agenta/releases/tag/v0.133.5) |
 | 2026-12-17 | [Agenta v0.133.6](https://deployedbyai.com/log/034d46cfc2f5/agenta-v0-133-6/?k=repo) | Agenta 0.133.6 fixes a security issue in self-hosted installs: saved keys are sent only to the address they were saved with, covering provider, model endpoint and MCP tool connections. | [Agenta, Agenta v0.133.6](https://github.com/Agenta-AI/agenta/releases/tag/v0.133.6) |

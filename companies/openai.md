@@ -1,6 +1,6 @@
 # OpenAI in The Deploy Log
 
-535 rows in The Deploy Log are filed under OpenAI. Every one carries a publisher's date, from September 15, 2025 to December 23, 2026.
+536 rows in The Deploy Log are filed under OpenAI. Every one carries a publisher's date, from September 15, 2025 to December 24, 2026.
 
 The same rows are on [the OpenAI page of the record](https://deployedbyai.com/log/company/8e31fcb84155/openai/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the OpenAI page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-24 | [openai-agents-python v0.30.0](https://deployedbyai.com/log/b8f932cada0d/openai-agents-python-v0-30-0/?k=repo) | openai-agents-python 0.30.0 adds configuration of the input format for initial guardrails, plus fixes for handoff resume, compaction and MCP timeouts. | [OpenAI, openai-agents-python v0.30.0](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0) |
 | 2026-12-23 | [ChatGPT and Codex sound generation](https://deployedbyai.com/log/4d37cf7613f4/chatgpt-and-codex-sound-generation/?k=repo) | Text-prompt sound generation for effects, ambience, instrumental music and speech in Codex and Work in ChatGPT, rolling out globally to all paid plans on web and desktop, not in the API. | [OpenAI, ChatGPT and Codex sound generation](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=December%2023%2C%202026,Add%20sound%20to%20your%20projects%20in%20ChatGPT%20and%20Codex) |
 | 2026-12-23 | [openai-go v3/vertex v1.0.7](https://deployedbyai.com/log/58caa3e186ff/openai-go-v3-vertex-v1-0-7/?k=repo) | openai-go v3/vertex v1.0.7 bumps cloud.google.com/go/auth to 0.24.6 and openai-go/v3 to 3.111.0. | [OpenAI, openai-go v3/vertex v1.0.7](https://github.com/openai/openai-go/releases/tag/v3%2Fvertex%2Fv1.0.7) |
 | 2026-12-23 | [openai-go v4.16.0](https://deployedbyai.com/log/69e43097e103/openai-go-v4-16-0/?k=repo) | openai-go v4.16.0 adds model pagination and Live video usage, project access program settings, and preserves 429 errors when a retry would miss the deadline. | [OpenAI, openai-go v4.16.0](https://github.com/openai/openai-go/releases/tag/v4.16.0) |

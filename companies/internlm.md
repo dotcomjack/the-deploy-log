@@ -1,6 +1,6 @@
 # InternLM in The Deploy Log
 
-6 rows in The Deploy Log are filed under InternLM. Every one carries a publisher's date, from September 26, 2026 to December 15, 2026.
+11 rows in The Deploy Log are filed under InternLM. Every one carries a publisher's date, from September 26, 2026 to December 23, 2026.
 
 The same rows are on [the InternLM page of the record](https://deployedbyai.com/log/company/0d32feae2eb7/internlm/?k=repo).
 
@@ -8,6 +8,11 @@ The same rows are on [the InternLM page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-23 | [Sage-NCP-Preview-9B-Blender](https://deployedbyai.com/log/09d9f93ac275/sage-ncp-preview-9b-blender/?k=repo) | Sage-NCP-Preview-9B-Blender, an 8.9B-parameter model fine-tuned for procedural 3D modeling with the Blender 5.0 Python API, released on Hugging Face. | [InternLM, Sage-NCP-Preview-9B-Blender](https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender) |
+| 2026-12-23 | [Sage-NCP-Preview-9B-Instruct](https://deployedbyai.com/log/e81c42ff1e27/sage-ncp-preview-9b-instruct/?k=repo) | Sage-NCP-Preview-9B-Instruct, an 8.9B-parameter dense model with a 262,144-token context window, released on Hugging Face. | [InternLM, Sage-NCP-Preview-9B-Instruct](https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct) |
+| 2026-12-22 | [Sage-NCP-Preview-9B step477000](https://deployedbyai.com/log/537300a84e9d/sage-ncp-preview-9b-step477000/?k=repo) | InternLM published the Sage-NCP-Preview-9B checkpoint at pretraining step 477,000, after about 16.005 trillion tokens, an 8.9B-parameter dense model with an 8,192-token context window. | [InternLM, Sage-NCP-Preview-9B step477000](https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step477000) |
+| 2026-12-22 | [Sage-NCP-Preview-9B step536000](https://deployedbyai.com/log/7aa330d8c7ec/sage-ncp-preview-9b-step536000/?k=repo) | InternLM published the Sage-NCP-Preview-9B checkpoint at pretraining step 536,000, after about 17.985 trillion tokens, an 8.9B-parameter dense model with an 8,192-token context window. | [InternLM, Sage-NCP-Preview-9B step536000](https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step536000) |
+| 2026-12-22 | [Sage-NCP-Preview-9B-Base](https://deployedbyai.com/log/bd7931de9bc2/sage-ncp-preview-9b-base/?k=repo) | InternLM released Sage-NCP-Preview-9B-Base, an 8.9B-parameter dense Next Concept Prediction model with BF16 weights and an 8,192-token context window. | [InternLM, Sage-NCP-Preview-9B-Base](https://huggingface.co/internlm/Sage-NCP-Preview-9B-Base) |
 | 2026-12-15 | [Sage-Decision-1.5](https://deployedbyai.com/log/9606beb95cca/sage-decision-1-5/?k=repo) | Sage-Decision-1.5 models at 0.8B, 2B, 4B, 9B and 27B return calibrated per-question probabilities in one forward pass, with the 27B scoring 73.76 on Public Decision Index 0.3. | [InternLM, Sage-Decision-1.5](https://huggingface.co/internlm/Sage-Decision-1.5-27B) |
 
 ## November 2026

@@ -1,6 +1,6 @@
 # OpenRouter in The Deploy Log
 
-75 rows in The Deploy Log are filed under OpenRouter. Every one carries a publisher's date, from August 6, 2026 to December 21, 2026.
+76 rows in The Deploy Log are filed under OpenRouter. Every one carries a publisher's date, from August 6, 2026 to December 24, 2026.
 
 The same rows are on [the OpenRouter page of the record](https://deployedbyai.com/log/company/2cc19bb941af/openrouter/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the OpenRouter page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-24 | [Tencent Hy4.1 flash](https://deployedbyai.com/log/c5dec26eacfb/tencent-hy4-1-flash/?k=repo) | Tencent Hy4.1 flash, a multimodal reasoning model with a 1M-token context window, is available on OpenRouter at <span>$</span>0.035/<span>$</span>0.1405 per 1M tokens. | [OpenRouter, Tencent Hy4.1 flash](https://openrouter.ai/tencent/hy4.1-flash) |
 | 2026-12-21 | [Claude Opus 5.6 on OpenRouter](https://deployedbyai.com/log/6aa4c0cd4900/claude-opus-5-6-on-openrouter/?k=repo) | Claude Opus 5.6 is available on OpenRouter at <span>$</span>4 input and <span>$</span>20 output per 1M tokens with a 1.0M context window. | [OpenRouter, Claude Opus 5.6 on OpenRouter](https://openrouter.ai/anthropic/claude-opus-5.6) |
 | 2026-12-21 | [Claude Sonnet 5.6 on OpenRouter](https://deployedbyai.com/log/f47cc9b12ece/claude-sonnet-5-6-on-openrouter/?k=repo) | Claude Sonnet 5.6 is available on OpenRouter at <span>$</span>2 input and <span>$</span>10 output per 1M tokens with a 1.0M context window. | [OpenRouter, Claude Sonnet 5.6 on OpenRouter](https://openrouter.ai/anthropic/claude-sonnet-5.6) |
 | 2026-12-21 | [GPT-6.2 Cyber on OpenRouter](https://deployedbyai.com/log/a740d106ecf6/gpt-6-2-cyber-on-openrouter/?k=repo) | OpenAI's GPT-6.2 Cyber reasoning model for authorized security research is available on OpenRouter at <span>$</span>40/<span>$</span>200 per 1M tokens with 1.1M context, BYOK only. | [OpenRouter, GPT-6.2 Cyber on OpenRouter](https://openrouter.ai/openai/gpt-6.2-cyber) |
