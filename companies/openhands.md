@@ -1,6 +1,6 @@
 # OpenHands in The Deploy Log
 
-32 rows in The Deploy Log are filed under OpenHands. Every one carries a publisher's date, from September 25, 2026 to December 23, 2026.
+33 rows in The Deploy Log are filed under OpenHands. Every one carries a publisher's date, from September 25, 2026 to December 24, 2026.
 
 The same rows are on [the OpenHands page of the record](https://deployedbyai.com/log/company/3073c3e8ba0d/openhands/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the OpenHands page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-24 | [OpenHands v1.60.0](https://deployedbyai.com/log/6c2ec0ba8ac3/openhands-v1-60-0/?k=repo) | OpenHands v1.60.0 adds metric card reading, sample cards and a change chip, and bumps agent-server to 1.73.1, automation to 2.4.0 and extensions to 0.46.0. | [OpenHands, OpenHands v1.60.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.60.0) |
 | 2026-12-23 | [OpenHands v1.59.0](https://deployedbyai.com/log/783ee67a4952/openhands-v1-59-0/?k=repo) | OpenHands v1.59.0 adds queued chat messages until the agent finishes and per-placement card options in factories, plus bug fixes and dependency bumps. | [OpenHands, OpenHands v1.59.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.59.0) |
 | 2026-12-21 | [OpenHands v1.58.0](https://deployedbyai.com/log/614dd0caf58b/openhands-v1-58-0/?k=repo) | OpenHands v1.58.0 adds follow-up on service account conversations with All Hands Mode and factory metric cards, plus bug fixes and dependency bumps. | [OpenHands, OpenHands v1.58.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.58.0) |
 | 2026-12-18 | [OpenHands](https://deployedbyai.com/log/5e9e04bebea0/openhands/?k=repo) | v1.57.0 adds a factories Overview page with run totals and a merged PRs metric card, and bumps agent-server to 1.73.1, automation to 2.1.0 and extensions to 0.46.0. | [OpenHands, OpenHands](https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0) |

@@ -1,6 +1,6 @@
 # Stably AI in The Deploy Log
 
-35 rows in The Deploy Log are filed under Stably AI. Every one carries a publisher's date, from December 1, 2026 to December 23, 2026.
+36 rows in The Deploy Log are filed under Stably AI. Every one carries a publisher's date, from December 1, 2026 to December 24, 2026.
 
 The same rows are on [the Stably AI page of the record](https://deployedbyai.com/log/company/bcb4dbd62573/stably-ai/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Stably AI page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-24 | [Orca v1.4.322](https://deployedbyai.com/log/08929f485b53/orca-v1-4-322/?k=repo) | Orca v1.4.322 adds cross-window dragging of bots and tabs, a shortcut to reopen closed chats, Muse Code chat support and prompt suggestions. | [Stably AI, Orca v1.4.322](https://github.com/stablyai/orca/releases/tag/v1.4.322) |
 | 2026-12-23 | [Orca v1.4.321](https://deployedbyai.com/log/12119702f080/orca-v1-4-321/?k=repo) | Orca v1.4.321 adds closing up to 100 bot side chats from the command line and agent logos on worker rows. | [Stably AI, Orca v1.4.321](https://github.com/stablyai/orca/releases/tag/v1.4.321) |
 | 2026-12-22 | [Orca v1.4.319](https://deployedbyai.com/log/d009788473a1/orca-v1-4-319/?k=repo) | Orca v1.4.319 enables Claude Code auto-updates by default on macOS and Linux, adds experimental Threads in the sidebar, and fixes DeepSeek Harness permissions. | [Stably AI, Orca v1.4.319](https://github.com/stablyai/orca/releases/tag/v1.4.319) |
 | 2026-12-22 | [Orca v1.4.320](https://deployedbyai.com/log/0676a21f63b5/orca-v1-4-320/?k=repo) | Orca v1.4.320 adds customizable sidebar sections, draggable terminal panes between tabs, account-switch chat continuation, pinch-to-zoom, and over-the-air phone chat updates. | [Stably AI, Orca v1.4.320](https://github.com/stablyai/orca/releases/tag/v1.4.320) |

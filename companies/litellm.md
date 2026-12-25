@@ -1,6 +1,6 @@
 # LiteLLM in The Deploy Log
 
-88 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to December 23, 2026.
+90 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to December 24, 2026.
 
 The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/log/company/e6e88af05f6d/litellm/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-24 | [LiteLLM v1.114.3](https://deployedbyai.com/log/11344eab8b56/litellm-v1-114-3/?k=repo) | LiteLLM v1.114.3 backports fixes for thinking block replay, Bedrock Converse ordering, Anthropic JSON answers, plus silent model mirroring and managed Microsoft SSO secrets. | [LiteLLM, LiteLLM v1.114.3](https://github.com/BerriAI/litellm/releases/tag/v1.114.3) |
+| 2026-12-24 | [LiteLLM v1.115.1](https://deployedbyai.com/log/3e49025cd555/litellm-v1-115-1/?k=repo) | LiteLLM v1.115.1 fixes 400 invalid signature errors in thinking blocks for Anthropic, Bedrock and Responses API tool calls, and bundles PgBouncer 1.26.2. | [LiteLLM, LiteLLM v1.115.1](https://github.com/BerriAI/litellm/releases/tag/v1.115.1) |
 | 2026-12-23 | [LiteLLM v1.108.35](https://deployedbyai.com/log/408381af4070/litellm-v1-108-35/?k=repo) | LiteLLM v1.108.35 fixes spend log rows, guardrail scanning of Claude Code billing headers, shadow-eval file snapshots, and bumps PgBouncer to 1.26.2. | [LiteLLM, LiteLLM v1.108.35](https://github.com/BerriAI/litellm/releases/tag/v1.108.35) |
 | 2026-12-22 | [LiteLLM 1.108.34 LTS](https://deployedbyai.com/log/df4561cf5bf1/litellm-1-108-34-lts/?k=repo) | LiteLLM 1.108.34 LTS ships 8 PRs, including gemini\_ cost map flags, guardrail fixes on /v1/messages, and a Wolfi base image update. | [LiteLLM, LiteLLM 1.108.34 LTS](https://github.com/BerriAI/litellm/releases/tag/v1.108.34) |
 | 2026-12-22 | [LiteLLM v1.115.0](https://deployedbyai.com/log/d4d614a5dd6d/litellm-v1-115-0/?k=repo) | LiteLLM v1.115.0 adds OAuth identity binding for MCP management, guardrails on individual MCP servers, and Google Secret Manager virtual key writes. | [LiteLLM, LiteLLM v1.115.0](https://github.com/BerriAI/litellm/releases/tag/v1.115.0) |

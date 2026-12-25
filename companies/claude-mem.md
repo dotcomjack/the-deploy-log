@@ -1,6 +1,6 @@
 # claude-mem in The Deploy Log
 
-41 rows in The Deploy Log are filed under claude-mem. Every one carries a publisher's date, from December 1, 2026 to December 23, 2026.
+45 rows in The Deploy Log are filed under claude-mem. Every one carries a publisher's date, from December 1, 2026 to December 24, 2026.
 
 The same rows are on [the claude-mem page of the record](https://deployedbyai.com/log/company/ea9b3a5b15df/claude-mem/?k=repo).
 
@@ -8,6 +8,10 @@ The same rows are on [the claude-mem page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-24 | [claude-mem v17.20.2](https://deployedbyai.com/log/204126225c52/claude-mem-v17-20-2/?k=repo) | claude-mem v17.20.2 fixes MiniMax M3.1 and M4 requests through a gateway, honors CLAUDE\_MEM\_SESSION\_START\_INCLUDE\_ALL\_SOURCES in the Pi extension, and redacts more token types. | [claude-mem, claude-mem v17.20.2](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.2) |
+| 2026-12-24 | [claude-mem v17.20.3](https://deployedbyai.com/log/4b592af3262f/claude-mem-v17-20-3/?k=repo) | claude-mem v17.20.3 fixes prompts not saving behind HTTP\_PROXY, keeps capture running after compaction, and cuts disk writes. | [claude-mem, claude-mem v17.20.3](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.3) |
+| 2026-12-24 | [claude-mem v17.20.4](https://deployedbyai.com/log/a592b60a6e85/claude-mem-v17-20-4/?k=repo) | claude-mem v17.20.4 fixes Pi proxy handling, redacts more API tokens, and corrects memory search, rules matching and code outline listings. | [claude-mem, claude-mem v17.20.4](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.4) |
+| 2026-12-24 | [claude-mem v17.20.5](https://deployedbyai.com/log/9b4bb5aede0b/claude-mem-v17-20-5/?k=repo) | claude-mem v17.20.5 fixes stopping unrelated programs, saves work behind an HTTP proxy, and refreshes outdated hooks on Codex and T3 Code hosts. | [claude-mem, claude-mem v17.20.5](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.5) |
 | 2026-12-23 | [claude-mem 17.20.1](https://deployedbyai.com/log/cf47f50866b2/claude-mem-17-20-1/?k=repo) | Claude-Mem now asks connected agents to check memory before searching code, files, apps, the web or another memory system, with the rule carried into shared MCP instructions. | [claude-mem, claude-mem 17.20.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.1) |
 | 2026-12-23 | [claude-mem v17.20.0](https://deployedbyai.com/log/21ac9b6eaaba/claude-mem-v17-20-0/?k=repo) | claude-mem v17.20.0 adds top-of-mind standing rules checked per prompt, two MCP tools, Cloud Sync, Agent Plugins 1.0, JetBrains Air install and Claude-Mem Lite 0.20.0 for OpenClaw. | [claude-mem, claude-mem v17.20.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.0) |
 | 2026-12-22 | [claude-mem v17.19.0](https://deployedbyai.com/log/2a373f936bc0/claude-mem-v17-19-0/?k=repo) | claude-mem v17.19.0 redacts recognized secrets by default and adds an off-by-default local repository index via npx claude-mem repo-index setup. | [claude-mem, claude-mem v17.19.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.19.0) |

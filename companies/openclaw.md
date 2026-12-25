@@ -1,6 +1,6 @@
 # OpenClaw in The Deploy Log
 
-23 rows in The Deploy Log are filed under OpenClaw. Every one carries a publisher's date, from November 30, 2026 to December 23, 2026.
+24 rows in The Deploy Log are filed under OpenClaw. Every one carries a publisher's date, from November 30, 2026 to December 24, 2026.
 
 The same rows are on [the OpenClaw page of the record](https://deployedbyai.com/log/company/ddf26f42fed7/openclaw/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the OpenClaw page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-24 | [OpenClaw v2026.12.20](https://deployedbyai.com/log/fc55c7b33c15/openclaw-v2026-12-20/?k=repo) | OpenClaw 2026.12.20 released: queued messages survive Gateway restarts, rate-limited turns retry with completed tool results, and config set now requires --replace for map entries. | [OpenClaw, OpenClaw v2026.12.20](https://github.com/openclaw/openclaw/releases/tag/v2026.12.20) |
 | 2026-12-23 | [openclaw 2026.12.19](https://deployedbyai.com/log/5f1e1c7cb09f/openclaw-2026-12-19/?k=repo) | OpenClaw 2026.12.19 adds Kimi K3.2 Flash selection, GPT-Live-1.2 camera input over WebRTC, and openai/gpt-6.2-cyber in the OpenAI catalog. | [OpenClaw, openclaw 2026.12.19](https://github.com/openclaw/openclaw/releases/tag/v2026.12.19) |
 | 2026-12-22 | [OpenClaw 2026.12.18](https://deployedbyai.com/log/79ed34d7bee5/openclaw-2026-12-18/?k=repo) | OpenClaw v2026.12.18, a tagged release with 3,088 commits, 2,221 pull requests and 210 contributors since the previous version. | [OpenClaw, OpenClaw 2026.12.18](https://github.com/openclaw/openclaw/releases/tag/v2026.12.18) |
 | 2026-12-21 | [OpenClaw 2026.11.34](https://deployedbyai.com/log/5cc8ad8a4c65/openclaw-2026-11-34/?k=repo) | OpenClaw 2026.11.34 extended-stable release adds Google AI Ultra Gemini sign-in and GPT-6.3 Astra support through OpenAI and Codex routes. | [OpenClaw, OpenClaw 2026.11.34](https://github.com/openclaw/openclaw/releases/tag/v2026.11.34) |

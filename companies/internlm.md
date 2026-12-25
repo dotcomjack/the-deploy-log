@@ -1,6 +1,6 @@
 # InternLM in The Deploy Log
 
-11 rows in The Deploy Log are filed under InternLM. Every one carries a publisher's date, from September 26, 2026 to December 23, 2026.
+12 rows in The Deploy Log are filed under InternLM. Every one carries a publisher's date, from September 26, 2026 to December 23, 2026.
 
 The same rows are on [the InternLM page of the record](https://deployedbyai.com/log/company/0d32feae2eb7/internlm/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the InternLM page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-23 | [Sage-NCP-Preview-9B-Agent](https://deployedbyai.com/log/92f2209c0c18/sage-ncp-preview-9b-agent/?k=repo) | Sage-NCP-Preview-9B-Agent, an 8.9B dense NCP model fine-tuned for multi-step tool use, with 262,144-token context and BF16 weights. | [InternLM, Sage-NCP-Preview-9B-Agent](https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent) |
 | 2026-12-23 | [Sage-NCP-Preview-9B-Blender](https://deployedbyai.com/log/09d9f93ac275/sage-ncp-preview-9b-blender/?k=repo) | Sage-NCP-Preview-9B-Blender, an 8.9B-parameter model fine-tuned for procedural 3D modeling with the Blender 5.0 Python API, released on Hugging Face. | [InternLM, Sage-NCP-Preview-9B-Blender](https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender) |
 | 2026-12-23 | [Sage-NCP-Preview-9B-Instruct](https://deployedbyai.com/log/e81c42ff1e27/sage-ncp-preview-9b-instruct/?k=repo) | Sage-NCP-Preview-9B-Instruct, an 8.9B-parameter dense model with a 262,144-token context window, released on Hugging Face. | [InternLM, Sage-NCP-Preview-9B-Instruct](https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct) |
 | 2026-12-22 | [Sage-NCP-Preview-9B step477000](https://deployedbyai.com/log/537300a84e9d/sage-ncp-preview-9b-step477000/?k=repo) | InternLM published the Sage-NCP-Preview-9B checkpoint at pretraining step 477,000, after about 16.005 trillion tokens, an 8.9B-parameter dense model with an 8,192-token context window. | [InternLM, Sage-NCP-Preview-9B step477000](https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step477000) |

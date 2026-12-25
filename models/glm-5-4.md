@@ -1,6 +1,6 @@
 # GLM 5.4
 
-5 rows in The Deploy Log from 4 companies name GLM 5.4. Every one carries a publisher's date, from December 1, 2026 to December 18, 2026.
+6 rows in The Deploy Log from 4 companies name GLM 5.4. Every one carries a publisher's date, from December 1, 2026 to December 24, 2026.
 
 The same rows are on [the GLM 5.4 page of the record](https://deployedbyai.com/log/model/c8ee92ea3fa1/glm-5-4/?k=repo).
 
@@ -10,7 +10,7 @@ A company is listed when one of its rows names the model, and each row says what
 
 | Company | First listed | Rows |
 |---|---|---:|
-| [Vercel](../companies/vercel.md) | 2026-12-01 | 1 |
+| [Vercel](../companies/vercel.md) | 2026-12-01 | 2 |
 | [Mistral](../companies/mistral.md) | 2026-12-02 | 1 |
 | [OpenRouter](../companies/openrouter.md) | 2026-12-02 | 1 |
 | [Amazon Web Services](../companies/amazon-web-services.md) | 2026-12-04 | 2 |
@@ -19,6 +19,7 @@ A company is listed when one of its rows names the model, and each row says what
 
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
+| 2026-12-24 | [Vercel](../companies/vercel.md) | [GLM 5.4 on Vercel Token Pass](https://deployedbyai.com/log/3b99b78b79e5/glm-5-4-on-vercel-token-pass/?k=repo) | GLM 5.4 (zai/glm-5.4) is available on Vercel Token Pass and AI Gateway with a 1M token context window and up to 128K output tokens. | [Vercel, GLM 5.4 on Vercel Token Pass](https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass) |
 | 2026-12-18 | [Amazon Web Services](../companies/amazon-web-services.md) | [GLM 5.4](https://deployedbyai.com/log/43aa4a770612/glm-5-4/?k=repo) | GLM 5.4 runs a shared block of 28 layers twice and adds image and video inputs that GLM 5.3 did not support, available on Amazon Bedrock through Global and US inference profiles. | [Amazon Web Services, Introducing GLM 5.4 on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/) |
 | 2026-12-04 | [Amazon Web Services](../companies/amazon-web-services.md) | [GLM 5.4 on Amazon Bedrock](https://deployedbyai.com/log/60ff682fdeef/glm-5-4-on-amazon-bedrock/?k=repo) | GLM 5.4 from Z.ai is generally available on Amazon Bedrock with a 1-million-token context window, up to 128K output tokens, and US and Global cross-Region inference profiles. | [Amazon Web Services, GLM 5.4 on Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/) |
 | 2026-12-02 | [Mistral](../companies/mistral.md) | [GLM-5.4](https://deployedbyai.com/log/9e9985a876c0/glm-5-4/?k=repo) | Z.ai's GLM-5.4 arrives on Mistral Cloud on day zero at <span>$</span>1.4 per million input tokens, <span>$</span>0.14 cached and <span>$</span>4.4 output, with a 1M token context window and image input. | [Mistral, GLM-5.4 is now available on Mistral Cloud, on day zero.](https://mistral.ai/news/glm-5-4/) |

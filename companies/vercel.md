@@ -1,6 +1,6 @@
 # Vercel in The Deploy Log
 
-402 rows in The Deploy Log are filed under Vercel. Every one carries a publisher's date, from September 15, 2025 to December 23, 2026.
+403 rows in The Deploy Log are filed under Vercel. Every one carries a publisher's date, from September 15, 2025 to December 24, 2026.
 
 The same rows are on [the Vercel page of the record](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Vercel page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-24 | [GLM 5.4 on Vercel Token Pass](https://deployedbyai.com/log/3b99b78b79e5/glm-5-4-on-vercel-token-pass/?k=repo) | GLM 5.4 (zai/glm-5.4) is available on Vercel Token Pass and AI Gateway with a 1M token context window and up to 128K output tokens. | [Vercel, GLM 5.4 on Vercel Token Pass](https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass) |
 | 2026-12-23 | [MCP Observability response sizes](https://deployedbyai.com/log/310ae9e3fe49/mcp-observability-response-sizes/?k=repo) | MCP Observability now shows P50 and P95 response sizes per tool and method, collected via the vercel.rpc.response.size span attribute in mcp-handler 2.6.0 and later. | [Vercel, MCP Observability response sizes](https://vercel.com/changelog/mcp-observability-now-shows-response-sizes) |
 | 2026-12-23 | [Vercel Drives without Sandbox](https://deployedbyai.com/log/fd79bd576661/vercel-drives-without-sandbox/?k=repo) | Vercel Drives can now be read and written without starting a Sandbox, using the REST API, JavaScript and Python SDKs, or the Vercel CLI. | [Vercel, Vercel Drives without Sandbox](https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox) |
 | 2026-12-22 | [AI Gateway batch processing](https://deployedbyai.com/log/43e505ed82ab/ai-gateway-batch-processing/?k=repo) | Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs, with batches finishing within 24 hours at provider batch prices. | [Vercel, AI Gateway batch processing](https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway) |

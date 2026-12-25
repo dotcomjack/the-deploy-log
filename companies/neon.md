@@ -1,6 +1,6 @@
 # Neon in The Deploy Log
 
-12 rows in The Deploy Log are filed under Neon. Every one carries a publisher's date, from October 2, 2026 to December 23, 2026.
+13 rows in The Deploy Log are filed under Neon. Every one carries a publisher's date, from October 2, 2026 to December 24, 2026.
 
 The same rows are on [the Neon page of the record](https://deployedbyai.com/log/company/010df784046c/neon/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Neon page of the record](https://deployedbyai.com/log/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-24 | [Neon AI Gateway models](https://deployedbyai.com/log/1f9e868fc536/neon-ai-gateway-models/?k=repo) | Neon added new AI Gateway models, Python functions on Python 3.14, query-driven Realtime sync, and a unified Logs page. | [Neon, Neon AI Gateway models](https://neon.com/docs/changelog/2026-12-24) |
 | 2026-12-23 | [Neon Realtime query-driven sync](https://deployedbyai.com/log/636327c94a4f/neon-realtime-query-driven-sync/?k=repo) | Neon Realtime now supports query-driven sync, where UI queries decide which rows load and one subscription keeps loaded rows live for pagination, filters and infinite scroll. | [Neon, Neon Realtime query-driven sync](https://neon.com/blog/neon-realtime-query-driven-sync) |
 | 2026-12-18 | [Neon AI Gateway coding agent](https://deployedbyai.com/log/70fe448a607e/neon-ai-gateway-coding-agent/?k=repo) | Neon AI Gateway now runs coding agents with one credential reaching Claude, GPT, Gemini and open-weight models, billed from the same prepaid balance. | [Neon, Neon AI Gateway coding agent](https://neon.com/docs/changelog/2026-12-18) |
 | 2026-12-11 | [Neon software-factory template](https://deployedbyai.com/log/5d4f9c95589b/neon-software-factory-template/?k=repo) | Neon released a software-factory Function template that turns Sentry errors, GitHub issues and pull requests into coding-agent jobs, plus 21 new Functions templates including AI and agent templates. | [Neon, Neon software-factory template](https://neon.com/docs/changelog/2026-12-11) |

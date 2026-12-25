@@ -34,8 +34,8 @@ The record lists its model pages on [its model index](https://deployedbyai.com/l
 | [Amazon Ergo](amazon-ergo.md) | 7 | 5 | [page](https://deployedbyai.com/log/model/c27cc3e74b54/amazon-ergo/?k=repo) |
 | [Inkling 2 Small](inkling-2-small.md) | 5 | 5 | [page](https://deployedbyai.com/log/model/2334fce5c914/inkling-2-small/?k=repo) |
 | [Qwen4](qwen4.md) | 5 | 5 | [page](https://deployedbyai.com/log/model/9ef694485338/qwen4/?k=repo) |
+| [GLM 5.4](glm-5-4.md) | 6 | 4 | [page](https://deployedbyai.com/log/model/c8ee92ea3fa1/glm-5-4/?k=repo) |
 | [Gemini Omni](gemini-omni.md) | 5 | 4 | [page](https://deployedbyai.com/log/model/ab874304d6f3/gemini-omni/?k=repo) |
-| [GLM 5.4](glm-5-4.md) | 5 | 4 | [page](https://deployedbyai.com/log/model/c8ee92ea3fa1/glm-5-4/?k=repo) |
 | [GLM-5.3](glm-5-3.md) | 4 | 4 | [page](https://deployedbyai.com/log/model/bc980e3d8673/glm-5-3/?k=repo) |
 | [GPT-Live](gpt-live.md) | 6 | 3 | [page](https://deployedbyai.com/log/model/387488942b84/gpt-live/?k=repo) |
 | [Grok 4.7](grok-4-7.md) | 6 | 3 | [page](https://deployedbyai.com/log/model/b80f8124ea06/grok-4-7/?k=repo) |
