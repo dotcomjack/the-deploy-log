@@ -1,6 +1,6 @@
 # inclusionAI in The Deploy Log
 
-23 rows in The Deploy Log are filed under inclusionAI. Every one carries a publisher's date, from October 13, 2026 to December 24, 2026.
+24 rows in The Deploy Log are filed under inclusionAI. Every one carries a publisher's date, from October 13, 2026 to December 24, 2026.
 
 The same rows are on [the inclusionAI page of the record](https://deployedbyai.com/log/company/0bf2ab34cf07/inclusionai/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the inclusionAI page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-24 | [Ling-3.3-flash](https://deployedbyai.com/log/98aa428eacb6/ling-3-3-flash/?k=repo) | Ling-3.3-flash, a native multimodal MoE with 560B total and 25B active parameters, 1M-token context, released on Hugging Face and ModelScope. | [inclusionAI, Ling-3.3-flash](https://huggingface.co/inclusionAI/Ling-3.3-flash) |
 | 2026-12-24 | [Uni-Merge-Qwen3.5-0.8B](https://deployedbyai.com/log/48d6b1ac62d4/uni-merge-qwen3-5-0-8b/?k=repo) | A 1.75 GB bfloat16 checkpoint fusing 10 Apache-2.0 Qwen3.5-0.8B specialists, with GSM8K 0.0 to 46.1 and MMLU 3.9 to 37.5 over base. | [inclusionAI, Uni-Merge-Qwen3.5-0.8B](https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1) |
 | 2026-12-22 | [Agent-Venus-125BA6B](https://deployedbyai.com/log/2060fe39d6ee/agent-venus-125ba6b/?k=repo) | Agent-Venus-125BA6B, a 125B-parameter multimodal MoE agent model with 6B active parameters, released with weights on Hugging Face under the Qwen Community License 1.0. | [inclusionAI, Agent-Venus-125BA6B](https://huggingface.co/inclusionAI/Agent-Venus-125BA6B) |
 | 2026-12-22 | [Agent-Venus-35BA3B](https://deployedbyai.com/log/bc9079619488/agent-venus-35ba3b/?k=repo) | Agent-Venus-35BA3B, a 35B-parameter multimodal MoE agent model with 3B active parameters, released on Hugging Face under Apache 2.0. | [inclusionAI, Agent-Venus-35BA3B](https://huggingface.co/inclusionAI/Agent-Venus-35BA3B) |

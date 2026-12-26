@@ -1,6 +1,6 @@
 # CopilotKit in The Deploy Log
 
-13 rows in The Deploy Log are filed under CopilotKit. Every one carries a publisher's date, from November 17, 2026 to December 19, 2026.
+14 rows in The Deploy Log are filed under CopilotKit. Every one carries a publisher's date, from November 17, 2026 to December 25, 2026.
 
 The same rows are on [the CopilotKit page of the record](https://deployedbyai.com/log/company/a8c76e2769ad/copilotkit/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the CopilotKit page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-25 | [CopilotKit v1.93.2](https://deployedbyai.com/log/0c287d7659a7/copilotkit-v1-93-2/?k=repo) | CopilotKit v1.93.2 caps frontend tool argument checking, stops dropping large runner events, and fixes nested tool schema references. | [CopilotKit, CopilotKit v1.93.2](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.2) |
 | 2026-12-19 | [CopilotKit channels v0.13.1](https://deployedbyai.com/log/27f18fd25130/copilotkit-channels-v0-13-1/?k=repo) | CopilotKit channels v0.13.1 adds WhatsApp webhook body limits (default 5 MiB, max 64 MiB), timeouts, and fixes channel startup in Worker runtimes like Cloudflare Workers. | [CopilotKit, CopilotKit channels v0.13.1](https://github.com/CopilotKit/CopilotKit/releases/tag/channels%2Fv0.13.1) |
 | 2026-12-19 | [CopilotKit v1.93.1](https://deployedbyai.com/log/7e252e4439ce/copilotkit-v1-93-1/?k=repo) | CopilotKit v1.93.1 mints a fresh join token before every realtime reconnect, adds a "degraded" memory channel status, and aborts stalled /connect requests after 15s. | [CopilotKit, CopilotKit v1.93.1](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.1) |
 | 2026-12-15 | [CopilotKit v1.93.0](https://deployedbyai.com/log/98c262039d4b/copilotkit-v1-93-0/?k=repo) | CopilotKit v1.93.0 updates the MCP Apps widget sandbox in the mcp-apps-renderer package, requiring CSP origin lists and bridge tool calls for form submissions. | [CopilotKit, CopilotKit v1.93.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.0) |

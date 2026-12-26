@@ -1,6 +1,6 @@
 # Qwen in The Deploy Log
 
-103 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 24, 2026.
+106 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 26, 2026.
 
 The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/company/abb905e81511/qwen/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-26 | [Qwen Code Desktop v0.32.0](https://deployedbyai.com/log/266a3e52c1b7/qwen-code-desktop-v0-32-0/?k=repo) | Qwen Code Desktop v0.32.0 adds Web Shell one-click update for Local Managed Agent, local table charting, and removes pinSkills from serve. | [Qwen, Qwen Code Desktop v0.32.0](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.32.0) |
+| 2026-12-26 | [Qwen Code TypeScript SDK v0.1.62](https://deployedbyai.com/log/20c374f1b4b0/qwen-code-typescript-sdk-v0-1-62/?k=repo) | TypeScript SDK v0.1.62 published to npm, bundling CLI version 0.32.0 built from the same branch. | [Qwen, Qwen Code TypeScript SDK v0.1.62](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.62) |
+| 2026-12-26 | [Qwen Code v0.32.0](https://deployedbyai.com/log/5d981f6538a8/qwen-code-v0-32-0/?k=repo) | Qwen Code v0.32.0 ships breaking changes to how serve runs Skills from installed paths, plus inbox, Web Shell and managed-agent features. | [Qwen, Qwen Code v0.32.0](https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0) |
 | 2026-12-24 | [Qwen Code Desktop v0.31.1](https://deployedbyai.com/log/4728fa8fcc20/qwen-code-desktop-v0-31-1/?k=repo) | Qwen Code Desktop v0.31.1 released with MySQL support for qwen serve --managed, MCP Events in the interactive TUI, and a full-text session search endpoint. | [Qwen, Qwen Code Desktop v0.31.1](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.31.1) |
 | 2026-12-24 | [qwen-code v0.31.1](https://deployedbyai.com/log/c13ec77e246d/qwen-code-v0-31-1/?k=repo) | qwen-code 0.31.1 delivers MCP events in ACP sessions, a managed Telegram adapter, per-session reasoning effort and video model configuration in the CLI. | [Qwen, qwen-code v0.31.1](https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1) |
 | 2026-12-22 | [qwen-code sdk-typescript 0.1.60](https://deployedbyai.com/log/a0bff05350bf/qwen-code-sdk-typescript-0-1-60/?k=repo) | SDK TypeScript release v0.1.60 bundles CLI version 0.31.0, built from source on the same branch as the SDK. | [Qwen, qwen-code sdk-typescript 0.1.60](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.60) |

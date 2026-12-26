@@ -1,6 +1,6 @@
 # Ultralytics in The Deploy Log
 
-67 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 24, 2026.
+72 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 26, 2026.
 
 The same rows are on [the Ultralytics page of the record](https://deployedbyai.com/log/company/cc7ab7c8cefb/ultralytics/?k=repo).
 
@@ -8,6 +8,11 @@ The same rows are on [the Ultralytics page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-26 | [Ultralytics 8.4.260](https://deployedbyai.com/log/6d3e3a7a463f/ultralytics-8-4-260/?k=repo) | Ultralytics 8.4.260 improves low-FPS and occlusion tracking, adds multi-label image classification, and loads models directly from public Hugging Face repositories. | [Ultralytics, Ultralytics 8.4.260](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.260) |
+| 2026-12-25 | [Ultralytics 8.4.256](https://deployedbyai.com/log/ff52b02b128a/ultralytics-8-4-256/?k=repo) | Ultralytics 8.4.256 removes over 3,700 lines of duplicated code, speeds up SAM3 positional-embedding generation 64x and confusion-matrix processing 7.5x, and drops the lap dependency. | [Ultralytics, Ultralytics 8.4.256](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.256) |
+| 2026-12-25 | [Ultralytics 8.4.257](https://deployedbyai.com/log/be2f8790c5e4/ultralytics-8-4-257/?k=repo) | Ultralytics 8.4.257 adds an opt-in TensorRT optimize=True export for faster engine builds and fixes oriented bounding-box clipping near image edges. | [Ultralytics, Ultralytics 8.4.257](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.257) |
+| 2026-12-25 | [Ultralytics 8.4.258](https://deployedbyai.com/log/9b1691b979c2/ultralytics-8-4-258/?k=repo) | Ultralytics 8.4.258 installs pillow-heif on demand so YOLO can open HEIC/HEIF images, replacing the discontinued pi-heif dependency. | [Ultralytics, Ultralytics 8.4.258](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.258) |
+| 2026-12-25 | [Ultralytics 8.4.259](https://deployedbyai.com/log/c4399c1cc411/ultralytics-8-4-259/?k=repo) | Ultralytics 8.4.259 adds HSV color appearance matching to the tracker, multi-image YOLOE visual prompts, and faster TensorRT FP16 dynamic-batch export. | [Ultralytics, Ultralytics 8.4.259](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.259) |
 | 2026-12-24 | [Ultralytics 8.4.255](https://deployedbyai.com/log/99dd0e133e17/ultralytics-8-4-255/?k=repo) | Ultralytics 8.4.255 exports OpenVINO models with torch.export on PyTorch 2.9+ and OpenVINO 2026.5+, roughly 2x faster static exports, plus tracking and training-label fixes. | [Ultralytics, Ultralytics 8.4.255](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.255) |
 | 2026-12-22 | [Ultralytics 8.4.254](https://deployedbyai.com/log/cafcd79aad81/ultralytics-8-4-254/?k=repo) | Ultralytics 8.4.254 adds YOLO export for Axelera Europa via Voyager SDK 1.10.0 and fixes RKNN INT8 mixed-precision quantization. | [Ultralytics, Ultralytics 8.4.254](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.254) |
 | 2026-12-21 | [Ultralytics 8.4.252](https://deployedbyai.com/log/71907f204caa/ultralytics-8-4-252/?k=repo) | Ultralytics 8.4.252 drops onnx2tf for TensorFlow exports, cutting YOLO26n SavedModel export from about 12 seconds to 3, and improves Core AI INT8 quantization. | [Ultralytics, Ultralytics 8.4.252](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.252) |

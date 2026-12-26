@@ -1,6 +1,6 @@
 # Model Context Protocol in The Deploy Log
 
-54 rows in The Deploy Log are filed under Model Context Protocol. Every one carries a publisher's date, from August 12, 2026 to December 21, 2026.
+56 rows in The Deploy Log are filed under Model Context Protocol. Every one carries a publisher's date, from August 12, 2026 to December 26, 2026.
 
 The same rows are on [the Model Context Protocol page of the record](https://deployedbyai.com/log/company/088b60189c15/model-context-protocol/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Model Context Protocol page of the record](https://dep
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-26 | [MCP Inspector 2.21.0](https://deployedbyai.com/log/1828f1ca6938/mcp-inspector-2-21-0/?k=repo) | MCP Inspector 2.21.0 ships security fixes for keyboard focus, IPv6 blocked-address checks and download prompts, plus Hono 5 and Server Card import. | [Model Context Protocol, MCP Inspector 2.21.0](https://github.com/modelcontextprotocol/inspector/releases/tag/2.21.0) |
+| 2026-12-25 | [MCP Inspector 1.0.10](https://deployedbyai.com/log/16950dd9d038/mcp-inspector-1-0-10/?k=repo) | MCP Inspector 1.0.10 is a security release for the deprecated v1 line, fixing OAuth client credential handling, app focus, and IPv6 blocked-address checks. | [Model Context Protocol, MCP Inspector 1.0.10](https://github.com/modelcontextprotocol/inspector/releases/tag/1.0.10) |
 | 2026-12-21 | [MCP Python SDK v1.30.1](https://deployedbyai.com/log/453dfd77f14b/mcp-python-sdk-v1-30-1/?k=repo) | Maintenance release of the MCP Python SDK 1.x line: fail-fast validation, OAuth token binding to issuing server and client ID, and log truncation at 4,096 characters. | [Model Context Protocol, MCP Python SDK v1.30.1](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.30.1) |
 | 2026-12-21 | [MCP Python SDK v2.4.1](https://deployedbyai.com/log/2ab8d0f9ae9f/mcp-python-sdk-v2-4-1/?k=repo) | mcp 2.4.1 bounds ElicitResult multi-select lists at 1,000 items, uses pydantic\_core.from\_json for Streamable HTTP decoding, and truncates Rich log messages at 4096 characters. | [Model Context Protocol, MCP Python SDK v2.4.1](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1) |
 | 2026-12-18 | [MCP Inspector 2.20.0](https://deployedbyai.com/log/5f0b8520ca4d/mcp-inspector-2-20-0/?k=repo) | MCP Inspector 2.20.0 requires approval for an MCP App's file download in the requesting view and fixes OAuth token refresh and session handling across connects. | [Model Context Protocol, MCP Inspector 2.20.0](https://github.com/modelcontextprotocol/inspector/releases/tag/2.20.0) |

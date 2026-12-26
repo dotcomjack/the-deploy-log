@@ -1,6 +1,6 @@
 # HeyGen in The Deploy Log
 
-61 rows in The Deploy Log are filed under HeyGen. Every one carries a publisher's date, from December 1, 2026 to December 25, 2026.
+64 rows in The Deploy Log are filed under HeyGen. Every one carries a publisher's date, from December 1, 2026 to December 26, 2026.
 
 The same rows are on [the HeyGen page of the record](https://deployedbyai.com/log/company/a6c983111408/heygen/?k=repo).
 
@@ -8,7 +8,10 @@ The same rows are on [the HeyGen page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-26 | [HyperFrames v0.10.74](https://deployedbyai.com/log/203c61771a3c/hyperframes-v0-10-74/?k=repo) | HyperFrames v0.10.74 fixes a saved move disappearing on GSAP from() entry and writes a segmented long film once after its last frame. | [HeyGen, HyperFrames v0.10.74](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.74) |
 | 2026-12-25 | [HyperFrames v0.10.71](https://deployedbyai.com/log/9085a9bc6b3b/hyperframes-v0-10-71/?k=repo) | HyperFrames v0.10.71 adds a Studio server gesture that saves in several parts as one undo step, plus player, lint and CLI fixes. | [HeyGen, HyperFrames v0.10.71](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.71) |
+| 2026-12-25 | [HyperFrames v0.10.72](https://deployedbyai.com/log/e84e20a6d05d/hyperframes-v0-10-72/?k=repo) | HyperFrames v0.10.72 fixes HDR bt2020c render failures, Safari and iPhone playback, Studio preview reloads and Windows CLI usage events. | [HeyGen, HyperFrames v0.10.72](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.72) |
+| 2026-12-25 | [HyperFrames v0.10.73](https://deployedbyai.com/log/a647d9edd41e/hyperframes-v0-10-73/?k=repo) | HyperFrames v0.10.73 fixes clip splitting, undo recovery and Studio edit latency, and adds releaseProjectFiles, compileProject and HF\_BRIDGE\_SCRIPT exports. | [HeyGen, HyperFrames v0.10.73](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.73) |
 | 2026-12-24 | [HyperFrames v0.10.68](https://deployedbyai.com/log/b94fc6c78d73/hyperframes-v0-10-68/?k=repo) | HyperFrames v0.10.68 is released. Its release page is on GitHub. | [HeyGen, HyperFrames v0.10.68](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.68) |
 | 2026-12-24 | [HyperFrames v0.10.69](https://deployedbyai.com/log/0dbe0bdca155/hyperframes-v0-10-69/?k=repo) | HyperFrames v0.10.69 fixes iPhone player black flashes on cuts, silent-clip renders, WebM Opus frames, and HDR colour consistency. | [HeyGen, HyperFrames v0.10.69](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.69) |
 | 2026-12-24 | [HyperFrames v0.10.70](https://deployedbyai.com/log/82556ca1da8e/hyperframes-v0-10-70/?k=repo) | HyperFrames v0.10.70 adds background CLI rendering with process id and log output, faster Chrome clip loading, and player and Studio fixes. | [HeyGen, HyperFrames v0.10.70](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.70) |

@@ -1,6 +1,6 @@
 # The Deploy Log, model by model
 
-Of the 151 models the record's rows name, 87 have a page there, and each is listed here, by companies, then by rows, then by name. The rows of the others are in `data.csv`.
+Of the 152 models the record's rows name, 87 have a page there, and each is listed here, by companies, then by rows, then by name. The rows of the others are in `data.csv`.
 
 The record lists its model pages on [its model index](https://deployedbyai.com/log/model/?k=repo).
 

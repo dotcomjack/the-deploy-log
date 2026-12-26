@@ -1,6 +1,6 @@
 # claude-mem in The Deploy Log
 
-45 rows in The Deploy Log are filed under claude-mem. Every one carries a publisher's date, from December 1, 2026 to December 24, 2026.
+48 rows in The Deploy Log are filed under claude-mem. Every one carries a publisher's date, from December 1, 2026 to December 25, 2026.
 
 The same rows are on [the claude-mem page of the record](https://deployedbyai.com/log/company/ea9b3a5b15df/claude-mem/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the claude-mem page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-25 | [claude-mem v17.20.6](https://deployedbyai.com/log/7d79afbc3025/claude-mem-v17-20-6/?k=repo) | claude-mem v17.20.6 stops starting git per event on Windows, makes setup uploads opt-in, and extends secret redaction to Vercel, Square and Azure tokens. | [claude-mem, claude-mem v17.20.6](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.6) |
+| 2026-12-25 | [claude-mem v17.20.7](https://deployedbyai.com/log/c0210e992bd0/claude-mem-v17-20-7/?k=repo) | An index for the per-turn event lookup, cutting one event save from 155 ms to 0.16 ms at 70,000 rows. | [claude-mem, claude-mem v17.20.7](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.7) |
+| 2026-12-25 | [claude-mem v17.20.8](https://deployedbyai.com/log/e64a6d512187/claude-mem-v17-20-8/?k=repo) | claude-mem v17.20.8 replaces a stuck worker immediately and fixes Codex subagent project attribution and observer gap filters. | [claude-mem, claude-mem v17.20.8](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.8) |
 | 2026-12-24 | [claude-mem v17.20.2](https://deployedbyai.com/log/204126225c52/claude-mem-v17-20-2/?k=repo) | claude-mem v17.20.2 fixes MiniMax M3.1 and M4 requests through a gateway, honors CLAUDE\_MEM\_SESSION\_START\_INCLUDE\_ALL\_SOURCES in the Pi extension, and redacts more token types. | [claude-mem, claude-mem v17.20.2](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.2) |
 | 2026-12-24 | [claude-mem v17.20.3](https://deployedbyai.com/log/4b592af3262f/claude-mem-v17-20-3/?k=repo) | claude-mem v17.20.3 fixes prompts not saving behind HTTP\_PROXY, keeps capture running after compaction, and cuts disk writes. | [claude-mem, claude-mem v17.20.3](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.3) |
 | 2026-12-24 | [claude-mem v17.20.4](https://deployedbyai.com/log/a592b60a6e85/claude-mem-v17-20-4/?k=repo) | claude-mem v17.20.4 fixes Pi proxy handling, redacts more API tokens, and corrects memory search, rules matching and code outline listings. | [claude-mem, claude-mem v17.20.4](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.4) |
