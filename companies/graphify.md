@@ -1,6 +1,6 @@
 # Graphify in The Deploy Log
 
-9 rows in The Deploy Log are filed under Graphify. Every one carries a publisher's date, from December 2, 2026 to December 23, 2026.
+10 rows in The Deploy Log are filed under Graphify. Every one carries a publisher's date, from December 2, 2026 to December 26, 2026.
 
 The same rows are on [the Graphify page of the record](https://deployedbyai.com/log/company/8db75ed712cf/graphify/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Graphify page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-26 | [Graphify 0.9.134](https://deployedbyai.com/log/5f6e37ac2f0d/graphify-0-9-134/?k=repo) | Graphify 0.9.134 adds receiver-type call resolution for Scala, Ruby, Zig, Rust, Dart, OCaml and PowerShell, bumps the AST cache schema from 71 to 72, and fixes incremental and watch extraction. | [Graphify, Graphify 0.9.134](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.134) |
 | 2026-12-23 | [Graphify 0.9.133](https://deployedbyai.com/log/a539cfc52501/graphify-0-9-133/?k=repo) | Graphify 0.9.133 is released. Its release page is on GitHub. | [Graphify, Graphify 0.9.133](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.133) |
 | 2026-12-20 | [Graphify 0.9.132](https://deployedbyai.com/log/579285a3d593/graphify-0-9-132/?k=repo) | Graphify 0.9.132 fixes resolver accuracy across Go, Kotlin, PHP, Python, TypeScript/JavaScript, Rust and Markdown, and bumps the AST cache schema from 68 to 70. | [Graphify, Graphify 0.9.132](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.132) |
 | 2026-12-18 | [Graphify v0.9.131](https://deployedbyai.com/log/020046f7e10c/graphify-v0-9-131/?k=repo) | Graphify 0.9.131 redacts secrets before extraction, closes SSRF and clone URL gaps, validates MCP tool inputs, and fixes Objective-C, Kotlin, Java and C++ extractors. | [Graphify, Graphify v0.9.131](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.131) |

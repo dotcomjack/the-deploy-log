@@ -1,6 +1,6 @@
 # Ultralytics in The Deploy Log
 
-72 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 26, 2026.
+73 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 26, 2026.
 
 The same rows are on [the Ultralytics page of the record](https://deployedbyai.com/log/company/cc7ab7c8cefb/ultralytics/?k=repo).
 
@@ -9,6 +9,7 @@ The same rows are on [the Ultralytics page of the record](https://deployedbyai.c
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2026-12-26 | [Ultralytics 8.4.260](https://deployedbyai.com/log/6d3e3a7a463f/ultralytics-8-4-260/?k=repo) | Ultralytics 8.4.260 improves low-FPS and occlusion tracking, adds multi-label image classification, and loads models directly from public Hugging Face repositories. | [Ultralytics, Ultralytics 8.4.260](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.260) |
+| 2026-12-26 | [Ultralytics 8.4.262](https://deployedbyai.com/log/54d8e2b59007/ultralytics-8-4-262/?k=repo) | Ultralytics 8.4.262 lifts the TensorRT version restriction to allow TensorRT 11 on JetPack 7, and drops Streamlit, Shapely, Flask and aiohttp from installs. | [Ultralytics, Ultralytics 8.4.262](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.262) |
 | 2026-12-25 | [Ultralytics 8.4.256](https://deployedbyai.com/log/ff52b02b128a/ultralytics-8-4-256/?k=repo) | Ultralytics 8.4.256 removes over 3,700 lines of duplicated code, speeds up SAM3 positional-embedding generation 64x and confusion-matrix processing 7.5x, and drops the lap dependency. | [Ultralytics, Ultralytics 8.4.256](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.256) |
 | 2026-12-25 | [Ultralytics 8.4.257](https://deployedbyai.com/log/be2f8790c5e4/ultralytics-8-4-257/?k=repo) | Ultralytics 8.4.257 adds an opt-in TensorRT optimize=True export for faster engine builds and fixes oriented bounding-box clipping near image edges. | [Ultralytics, Ultralytics 8.4.257](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.257) |
 | 2026-12-25 | [Ultralytics 8.4.258](https://deployedbyai.com/log/9b1691b979c2/ultralytics-8-4-258/?k=repo) | Ultralytics 8.4.258 installs pillow-heif on demand so YOLO can open HEIC/HEIF images, replacing the discontinued pi-heif dependency. | [Ultralytics, Ultralytics 8.4.258](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.258) |

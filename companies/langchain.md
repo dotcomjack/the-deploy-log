@@ -1,6 +1,6 @@
 # LangChain in The Deploy Log
 
-231 rows in The Deploy Log are filed under LangChain. Every one carries a publisher's date, from April 22, 2025 to December 22, 2026.
+233 rows in The Deploy Log are filed under LangChain. Every one carries a publisher's date, from April 22, 2025 to December 26, 2026.
 
 The same rows are on [the LangChain page of the record](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the LangChain page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-26 | [deepagents 0.7.57](https://deployedbyai.com/log/6552465e483b/deepagents-0-7-57/?k=repo) | deepagents 0.7.57 fixes resolving available context before asking and caps wcmatch below 12.0, with five dependency bumps. | [LangChain, deepagents 0.7.57](https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.57) |
+| 2026-12-26 | [langchain-core 1.9.7](https://deployedbyai.com/log/a1a1e05ee10e/langchain-core-1-9-7/?k=repo) | langchain-core 1.9.7 fixes BaseTool.args to default to empty properties and bumps mypy to 2.5. | [LangChain, langchain-core 1.9.7](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7) |
 | 2026-12-22 | [deepagents 0.7.55](https://deployedbyai.com/log/49f2fd20886a/deepagents-0-7-55/?k=repo) | deepagents 0.7.55 lists skill sources concurrently in before\_agent and raises the langsmith minimum from &gt;=0.18.0 to &gt;=0.18.2. | [LangChain, deepagents 0.7.55](https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.55) |
 | 2026-12-22 | [deepagents 0.7.56](https://deployedbyai.com/log/34e000e09de6/deepagents-0-7-56/?k=repo) | deepagents 0.7.56 applies filesystem read permissions to pinned skills, fixes client-side tool search with skills and subagents, and resolves virtual glob matches once. | [LangChain, deepagents 0.7.56](https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.56) |
 | 2026-12-22 | [deepagents-code 0.2.30](https://deployedbyai.com/log/1fe821716ff6/deepagents-code-0-2-30/?k=repo) | deepagents-code 0.2.30 adds /remember proposing project skills for repeated corrections, fixes TUI local link opening and MCP sign-in feedback, and bumps deepagents to 0.7.56. | [LangChain, deepagents-code 0.2.30](https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.30) |

@@ -1,6 +1,6 @@
 # Ollama in The Deploy Log
 
-22 rows in The Deploy Log are filed under Ollama. Every one carries a publisher's date, from September 1, 2026 to December 19, 2026.
+23 rows in The Deploy Log are filed under Ollama. Every one carries a publisher's date, from September 1, 2026 to December 23, 2026.
 
 The same rows are on [the Ollama page of the record](https://deployedbyai.com/log/company/f5b7c084312d/ollama/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Ollama page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-23 | [Ollama v0.40.26](https://deployedbyai.com/log/d26e87f533fa/ollama-v0-40-26/?k=repo) | Ollama v0.40.26 makes tool calling more reliable with Muse Glimmer 1.0 and 1.5 and keeps the prompt cache in Claude Code on the MLX runner when a reply is edited. | [Ollama, v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26) |
 | 2026-12-19 | [Ollama v0.40.25](https://deployedbyai.com/log/eb23d1fff923/ollama-v0-40-25/?k=repo) | Ollama v0.40.25 adds muse-glimmer-1.5, mlxrunner NemoChonk (Mistral 5) quantized trunk import, and a llama.cpp bump to b13494. | [Ollama, Ollama v0.40.25](https://github.com/ollama/ollama/releases/tag/v0.40.25) |
 | 2026-12-17 | [MolmoWeb2 in Ollama](https://deployedbyai.com/log/e3a92fc431fc/molmoweb2-in-ollama/?k=repo) | Ai2's MolmoWeb2 browser agents in 2B, 4B, 9B and 27B sizes now run locally in Ollama through Ai2's Chrome extension. | [Ollama, v0.40.24](https://github.com/ollama/ollama/releases/tag/v0.40.24) |
 | 2026-12-14 | [Nemotron 3.5 Decision 8B](https://deployedbyai.com/log/3af4d7ef0c81/nemotron-3-5-decision-8b/?k=repo) | NVIDIA's nemotron-3.5-decision, its first open decision model, is a 7.2 GB download in Ollama, alongside clef-2 at 35 GB and d3.1-nano at 2.6 GB. | [Ollama, v0.40.23](https://github.com/ollama/ollama/releases/tag/v0.40.23) |

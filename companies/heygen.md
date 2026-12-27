@@ -1,6 +1,6 @@
 # HeyGen in The Deploy Log
 
-64 rows in The Deploy Log are filed under HeyGen. Every one carries a publisher's date, from December 1, 2026 to December 26, 2026.
+68 rows in The Deploy Log are filed under HeyGen. Every one carries a publisher's date, from December 1, 2026 to December 27, 2026.
 
 The same rows are on [the HeyGen page of the record](https://deployedbyai.com/log/company/a6c983111408/heygen/?k=repo).
 
@@ -8,7 +8,11 @@ The same rows are on [the HeyGen page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-27 | [HyperFrames v0.10.77](https://deployedbyai.com/log/02c38b17f6e4/hyperframes-v0-10-77/?k=repo) | HyperFrames v0.10.77 fixes check memory use on large-video projects, keeps script-set mutes, volumes and fades in exports, and keeps WebM sound in sync at keyframe cuts. | [HeyGen, HyperFrames v0.10.77](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.77) |
+| 2026-12-27 | [HyperFrames v0.10.78](https://deployedbyai.com/log/3ae57a29735b/hyperframes-v0-10-78/?k=repo) | HyperFrames v0.10.78 adds a largeRasterTiles option to renderChunk and renderChunkV2 that draws slow parts of distributed renders in larger tiles, off by default. | [HeyGen, HyperFrames v0.10.78](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.78) |
 | 2026-12-26 | [HyperFrames v0.10.74](https://deployedbyai.com/log/203c61771a3c/hyperframes-v0-10-74/?k=repo) | HyperFrames v0.10.74 fixes a saved move disappearing on GSAP from() entry and writes a segmented long film once after its last frame. | [HeyGen, HyperFrames v0.10.74](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.74) |
+| 2026-12-26 | [HyperFrames v0.10.75](https://deployedbyai.com/log/c2c79babcf0e/hyperframes-v0-10-75/?k=repo) | HyperFrames v0.10.75 fixes Studio playback, editing and Windows render issues, and adds compositionDependencies and upload outcome callbacks to @hyperframes/share. | [HeyGen, HyperFrames v0.10.75](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.75) |
+| 2026-12-26 | [HyperFrames v0.10.76](https://deployedbyai.com/log/70fc0f29cc58/hyperframes-v0-10-76/?k=repo) | HyperFrames v0.10.76 fixes Studio preview text cutoff, long exports stopping, and export of a video's background color, shadow and outline. | [HeyGen, HyperFrames v0.10.76](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.76) |
 | 2026-12-25 | [HyperFrames v0.10.71](https://deployedbyai.com/log/9085a9bc6b3b/hyperframes-v0-10-71/?k=repo) | HyperFrames v0.10.71 adds a Studio server gesture that saves in several parts as one undo step, plus player, lint and CLI fixes. | [HeyGen, HyperFrames v0.10.71](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.71) |
 | 2026-12-25 | [HyperFrames v0.10.72](https://deployedbyai.com/log/e84e20a6d05d/hyperframes-v0-10-72/?k=repo) | HyperFrames v0.10.72 fixes HDR bt2020c render failures, Safari and iPhone playback, Studio preview reloads and Windows CLI usage events. | [HeyGen, HyperFrames v0.10.72](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.72) |
 | 2026-12-25 | [HyperFrames v0.10.73](https://deployedbyai.com/log/a647d9edd41e/hyperframes-v0-10-73/?k=repo) | HyperFrames v0.10.73 fixes clip splitting, undo recovery and Studio edit latency, and adds releaseProjectFiles, compileProject and HF\_BRIDGE\_SCRIPT exports. | [HeyGen, HyperFrames v0.10.73](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.73) |
