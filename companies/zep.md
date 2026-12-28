@@ -1,6 +1,6 @@
 # Zep in The Deploy Log
 
-7 rows in The Deploy Log are filed under Zep. Every one carries a publisher's date, from October 14, 2026 to December 17, 2026.
+8 rows in The Deploy Log are filed under Zep. Every one carries a publisher's date, from October 14, 2026 to December 27, 2026.
 
 The same rows are on [the Zep page of the record](https://deployedbyai.com/log/company/578c7d7112c3/zep/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Zep page of the record](https://deployedbyai.com/log/c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-27 | [Graphiti MCP Server 2.0.0](https://deployedbyai.com/log/bce4738dc267/graphiti-mcp-server-2-0-0/?k=repo) | Graphiti MCP Server 2.0.0 upgrades to Graphiti Core 1.0.1, requires an explicit group for every tool that reads or changes graph data, and ships Docker images for AMD64 and ARM64. | [Zep, Graphiti MCP Server 2.0.0](https://github.com/getzep/graphiti/releases/tag/mcp-v2.0.0) |
 | 2026-12-17 | [Graphiti 1.0.1](https://deployedbyai.com/log/e8df4cf26332/graphiti-1-0-1/?k=repo) | Graphiti 1.0.1 establishes a stable public API for temporal knowledge graphs, requires Python 3.11, and ships breaking changes with a migration guide. | [Zep, Graphiti 1.0.1](https://github.com/getzep/graphiti/releases/tag/v1.0.1) |
 | 2026-12-16 | [Graphiti 1.0](https://deployedbyai.com/log/561465a82ea9/graphiti-1-0/?k=repo) | Graphiti 1.0.0 establishes a stable public API for temporal knowledge graphs, requires Python 3.11, and ships breaking changes to search, group IDs and drivers. | [Zep, Graphiti 1.0](https://github.com/getzep/graphiti/releases/tag/v1.0.0) |
 

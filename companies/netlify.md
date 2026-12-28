@@ -1,6 +1,6 @@
 # Netlify in The Deploy Log
 
-38 rows in The Deploy Log are filed under Netlify. Every one carries a publisher's date, from September 28, 2026 to December 21, 2026.
+39 rows in The Deploy Log are filed under Netlify. Every one carries a publisher's date, from September 28, 2026 to December 28, 2026.
 
 The same rows are on [the Netlify page of the record](https://deployedbyai.com/log/company/7adffd5ee2c8/netlify/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Netlify page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-28 | [Agent Runners steering and queue](https://deployedbyai.com/log/a8e39256bd7e/agent-runners-steering-and-queue/?k=repo) | Agent Runners now accepts prompts mid-task to steer the current work, and queues up to three follow-ups that start in order even if the tab is closed. | [Netlify, Agent Runners steering and queue](https://www.netlify.com/changelog/2026-12-28-agent-runners-steer-and-queue-prompts/) |
 | 2026-12-21 | [Claude 5.6 on Netlify AI Gateway](https://deployedbyai.com/log/b75ad5552b37/claude-5-6-on-netlify-ai-gateway/?k=repo) | Claude Sonnet 5.6 and Claude Opus 5.6 are available in Netlify AI Gateway and Agent Runners with zero configuration, across Scheduled, Background and Edge Functions. | [Netlify, Claude 5.6 on Netlify AI Gateway](https://www.netlify.com/changelog/claude-sonnet-5-6-opus-5-6-ai-gateway-agent-runners/) |
 | 2026-12-17 | [Muse Image 2 on AI Gateway](https://deployedbyai.com/log/47ecbabb0221/muse-image-2-on-ai-gateway/?k=repo) | Meta's Muse Image 2 is available through Netlify's AI Gateway as muse-image-2.0, generating and editing images from text and up to 10 input images. | [Netlify, Muse Image 2 on AI Gateway](https://www.netlify.com/changelog/meta-muse-image-2-ai-gateway/) |
 | 2026-12-17 | [Netlify Agent Runners](https://deployedbyai.com/log/974ef31d82b6/netlify-agent-runners/?k=repo) | Netlify Agent Runners can now configure Identity login providers, Forms, build settings, rollbacks, HTTPS, Database, Observability, usage and project names. | [Netlify, Netlify Agent Runners](https://www.netlify.com/changelog/2026-12-17-agent-runners-just-became-more-powerful/) |

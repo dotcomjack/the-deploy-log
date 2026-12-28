@@ -1,6 +1,6 @@
 # CrewAI in The Deploy Log
 
-24 rows in The Deploy Log are filed under CrewAI. Every one carries a publisher's date, from September 28, 2026 to December 26, 2026.
+25 rows in The Deploy Log are filed under CrewAI. Every one carries a publisher's date, from September 28, 2026 to December 27, 2026.
 
 The same rows are on [the CrewAI page of the record](https://deployedbyai.com/log/company/ba61ca23a00b/crewai/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the CrewAI page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-27 | [CrewAI 1.15.56](https://deployedbyai.com/log/36cf8188f9fe/crewai-1-15-56/?k=repo) | CrewAI 1.15.56 adds model notes under LLM list items and individual settings for models in the LLM object, plus bug fixes. | [CrewAI, CrewAI 1.15.56](https://github.com/crewAIInc/crewAI/releases/tag/1.15.56) |
 | 2026-12-26 | [CrewAI 1.15.55](https://deployedbyai.com/log/bdc631187c5d/crewai-1-15-55/?k=repo) | CrewAI 1.15.55 adds XLSXSearchTool for semantic search over Excel files, reasoning\_effort for GPT-6 Luna tool use, and an own MCP client replacing the MCP SDK. | [CrewAI, CrewAI 1.15.55](https://github.com/crewAIInc/crewAI/releases/tag/1.15.55) |
 | 2026-12-18 | [CrewAI 1.15.53](https://deployedbyai.com/log/18ef32d82870/crewai-1-15-53/?k=repo) | CrewAI 1.15.53 adds optional openpyxl and pdfplumber support, moves instructor into the litellm extra, and resumes conversational checkpoints as conversations. | [CrewAI, CrewAI 1.15.53](https://github.com/crewAIInc/crewAI/releases/tag/1.15.53) |
 | 2026-12-18 | [CrewAI 1.15.54](https://deployedbyai.com/log/228e16638f92/crewai-1-15-54/?k=repo) | CrewAI 1.15.54 fixes the import of crewai and crewai-tools on a default install and updates the snapshot and changelog. | [CrewAI, CrewAI 1.15.54](https://github.com/crewAIInc/crewAI/releases/tag/1.15.54) |

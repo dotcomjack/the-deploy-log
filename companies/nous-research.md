@@ -1,6 +1,6 @@
 # Nous Research in The Deploy Log
 
-13 rows in The Deploy Log are filed under Nous Research. Every one carries a publisher's date, from November 6, 2026 to December 24, 2026.
+14 rows in The Deploy Log are filed under Nous Research. Every one carries a publisher's date, from November 6, 2026 to December 27, 2026.
 
 The same rows are on [the Nous Research page of the record](https://deployedbyai.com/log/company/6feca10b3a2c/nous-research/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Nous Research page of the record](https://deployedbyai
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-27 | [Hermes Agent v1.1.2](https://deployedbyai.com/log/57baab213894/hermes-agent-v1-1-2/?k=repo) | Hermes Agent v1.1.2 rolls up 343 merged PRs since v1.1.1 into a stable release for desktop apps, Microsoft Store, CLI, Docker and Hermes Cloud. | [Nous Research, Hermes Agent v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2) |
 | 2026-12-24 | [Hermes Agent v1.1.1](https://deployedbyai.com/log/034022d636ab/hermes-agent-v1-1-1/?k=repo) | Hermes Agent v1.1.1 fixes mobile app sign-in against a v1.1.0 gateway and rolls up 45 merged PRs across desktop, CLI, Docker and Hermes Cloud. | [Nous Research, Hermes Agent v1.1.1](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1) |
 | 2026-12-23 | [Hermes Agent v1.1.0](https://deployedbyai.com/log/8b1509503b42/hermes-agent-v1-1-0/?k=repo) | Hermes Agent v1.1.0 adds directed video generation with 49 FAL models, a Python plugin SDK beta, and multi-step computer use, with desktop installers for macOS, Windows and Linux. | [Nous Research, Hermes Agent v1.1.0](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0) |
 | 2026-12-20 | [Hermes Agent v1.0.8](https://deployedbyai.com/log/f15c4694316c/hermes-agent-v1-0-8/?k=repo) | Hermes Agent v1.0.8 rolls up 416 merged PRs since v1.0.7, adding shared projects across agents, staggered scheduled jobs, and faster CLI streaming. | [Nous Research, Hermes Agent v1.0.8](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8) |

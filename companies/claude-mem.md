@@ -1,6 +1,6 @@
 # claude-mem in The Deploy Log
 
-50 rows in The Deploy Log are filed under claude-mem. Every one carries a publisher's date, from December 1, 2026 to December 27, 2026.
+52 rows in The Deploy Log are filed under claude-mem. Every one carries a publisher's date, from December 1, 2026 to December 28, 2026.
 
 The same rows are on [the claude-mem page of the record](https://deployedbyai.com/log/company/ea9b3a5b15df/claude-mem/?k=repo).
 
@@ -8,7 +8,9 @@ The same rows are on [the claude-mem page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-28 | [claude-mem v18.0.1](https://deployedbyai.com/log/544b99b1d196/claude-mem-v18-0-1/?k=repo) | claude-mem v18.0.1 replaces a macOS worker that lost its keychain connection so saving resumes, and corrects the restart instructions. | [claude-mem, claude-mem v18.0.1](https://github.com/thedotmack/claude-mem/releases/tag/v18.0.1) |
 | 2026-12-27 | [claude-mem Endless Mode](https://deployedbyai.com/log/633b9fe14377/claude-mem-endless-mode/?k=repo) | Endless Mode folds finished tool calls into one-line observations, off by default, and Wire Gateway connects agents without hooks; a saved benchmark cost <span>$</span>0.42 against <span>$</span>1.28 per session. | [claude-mem, claude-mem Endless Mode](https://github.com/thedotmack/claude-mem/releases/tag/v17.21.0) |
+| 2026-12-27 | [claude-mem v18.0.0 /me](https://deployedbyai.com/log/476c246d3eee/claude-mem-v18-0-0-me/?k=repo) | claude-mem v18.0.0 adds a personal AI profile opened with /me in Claude Code, $claude-mem:me in Codex, or npx claude-mem me, with 35 lockable parts. | [claude-mem, claude-mem v18.0.0 /me](https://github.com/thedotmack/claude-mem/releases/tag/v18.0.0) |
 | 2026-12-26 | [claude-mem v17.20.9](https://deployedbyai.com/log/c6da6206f088/claude-mem-v17-20-9/?k=repo) | claude-mem v17.20.9 fixes session startup behind background work, duplicate paid retries, and search paging, and adds includeScores=true distances on the search API. | [claude-mem, claude-mem v17.20.9](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.9) |
 | 2026-12-25 | [claude-mem v17.20.6](https://deployedbyai.com/log/7d79afbc3025/claude-mem-v17-20-6/?k=repo) | claude-mem v17.20.6 stops starting git per event on Windows, makes setup uploads opt-in, and extends secret redaction to Vercel, Square and Azure tokens. | [claude-mem, claude-mem v17.20.6](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.6) |
 | 2026-12-25 | [claude-mem v17.20.7](https://deployedbyai.com/log/c0210e992bd0/claude-mem-v17-20-7/?k=repo) | An index for the per-turn event lookup, cutting one event save from 155 ms to 0.16 ms at 70,000 rows. | [claude-mem, claude-mem v17.20.7](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.7) |

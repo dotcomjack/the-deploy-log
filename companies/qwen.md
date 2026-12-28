@@ -1,6 +1,6 @@
 # Qwen in The Deploy Log
 
-106 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 26, 2026.
+109 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 27, 2026.
 
 The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/company/abb905e81511/qwen/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-27 | [Qwen Code Desktop 0.33.1](https://deployedbyai.com/log/f71cc8d7d3a8/qwen-code-desktop-0-33-1/?k=repo) | Qwen Code Desktop 0.33.1 adds model routing under 0.28 keys, ACP standard seams, in-place model ID editing, and encrypted backup snapshots. | [Qwen, Qwen Code Desktop 0.33.1](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.33.1) |
+| 2026-12-27 | [Qwen SDK TypeScript v0.1.63](https://deployedbyai.com/log/1843108ff89d/qwen-sdk-typescript-v0-1-63/?k=repo) | Qwen SDK TypeScript v0.1.63 is released. Its release page is on GitHub. | [Qwen, Qwen SDK TypeScript v0.1.63](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.63) |
+| 2026-12-27 | [qwen-code v0.33.1](https://deployedbyai.com/log/5c5120f7b950/qwen-code-v0-33-1/?k=repo) | qwen-code v0.33.1 adds a single-file qwen executable for darwin-arm64 and glibc linux-x64/linux-arm64, plus Web Shell quoting and managed-agent session features. | [Qwen, qwen-code v0.33.1](https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1) |
 | 2026-12-26 | [Qwen Code Desktop v0.32.0](https://deployedbyai.com/log/266a3e52c1b7/qwen-code-desktop-v0-32-0/?k=repo) | Qwen Code Desktop v0.32.0 adds Web Shell one-click update for Local Managed Agent, local table charting, and removes pinSkills from serve. | [Qwen, Qwen Code Desktop v0.32.0](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.32.0) |
 | 2026-12-26 | [Qwen Code TypeScript SDK v0.1.62](https://deployedbyai.com/log/20c374f1b4b0/qwen-code-typescript-sdk-v0-1-62/?k=repo) | TypeScript SDK v0.1.62 published to npm, bundling CLI version 0.32.0 built from the same branch. | [Qwen, Qwen Code TypeScript SDK v0.1.62](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.62) |
 | 2026-12-26 | [Qwen Code v0.32.0](https://deployedbyai.com/log/5d981f6538a8/qwen-code-v0-32-0/?k=repo) | Qwen Code v0.32.0 ships breaking changes to how serve runs Skills from installed paths, plus inbox, Web Shell and managed-agent features. | [Qwen, Qwen Code v0.32.0](https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0) |

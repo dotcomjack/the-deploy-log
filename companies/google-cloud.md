@@ -1,6 +1,6 @@
 # Google Cloud in The Deploy Log
 
-128 rows in The Deploy Log are filed under Google Cloud. Every one carries a publisher's date, from September 17, 2026 to December 23, 2026.
+129 rows in The Deploy Log are filed under Google Cloud. Every one carries a publisher's date, from September 17, 2026 to December 26, 2026.
 
 The same rows are on [the Google Cloud page of the record](https://deployedbyai.com/log/company/0cea73712411/google-cloud/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Google Cloud page of the record](https://deployedbyai.
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-26 | [Gemini Enterprise x-goog-request-id](https://deployedbyai.com/log/0b297efc59e5/gemini-enterprise-x-goog-request-id/?k=repo) | The x-goog-request-id HTTP response header is generally available in Gemini Enterprise Agent Platform for generateContent responses and streamGenerateContent errors before the first chunk. | [Google Cloud, Gemini Enterprise x-goog-request-id](https://docs.cloud.google.com/release-notes#December_26_2026) |
 | 2026-12-23 | [Gemini Helium for cyber](https://deployedbyai.com/log/387c4eee4e20/gemini-helium-for-cyber/?k=repo) | Gemini Helium for cyber, a Google Frontier Cyber Model for defensive cybersecurity workflows, is generally available via the Gemini platform API on the global and us endpoints through the Fairwind Program allowlist. | [Google Cloud, Gemini Helium for cyber](https://docs.cloud.google.com/release-notes#December_23_2026) |
 | 2026-12-22 | [AlloyDB optimized AI functions](https://deployedbyai.com/log/d8af16f64cf7/alloydb-optimized-ai-functions/?k=repo) | Optimized AI functions in AlloyDB for PostgreSQL are generally available, with online training on by default and a 60-second training wait timeout. | [Google Cloud, AlloyDB optimized AI functions](https://docs.cloud.google.com/release-notes#December_22_2026) |
 | 2026-12-21 | [Vertex AI Search EXISTS filter](https://deployedbyai.com/log/1529b40012b2/vertex-ai-search-exists-filter/?k=repo) | The EXISTS filter for Agent Search is generally available, returning a document only when the specified field has a non-default value. | [Google Cloud, Vertex AI Search EXISTS filter](https://docs.cloud.google.com/release-notes#December_21_2026) |
