@@ -1,6 +1,6 @@
 # Kilo Code in The Deploy Log
 
-15 rows in The Deploy Log are filed under Kilo Code. Every one carries a publisher's date, from September 25, 2026 to December 23, 2026.
+16 rows in The Deploy Log are filed under Kilo Code. Every one carries a publisher's date, from September 25, 2026 to December 28, 2026.
 
 The same rows are on [the Kilo Code page of the record](https://deployedbyai.com/log/company/37f4d5aefb1a/kilo-code/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Kilo Code page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-28 | [Kilo Code JetBrains 7.2.1](https://deployedbyai.com/log/ba75a80619e7/kilo-code-jetbrains-7-2-1/?k=repo) | JetBrains 7.2.1 adds hosted Kilo Cloud sessions in Agent Manager, cloud workspace create/switch/delete, color-coded worktree sections and voice dictation in the prompt. | [Kilo Code, Kilo Code JetBrains 7.2.1](https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains%2Fv7.2.1) |
 | 2026-12-23 | [Kilo Code v7.11.3](https://deployedbyai.com/log/3a8491fc9327/kilo-code-v7-11-3/?k=repo) | Kilo Code v7.11.3 restores speech-to-text transcription for managed accounts via the Kilo Gateway and updates dependencies for high-severity security alerts. | [Kilo Code, Kilo Code v7.11.3](https://github.com/Kilo-Org/kilocode/releases/tag/v7.11.3) |
 | 2026-12-22 | [Kilo Code 7.11.2](https://deployedbyai.com/log/854bce55854e/kilo-code-7-11-2/?k=repo) | Kilo Code 7.11.2 fixes account busy-lock errors, expired-login handling, org permission-policy refusals and commit message model ID errors. | [Kilo Code, Kilo Code 7.11.2](https://github.com/Kilo-Org/kilocode/releases/tag/v7.11.2) |
 | 2026-12-18 | [Kilo Code v7.10.0](https://deployedbyai.com/log/fc50d1371b31/kilo-code-v7-10-0/?k=repo) | Kilo Code v7.10.0 adds Tinker Serving as a built-in provider, enforces organization MCP and shell permissions, and preserves cloud session history in model context. | [Kilo Code, Kilo Code v7.10.0](https://github.com/Kilo-Org/kilocode/releases/tag/v7.10.0) |

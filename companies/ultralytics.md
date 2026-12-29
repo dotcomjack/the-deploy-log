@@ -1,6 +1,6 @@
 # Ultralytics in The Deploy Log
 
-75 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 27, 2026.
+76 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 28, 2026.
 
 The same rows are on [the Ultralytics page of the record](https://deployedbyai.com/log/company/cc7ab7c8cefb/ultralytics/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Ultralytics page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-28 | [Ultralytics 8.4.265](https://deployedbyai.com/log/d83cf18cbbab/ultralytics-8-4-265/?k=repo) | Ultralytics 8.4.265 fixes TensorFlow 2.22.1 import with NumPy 2.6, a CUDA batch-size-one training crash, and tiled segmentation validation. | [Ultralytics, Ultralytics 8.4.265](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.265) |
 | 2026-12-27 | [Ultralytics 8.4.263](https://deployedbyai.com/log/4a47f29542c7/ultralytics-8-4-263/?k=repo) | Ultralytics 8.4.263 speeds up UltralyticsTracker and the inference pipeline, cutting average end-to-end latency from 8.900 to 8.693 ms per frame on an RTX PRO 6000 Blackwell, and adds Hailo-10H inference. | [Ultralytics, Ultralytics 8.4.263](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.263) |
 | 2026-12-27 | [Ultralytics 8.4.264](https://deployedbyai.com/log/90966a2fb71e/ultralytics-8-4-264/?k=repo) | Ultralytics 8.4.264 improves UltralyticsTracker motion estimation and matching, speeds CPU prediction, and embeds metadata in exported TensorFlow .pb files. | [Ultralytics, Ultralytics 8.4.264](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.264) |
 | 2026-12-26 | [Ultralytics 8.4.260](https://deployedbyai.com/log/6d3e3a7a463f/ultralytics-8-4-260/?k=repo) | Ultralytics 8.4.260 improves low-FPS and occlusion tracking, adds multi-label image classification, and loads models directly from public Hugging Face repositories. | [Ultralytics, Ultralytics 8.4.260](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.260) |

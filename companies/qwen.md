@@ -1,6 +1,6 @@
 # Qwen in The Deploy Log
 
-109 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 27, 2026.
+111 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 28, 2026.
 
 The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/company/abb905e81511/qwen/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-28 | [Qwen Code v0.34.0](https://deployedbyai.com/log/bcaafed0f0b0/qwen-code-v0-34-0/?k=repo) | Qwen Code v0.34.0 adds automatic MCP server reconnection in qwen serve and ACP sessions, session rewind and goal control in the ACP server, and a desktop tray task center. | [Qwen, Qwen Code v0.34.0](https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0) |
+| 2026-12-28 | [qwen-code SDK TypeScript 0.1.64](https://deployedbyai.com/log/9d3db3ae63bc/qwen-code-sdk-typescript-0-1-64/?k=repo) | SDK TypeScript v0.1.64 bundles CLI version 0.34.0, built from source on the same branch as the SDK. | [Qwen, qwen-code SDK TypeScript 0.1.64](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.64) |
 | 2026-12-27 | [Qwen Code Desktop 0.33.1](https://deployedbyai.com/log/f71cc8d7d3a8/qwen-code-desktop-0-33-1/?k=repo) | Qwen Code Desktop 0.33.1 adds model routing under 0.28 keys, ACP standard seams, in-place model ID editing, and encrypted backup snapshots. | [Qwen, Qwen Code Desktop 0.33.1](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.33.1) |
 | 2026-12-27 | [Qwen SDK TypeScript v0.1.63](https://deployedbyai.com/log/1843108ff89d/qwen-sdk-typescript-v0-1-63/?k=repo) | Qwen SDK TypeScript v0.1.63 is released. Its release page is on GitHub. | [Qwen, Qwen SDK TypeScript v0.1.63](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.63) |
 | 2026-12-27 | [qwen-code v0.33.1](https://deployedbyai.com/log/5c5120f7b950/qwen-code-v0-33-1/?k=repo) | qwen-code v0.33.1 adds a single-file qwen executable for darwin-arm64 and glibc linux-x64/linux-arm64, plus Web Shell quoting and managed-agent session features. | [Qwen, qwen-code v0.33.1](https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1) |

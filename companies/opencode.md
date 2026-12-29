@@ -1,6 +1,6 @@
 # OpenCode in The Deploy Log
 
-17 rows in The Deploy Log are filed under OpenCode. Every one carries a publisher's date, from November 17, 2026 to December 20, 2026.
+18 rows in The Deploy Log are filed under OpenCode. Every one carries a publisher's date, from November 17, 2026 to December 29, 2026.
 
 The same rows are on [the OpenCode page of the record](https://deployedbyai.com/log/company/61be19f0a9f0/opencode/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the OpenCode page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-29 | [OpenCode v2.7.0](https://deployedbyai.com/log/546d3edbd4d6/opencode-v2-7-0/?k=repo) | OpenCode v2.7.0 lets Code Mode scripts call allowlisted OpenCode API routes via fetch("opencode:///api/...") under a new opencode\_api permission, and moves web fetching into Code Mode. | [OpenCode, OpenCode v2.7.0](https://github.com/anomalyco/opencode/releases/tag/v2.7.0) |
 | 2026-12-20 | [OpenCode v2.6.6](https://deployedbyai.com/log/d33035cca12f/opencode-v2-6-6/?k=repo) | OpenCode v2.6.6 adds experimental GUI plugins on Web and remote servers, infinite scroll in the Media panel, and faster Desktop startup. | [OpenCode, OpenCode v2.6.6](https://github.com/anomalyco/opencode/releases/tag/v2.6.6) |
 | 2026-12-19 | [OpenCode v2.6.5](https://deployedbyai.com/log/6f62f5e5d73f/opencode-v2-6-5/?k=repo) | OpenCode v2.6.5 adds configurable prompt shortcuts, project sidebar actions, full-width file previews, and makes Gemini Helium the default Google AI plan model. | [OpenCode, OpenCode v2.6.5](https://github.com/anomalyco/opencode/releases/tag/v2.6.5) |
 | 2026-12-18 | [OpenCode v2.6.4](https://deployedbyai.com/log/0208cac877b6/opencode-v2-6-4/?k=repo) | OpenCode v2.6.4 restores the sessions sidebar, adds Safari, Firefox and Chrome/Edge support on Web, unifies the model picker, and expands the GUI plugin SDK. | [OpenCode, OpenCode v2.6.4](https://github.com/anomalyco/opencode/releases/tag/v2.6.4) |

@@ -1,6 +1,6 @@
 # FastMCP in The Deploy Log
 
-32 rows in The Deploy Log are filed under FastMCP. Every one carries a publisher's date, from September 25, 2026 to December 23, 2026.
+34 rows in The Deploy Log are filed under FastMCP. Every one carries a publisher's date, from September 25, 2026 to December 28, 2026.
 
 The same rows are on [the FastMCP page of the record](https://deployedbyai.com/log/company/11b827318913/fastmcp/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the FastMCP page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-28 | [FastMCP v3.4.18](https://deployedbyai.com/log/6a168bed5784/fastmcp-v3-4-18/?k=repo) | FastMCP v3.4.18 fixes saved OAuth logins so refresh tokens are only sent back to the token endpoint that issued them. | [FastMCP, FastMCP v3.4.18](https://github.com/PrefectHQ/fastmcp/releases/tag/v3.4.18) |
+| 2026-12-28 | [FastMCP v4.2.12](https://deployedbyai.com/log/7b9a82012bd0/fastmcp-v4-2-12/?k=repo) | FastMCP v4.2.12 fixes saved OAuth logins and FastAPI Depends handling, adds AWSCognitoMCPProvider and JWTVerifier(algorithms=\[...\]), and makes HTTP servers run lifespan cleanup on stop. | [FastMCP, FastMCP v4.2.12](https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.12) |
 | 2026-12-23 | [fastmcp-ts 1.21.0](https://deployedbyai.com/log/3d6b6ee0662d/fastmcp-ts-1-21-0/?k=repo) | fastmcp-ts 1.21.0 returns isError results naming each bad tool argument field, adds invalid\_token to 401 responses, and fixes OpenAISamplingAdapter text block handling. | [FastMCP, fastmcp-ts 1.21.0](https://github.com/PrefectHQ/fastmcp/releases/tag/%40prefecthq%2Ffastmcp-ts%401.21.0) |
 | 2026-12-22 | [FastMCP v3.4.17](https://deployedbyai.com/log/5a40742b9706/fastmcp-v3-4-17/?k=repo) | FastMCP v3.4.17 ships security fixes for the client, OAuth servers, background tasks, resource templates and response caching. | [FastMCP, FastMCP v3.4.17](https://github.com/PrefectHQ/fastmcp/releases/tag/v3.4.17) |
 | 2026-12-22 | [FastMCP v4.2.11](https://deployedbyai.com/log/148e8e9932b5/fastmcp-v4-2-11/?k=repo) | FastMCP v4.2.11 ships security fixes for the client, background tasks, OAuth servers, resource templates and response caching, plus RemoteEventLog and workload authorization grants. | [FastMCP, FastMCP v4.2.11](https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.11) |

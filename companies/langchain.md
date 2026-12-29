@@ -1,6 +1,6 @@
 # LangChain in The Deploy Log
 
-234 rows in The Deploy Log are filed under LangChain. Every one carries a publisher's date, from April 22, 2025 to December 27, 2026.
+236 rows in The Deploy Log are filed under LangChain. Every one carries a publisher's date, from April 22, 2025 to December 29, 2026.
 
 The same rows are on [the LangChain page of the record](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the LangChain page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-29 | [langgraph-checkpoint-postgres 3.3.1](https://deployedbyai.com/log/e13a20f9032b/langgraph-checkpoint-postgres-3-3-1/?k=repo) | Version 3.3.1 of the LangGraph Postgres checkpointer adds pruning of threads that use a DeltaChannel and bumps httpx and langsmith dependencies. | [LangChain, langgraph-checkpoint-postgres 3.3.1](https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1) |
+| 2026-12-28 | [langchain-core 1.9.8](https://deployedbyai.com/log/94fbd91f1757/langchain-core-1-9-8/?k=repo) | langchain-core 1.9.8 fixes keeping declared message fields when converting message dicts. | [LangChain, langchain-core 1.9.8](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8) |
 | 2026-12-27 | [deepagents 0.7.58](https://deployedbyai.com/log/48179c925792/deepagents-0-7-58/?k=repo) | deepagents 0.7.58 upgrades wcmatch to address CVE-2026-141598 and defers OpenAI, Bedrock and Fireworks prompt-caching middleware imports. | [LangChain, deepagents 0.7.58](https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.58) |
 | 2026-12-26 | [deepagents 0.7.57](https://deployedbyai.com/log/6552465e483b/deepagents-0-7-57/?k=repo) | deepagents 0.7.57 fixes resolving available context before asking and caps wcmatch below 12.0, with five dependency bumps. | [LangChain, deepagents 0.7.57](https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.57) |
 | 2026-12-26 | [langchain-core 1.9.7](https://deployedbyai.com/log/a1a1e05ee10e/langchain-core-1-9-7/?k=repo) | langchain-core 1.9.7 fixes BaseTool.args to default to empty properties and bumps mypy to 2.5. | [LangChain, langchain-core 1.9.7](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7) |

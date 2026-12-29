@@ -1,6 +1,6 @@
 # inclusionAI in The Deploy Log
 
-27 rows in The Deploy Log are filed under inclusionAI. Every one carries a publisher's date, from October 13, 2026 to December 28, 2026.
+28 rows in The Deploy Log are filed under inclusionAI. Every one carries a publisher's date, from October 13, 2026 to December 28, 2026.
 
 The same rows are on [the inclusionAI page of the record](https://deployedbyai.com/log/company/0bf2ab34cf07/inclusionai/?k=repo).
 
@@ -8,7 +8,8 @@ The same rows are on [the inclusionAI page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
-| 2026-12-28 | [DT-OCR-1.0](https://deployedbyai.com/log/2e1f5ec0ccc9/dt-ocr-1-0/?k=repo) | A 0.8B document OCR model fine-tuned from Qwen3.5 for text, tables and LaTeX formulas, scoring 97.83 on OmniDocBench v1.6 at 4.09 pages/s. | [inclusionAI, DT-OCR-1.0](https://huggingface.co/inclusionAI/DT-OCR-1.0) |
+| 2026-12-28 | [DT-OCR-1.0](https://deployedbyai.com/log/2e1f5ec0ccc9/dt-ocr-1-0/?k=repo) | A 0.8B document OCR model fine-tuned from Qwen3.5 for text, tables and LaTeX formulas, scoring 97.83 on OmniDocBench v1.6. | [inclusionAI, DT-OCR-1.0](https://huggingface.co/inclusionAI/DT-OCR-1.0) |
+| 2026-12-28 | [LLaDA3.0-Live](https://deployedbyai.com/log/5aee6f6e3d32/llada3-0-live/?k=repo) | An open-source full-duplex speech-to-speech model for Chinese and English, with a 7.9B mixture-of-experts Thinker activating 1.3B parameters per token and a 24 kHz Talker. | [inclusionAI, LLaDA3.0-Live](https://huggingface.co/inclusionAI/LLaDA3.0-Live) |
 | 2026-12-27 | [Duo-1.2-distill](https://deployedbyai.com/log/b3fa8bd4f558/duo-1-2-distill/?k=repo) | Four-step distilled Realization weights for the Duo 1.2 full-duplex multimodal world model, downloadable as a PyTorch DCP overlay for vLLM-Omni. | [inclusionAI, Duo-1.2-distill](https://huggingface.co/inclusionAI/Duo-1.2-distill) |
 | 2026-12-27 | [Duo-1.2-distill-quant](https://deployedbyai.com/log/d3a09516818b/duo-1-2-distill-quant/?k=repo) | FP8-quantized four-step distilled Realization weights for Duo 1.2, packaged in ModelOpt FP8 per-channel scaling format for vLLM-Omni. | [inclusionAI, Duo-1.2-distill-quant](https://huggingface.co/inclusionAI/Duo-1.2-distill-quant) |
 | 2026-12-24 | [Ling-3.3-flash](https://deployedbyai.com/log/98aa428eacb6/ling-3-3-flash/?k=repo) | Ling-3.3-flash, a native multimodal MoE with 560B total and 25B active parameters, 1M-token context, released on Hugging Face and ModelScope. | [inclusionAI, Ling-3.3-flash](https://huggingface.co/inclusionAI/Ling-3.3-flash) |

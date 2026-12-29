@@ -1,6 +1,6 @@
 # AG-UI in The Deploy Log
 
-11 rows in The Deploy Log are filed under AG-UI. Every one carries a publisher's date, from November 21, 2026 to December 24, 2026.
+12 rows in The Deploy Log are filed under AG-UI. Every one carries a publisher's date, from November 21, 2026 to December 28, 2026.
 
 The same rows are on [the AG-UI page of the record](https://deployedbyai.com/log/company/fe8541e540cc/ag-ui/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the AG-UI page of the record](https://deployedbyai.com/log
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-28 | [AG-UI release 2026-12-28](https://deployedbyai.com/log/a9b0014c0b74/ag-ui-release-2026-12-28/?k=repo) | AG-UI published @ag-ui/client 1.0.9, @ag-ui/core 1.0.9, @ag-ui/aws-strands 1.0.4 and ag-ui-protocol 1.0.1, capping HTTP error payloads at 64 KiB and stopping validation at the first invalid array item. | [AG-UI, AG-UI release 2026-12-28](https://github.com/ag-ui-protocol/ag-ui/releases/tag/release%2F2026-12-28) |
 | 2026-12-24 | [AG-UI 1.0.8](https://deployedbyai.com/log/35630e3ab51f/ag-ui-1-0-8/?k=repo) | AG-UI client, core, encoder and proto 1.0.8 published to npm; client now requires fast-json-patch 3.2.0 and skips deltas on inherited keys. | [AG-UI, AG-UI 1.0.8](https://github.com/ag-ui-protocol/ag-ui/releases/tag/release%2F2026-12-24) |
 | 2026-12-22 | [AG-UI 1.0.7](https://deployedbyai.com/log/fd356d28954a/ag-ui-1-0-7/?k=repo) | AG-UI client 1.0.7 caps JSON Patch copies at 1,000,000 values and 16 MiB per run and makes HttpAgent refuse redirects. | [AG-UI, AG-UI 1.0.7](https://github.com/ag-ui-protocol/ag-ui/releases/tag/release%2F2026-12-22) |
 | 2026-12-20 | [AG-UI release 2026-12-20](https://deployedbyai.com/log/d167629b06fd/ag-ui-release-2026-12-20/?k=repo) | Published @ag-ui/langgraph 0.0.50 and @ag-ui/client, core, encoder and proto 1.0.6 with stream cancellation, RUN\_ERROR and snapshot fixes. | [AG-UI, AG-UI release 2026-12-20](https://github.com/ag-ui-protocol/ag-ui/releases/tag/release%2F2026-12-20) |
