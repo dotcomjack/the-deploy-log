@@ -1,6 +1,6 @@
 # claude-mem in The Deploy Log
 
-53 rows in The Deploy Log are filed under claude-mem. Every one carries a publisher's date, from December 1, 2026 to December 29, 2026.
+55 rows in The Deploy Log are filed under claude-mem. Every one carries a publisher's date, from December 1, 2026 to December 29, 2026.
 
 The same rows are on [the claude-mem page of the record](https://deployedbyai.com/log/company/ea9b3a5b15df/claude-mem/?k=repo).
 
@@ -9,6 +9,8 @@ The same rows are on [the claude-mem page of the record](https://deployedbyai.co
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2026-12-29 | [claude-mem v18.1.0](https://deployedbyai.com/log/c72b37800271/claude-mem-v18-1-0/?k=repo) | claude-mem v18.1.0 adds automatic Layer 3 re-observation of missed memories, Top of Mind for Gemini and Codex, TeamBrain parity, and privacy guards. | [claude-mem, claude-mem v18.1.0](https://github.com/thedotmack/claude-mem/releases/tag/v18.1.0) |
+| 2026-12-29 | [claude-mem v18.1.1](https://deployedbyai.com/log/b000bb5c63ee/claude-mem-v18-1-1/?k=repo) | claude-mem v18.1.1 fixes the worker hanging while counting a large history, strips secrets from imported memories, and corrects search paging. | [claude-mem, claude-mem v18.1.1](https://github.com/thedotmack/claude-mem/releases/tag/v18.1.1) |
+| 2026-12-29 | [claude-mem v18.1.2](https://deployedbyai.com/log/b85793bb9917/claude-mem-v18-1-2/?k=repo) | claude-mem 18.1.2 stops the worker counting past turns on its own, so live capture keeps saving during large histories, and redacts more keys and tokens. | [claude-mem, claude-mem v18.1.2](https://github.com/thedotmack/claude-mem/releases/tag/v18.1.2) |
 | 2026-12-28 | [claude-mem v18.0.1](https://deployedbyai.com/log/544b99b1d196/claude-mem-v18-0-1/?k=repo) | claude-mem v18.0.1 replaces a macOS worker that lost its keychain connection so saving resumes, and corrects the restart instructions. | [claude-mem, claude-mem v18.0.1](https://github.com/thedotmack/claude-mem/releases/tag/v18.0.1) |
 | 2026-12-27 | [claude-mem Endless Mode](https://deployedbyai.com/log/633b9fe14377/claude-mem-endless-mode/?k=repo) | Endless Mode folds finished tool calls into one-line observations, off by default, and Wire Gateway connects agents without hooks; a saved benchmark cost <span>$</span>0.42 against <span>$</span>1.28 per session. | [claude-mem, claude-mem Endless Mode](https://github.com/thedotmack/claude-mem/releases/tag/v17.21.0) |
 | 2026-12-27 | [claude-mem v18.0.0 /me](https://deployedbyai.com/log/476c246d3eee/claude-mem-v18-0-0-me/?k=repo) | claude-mem v18.0.0 adds a personal AI profile opened with /me in Claude Code, $claude-mem:me in Codex, or npx claude-mem me, with 35 lockable parts. | [claude-mem, claude-mem v18.0.0 /me](https://github.com/thedotmack/claude-mem/releases/tag/v18.0.0) |

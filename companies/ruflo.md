@@ -1,6 +1,6 @@
 # Ruflo in The Deploy Log
 
-16 rows in The Deploy Log are filed under Ruflo. Every one carries a publisher's date, from December 1, 2026 to December 22, 2026.
+18 rows in The Deploy Log are filed under Ruflo. Every one carries a publisher's date, from December 1, 2026 to December 29, 2026.
 
 The same rows are on [the Ruflo page of the record](https://deployedbyai.com/log/company/38bd0c8b2841/ruflo/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Ruflo page of the record](https://deployedbyai.com/log
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-29 | [ruflo 3.88.3](https://deployedbyai.com/log/c6bed8e023ff/ruflo-3-88-3/?k=repo) | ruflo 3.88.3 reports the memory search backend used, fixes category filters and --upsert keys, counts all sessions in cost reports, and stops rewriting git-tracked .claude/helpers. | [Ruflo, ruflo 3.88.3](https://github.com/ruvnet/ruflo/releases/tag/v3.88.3) |
+| 2026-12-29 | [ruflo v3.88.2](https://deployedbyai.com/log/1c44c1a9aaec/ruflo-v3-88-2/?k=repo) | ruflo 3.88.2 restores doctor --json, confines init and upgrades to the project directory, and makes the MCP launcher run the published CLI. | [Ruflo, ruflo v3.88.2](https://github.com/ruvnet/ruflo/releases/tag/v3.88.2) |
 | 2026-12-22 | [Ruflo v3.88.1](https://deployedbyai.com/log/049ccf0f6a1d/ruflo-v3-88-1/?k=repo) | Ruflo 3.88.1 isolates eject, init, doctor and auto-install so an opened project cannot choose which code runs, and eject now writes files. | [Ruflo, Ruflo v3.88.1](https://github.com/ruvnet/ruflo/releases/tag/v3.88.1) |
 | 2026-12-13 | [Ruflo v3.88.0](https://deployedbyai.com/log/3a86e83680b0/ruflo-v3-88-0/?k=repo) | Ruflo 3.88.0 fixes Windows hooks under Volta, reports real provider token usage, and requires an explicit dimension for unknown embedding models. | [Ruflo, Ruflo v3.88.0](https://github.com/ruvnet/ruflo/releases/tag/v3.88.0) |
 | 2026-12-11 | [Ruflo v3.87.0](https://deployedbyai.com/log/6d68914721db/ruflo-v3-87-0/?k=repo) | Ruflo 3.87.0 lets memory use any embedding model with its dimension, resumes dropped model downloads with sha256 checks, and fixes the ruflo appliance commands. | [Ruflo, Ruflo v3.87.0](https://github.com/ruvnet/ruflo/releases/tag/v3.87.0) |

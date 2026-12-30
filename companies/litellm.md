@@ -1,6 +1,6 @@
 # LiteLLM in The Deploy Log
 
-90 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to December 24, 2026.
+92 rows in The Deploy Log are filed under LiteLLM. Every one carries a publisher's date, from September 22, 2026 to December 29, 2026.
 
 The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/log/company/e6e88af05f6d/litellm/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the LiteLLM page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-29 | [LiteLLM 1.108.36 LTS](https://deployedbyai.com/log/6e8a84e6d490/litellm-1-108-36-lts/?k=repo) | LiteLLM 1.108.36 LTS fixes 400s on /v1/responses tool calls with Claude Opus 5.6 and Sonnet 5.6, plus login and spend-log collector fixes. | [LiteLLM, LiteLLM 1.108.36 LTS](https://github.com/BerriAI/litellm/releases/tag/v1.108.36) |
+| 2026-12-29 | [LiteLLM v1.116.0](https://deployedbyai.com/log/6ddee3e66f75/litellm-v1-116-0/?k=repo) | LiteLLM v1.116.0 adds Terraform support for MCP servers, team router fallbacks and model cache token pricing, plus streaming and proxy fixes. | [LiteLLM, LiteLLM v1.116.0](https://github.com/BerriAI/litellm/releases/tag/v1.116.0) |
 | 2026-12-24 | [LiteLLM v1.114.3](https://deployedbyai.com/log/11344eab8b56/litellm-v1-114-3/?k=repo) | LiteLLM v1.114.3 backports fixes for thinking block replay, Bedrock Converse ordering, Anthropic JSON answers, plus silent model mirroring and managed Microsoft SSO secrets. | [LiteLLM, LiteLLM v1.114.3](https://github.com/BerriAI/litellm/releases/tag/v1.114.3) |
 | 2026-12-24 | [LiteLLM v1.115.1](https://deployedbyai.com/log/3e49025cd555/litellm-v1-115-1/?k=repo) | LiteLLM v1.115.1 fixes 400 invalid signature errors in thinking blocks for Anthropic, Bedrock and Responses API tool calls, and bundles PgBouncer 1.26.2. | [LiteLLM, LiteLLM v1.115.1](https://github.com/BerriAI/litellm/releases/tag/v1.115.1) |
 | 2026-12-23 | [LiteLLM v1.108.35](https://deployedbyai.com/log/408381af4070/litellm-v1-108-35/?k=repo) | LiteLLM v1.108.35 fixes spend log rows, guardrail scanning of Claude Code billing headers, shadow-eval file snapshots, and bumps PgBouncer to 1.26.2. | [LiteLLM, LiteLLM v1.108.35](https://github.com/BerriAI/litellm/releases/tag/v1.108.35) |

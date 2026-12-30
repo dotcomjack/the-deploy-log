@@ -1,6 +1,6 @@
 # Stably AI in The Deploy Log
 
-40 rows in The Deploy Log are filed under Stably AI. Every one carries a publisher's date, from December 1, 2026 to December 28, 2026.
+41 rows in The Deploy Log are filed under Stably AI. Every one carries a publisher's date, from December 1, 2026 to December 29, 2026.
 
 The same rows are on [the Stably AI page of the record](https://deployedbyai.com/log/company/bcb4dbd62573/stably-ai/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Stably AI page of the record](https://deployedbyai.com
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-29 | [Orca v1.4.327](https://deployedbyai.com/log/76908ee19f50/orca-v1-4-327/?k=repo) | Orca v1.4.327 adds a quick launch view to start chats with any bot or agent, Threads V2 with snooze and mark-as-done, and automatic Claude and Codex model updates. | [Stably AI, Orca v1.4.327](https://github.com/stablyai/orca/releases/tag/v1.4.327) |
 | 2026-12-28 | [Orca v1.4.325](https://deployedbyai.com/log/6fe8d07dfc3b/orca-v1-4-325/?k=repo) | Orca v1.4.325 adds a unified sidebar, per-bot delegation and task-tracking controls, native Muse Code and ZCode support, and dynamic Claude model discovery without an app update. | [Stably AI, Orca v1.4.325](https://github.com/stablyai/orca/releases/tag/v1.4.325) |
 | 2026-12-28 | [Orca v1.4.326](https://deployedbyai.com/log/dfadf1a6bfd9/orca-v1-4-326/?k=repo) | Orca v1.4.326 adds a unified sidebar, per-bot controls, native Muse Code and ZCode support, and dynamic Claude model discovery without a desktop update. | [Stably AI, Orca v1.4.326](https://github.com/stablyai/orca/releases/tag/v1.4.326) |
 | 2026-12-27 | [Orca v1.4.324](https://deployedbyai.com/log/583de1c7bedc/orca-v1-4-324/?k=repo) | Orca v1.4.324 adds sending GitHub issues and pull requests to bots, agent-driven browser tab indicators, and saving workspace videos to Android gallery. | [Stably AI, Orca v1.4.324](https://github.com/stablyai/orca/releases/tag/v1.4.324) |

@@ -1,6 +1,6 @@
 # Databricks in The Deploy Log
 
-148 rows in The Deploy Log are filed under Databricks. Every one carries a publisher's date, from September 22, 2026 to December 22, 2026.
+149 rows in The Deploy Log are filed under Databricks. Every one carries a publisher's date, from September 22, 2026 to December 29, 2026.
 
 The same rows are on [the Databricks page of the record](https://deployedbyai.com/log/company/9def70023d9f/databricks/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Databricks page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-29 | [Genie Migrate Assessment](https://deployedbyai.com/log/4486e895deb2/genie-migrate-assessment/?k=repo) | Genie Migrate assessment and planning is generally available for SQL Server, Azure Synapse, Teradata, Oracle, Snowflake, Redshift and BigQuery, generating dependency-ordered migration plans. | [Databricks, Genie Migrate Assessment](https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally) |
 | 2026-12-22 | [AI Functions Async API](https://deployedbyai.com/log/1c73d477f139/ai-functions-async-api/?k=repo) | The AI Functions Asynchronous API is generally available and supports ai\_decide for running batch workloads from external applications and orchestrators. | [Databricks, AI Functions Async API](https://docs.databricks.com/aws/en/release-notes/product/2026/december#ai-functions-asynchronous-api-is-now-generally-available) |
 | 2026-12-21 | [Claude Opus 5.6 on Unity Gateway](https://deployedbyai.com/log/f5322c56ceda/claude-opus-5-6-on-unity-gateway/?k=repo) | Anthropic Claude Opus 5.6 is available on Unity Gateway, accessible through Foundation Model APIs. | [Databricks, Claude Opus 5.6 on Unity Gateway](https://docs.databricks.com/aws/en/release-notes/product/2026/december#anthropic-claude-opus-56-is-now-available-on-unity-gateway) |
 | 2026-12-21 | [Claude Sonnet 5.6 on Unity Gateway](https://deployedbyai.com/log/6cb0d0a0c5d8/claude-sonnet-5-6-on-unity-gateway/?k=repo) | Anthropic Claude Sonnet 5.6 is available on Unity Gateway, accessible through Foundation Model APIs. | [Databricks, Claude Sonnet 5.6 on Unity Gateway](https://docs.databricks.com/aws/en/release-notes/product/2026/december#anthropic-claude-sonnet-56-is-now-available-on-unity-gateway) |
