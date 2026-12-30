@@ -1,6 +1,6 @@
 # Kimi K3
 
-3 rows in The Deploy Log from 3 companies name Kimi K3. Every one carries a publisher's date, from July 16, 2026 to September 18, 2026.
+4 rows in The Deploy Log from 4 companies name Kimi K3. Every one carries a publisher's date, from July 16, 2026 to December 1, 2026.
 
 The same rows are on [the Kimi K3 page of the record](https://deployedbyai.com/log/model/aabd1a8a869c/kimi-k3/?k=repo).
 
@@ -13,6 +13,13 @@ A company is listed when one of its rows names the model, and each row says what
 | [Vercel](../companies/vercel.md) | 2026-07-16 | 1 |
 | [RunPod](../companies/runpod.md) | 2026-08-27 | 1 |
 | [Amazon Web Services](../companies/amazon-web-services.md) | 2026-09-18 | 1 |
+| [Fireworks AI](../companies/fireworks-ai.md) | 2026-12-01 | 1 |
+
+## December 2026
+
+| Date | Company | Row | What shipped | Source |
+|---|---|---|---|---|
+| 2026-12-01 | [Fireworks AI](../companies/fireworks-ai.md) | [Fireworks Spot on Kimi K3, DeepSeek V4.1](https://deployedbyai.com/log/3b1a347e86de/fireworks-spot-on-kimi-k3-deepseek-v4-1/?k=repo) | Spot is now available on Kimi K3, DeepSeek V4.1 Flash, and DeepSeek V4.1 Flash 1017 at 50% of the Standard price. | [Fireworks AI, Fireworks Spot on Kimi K3, DeepSeek V4.1](https://docs.fireworks.ai/updates/changelog#2026-12-01) |
 
 ## September 2026
 

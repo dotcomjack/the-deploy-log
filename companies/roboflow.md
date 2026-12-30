@@ -1,6 +1,6 @@
 # Roboflow in The Deploy Log
 
-31 rows in The Deploy Log are filed under Roboflow. Every one carries a publisher's date, from October 2, 2026 to December 26, 2026.
+32 rows in The Deploy Log are filed under Roboflow. Every one carries a publisher's date, from October 2, 2026 to December 30, 2026.
 
 The same rows are on [the Roboflow page of the record](https://deployedbyai.com/log/company/80d681b2d1d5/roboflow/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Roboflow page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-30 | [Roboflow Inference v1.12.1](https://deployedbyai.com/log/38ce6a4c11a5/roboflow-inference-v1-12-1/?k=repo) | Inference v1.12.1 adds Mistral 5 Nano and Flash to the Workflow VLM block, opt-in WebRTC worker sessions, and fixes for oriented boxes, grayscale video and Jetson CPU cores. | [Roboflow, Roboflow Inference v1.12.1](https://github.com/roboflow/inference/releases/tag/v1.12.1) |
 | 2026-12-26 | [supervision 0.34.3](https://deployedbyai.com/log/9e56773551de/supervision-0-34-3/?k=repo) | Patch release 0.34.3 of supervision fixes JSONSink date serialization, alpha preservation in plots, masked-array merge behavior and overflow-safe geometry. | [Roboflow, supervision 0.34.3](https://github.com/roboflow/supervision/releases/tag/0.34.3) |
 | 2026-12-23 | [Roboflow Inference v1.12.0](https://deployedbyai.com/log/d79dd23d46c7/roboflow-inference-v1-12-0/?k=repo) | Inference v1.12.0 adds a decision\_model block, Claude Opus 5.6 and Sonnet 5.6 instance segmentation, and native oriented bounding box inference via POST /infer/oriented\_object\_detection. | [Roboflow, Roboflow Inference v1.12.0](https://github.com/roboflow/inference/releases/tag/v1.12.0) |
 | 2026-12-22 | [supervision 0.34.2](https://deployedbyai.com/log/dbf0fd394182/supervision-0-34-2/?k=repo) | supervision 0.34.2 fixes LineZone crossing counts, ConfusionMatrix IoU matching, YOLO prediction loading and VLM box parsing, and adds input validation. | [Roboflow, supervision 0.34.2](https://github.com/roboflow/supervision/releases/tag/0.34.2) |

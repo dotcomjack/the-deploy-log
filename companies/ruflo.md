@@ -1,6 +1,6 @@
 # Ruflo in The Deploy Log
 
-18 rows in The Deploy Log are filed under Ruflo. Every one carries a publisher's date, from December 1, 2026 to December 29, 2026.
+20 rows in The Deploy Log are filed under Ruflo. Every one carries a publisher's date, from December 1, 2026 to December 30, 2026.
 
 The same rows are on [the Ruflo page of the record](https://deployedbyai.com/log/company/38bd0c8b2841/ruflo/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the Ruflo page of the record](https://deployedbyai.com/log
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-30 | [Ruflo v3.88.5](https://deployedbyai.com/log/e2ad155b28f5/ruflo-v3-88-5/?k=repo) | Ruflo 3.88.5 fixes AutoMemory under global installs, aligns memory distill DB paths, and stops stdio MCP replies to notifications. | [Ruflo, Ruflo v3.88.5](https://github.com/ruvnet/ruflo/releases/tag/v3.88.5) |
+| 2026-12-29 | [Ruflo v3.88.4](https://deployedbyai.com/log/bc4f6a47bc6a/ruflo-v3-88-4/?k=repo) | Ruflo 3.88.4 fixes hook event drops, gateway handshake slot leaks, Windows git resolution, JSON output, and makes cost reports about 30x faster. | [Ruflo, Ruflo v3.88.4](https://github.com/ruvnet/ruflo/releases/tag/v3.88.4) |
 | 2026-12-29 | [ruflo 3.88.3](https://deployedbyai.com/log/c6bed8e023ff/ruflo-3-88-3/?k=repo) | ruflo 3.88.3 reports the memory search backend used, fixes category filters and --upsert keys, counts all sessions in cost reports, and stops rewriting git-tracked .claude/helpers. | [Ruflo, ruflo 3.88.3](https://github.com/ruvnet/ruflo/releases/tag/v3.88.3) |
 | 2026-12-29 | [ruflo v3.88.2](https://deployedbyai.com/log/1c44c1a9aaec/ruflo-v3-88-2/?k=repo) | ruflo 3.88.2 restores doctor --json, confines init and upgrades to the project directory, and makes the MCP launcher run the published CLI. | [Ruflo, ruflo v3.88.2](https://github.com/ruvnet/ruflo/releases/tag/v3.88.2) |
 | 2026-12-22 | [Ruflo v3.88.1](https://deployedbyai.com/log/049ccf0f6a1d/ruflo-v3-88-1/?k=repo) | Ruflo 3.88.1 isolates eject, init, doctor and auto-install so an opened project cannot choose which code runs, and eject now writes files. | [Ruflo, Ruflo v3.88.1](https://github.com/ruvnet/ruflo/releases/tag/v3.88.1) |

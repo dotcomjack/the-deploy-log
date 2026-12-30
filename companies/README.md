@@ -1,11 +1,11 @@
 # The Deploy Log, company by company
 
-Of the 211 companies the record files a row under, 146 have a page there, and each is listed here, by rows, then by name. The rows of the others are in `data.csv`.
+Of the 218 companies the record files a row under, 149 have a page there, and each is listed here, by rows, then by name. The rows of the others are in `data.csv`.
 
 | Company | Rows | With a publisher's date | First | Latest | In the record |
 |---|---:|---:|---|---|---|
 | [OpenAI](openai.md) | 539 | 539 | 2025-09-15 | 2026-12-28 | [page](https://deployedbyai.com/log/company/8e31fcb84155/openai/?k=repo) |
-| [Anthropic](anthropic.md) | 475 | 474 | 2025-09-15 | 2026-12-23 | [page](https://deployedbyai.com/log/company/38efbad8cd2a/anthropic/?k=repo) |
+| [Anthropic](anthropic.md) | 479 | 478 | 2025-09-15 | 2026-12-23 | [page](https://deployedbyai.com/log/company/38efbad8cd2a/anthropic/?k=repo) |
 | [Amazon Web Services](amazon-web-services.md) | 442 | 442 | 2026-09-16 | 2026-12-28 | [page](https://deployedbyai.com/log/company/7bfc964582ce/amazon-web-services/?k=repo) |
 | [Vercel](vercel.md) | 407 | 407 | 2025-09-15 | 2026-12-26 | [page](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/?k=repo) |
 | [LangChain](langchain.md) | 236 | 236 | 2025-04-22 | 2026-12-29 | [page](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo) |
@@ -15,19 +15,19 @@ Of the 211 companies the record files a row under, 146 have a page there, and ea
 | [Cloudflare](cloudflare.md) | 137 | 137 | 2026-08-13 | 2026-12-22 | [page](https://deployedbyai.com/log/company/a248aed96312/cloudflare/?k=repo) |
 | [Hugging Face](hugging-face.md) | 132 | 132 | 2025-09-16 | 2026-12-29 | [page](https://deployedbyai.com/log/company/45f89a539985/hugging-face/?k=repo) |
 | [Google Cloud](google-cloud.md) | 129 | 129 | 2026-09-17 | 2026-12-26 | [page](https://deployedbyai.com/log/company/0cea73712411/google-cloud/?k=repo) |
-| [Qwen](qwen.md) | 111 | 111 | 2026-09-29 | 2026-12-28 | [page](https://deployedbyai.com/log/company/abb905e81511/qwen/?k=repo) |
+| [Qwen](qwen.md) | 114 | 114 | 2026-09-29 | 2026-12-30 | [page](https://deployedbyai.com/log/company/abb905e81511/qwen/?k=repo) |
 | [LiteLLM](litellm.md) | 92 | 92 | 2026-09-22 | 2026-12-29 | [page](https://deployedbyai.com/log/company/e6e88af05f6d/litellm/?k=repo) |
 | [NVIDIA](nvidia.md) | 78 | 78 | 2026-08-20 | 2026-12-19 | [page](https://deployedbyai.com/log/company/c0c1c2efa10a/nvidia/?k=repo) |
 | [Ultralytics](ultralytics.md) | 77 | 77 | 2026-10-01 | 2026-12-29 | [page](https://deployedbyai.com/log/company/cc7ab7c8cefb/ultralytics/?k=repo) |
 | [OpenRouter](openrouter.md) | 76 | 76 | 2026-08-06 | 2026-12-24 | [page](https://deployedbyai.com/log/company/2cc19bb941af/openrouter/?k=repo) |
+| [Microsoft](microsoft.md) | 73 | 73 | 2026-09-28 | 2026-12-22 | [page](https://deployedbyai.com/log/company/28257922d62c/microsoft/?k=repo) |
 | [HeyGen](heygen.md) | 72 | 72 | 2026-12-01 | 2026-12-29 | [page](https://deployedbyai.com/log/company/a6c983111408/heygen/?k=repo) |
 | [Google Workspace](google-workspace.md) | 71 | 71 | 2026-08-28 | 2026-12-18 | [page](https://deployedbyai.com/log/company/d690a81815c8/google-workspace/?k=repo) |
-| [Microsoft](microsoft.md) | 70 | 70 | 2026-09-28 | 2026-12-22 | [page](https://deployedbyai.com/log/company/28257922d62c/microsoft/?k=repo) |
 | [Langfuse](langfuse.md) | 60 | 60 | 2026-09-25 | 2026-12-29 | [page](https://deployedbyai.com/log/company/52628f607201/langfuse/?k=repo) |
 | [Microsoft Azure](microsoft-azure.md) | 59 | 59 | 2026-09-21 | 2026-12-17 | [page](https://deployedbyai.com/log/company/1d25b33b529f/microsoft-azure/?k=repo) |
 | [Mistral](mistral.md) | 58 | 58 | 2025-10-24 | 2026-12-23 | [page](https://deployedbyai.com/log/company/72d07fed89b4/mistral/?k=repo) |
+| [claude-mem](claude-mem.md) | 56 | 56 | 2026-12-01 | 2026-12-29 | [page](https://deployedbyai.com/log/company/ea9b3a5b15df/claude-mem/?k=repo) |
 | [Model Context Protocol](model-context-protocol.md) | 56 | 56 | 2026-08-12 | 2026-12-26 | [page](https://deployedbyai.com/log/company/088b60189c15/model-context-protocol/?k=repo) |
-| [claude-mem](claude-mem.md) | 55 | 55 | 2026-12-01 | 2026-12-29 | [page](https://deployedbyai.com/log/company/ea9b3a5b15df/claude-mem/?k=repo) |
 | [Google DeepMind](google-deepmind.md) | 41 | 39 | 2025-07-09 | 2026-12-16 | [page](https://deployedbyai.com/log/company/c98c3052b742/google-deepmind/?k=repo) |
 | [Lovable](lovable.md) | 41 | 41 | 2026-09-25 | 2026-12-23 | [page](https://deployedbyai.com/log/company/00260c69b4d7/lovable/?k=repo) |
 | [Stably AI](stably-ai.md) | 41 | 41 | 2026-12-01 | 2026-12-29 | [page](https://deployedbyai.com/log/company/bcb4dbd62573/stably-ai/?k=repo) |
@@ -40,7 +40,7 @@ Of the 211 companies the record files a row under, 146 have a page there, and ea
 | [Notion](notion.md) | 34 | 34 | 2025-09-18 | 2026-12-01 | [page](https://deployedbyai.com/log/company/4751f64514b9/notion/?k=repo) |
 | [OpenHands](openhands.md) | 33 | 33 | 2026-09-25 | 2026-12-24 | [page](https://deployedbyai.com/log/company/3073c3e8ba0d/openhands/?k=repo) |
 | [Oracle](oracle.md) | 33 | 33 | 2026-09-25 | 2026-12-14 | [page](https://deployedbyai.com/log/company/20d0d42a1ab9/oracle/?k=repo) |
-| [Roboflow](roboflow.md) | 31 | 31 | 2026-10-02 | 2026-12-26 | [page](https://deployedbyai.com/log/company/80d681b2d1d5/roboflow/?k=repo) |
+| [Roboflow](roboflow.md) | 32 | 32 | 2026-10-02 | 2026-12-30 | [page](https://deployedbyai.com/log/company/80d681b2d1d5/roboflow/?k=repo) |
 | [Together AI](together-ai.md) | 29 | 29 | 2026-09-24 | 2026-12-22 | [page](https://deployedbyai.com/log/company/e4dcca255aac/together-ai/?k=repo) |
 | [inclusionAI](inclusionai.md) | 28 | 28 | 2026-10-13 | 2026-12-28 | [page](https://deployedbyai.com/log/company/0bf2ab34cf07/inclusionai/?k=repo) |
 | [OpenClaw](openclaw.md) | 26 | 26 | 2026-11-30 | 2026-12-29 | [page](https://deployedbyai.com/log/company/ddf26f42fed7/openclaw/?k=repo) |
@@ -48,18 +48,19 @@ Of the 211 companies the record files a row under, 146 have a page there, and ea
 | [DigitalOcean](digitalocean.md) | 24 | 24 | 2026-09-25 | 2026-12-21 | [page](https://deployedbyai.com/log/company/b6b9ec924bad/digitalocean/?k=repo) |
 | [Deepgram](deepgram.md) | 23 | 23 | 2026-09-30 | 2026-12-25 | [page](https://deployedbyai.com/log/company/d875bddf276c/deepgram/?k=repo) |
 | [Docker](docker.md) | 23 | 23 | 2026-10-05 | 2026-12-23 | [page](https://deployedbyai.com/log/company/33dab0a853cb/docker/?k=repo) |
+| [Factory](factory.md) | 23 | 23 | 2026-12-01 | 2026-12-25 | [page](https://deployedbyai.com/log/company/b266d424f108/factory/?k=repo) |
 | [Ollama](ollama.md) | 23 | 23 | 2026-09-01 | 2026-12-23 | [page](https://deployedbyai.com/log/company/f5b7c084312d/ollama/?k=repo) |
+| [ElevenLabs](elevenlabs.md) | 21 | 21 | 2026-09-28 | 2026-12-22 | [page](https://deployedbyai.com/log/company/e208273cd56a/elevenlabs/?k=repo) |
 | [Gradio](gradio.md) | 21 | 21 | 2026-10-08 | 2026-12-17 | [page](https://deployedbyai.com/log/company/263d01028438/gradio/?k=repo) |
 | [PostHog](posthog.md) | 21 | 21 | 2026-09-25 | 2026-12-18 | [page](https://deployedbyai.com/log/company/97fc8c3bb9de/posthog/?k=repo) |
 | [Cognition](cognition.md) | 20 | 20 | 2026-09-28 | 2026-12-21 | [page](https://deployedbyai.com/log/company/a3079d818e00/cognition/?k=repo) |
 | [Retool](retool.md) | 20 | 20 | 2026-09-30 | 2026-12-23 | [page](https://deployedbyai.com/log/company/07a5ddfe307f/retool/?k=repo) |
+| [Ruflo](ruflo.md) | 20 | 20 | 2026-12-01 | 2026-12-30 | [page](https://deployedbyai.com/log/company/38bd0c8b2841/ruflo/?k=repo) |
 | [Agno](agno.md) | 19 | 19 | 2026-10-01 | 2026-12-23 | [page](https://deployedbyai.com/log/company/18c156da0579/agno/?k=repo) |
 | [Shopify](shopify.md) | 19 | 19 | 2026-09-29 | 2026-12-04 | [page](https://deployedbyai.com/log/company/24b3b60d3d0e/shopify/?k=repo) |
-| [ElevenLabs](elevenlabs.md) | 18 | 18 | 2026-09-28 | 2026-12-22 | [page](https://deployedbyai.com/log/company/e208273cd56a/elevenlabs/?k=repo) |
 | [llama.cpp](llama-cpp.md) | 18 | 18 | 2026-09-23 | 2026-12-16 | [page](https://deployedbyai.com/log/company/5b11e1c65bdb/llama-cpp/?k=repo) |
 | [Meta](meta.md) | 18 | 17 | 2026-10-08 | 2026-12-22 | [page](https://deployedbyai.com/log/company/50c5556ca53b/meta/?k=repo) |
 | [OpenCode](opencode.md) | 18 | 18 | 2026-11-17 | 2026-12-29 | [page](https://deployedbyai.com/log/company/61be19f0a9f0/opencode/?k=repo) |
-| [Ruflo](ruflo.md) | 18 | 18 | 2026-12-01 | 2026-12-29 | [page](https://deployedbyai.com/log/company/38bd0c8b2841/ruflo/?k=repo) |
 | [Waymo](waymo.md) | 18 | 18 | 2025-09-24 | 2026-12-10 | [page](https://deployedbyai.com/log/company/70caf3ad4265/waymo/?k=repo) |
 | [Agenta](agenta.md) | 17 | 17 | 2026-11-18 | 2026-12-29 | [page](https://deployedbyai.com/log/company/98739d9246ae/agenta/?k=repo) |
 | [Open WebUI](open-webui.md) | 17 | 17 | 2026-09-21 | 2026-12-18 | [page](https://deployedbyai.com/log/company/d493030271cb/open-webui/?k=repo) |
@@ -122,6 +123,7 @@ Of the 211 companies the record files a row under, 146 have a page there, and ea
 | [Baseten](baseten.md) | 4 | 4 | 2026-10-02 | 2026-10-16 | [page](https://deployedbyai.com/log/company/7b20ec93ec55/baseten/?k=repo) |
 | [DeepTutor](deeptutor.md) | 4 | 4 | 2026-12-03 | 2026-12-29 | [page](https://deployedbyai.com/log/company/1c9435fced4b/deeptutor/?k=repo) |
 | [Dify](dify.md) | 4 | 4 | 2026-11-04 | 2026-12-24 | [page](https://deployedbyai.com/log/company/771cc95f16ff/dify/?k=repo) |
+| [Fireworks AI](fireworks-ai.md) | 4 | 4 | 2026-12-01 | 2026-12-28 | [page](https://deployedbyai.com/log/company/02f8e2ec3249/fireworks-ai/?k=repo) |
 | [IBM](ibm.md) | 4 | 4 | 2026-10-06 | 2026-11-04 | [page](https://deployedbyai.com/log/company/6551f113f1d3/ibm/?k=repo) |
 | [OpenBMB](openbmb.md) | 4 | 4 | 2026-10-12 | 2026-12-29 | [page](https://deployedbyai.com/log/company/03ddcd0bd0aa/openbmb/?k=repo) |
 | [Pinecone](pinecone.md) | 4 | 4 | 2026-10-15 | 2026-12-15 | [page](https://deployedbyai.com/log/company/7b80213d1622/pinecone/?k=repo) |
@@ -139,6 +141,7 @@ Of the 211 companies the record files a row under, 146 have a page there, and ea
 | [ByteDance Seed](bytedance-seed.md) | 3 | 3 | 2026-11-05 | 2026-11-06 | [page](https://deployedbyai.com/log/company/3452c4b2a6e3/bytedance-seed/?k=repo) |
 | [Diffusers](diffusers.md) | 3 | 3 | 2026-10-06 | 2026-11-12 | [page](https://deployedbyai.com/log/company/be06e6d88d80/diffusers/?k=repo) |
 | [DSPy](dspy.md) | 3 | 3 | 2026-09-25 | 2026-12-18 | [page](https://deployedbyai.com/log/company/31233dfb78ab/dspy/?k=repo) |
+| [Exa](exa.md) | 3 | 3 | 2026-12-16 | 2026-12-22 | [page](https://deployedbyai.com/log/company/4331b03d10a9/exa/?k=repo) |
 | [InvokeAI](invokeai.md) | 3 | 3 | 2026-09-27 | 2026-12-18 | [page](https://deployedbyai.com/log/company/248a38fdb6a8/invokeai/?k=repo) |
 | [Langflow](langflow.md) | 3 | 3 | 2026-12-01 | 2026-12-15 | [page](https://deployedbyai.com/log/company/64f80dd5a363/langflow/?k=repo) |
 | [LocalAI](localai.md) | 3 | 3 | 2026-12-05 | 2026-12-23 | [page](https://deployedbyai.com/log/company/ecd1e76a5e7a/localai/?k=repo) |
