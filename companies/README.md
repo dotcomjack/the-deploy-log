@@ -46,8 +46,8 @@ Of the 218 companies the record files a row under, 149 have a page there, and ea
 | [OpenClaw](openclaw.md) | 26 | 26 | 2026-11-30 | 2026-12-29 | [page](https://deployedbyai.com/log/company/ddf26f42fed7/openclaw/?k=repo) |
 | [CrewAI](crewai.md) | 25 | 25 | 2026-09-28 | 2026-12-27 | [page](https://deployedbyai.com/log/company/ba61ca23a00b/crewai/?k=repo) |
 | [DigitalOcean](digitalocean.md) | 24 | 24 | 2026-09-25 | 2026-12-21 | [page](https://deployedbyai.com/log/company/b6b9ec924bad/digitalocean/?k=repo) |
+| [Docker](docker.md) | 24 | 24 | 2026-10-05 | 2026-12-30 | [page](https://deployedbyai.com/log/company/33dab0a853cb/docker/?k=repo) |
 | [Deepgram](deepgram.md) | 23 | 23 | 2026-09-30 | 2026-12-25 | [page](https://deployedbyai.com/log/company/d875bddf276c/deepgram/?k=repo) |
-| [Docker](docker.md) | 23 | 23 | 2026-10-05 | 2026-12-23 | [page](https://deployedbyai.com/log/company/33dab0a853cb/docker/?k=repo) |
 | [Factory](factory.md) | 23 | 23 | 2026-12-01 | 2026-12-25 | [page](https://deployedbyai.com/log/company/b266d424f108/factory/?k=repo) |
 | [Ollama](ollama.md) | 23 | 23 | 2026-09-01 | 2026-12-23 | [page](https://deployedbyai.com/log/company/f5b7c084312d/ollama/?k=repo) |
 | [ElevenLabs](elevenlabs.md) | 21 | 21 | 2026-09-28 | 2026-12-22 | [page](https://deployedbyai.com/log/company/e208273cd56a/elevenlabs/?k=repo) |
