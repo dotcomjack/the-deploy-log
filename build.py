@@ -84,6 +84,7 @@ NAMING = "Companies with rows naming it"
 # The record pages a month only when it holds this many rows or more (dcj-newsletter log.ts); below it, a month page
 # here links no page of the record, and at or above it, only when the live sitemap lists that page too.
 MONTH_BAR = 10
+NEWEST = 12  # the README's opening list prints this many of its week's rows at most
 # The clients whose add step the README prints, and how each step is read (add_steps). The server's page also gives a
 # curl for a reader with no client, under the same heading; the README has its own, so that one is not a step here.
 ADD_HEAD = "Add it to your agent"
@@ -193,10 +194,12 @@ def ahead(r, today):
 
 def check_ahead(text, rows, today, name):
     """Stops the build when the README prints, as a row's date, a publisher's date that has not come in New York:
-    in the data's own words, alone in a table's cell, or as the end of the range the record is listed over. The
-    open week's own sentence may name such a day (it runs to its Sunday), and so may a UTC stamp that opens with it."""
+    in the data's own words, alone in a table's cell, as a line of the opening list dates its row, or as the end of the
+    range the record is listed over. The open week's own sentence may name such a day (it runs to its Sunday), and so
+    may a UTC stamp that opens with it."""
     for day in sorted({r["published_date"] for r in rows if ahead(r, today)}):
         if (f'"published_date": "{day}"' in text or f"| {day} |" in text
+                or f" Published {long_date(day)}. Source: [" in text
                 or re.search(r"Rows are listed from [^.]*? to " + re.escape(long_date(day)) + ", each", text)):
             sys.exit(f"{name} prints {day}, a publisher's date that has not yet come in New York")
 
@@ -883,10 +886,10 @@ def ahead_line(n, page=False):
     return f"{lead}, and {'is' if n == 1 else 'are'} listed from that day."
 
 
-def left_line(keys, more=False):
+def left_line(keys, more=False, where="page"):
     """A page that prints fewer rows than its opening counts says which, so a reader can make the two numbers meet.
     more is for a week's rows under a company name that carries a dash: its opening can neither name nor rank that
-    company, so it counts them here instead, and the week's rows still sum."""
+    company, so it counts them here instead, and the week's rows still sum. where is what left them out."""
     named = and_list([f"`{k}`" for k in keys])
     if more:
         # One clause for where the row counts and one for where it is not, so the sentence does not say both at once
@@ -896,8 +899,8 @@ def left_line(keys, more=False):
                 f"{'its' if len(keys) == 1 else 'their'} company's name, and {'is' if len(keys) == 1 else 'are'} in "
                 f"`data.csv` as {named}.")
     if len(keys) == 1:
-        return f"1 of these rows is left out of this page for a dash in its text, and is in `data.csv` as {named}."
-    return (f"{num(len(keys))} of these rows are left out of this page for a dash in their text, and are in "
+        return f"1 of these rows is left out of this {where} for a dash in its text, and is in `data.csv` as {named}."
+    return (f"{num(len(keys))} of these rows are left out of this {where} for a dash in their text, and are in "
             f"`data.csv` as {named}.")
 
 
@@ -923,6 +926,47 @@ def pages_line(wk, paged):
     this = f"weeks/{wk}.md"
     return ((f"Every row of this week, with its source: [{this}]({this}). " if this in paged else "")
             + f"The record {and_list(here)}.")
+
+
+def github_release(r):
+    """True for a row whose source is a release page on github.com, told by the address's host and path."""
+    return re.match(r"https?://github\.com/(?:[^?#]*/)?releases/", r["source_url"], flags=re.I) is not None
+
+
+def opening_list(week_rows, today):
+    """The README's list of what its week shipped: the rows whose source is not a GitHub release, the newest into the
+    record first, NEWEST at most, and [] when the week has none. Its lead counts what it prints and what that is cut
+    from. A row is dated as the week's own page files it: by its publisher's date once that has come in New York, else
+    by the edition that carried it, else by no day. One that carries a dash is counted and named, not printed (dashed)."""
+    pool = sorted((r for r in week_rows if not github_release(r)), key=lambda r: (added_et(r), r["row_key"]),
+                  reverse=True)
+    pick = pool[:NEWEST]
+    lines = []
+    for r in pick:
+        if dashed(r):
+            continue
+        when = (f"Published {long_date(r['published_date'])}" if r.get("published_date") and not ahead(r, today)
+                else f"Edition {r['edition_n']}, {long_date(r['edition_date'])}" if r.get("edition_n")
+                else "Undated until its day")
+        site = re.match(r"https?://(?:www\.)?([^/?#]+)", r["source_url"], flags=re.I)
+        text = [r["company"], r["subject"], r.get("what_shipped") or r["subject"],
+                site.group(1) if site else "its page"]
+        company, subject, shipped, source = map(prose, text)
+        if "".join(text).count("$") > 1:
+            # A line here is one run of text, not a table's cells, so two signs in two fields would pair as math too.
+            company, subject, shipped = (re.sub(r"(?<!<span>)\$", "<span>$</span>", s)
+                                         for s in (company, subject, shipped))
+        lines.append(f"- {company}: [{subject}]({dest(keyed(r['record_url']))}). {shipped} {when}. "
+                     f"Source: [{source}]({dest(r['source_url'])})")
+    if not lines:
+        return []
+    order = "by the time each entered the record"
+    lead = ("The week's 1 row that is not a GitHub release:" if len(pool) == 1 else
+            f"The week's {num(len(pool))} rows that are not GitHub releases, newest first {order}:"
+            if len(pick) == len(pool) else
+            f"The {num(len(pick))} newest of the week's {num(len(pool))} rows that are not GitHub releases, {order}:")
+    left = [r["row_key"] for r in pick if dashed(r)]
+    return [lead, "", *lines, ""] + ([left_line(left, where="list"), ""] if left else [])
 
 
 def files_lines(paged):
@@ -2424,6 +2468,121 @@ def selftest_steps():
     ]
 
 
+def selftest_opening():
+    """The README's opening list, from rows made here, no network: what it calls itself, how it dates a row, and what it
+    prints when there is nothing to print."""
+    def row(n, company="Acme", url=None, pub="2026-11-04", ed=None, **more):
+        key = f"{n:012x}"
+        day = datetime.date.fromisoformat(pub or ed[1])
+        return {"row_key": key, "kind": "edition_row" if ed else "backfill", "company": company, "subject": f"Thing {n}",
+                "what_shipped": f"Thing {n} is out.", "lane": "tools", "edition_n": ed and ed[0],
+                "edition_date": ed and ed[1], "published_date": pub, "date_label":
+                f"Edition {ed[0]}, x" if ed else "Undated until its day" if pub > "2026-11-04" else f"Published {day}",
+                "source": f"{company}, Thing {n}", "source_url": url or f"https://www.example.com/{n}",
+                "record_url": f"{BASE}{key}/thing/?k=data", "added_at": f"2026-11-04T{n:02d}:00:00.000Z", **more}
+
+    today = datetime.date(2026, 11, 4)
+    release = lambda n, **more: row(n, url=f"https://github.com/acme/thing/releases/tag/v{n}", **more)
+    printed = lambda out: [s for s in out if s.startswith("- ")]
+    subjects = lambda out: [re.search(r"\[Thing (\d+)\]", s).group(1) for s in printed(out)]
+    line = lambda n, when="Published November 4, 2026": (
+        f"- Acme: [Thing {n}]({BASE}{n:012x}/thing/?k=repo). Thing {n} is out. {when}. "
+        f"Source: [example.com](https://www.example.com/{n})")
+    mixed = opening_list([row(3), release(9), row(5), release(1), row(4)], today)
+    many = opening_list([release(20)] + [row(n) for n in range(1, 15)], today)
+    single = opening_list([release(2), row(1)], today)
+    full = opening_list([row(n) for n in range(1, 13)], today)
+    none = [opening_list([release(1), release(2)], today), opening_list([], today)]
+    near = opening_list([row(1, url="https://github.com.example.com/a/b/releases/tag/v1"),
+                         row(2, url="https://example.com/?u=https://github.com/a/b/releases/tag/v2"),
+                         row(3, url="https://github.com/a/releases"),
+                         row(4, url="https://github.com/a/b/releases/tag/v4")], today)
+    late_rows = [row(1), row(2, pub="2026-11-05")]
+    late = opening_list(late_rows, today)
+    placed = opening_list([row(1, pub=None, ed=(59, "2026-11-07")), row(2, pub="2026-10-28", ed=(59, "2026-11-07"))],
+                          today)
+    money = printed(opening_list([row(1, subject="A $5 plan", what_shipped="Costs $6."),
+                                  row(2, subject="A plan", what_shipped="Costs $6."),
+                                  row(3, subject="A plan", what_shipped="Costs $5/$6.")], today))
+    marks = printed(opening_list([row(1, company="A_B*", subject="x|y [z]", what_shipped="Uses `a` <b>.",
+                                      url="https://example.com/a(b)")], today))
+    en = opening_list([row(1), row(2, what_shipped=f"Out {DASHES[1]} now."), row(3)], today)
+    all_en = opening_list([row(2, what_shipped=f"Out {DASHES[1]} now.")], today)
+
+    def stops(fn):
+        try:
+            return fn()
+        except SystemExit as e:
+            return f"stopped: {e.code}"
+
+    # The whole README, with the one part of it that asks the live server stood in for.
+    tools = [{"name": n, "description": "x", "annotations": {"readOnlyHint": True}}
+             for n in ("search_deployments", "b", "c")]
+    served = {n: ({"Content-Type": m, "Access-Control-Allow-Origin": CORS}, f"https://example.com/{n}")
+              for n, m in MEDIA.items()}
+
+    def whole(rows):
+        d = {"name": "The Deploy Log", "description": "Every row.", "url": BASE, "count": len(rows), "rows": rows,
+             "fields": list(rows[0]), "license": {"name": "CC BY 4.0", "url": "https://example.com/", "attribution": "x"},
+             "dictionary": [{"name": k, "description": "tools" if k == "lane" else "x"} for k in rows[0]]}
+        kept = globals()["example_answer"]
+        globals()["example_answer"] = lambda *a: ({}, 0, 0)
+        try:
+            return stops(lambda: readme(d, served, today, {"weeks/README.md": "", "weeks/2026-W45.md": ""}, {BASE}, {},
+                                        {}, {}, tools, None, False, [], []))
+        finally:
+            globals()["example_answer"] = kept
+    w_all, w_releases, w_late = (whole(rs) for rs in ([row(1), release(2)], [release(1), release(2)], late_rows))
+    w_weeks = whole([row(1, pub="2026-10-28"), row(2)]).split("\n## ")[1]
+    return [
+        ("the opening list prints each row that is not a GitHub release, newest into the record first, and never a "
+         "release", mixed == ["The week's 3 rows that are not GitHub releases, newest first by the time each entered "
+                              "the record:", "", line(5), line(4), line(3), ""], mixed),
+        ("the list stops at its cap, and its lead's two counts are the lines printed and the rows they are cut from",
+         many[:1] == [f"The {NEWEST} newest of the week's 14 rows that are not GitHub releases, by the time each "
+                      f"entered the record:"] and subjects(many) == [str(n) for n in range(14, 2, -1)]
+         and len(printed(many)) == NEWEST == 12, many),
+        ("a week with exactly the cap prints them all and says so",
+         full[:1] == ["The week's 12 rows that are not GitHub releases, newest first by the time each entered the "
+                      "record:"] and len(printed(full)) == 12, full[:1]),
+        ("a list of one reads as one", single == ["The week's 1 row that is not a GitHub release:", "", line(1), ""],
+         single),
+        ("a week of only releases, or of no row, prints no list", none == [[], []], none),
+        ("a release is told by its host and its path: another host that opens with github.com, a release address in a "
+         "query and a page not under releases/ are none", subjects(near) == ["3", "2", "1"], near),
+        ("a row dated ahead stands in the list under the record's words for it, and its day is printed nowhere",
+         printed(late) == [line(2, "Undated until its day"), line(1)] and "November 5" not in "\n".join(late)
+         and stops(lambda: check_ahead("\n".join(late), late_rows, today, "README")) is None, late),
+        ("a README whose list prints a day that has not come stops the build",
+         stops(lambda: check_ahead(line(2, "Published November 5, 2026"), late_rows, today, "README"))
+         == "stopped: README prints 2026-11-05, a publisher's date that has not yet come in New York",
+         stops(lambda: check_ahead(line(2, "Published November 5, 2026"), late_rows, today, "README"))),
+        ("a row an edition carried is dated by its publisher once that day has come, and by the edition when it has none",
+         printed(placed) == [line(2, "Published October 28, 2026"), line(1, "Edition 59, November 7, 2026")], placed),
+        ("the README lists its newest week's rows and no other week's",
+         "/log/000000000002/" in w_weeks and "/log/000000000001/" not in w_weeks, w_weeks[:900]),
+        ("two dollar signs on one line are wrapped though each stands in its own field, and a lone one stays bare",
+         ["<span>$</span>5 plan" in money[2] and "<span>$</span>6." in money[2], "Costs $6." in money[1],
+          money[0].count("<span>$</span>") == 2 and money[0].count("$") == 2] == [True] * 3 if len(money) == 3 else False,
+         money),
+        ("a row's text and links are escaped as the pages escape them",
+         marks == [f"- A\\_B\\*: [x\\|y \\[z\\]]({BASE}000000000001/thing/?k=repo). Uses \\`a\\` &lt;b&gt;. Published "
+                   f"November 4, 2026. Source: [example.com](https://example.com/a%28b%29)"], marks),
+        ("a row whose text carries a dash is named under the list and not printed, so the count above still sums, and "
+         "a list of nothing else is no list",
+         en == ["The week's 3 rows that are not GitHub releases, newest first by the time each entered the record:", "",
+                line(3), line(1), "", "1 of these rows is left out of this list for a dash in its text, and is in "
+                "`data.csv` as `000000000002`.", ""] and all_en == [], (en, all_en)),
+        ("the README prints the list after the week's sentence and before the line that links the week's page",
+         re.search(r"\(ET\)\.\n\nThe week's 1 row that is not a GitHub release:\n\n" + re.escape(line(1))
+                   + r"\n\nEvery row of this week, with its source: \[weeks/2026-W45\.md\]", w_all) is not None,
+         w_all[:1500]),
+        ("a README of only releases has no list, and one with a row dated ahead in its list builds",
+         "GitHub release" not in w_releases and w_releases.startswith("# The Deploy Log")
+         and line(2, "Undated until its day") in w_late, (w_releases[:900], w_late[:900])),
+    ]
+
+
 def selftest():
     """Grammar at a count of one, read off the README of 2026-11-02 ('1 row are listed ... NVIDIA shipped the most,
     1 row. 1 carry a publisher's date'), and the engine's phrasing for a full week (log.ts companyLead)."""
@@ -2531,7 +2690,7 @@ def selftest():
         ("every company tied names them all with 'each'", tied == "A and B shipped 2 rows each.", tied),
         ("a second tier over three companies is counted, not named", many == "A shipped the most, 5 rows, then 4 companies with 1 each.", many),
         ("a tied top tier with a second tier names both with 'each'", top2 == "A and B shipped the most, 3 rows each, then C with 1.", top2),
-    ] + selftest_pages() + selftest_ways() + selftest_steps()
+    ] + selftest_pages() + selftest_ways() + selftest_steps() + selftest_opening()
     bad = [(name, got) for name, ok, got in checks if not ok]
     for name, got in bad:
         print(f"FAIL {name}: {got!r}")
@@ -2564,7 +2723,8 @@ def readme(d, served, today, paged, locs, lanes, companies, names, tools, releas
     week_url = hub(f"{BASE}week/{wk}/")
     out = [f"# {d['name']}", "", d["description"], "",
            f"## {link(title, week_url)}", "",
-           week_paragraph(len(week_rows), week_pub, wc, monday, sunday, today if open_week else None), ""]
+           week_paragraph(len(week_rows), week_pub, wc, monday, sunday, today if open_week else None), "",
+           *opening_list(week_rows, today)]
     here = pages_line(wk, paged)
     out += [here, ""] if here else []
     record = ["## The record", "",
