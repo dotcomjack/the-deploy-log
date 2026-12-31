@@ -1,6 +1,6 @@
 # Gemini 4
 
-46 rows in The Deploy Log from 14 companies name Gemini 4. Every one carries a publisher's date, from October 13, 2026 to December 9, 2026.
+47 rows in The Deploy Log from 15 companies name Gemini 4. Every one carries a publisher's date, from October 13, 2026 to December 11, 2026.
 
 The same rows are on [the Gemini 4 page of the record](https://deployedbyai.com/log/model/4dd7bce95daa/gemini-4/?k=repo).
 
@@ -24,11 +24,13 @@ A company is listed when one of its rows names the model, and each row says what
 | [Google DeepMind](../companies/google-deepmind.md) | 2026-11-10 | 1 |
 | [OpenRouter](../companies/openrouter.md) | 2026-11-10 | 3 |
 | [Lovable](../companies/lovable.md) | 2026-11-28 | 1 |
+| [Krea](../companies/krea.md) | 2026-12-11 | 1 |
 
 ## December 2026
 
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
+| 2026-12-11 | [Krea](../companies/krea.md) | [Gemini 4 Neon in Krea](https://deployedbyai.com/log/3ee918821cdc/gemini-4-neon-in-krea/?k=repo) | Gemini 4 Neon is now available in the Agent, Krea Bots and the LLM node in Nodes, alongside Grok Imagine 1.5 Lite and LTX 2.5 Shot Edit. | [Krea, Gemini 4 Neon in Krea](https://www.krea.ai/docs/changelog#december-11-2026) |
 | 2026-12-09 | [Google](../companies/google.md) | [Gemini 4 in coding agents](https://deployedbyai.com/log/0ee70a82e721/gemini-4-in-coding-agents/?k=repo) | Google AI Ultra subscribers get a separate monthly allowance to use Gemini 4 models inside Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi through January 9, 2027. | [Google, Gemini 4 in coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) |
 | 2026-12-04 | [Neon](../companies/neon.md) | [Neon Durable Streams + Gemini 4](https://deployedbyai.com/log/6d4c87ef35f2/neon-durable-streams-gemini-4/?k=repo) | Neon shipped Durable Streams for resumable agent output, added Gemini 4 Neon and Gemini 4 Hydrogen (1M-token context) to its AI Gateway, and cut egress to $0.09/GB. | [Neon, Neon Durable Streams + Gemini 4](https://neon.com/docs/changelog/2026-12-04) |
 | 2026-12-02 | [Google Cloud](../companies/google-cloud.md) | [Gemini 4 in AlphaEvolve](https://deployedbyai.com/log/443f91649135/gemini-4-in-alphaevolve/?k=repo) | Gemini 4 Carbon and Gemini 4 Neon are available in AlphaEvolve, per the Gemini Enterprise release notes. | [Google Cloud, Gemini 4 in AlphaEvolve](https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_02_2026) |

@@ -1,6 +1,6 @@
 # Claude Sonnet 5.6
 
-14 rows in The Deploy Log from 12 companies name Claude Sonnet 5.6. Every one carries a publisher's date, from December 21, 2026 to December 23, 2026.
+15 rows in The Deploy Log from 13 companies name Claude Sonnet 5.6. Every one carries a publisher's date, from December 21, 2026 to December 24, 2026.
 
 The same rows are on [the Claude Sonnet 5.6 page of the record](https://deployedbyai.com/log/model/0eae836588a9/claude-sonnet-5-6/?k=repo).
 
@@ -22,11 +22,13 @@ A company is listed when one of its rows names the model, and each row says what
 | [GitLab](../companies/gitlab.md) | 2026-12-22 | 1 |
 | [Microsoft](../companies/microsoft.md) | 2026-12-22 | 1 |
 | [Lovable](../companies/lovable.md) | 2026-12-23 | 1 |
+| [Kiro](../companies/kiro.md) | 2026-12-24 | 1 |
 
 ## December 2026
 
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
+| 2026-12-24 | [Kiro](../companies/kiro.md) | [Claude Sonnet 5.6 in Kiro](https://deployedbyai.com/log/4c7fdcc1782c/claude-sonnet-5-6-in-kiro/?k=repo) | Claude Sonnet 5.6 is available with experimental support in Kiro IDE, CLI, Crew and Web for Pro, Pro+, Pro Max and Power customers in us-east-1, with a 1M-token context window and 1.3x credit multiplier. | [Kiro, Claude Sonnet 5.6 in Kiro](https://kiro.dev/changelog/models/sonnet-5-6) |
 | 2026-12-23 | [Lovable](../companies/lovable.md) | [Claude Opus 5.6 / Sonnet 5.6 in Lovable](https://deployedbyai.com/log/8b2b21ac83a4/claude-opus-5-6-sonnet-5-6-in-lovable/?k=repo) | AI features in newer TanStack Start apps can now use Claude Opus 5.6 and Claude Sonnet 5.6 at the same cost as the 5.5 versions. | [Lovable, Claude Opus 5.6 / Sonnet 5.6 in Lovable](https://docs.lovable.dev/changelog#dec-23-2026) |
 | 2026-12-22 | [GitLab](../companies/gitlab.md) | [Claude Sonnet 5.6 and Opus 5.6 on Duo](https://deployedbyai.com/log/e113cfbd316c/claude-sonnet-5-6-and-opus-5-6-on-duo/?k=repo) | GitLab Duo Agent Platform added Claude Sonnet 5.6 for everyday coding and Claude Opus 5.6 for complex, multi-file work, with admins controlling model availability. | [GitLab, Claude Sonnet 5.6 and Opus 5.6 on Duo](https://about.gitlab.com/blog/claude-opus-and-sonnet-5-6-on-gitlab/) |
 | 2026-12-22 | [Microsoft](../companies/microsoft.md) | [Claude Opus 5.6 and Sonnet 5.6 in Copilot](https://deployedbyai.com/log/04aa14b194dd/claude-opus-5-6-and-sonnet-5-6-in-copilot/?k=repo) | Claude Opus 5.6 and Claude Sonnet 5.6 are rolling out to eligible users in Copilot Cowork, Copilot Studio, Copilot Chat, Word, Excel and PowerPoint. | [Microsoft, Claude Opus 5.6 and Sonnet 5.6 in Copilot](https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239) |

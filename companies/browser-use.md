@@ -1,6 +1,6 @@
 # Browser Use in The Deploy Log
 
-14 rows in The Deploy Log are filed under Browser Use. Every one carries a publisher's date, from October 15, 2026 to December 8, 2026.
+15 rows in The Deploy Log are filed under Browser Use. Every one carries a publisher's date, from October 15, 2026 to December 8, 2026.
 
 The same rows are on [the Browser Use page of the record](https://deployedbyai.com/log/company/2dcdec0423ec/browser-use/?k=repo).
 
@@ -24,6 +24,7 @@ The same rows are on [the Browser Use page of the record](https://deployedbyai.c
 | 2026-11-12 | [browser-use 1.0.3](https://deployedbyai.com/log/4b6fdeceede1/browser-use-1-0-3/?k=repo) | browser-use 1.0.3 released with CLI MCP clean exit, own Chromium, 3-second BU\_CDP\_URL failure, and 10-second cancelled cloud run download copy. | [Browser Use, browser-use 1.0.3](https://github.com/browser-use/browser-use/releases/tag/1.0.3) |
 | 2026-11-10 | [browser-use 1.0.1](https://deployedbyai.com/log/26b7525cae4b/browser-use-1-0-1/?k=repo) | browser-use 1.0.1 fixes MCP without Chrome, http\_get, allowed\_domains bypass, Windows UTF-8, timeout, and isolation. | [Browser Use, browser-use 1.0.1](https://github.com/browser-use/browser-use/releases/tag/1.0.1) |
 | 2026-11-10 | [browser-use 1.0.2](https://deployedbyai.com/log/2b7a1406f886/browser-use-1-0-2/?k=repo) | browser-use 1.0.2 released with fixes for MCP, slow pages, and Windows. | [Browser Use, browser-use 1.0.2](https://github.com/browser-use/browser-use/releases/tag/1.0.2) |
+| 2026-11-09 | [browser-use 1.0](https://deployedbyai.com/log/465a0017960d/browser-use-1-0/?k=repo) | browser-use 1.0.0 rewrites the agent to write Python in one persistent REPL over Chrome DevTools Protocol, with 80% of the library deleted and 0.x defaults changed. | [Browser Use, browser-use 1.0](https://github.com/browser-use/browser-use/releases/tag/1.0.0) |
 
 ## October 2026
 

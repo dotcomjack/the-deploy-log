@@ -1,6 +1,6 @@
 # Hugging Face in The Deploy Log
 
-132 rows in The Deploy Log are filed under Hugging Face. Every one carries a publisher's date, from September 16, 2025 to December 29, 2026.
+134 rows in The Deploy Log are filed under Hugging Face. Every one carries a publisher's date, from September 16, 2025 to December 30, 2026.
 
 The same rows are on [the Hugging Face page of the record](https://deployedbyai.com/log/company/45f89a539985/hugging-face/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Hugging Face page of the record](https://deployedbyai.
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-30 | [huggingface\_hub v2.9.0](https://deployedbyai.com/log/fe96e6cd8ed3/huggingface-hub-v2-9-0/?k=repo) | huggingface\_hub v2.9.0 adds Xet V2 uploads and server-side copies by Xet hash, agent auth profiles with --profile, and sandbox timeouts. | [Hugging Face, huggingface\_hub v2.9.0](https://github.com/huggingface/huggingface_hub/releases/tag/v2.9.0) |
 | 2026-12-29 | [TRL v1.21.0](https://deployedbyai.com/log/ba48e5888415/trl-v1-21-0/?k=repo) | TRL v1.21.0 adds AsyncGRPO tree attention, cutting agent-rollout forward and backward from 48.8 ms to 25.3 ms and peak memory from 22.8 to 11.8 GiB, plus vLLM weight sync fixes. | [Hugging Face, TRL v1.21.0](https://github.com/huggingface/trl/releases/tag/v1.21.0) |
 | 2026-12-17 | [huggingface\_hub v2.8.0](https://deployedbyai.com/log/522112daa538/huggingface-hub-v2-8-0/?k=repo) | huggingface\_hub v2.8.0 resumes interrupted downloads with Range requests, falls back to cached files, streams binary uploads to Xet in 8 MB chunks, and paginates CLI output at 20,000 characters. | [Hugging Face, huggingface\_hub v2.8.0](https://github.com/huggingface/huggingface_hub/releases/tag/v2.8.0) |
 | 2026-12-16 | [huggingface/kernels v0.19.3](https://deployedbyai.com/log/6233d09bc093/huggingface-kernels-v0-19-3/?k=repo) | Version v0.19.3 of huggingface/kernels re-raises Hub server errors during the trust check instead of asking for trust\_remote\_code. | [Hugging Face, huggingface/kernels v0.19.3](https://github.com/huggingface/kernels/releases/tag/v0.19.3) |
@@ -45,6 +46,7 @@ The same rows are on [the Hugging Face page of the record](https://deployedbyai.
 | 2026-11-13 | [llama.cpp v1.0.0](https://deployedbyai.com/log/49cb9fae1d5b/llama-cpp-v1-0-0/?k=repo) | llama.cpp and ggml release v1.0.0, with semantic versioning rules that bump MAJOR for breaking changes to the public C API in ./include. | [Hugging Face, llama.cpp v1.0.0: A stronger foundation for the local AI ecosystem](https://huggingface.co/blog/ggml-org/llama-cpp-v1) |
 | 2026-11-10 | [Decision Models in Hugging Face](https://deployedbyai.com/log/b62ddd07b443/decision-models-in-hugging-face/?k=repo) | Hugging Face now supports decision models across Transformers, llama.cpp, the Hub, and training tooling. | [Hugging Face, Decision Models in Hugging Face](https://huggingface.co/blog/decision) |
 | 2026-11-10 | [Hugging Face Hub Google Cloud billing](https://deployedbyai.com/log/089d9247fbb3/hugging-face-hub-google-cloud-billing/?k=repo) | Hugging Face Hub can now be paid through a Google Cloud account via the Google Cloud Marketplace. | [Hugging Face, Hugging Face Hub Google Cloud billing](https://huggingface.co/blog/hub-gcp-marketplace) |
+| 2026-11-09 | [huggingface/kernels v0.18.2](https://deployedbyai.com/log/0afed122c71f/huggingface-kernels-v0-18-2/?k=repo) | huggingface/kernels v0.18.2 makes sigstore optional again as a backport. | [Hugging Face, huggingface/kernels v0.18.2](https://github.com/huggingface/kernels/releases/tag/v0.18.2) |
 | 2026-11-06 | [Transformers v5.22.2](https://deployedbyai.com/log/74357e5e2364/transformers-v5-22-2/?k=repo) | Patch release v5.22.2 with security and distributed fixes. | [Hugging Face, Transformers v5.22.2](https://github.com/huggingface/transformers/releases/tag/v5.22.2) |
 | 2026-11-05 | [LeRobot v0.7.0](https://deployedbyai.com/log/8521009410a2/lerobot-v0-7-0/?k=repo) | LeRobot v0.7.0 replaces W&amp;B with Trackio, FSDP1 with FSDP2/HSDP, and removes lerobot.async\_inference in favor of lerobot-policy-server. | [Hugging Face, LeRobot v0.7.0](https://github.com/huggingface/lerobot/releases/tag/v0.7.0) |
 

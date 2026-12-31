@@ -1,6 +1,6 @@
 # inclusionAI in The Deploy Log
 
-28 rows in The Deploy Log are filed under inclusionAI. Every one carries a publisher's date, from October 13, 2026 to December 28, 2026.
+29 rows in The Deploy Log are filed under inclusionAI. Every one carries a publisher's date, from October 13, 2026 to December 29, 2026.
 
 The same rows are on [the inclusionAI page of the record](https://deployedbyai.com/log/company/0bf2ab34cf07/inclusionai/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the inclusionAI page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-29 | [SingGuard-RSI-4B](https://deployedbyai.com/log/8203b3e6b440/singguard-rsi-4b/?k=repo) | SingGuard-RSI-4B, a 4.21B Qwen3.5-4B-based safety guardrail checkpoint with an inference wrapper, released on Hugging Face for agent and content safety gating. | [inclusionAI, SingGuard-RSI-4B](https://huggingface.co/inclusionAI/SingGuard-RSI-4B) |
 | 2026-12-28 | [DT-OCR-1.0](https://deployedbyai.com/log/2e1f5ec0ccc9/dt-ocr-1-0/?k=repo) | A 0.8B document OCR model fine-tuned from Qwen3.5 for text, tables and LaTeX formulas, scoring 97.83 on OmniDocBench v1.6. | [inclusionAI, DT-OCR-1.0](https://huggingface.co/inclusionAI/DT-OCR-1.0) |
 | 2026-12-28 | [LLaDA3.0-Live](https://deployedbyai.com/log/5aee6f6e3d32/llada3-0-live/?k=repo) | An open-source full-duplex speech-to-speech model for Chinese and English, with a 7.9B mixture-of-experts Thinker activating 1.3B parameters per token and a 24 kHz Talker. | [inclusionAI, LLaDA3.0-Live](https://huggingface.co/inclusionAI/LLaDA3.0-Live) |
 | 2026-12-27 | [Duo-1.2-distill](https://deployedbyai.com/log/b3fa8bd4f558/duo-1-2-distill/?k=repo) | Four-step distilled Realization weights for the Duo 1.2 full-duplex multimodal world model, downloadable as a PyTorch DCP overlay for vLLM-Omni. | [inclusionAI, Duo-1.2-distill](https://huggingface.co/inclusionAI/Duo-1.2-distill) |

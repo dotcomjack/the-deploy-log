@@ -1,6 +1,6 @@
 # OpenClaw in The Deploy Log
 
-26 rows in The Deploy Log are filed under OpenClaw. Every one carries a publisher's date, from November 30, 2026 to December 29, 2026.
+29 rows in The Deploy Log are filed under OpenClaw. Every one carries a publisher's date, from November 30, 2026 to December 30, 2026.
 
 The same rows are on [the OpenClaw page of the record](https://deployedbyai.com/log/company/ddf26f42fed7/openclaw/?k=repo).
 
@@ -8,7 +8,10 @@ The same rows are on [the OpenClaw page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-30 | [OpenClaw 2026.12.24](https://deployedbyai.com/log/1382795ec537/openclaw-2026-12-24/?k=repo) | OpenClaw 2026.12.24 adds rollback that keeps chats, knowledge page version restore, a plugin install review card, Telegram bot linking, and hosted web search on Anthropic Messages routes. | [OpenClaw, OpenClaw 2026.12.24](https://github.com/openclaw/openclaw/releases/tag/v2026.12.24) |
 | 2026-12-29 | [OpenClaw 2026.12.23](https://deployedbyai.com/log/d5aa05ae178f/openclaw-2026-12-23/?k=repo) | OpenClaw v2026.12.23 is published to npm with 209 commits, 183 pull requests and 69 contributors since the last release. | [OpenClaw, OpenClaw 2026.12.23](https://github.com/openclaw/openclaw/releases/tag/v2026.12.23) |
+| 2026-12-28 | [openclaw 2026.11.35](https://deployedbyai.com/log/dbf58f8c8ec1/openclaw-2026-11-35/?k=repo) | openclaw 2026.11.35 extended-stable adds Claude Opus and Sonnet 5.6 as default, Kimi Code K3.2 Flash support, and Gemini streaming of tool-call arguments. | [OpenClaw, openclaw 2026.11.35](https://github.com/openclaw/openclaw/releases/tag/v2026.11.35) |
+| 2026-12-28 | [openclaw 2026.12.22](https://deployedbyai.com/log/bbdac6002ddb/openclaw-2026-12-22/?k=repo) | openclaw 2026.12.22 fixes chat summarization, subagent resume after Gateway restart, automation scheduling, and Seedance 2 video settings on fal. | [OpenClaw, openclaw 2026.12.22](https://github.com/openclaw/openclaw/releases/tag/v2026.12.22) |
 | 2026-12-25 | [openclaw 2026.12.21](https://deployedbyai.com/log/a4a8b6f2d6a6/openclaw-2026-12-21/?k=repo) | OpenClaw v2026.12.21 is published as an npm package and registry tarball, covering 3,361 commits and 1,894 pull requests. | [OpenClaw, openclaw 2026.12.21](https://github.com/openclaw/openclaw/releases/tag/v2026.12.21) |
 | 2026-12-24 | [OpenClaw v2026.12.20](https://deployedbyai.com/log/fc55c7b33c15/openclaw-v2026-12-20/?k=repo) | OpenClaw 2026.12.20 released: queued messages survive Gateway restarts, rate-limited turns retry with completed tool results, and config set now requires --replace for map entries. | [OpenClaw, OpenClaw v2026.12.20](https://github.com/openclaw/openclaw/releases/tag/v2026.12.20) |
 | 2026-12-23 | [openclaw 2026.12.19](https://deployedbyai.com/log/5f1e1c7cb09f/openclaw-2026-12-19/?k=repo) | OpenClaw 2026.12.19 adds Kimi K3.2 Flash selection, GPT-Live-1.2 camera input over WebRTC, and openai/gpt-6.2-cyber in the OpenAI catalog. | [OpenClaw, openclaw 2026.12.19](https://github.com/openclaw/openclaw/releases/tag/v2026.12.19) |

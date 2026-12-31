@@ -1,6 +1,6 @@
 # Mistral in The Deploy Log
 
-58 rows in The Deploy Log are filed under Mistral. Every one carries a publisher's date, from October 24, 2025 to December 23, 2026.
+59 rows in The Deploy Log are filed under Mistral. Every one carries a publisher's date, from October 24, 2025 to December 30, 2026.
 
 The same rows are on [the Mistral page of the record](https://deployedbyai.com/log/company/72d07fed89b4/mistral/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Mistral page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-30 | [mistral-vibe v3.2.10](https://deployedbyai.com/log/8a6968873bf2/mistral-vibe-v3-2-10/?k=repo) | v3.2.10 adds /export to save a conversation as Markdown, Vim motions, a token counter in the loading line, and loop pause in the /loop manager. | [Mistral, mistral-vibe v3.2.10](https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.10) |
 | 2026-12-23 | [Mistral Vibe v3.2.9](https://deployedbyai.com/log/b8b2b5bcbd09/mistral-vibe-v3-2-9/?k=repo) | Mistral Vibe v3.2.9 adds device-code sign-in, keeps background services after headless runs, and fixes sessions with animated GIFs and /goal on long tasks. | [Mistral, Mistral Vibe v3.2.9](https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.9) |
 | 2026-12-22 | [Mistral Vibe v3.2.8](https://deployedbyai.com/log/2dc35082f59c/mistral-vibe-v3-2-8/?k=repo) | Vibe v3.2.8 adds an in-app /login slash command, weekly Vibe plan usage limits in /usage, and opt-in OpenTelemetry GenAI traces for sessions. | [Mistral, Mistral Vibe v3.2.8](https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.8) |
 | 2026-12-22 | [mistralai Python SDK 3.13.0](https://deployedbyai.com/log/2888996bd3ef/mistralai-python-sdk-3-13-0/?k=repo) | mistralai client-python v3.13.0 changes the SSE stream payload variant and adds beta observability destinations and evaluation scorer operations. | [Mistral, mistralai Python SDK 3.13.0](https://github.com/mistralai/client-python/releases/tag/v3.13.0) |

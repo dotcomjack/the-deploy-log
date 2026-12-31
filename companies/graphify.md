@@ -1,6 +1,6 @@
 # Graphify in The Deploy Log
 
-14 rows in The Deploy Log are filed under Graphify. Every one carries a publisher's date, from December 2, 2026 to December 29, 2026.
+15 rows in The Deploy Log are filed under Graphify. Every one carries a publisher's date, from December 2, 2026 to December 30, 2026.
 
 The same rows are on [the Graphify page of the record](https://deployedbyai.com/log/company/8db75ed712cf/graphify/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Graphify page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-30 | [Graphify 0.9.139](https://deployedbyai.com/log/c4259e52d676/graphify-0-9-139/?k=repo) | Graphify 0.9.139 is released. Its release page is on GitHub. | [Graphify, Graphify 0.9.139](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.139) |
 | 2026-12-29 | [Graphify 0.9.138](https://deployedbyai.com/log/ba00531a57ae/graphify-0-9-138/?k=repo) | Graphify 0.9.138 is released. Its release page is on GitHub. | [Graphify, Graphify 0.9.138](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.138) |
 | 2026-12-28 | [Graphify v0.9.137](https://deployedbyai.com/log/3ae34f1561a3/graphify-v0-9-137/?k=repo) | Graphify v0.9.137 adds a tree-sitter AST Blood extractor behind an optional dependency and constructor call edges in five more languages. | [Graphify, Graphify v0.9.137](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.137) |
 | 2026-12-27 | [Graphify v0.9.135](https://deployedbyai.com/log/2a067d389e49/graphify-v0-9-135/?k=repo) | Graphify v0.9.135 adds a Blood language extractor indexing functions, structs, enums, traits and manifests, validated over the \~6,400-file anomalyco/blood monorepo with no parse errors. | [Graphify, Graphify v0.9.135](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.135) |

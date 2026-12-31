@@ -1,6 +1,6 @@
 # Grok 4.7
 
-6 rows in The Deploy Log from 3 companies name Grok 4.7. Every one carries a publisher's date, from September 21, 2026 to November 13, 2026.
+7 rows in The Deploy Log from 4 companies name Grok 4.7. Every one carries a publisher's date, from September 21, 2026 to December 11, 2026.
 
 The same rows are on [the Grok 4.7 page of the record](https://deployedbyai.com/log/model/b80f8124ea06/grok-4-7/?k=repo).
 
@@ -13,6 +13,13 @@ A company is listed when one of its rows names the model, and each row says what
 | [Vercel](../companies/vercel.md) | 2026-09-21 | 1 |
 | [Oracle](../companies/oracle.md) | 2026-09-25 | 1 |
 | [Amazon Web Services](../companies/amazon-web-services.md) | 2026-09-28 | 4 |
+| [Kiro](../companies/kiro.md) | 2026-12-11 | 1 |
+
+## December 2026
+
+| Date | Company | Row | What shipped | Source |
+|---|---|---|---|---|
+| 2026-12-11 | [Kiro](../companies/kiro.md) | [Grok 4.7, GPT 6 Luna, GPT 6.2 Astra on EU](https://deployedbyai.com/log/732d4f183f78/grok-4-7-gpt-6-luna-gpt-6-2-astra-on-eu/?k=repo) | Grok 4.7, GPT 6 Luna and GPT 6.2 Astra are now available to Kiro Enterprise organizations with a profile in eu-central-1, each opt-in via model governance. | [Kiro, Grok 4.7, GPT 6 Luna, GPT 6.2 Astra on EU](https://kiro.dev/changelog/models/grok-4-7-gpt-6-eu) |
 
 ## November 2026
 

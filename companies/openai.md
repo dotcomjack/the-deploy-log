@@ -1,6 +1,6 @@
 # OpenAI in The Deploy Log
 
-539 rows in The Deploy Log are filed under OpenAI. Every one carries a publisher's date, from September 15, 2025 to December 28, 2026.
+544 rows in The Deploy Log are filed under OpenAI. Every one carries a publisher's date, from September 15, 2025 to December 30, 2026.
 
 The same rows are on [the OpenAI page of the record](https://deployedbyai.com/log/company/8e31fcb84155/openai/?k=repo).
 
@@ -8,6 +8,11 @@ The same rows are on [the OpenAI page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-30 | [openai-go v4.17.0](https://deployedbyai.com/log/3c1057659c9c/openai-go-v4-17-0/?k=repo) | openai-go 4.17.0 adds Live audio output gain controls and distinguishes API timeouts from authentication retries. | [OpenAI, openai-go v4.17.0](https://github.com/openai/openai-go/releases/tag/v4.17.0) |
+| 2026-12-30 | [openai-java v5.13.0](https://deployedbyai.com/log/d0170831ffe7/openai-java-v5-13-0/?k=repo) | Adds GPT\_6\_2\_CYBER model ID, agent sessions with PERSISTENT reasoning effort, cursor-paginated model listing, and cost grouping by model family. | [OpenAI, openai-java v5.13.0](https://github.com/openai/openai-java/releases/tag/v5.13.0) |
+| 2026-12-30 | [openai-node v7.83.0](https://deployedbyai.com/log/2877b486dccc/openai-node-v7-83-0/?k=repo) | openai-node 7.83.0 adds Models pagination with after, limit and order, agent sessions, and moves path and defaultBaseURL to the second argument of models.list(). | [OpenAI, openai-node v7.83.0](https://github.com/openai/openai-node/releases/tag/v7.83.0) |
+| 2026-12-30 | [openai-python v3.77.0](https://deployedbyai.com/log/263077d1cd22/openai-python-v3-77-0/?k=repo) | openai-python 3.77.0 adds cursor pagination for listing models, agent session messages and errors, and the agent.session.async\_action\_requested webhook. | [OpenAI, openai-python v3.77.0](https://github.com/openai/openai-python/releases/tag/v3.77.0) |
+| 2026-12-30 | [openai-ruby v1.21.1](https://deployedbyai.com/log/e1b2bb2829e4/openai-ruby-v1-21-1/?k=repo) | Patch release clarifying PDF upload and audio translation inputs, separating the saved image edit example from file uploads, and bumping development dependencies. | [OpenAI, openai-ruby v1.21.1](https://github.com/openai/openai-ruby/releases/tag/v1.21.1) |
 | 2026-12-28 | [openai-ruby v1.21.0](https://deployedbyai.com/log/2cab8a51bde4/openai-ruby-v1-21-0/?k=repo) | openai-ruby v1.21.0 expands the model listing, agent, media, and admin APIs. | [OpenAI, openai-ruby v1.21.0](https://github.com/openai/openai-ruby/releases/tag/v1.21.0) |
 | 2026-12-24 | [openai-agents-python v0.30.0](https://deployedbyai.com/log/b8f932cada0d/openai-agents-python-v0-30-0/?k=repo) | openai-agents-python 0.30.0 adds configuration of the input format for initial guardrails, plus fixes for handoff resume, compaction and MCP timeouts. | [OpenAI, openai-agents-python v0.30.0](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0) |
 | 2026-12-23 | [ChatGPT and Codex sound generation](https://deployedbyai.com/log/4d37cf7613f4/chatgpt-and-codex-sound-generation/?k=repo) | Text-prompt sound generation for effects, ambience, instrumental music and speech in Codex and Work in ChatGPT, rolling out globally to all paid plans on web and desktop, not in the API. | [OpenAI, ChatGPT and Codex sound generation](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=December%2023%2C%202026,Add%20sound%20to%20your%20projects%20in%20ChatGPT%20and%20Codex) |

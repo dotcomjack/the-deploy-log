@@ -1,6 +1,6 @@
 # Qwen in The Deploy Log
 
-114 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 30, 2026.
+116 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 30, 2026.
 
 The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/company/abb905e81511/qwen/?k=repo).
 
@@ -10,7 +10,9 @@ The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/
 |---|---|---|---|
 | 2026-12-30 | [Qwen Code Desktop v0.35.0](https://deployedbyai.com/log/5d72cc6e7615/qwen-code-desktop-v0-35-0/?k=repo) | Qwen Code Desktop v0.35.0 adds a tray task center, MCP server reconnection in the daemon and ACP, and reasoning effort for sub-sessions. | [Qwen, Qwen Code Desktop v0.35.0](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.35.0) |
 | 2026-12-30 | [Qwen Code TypeScript SDK v0.1.65](https://deployedbyai.com/log/8257b453e464/qwen-code-typescript-sdk-v0-1-65/?k=repo) | SDK TypeScript release v0.1.65 bundles CLI version 0.35.0, built from source on the same branch as the SDK. | [Qwen, Qwen Code TypeScript SDK v0.1.65](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.65) |
+| 2026-12-30 | [qwen-code TypeScript SDK v0.1.66](https://deployedbyai.com/log/c2ddde3b1e92/qwen-code-typescript-sdk-v0-1-66/?k=repo) | SDK TypeScript Release v0.1.66 bundles CLI version 0.35.1, built from source on the same branch as the SDK. | [Qwen, qwen-code TypeScript SDK v0.1.66](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.66) |
 | 2026-12-30 | [qwen-code v0.35.0](https://deployedbyai.com/log/dba97cb2f969/qwen-code-v0-35-0/?k=repo) | qwen-code v0.35.0 adds runtime resource management, Send now for queued agent messages, Web Shell compaction dividers, a daemon log viewer, and experimental Swarm orchestration. | [Qwen, qwen-code v0.35.0](https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0) |
+| 2026-12-30 | [qwen-code v0.35.1](https://deployedbyai.com/log/7b27340c9018/qwen-code-v0-35-1/?k=repo) | qwen-code v0.35.1 defaults stream-JSON sessions to Ask Permissions, adds encrypted OSS backups, a Running tasks tab, and workflow previews in Web Shell. | [Qwen, qwen-code v0.35.1](https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1) |
 | 2026-12-28 | [Qwen Code v0.34.0](https://deployedbyai.com/log/bcaafed0f0b0/qwen-code-v0-34-0/?k=repo) | Qwen Code v0.34.0 adds automatic MCP server reconnection in qwen serve and ACP sessions, session rewind and goal control in the ACP server, and a desktop tray task center. | [Qwen, Qwen Code v0.34.0](https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0) |
 | 2026-12-28 | [qwen-code SDK TypeScript 0.1.64](https://deployedbyai.com/log/9d3db3ae63bc/qwen-code-sdk-typescript-0-1-64/?k=repo) | SDK TypeScript v0.1.64 bundles CLI version 0.34.0, built from source on the same branch as the SDK. | [Qwen, qwen-code SDK TypeScript 0.1.64](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.64) |
 | 2026-12-27 | [Qwen Code Desktop 0.33.1](https://deployedbyai.com/log/f71cc8d7d3a8/qwen-code-desktop-0-33-1/?k=repo) | Qwen Code Desktop 0.33.1 adds model routing under 0.28 keys, ACP standard seams, in-place model ID editing, and encrypted backup snapshots. | [Qwen, Qwen Code Desktop 0.33.1](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.33.1) |

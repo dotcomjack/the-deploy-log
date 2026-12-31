@@ -1,6 +1,6 @@
 # Ruflo in The Deploy Log
 
-20 rows in The Deploy Log are filed under Ruflo. Every one carries a publisher's date, from December 1, 2026 to December 30, 2026.
+26 rows in The Deploy Log are filed under Ruflo. Every one carries a publisher's date, from November 17, 2026 to December 31, 2026.
 
 The same rows are on [the Ruflo page of the record](https://deployedbyai.com/log/company/38bd0c8b2841/ruflo/?k=repo).
 
@@ -8,7 +8,10 @@ The same rows are on [the Ruflo page of the record](https://deployedbyai.com/log
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-31 | [Ruflo v3.88.8](https://deployedbyai.com/log/bdee86cb34b1/ruflo-v3-88-8/?k=repo) | Ruflo v3.88.8 makes stale policy lock reclaim fail-closed and fixes the --no-ruvector, --pid-file and --log-file flags. | [Ruflo, Ruflo v3.88.8](https://github.com/ruvnet/ruflo/releases/tag/v3.88.8) |
 | 2026-12-30 | [Ruflo v3.88.5](https://deployedbyai.com/log/e2ad155b28f5/ruflo-v3-88-5/?k=repo) | Ruflo 3.88.5 fixes AutoMemory under global installs, aligns memory distill DB paths, and stops stdio MCP replies to notifications. | [Ruflo, Ruflo v3.88.5](https://github.com/ruvnet/ruflo/releases/tag/v3.88.5) |
+| 2026-12-30 | [Ruflo v3.88.6](https://deployedbyai.com/log/13627263fba0/ruflo-v3-88-6/?k=repo) | Ruflo 3.88.6 fixes policy ledger recovery for re-created projects and moves the encrypted-database check to the background, cutting hook pause from about 12 ms to under 1 ms. | [Ruflo, Ruflo v3.88.6](https://github.com/ruvnet/ruflo/releases/tag/v3.88.6) |
+| 2026-12-30 | [Ruflo v3.88.7](https://deployedbyai.com/log/f206852c0574/ruflo-v3-88-7/?k=repo) | Ruflo v3.88.7 is released. Its release page is on GitHub. | [Ruflo, Ruflo v3.88.7](https://github.com/ruvnet/ruflo/releases/tag/v3.88.7) |
 | 2026-12-29 | [Ruflo v3.88.4](https://deployedbyai.com/log/bc4f6a47bc6a/ruflo-v3-88-4/?k=repo) | Ruflo 3.88.4 fixes hook event drops, gateway handshake slot leaks, Windows git resolution, JSON output, and makes cost reports about 30x faster. | [Ruflo, Ruflo v3.88.4](https://github.com/ruvnet/ruflo/releases/tag/v3.88.4) |
 | 2026-12-29 | [ruflo 3.88.3](https://deployedbyai.com/log/c6bed8e023ff/ruflo-3-88-3/?k=repo) | ruflo 3.88.3 reports the memory search backend used, fixes category filters and --upsert keys, counts all sessions in cost reports, and stops rewriting git-tracked .claude/helpers. | [Ruflo, ruflo 3.88.3](https://github.com/ruvnet/ruflo/releases/tag/v3.88.3) |
 | 2026-12-29 | [ruflo v3.88.2](https://deployedbyai.com/log/1c44c1a9aaec/ruflo-v3-88-2/?k=repo) | ruflo 3.88.2 restores doctor --json, confines init and upgrades to the project directory, and makes the MCP launcher run the published CLI. | [Ruflo, ruflo v3.88.2](https://github.com/ruvnet/ruflo/releases/tag/v3.88.2) |
@@ -22,9 +25,17 @@ The same rows are on [the Ruflo page of the record](https://deployedbyai.com/log
 | 2026-12-09 | [ruflo v3.85.2](https://deployedbyai.com/log/81882c076131/ruflo-v3-85-2/?k=repo) | ruflo v3.85.2 fixes five bugs: embedding model fallback, memory stats vector counts, deployment rollback --steps, swarm termination, and memory TTL and tags. | [Ruflo, ruflo v3.85.2](https://github.com/ruvnet/ruflo/releases/tag/v3.85.2) |
 | 2026-12-09 | [ruflo v3.85.4](https://deployedbyai.com/log/44114190b6d0/ruflo-v3-85-4/?k=repo) | ruflo v3.85.4 adds Ed25519 plus ML-DSA signatures, Argon2id password hashing at 64 MiB and 3 passes, and a hybrid X25519 plus ML-KEM key exchange. | [Ruflo, ruflo v3.85.4](https://github.com/ruvnet/ruflo/releases/tag/v3.85.4) |
 | 2026-12-08 | [Ruflo v3.85.1](https://deployedbyai.com/log/30623a2a1945/ruflo-v3-85-1/?k=repo) | Ruflo v3.85.1 makes memory cleanup --older-than delete entries older than a given duration, fixes workflow\_status, and adds an off-by-default translatePrompts option. | [Ruflo, Ruflo v3.85.1](https://github.com/ruvnet/ruflo/releases/tag/v3.85.1) |
+| 2026-12-07 | [Ruflo MCP policy for HTTP/WS](https://deployedbyai.com/log/1a2352b4b47c/ruflo-mcp-policy-for-http-ws/?k=repo) | Ruflo v3.84.1 applies its MCP tool policy to HTTP and WebSocket clients, not only stdio, and updates skill CI examples to actions/upload-artifact@v4. | [Ruflo, Ruflo MCP policy for HTTP/WS](https://github.com/ruvnet/ruflo/releases/tag/v3.84.1) |
 | 2026-12-07 | [Ruflo v3.84.2](https://deployedbyai.com/log/da8010645c71/ruflo-v3-84-2/?k=repo) | Ruflo v3.84.2 makes filtered HNSW vector search retry with a larger candidate pool, up to four times, until it returns k matches. | [Ruflo, Ruflo v3.84.2](https://github.com/ruvnet/ruflo/releases/tag/v3.84.2) |
 | 2026-12-07 | [Ruflo v3.85.0](https://deployedbyai.com/log/0f28bcdd0689/ruflo-v3-85-0/?k=repo) | Ruflo v3.85.0 adds init --antigravity setup for Google Antigravity CLI with 12 core skills and fixes strict guardrail mode to screen tool output. | [Ruflo, Ruflo v3.85.0](https://github.com/ruvnet/ruflo/releases/tag/v3.85.0) |
 | 2026-12-07 | [ruflo v3.84.3](https://deployedbyai.com/log/21b9110bdb27/ruflo-v3-84-3/?k=repo) | ruflo v3.84.3 rebuilds the terminal console bundle in CI so ruflo tui runs again, and causal-edge delete now removes rows from graph\_edges. | [Ruflo, ruflo v3.84.3](https://github.com/ruvnet/ruflo/releases/tag/v3.84.3) |
 | 2026-12-06 | [Ruflo v3.83.0](https://deployedbyai.com/log/ea0937dd2602/ruflo-v3-83-0/?k=repo) | Ruflo v3.83.0 registers Claude Code subagents in the running swarm and adds an opt-in scan of MCP tool output for prompt injection, off by default. | [Ruflo, Ruflo v3.83.0](https://github.com/ruvnet/ruflo/releases/tag/v3.83.0) |
 | 2026-12-06 | [ruflo v3.84.0](https://deployedbyai.com/log/fcd33a115ac9/ruflo-v3-84-0/?k=repo) | ruflo v3.84.0 records init-written files in an install manifest so cleanup removes only those, and counts Anthropic prompt-cache tokens in agent\_execute. | [Ruflo, ruflo v3.84.0](https://github.com/ruvnet/ruflo/releases/tag/v3.84.0) |
+| 2026-12-04 | [Ruflo routing and browser policy](https://deployedbyai.com/log/745014974ef2/ruflo-routing-and-browser-policy/?k=repo) | Ruflo v3.82.1 makes task routing return the same answer in every process and classes 28 browser\_\* MCP tools as shell commands under the policy. | [Ruflo, Ruflo routing and browser policy](https://github.com/ruvnet/ruflo/releases/tag/v3.82.1) |
 | 2026-12-01 | [Ruflo v3.82.0](https://deployedbyai.com/log/80d7e68f10df/ruflo-v3-82-0/?k=repo) | Ruflo v3.82.0 adds opt-in shared Ruflo MCP server mode for the console, refuses standalone .. path segments in MCP tools, and fixes skill commands and a cross-spawn advisory. | [Ruflo, Ruflo v3.82.0](https://github.com/ruvnet/ruflo/releases/tag/v3.82.0) |
+
+## November 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-11-17 | [Ruflo v3.77.2](https://deployedbyai.com/log/9e179f558f28/ruflo-v3-77-2/?k=repo) | Ruflo v3.77.2 adds managed-agent session ownership checks, a pre-bash root-delete guard, and federation envelope freshness and replay guards. | [Ruflo, Ruflo v3.77.2](https://github.com/ruvnet/ruflo/releases/tag/v3.77.2) |

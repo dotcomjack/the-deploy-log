@@ -1,6 +1,6 @@
 # claude-mem in The Deploy Log
 
-56 rows in The Deploy Log are filed under claude-mem. Every one carries a publisher's date, from December 1, 2026 to December 29, 2026.
+59 rows in The Deploy Log are filed under claude-mem. Every one carries a publisher's date, from December 1, 2026 to December 30, 2026.
 
 The same rows are on [the claude-mem page of the record](https://deployedbyai.com/log/company/ea9b3a5b15df/claude-mem/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the claude-mem page of the record](https://deployedbyai.co
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-30 | [claude-mem v18.3.0](https://deployedbyai.com/log/f8948d422085/claude-mem-v18-3-0/?k=repo) | v18.3.0 adds a one-line connect card for Claude, Cursor, VS Code, ChatGPT, Gemini, Grok and Perplexity, and keeps newest facts when startup context overflows. | [claude-mem, claude-mem v18.3.0](https://github.com/thedotmack/claude-mem/releases/tag/v18.3.0) |
+| 2026-12-30 | [claude-mem v18.3.1](https://deployedbyai.com/log/2f06b01bf5e1/claude-mem-v18-3-1/?k=repo) | claude-mem v18.3.1 makes the installer finish when GitHub can't be reached, fetching Bun from npm with a 30-second timeout and surviving Windows file locks. | [claude-mem, claude-mem v18.3.1](https://github.com/thedotmack/claude-mem/releases/tag/v18.3.1) |
+| 2026-12-30 | [claude-mem v18.4.0](https://deployedbyai.com/log/f0046d253480/claude-mem-v18-4-0/?k=repo) | claude-mem v18.4.0 routes access requests made in a group chat to the agent of the person asked, and pins rules or jobs to the top of mind. | [claude-mem, claude-mem v18.4.0](https://github.com/thedotmack/claude-mem/releases/tag/v18.4.0) |
 | 2026-12-29 | [claude-mem v18.1.0](https://deployedbyai.com/log/c72b37800271/claude-mem-v18-1-0/?k=repo) | claude-mem v18.1.0 adds automatic Layer 3 re-observation of missed memories, Top of Mind for Gemini and Codex, TeamBrain parity, and privacy guards. | [claude-mem, claude-mem v18.1.0](https://github.com/thedotmack/claude-mem/releases/tag/v18.1.0) |
 | 2026-12-29 | [claude-mem v18.1.1](https://deployedbyai.com/log/b000bb5c63ee/claude-mem-v18-1-1/?k=repo) | claude-mem v18.1.1 fixes the worker hanging while counting a large history, strips secrets from imported memories, and corrects search paging. | [claude-mem, claude-mem v18.1.1](https://github.com/thedotmack/claude-mem/releases/tag/v18.1.1) |
 | 2026-12-29 | [claude-mem v18.1.2](https://deployedbyai.com/log/b85793bb9917/claude-mem-v18-1-2/?k=repo) | claude-mem 18.1.2 stops the worker counting past turns on its own, so live capture keeps saving during large histories, and redacts more keys and tokens. | [claude-mem, claude-mem v18.1.2](https://github.com/thedotmack/claude-mem/releases/tag/v18.1.2) |

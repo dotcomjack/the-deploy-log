@@ -1,6 +1,6 @@
 # Milvus in The Deploy Log
 
-8 rows in The Deploy Log are filed under Milvus. Every one carries a publisher's date, from September 16, 2026 to December 15, 2026.
+10 rows in The Deploy Log are filed under Milvus. Every one carries a publisher's date, from September 16, 2026 to December 15, 2026.
 
 The same rows are on [the Milvus page of the record](https://deployedbyai.com/log/company/5d86d7e2a8a8/milvus/?k=repo).
 
@@ -19,6 +19,13 @@ The same rows are on [the Milvus page of the record](https://deployedbyai.com/lo
 | 2026-11-23 | [Milvus Go SDK v3.0.1](https://deployedbyai.com/log/5930fea919eb/milvus-go-sdk-v3-0-1/?k=repo) | Milvus Go SDK v3.0.1 targets Milvus 3.0.1 with full Row-Level Security surface, element-level nullability and nested Array&lt;T&gt; fields, and WithPathReplace for partial upserts. | [Milvus, Milvus Go SDK v3.0.1](https://github.com/milvus-io/milvus/releases/tag/client%2Fv3.0.1) |
 | 2026-11-10 | [Milvus pkg/v3.0.6](https://deployedbyai.com/log/b99f5c9f128f/milvus-pkg-v3-0-6/?k=repo) | Milvus pkg/v3.0.6 fixes added-field load hints on 3.0. | [Milvus, Milvus pkg/v3.0.6](https://github.com/milvus-io/milvus/releases/tag/pkg%2Fv3.0.6) |
 | 2026-11-10 | [Milvus v3.0.6](https://deployedbyai.com/log/44b87ef8bf51/milvus-v3-0-6/?k=repo) | Milvus v3.0.6 fixes added-field load hints on 3.0. | [Milvus, Milvus v3.0.6](https://github.com/milvus-io/milvus/releases/tag/v3.0.6) |
+| 2026-11-09 | [Milvus 2.6.27](https://deployedbyai.com/log/26e64e45b7e5/milvus-2-6-27/?k=repo) | Milvus 2.6.27 fixes wrong query results, a BM25 statistics stall, and rolling-upgrade reopen failures, and adds an opt-in two-tier mix compaction planner. | [Milvus, Milvus 2.6.27](https://github.com/milvus-io/milvus/releases/tag/v2.6.27) |
+
+## October 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-10-30 | [Milvus 3.0.5](https://deployedbyai.com/log/5c945c977aa1/milvus-3-0-5/?k=repo) | Milvus 3.0.5 adds per-resource-group load status in QueryCoord, reduces memory use, and fixes coordinator restart, rolling upgrade and etcd stability issues. | [Milvus, Milvus 3.0.5](https://github.com/milvus-io/milvus/releases/tag/v3.0.5) |
 
 ## September 2026
 

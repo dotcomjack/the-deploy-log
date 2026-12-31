@@ -1,6 +1,6 @@
 # Amazon Web Services in The Deploy Log
 
-442 rows in The Deploy Log are filed under Amazon Web Services. Every one carries a publisher's date, from September 16, 2026 to December 28, 2026.
+443 rows in The Deploy Log are filed under Amazon Web Services. Every one carries a publisher's date, from September 16, 2026 to December 30, 2026.
 
 The same rows are on [the Amazon Web Services page of the record](https://deployedbyai.com/log/company/7bfc964582ce/amazon-web-services/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Amazon Web Services page of the record](https://deploy
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-30 | [SageMaker inference recommendations](https://deployedbyai.com/log/0e05bd49c846/sagemaker-inference-recommendations/?k=repo) | Inference recommendations for LLMs on SageMaker HyperPod clusters orchestrated by Amazon EKS, including model optimization, are available starting today. | [Amazon Web Services, SageMaker inference recommendations](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/) |
 | 2026-12-28 | [AWS Quick in GovCloud (US-West)](https://deployedbyai.com/log/de1720d982ef/aws-quick-in-govcloud-us-west/?k=repo) | AWS Quick Flows, research, upgraded chat agents, chat modes, and Microsoft 365 GCC High connectivity are now available in the AWS GovCloud (US-West) Region. | [Amazon Web Services, AWS Quick in GovCloud (US-West)](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/) |
 | 2026-12-23 | [AgentCore third-party guardrails](https://deployedbyai.com/log/0f130c5db742/agentcore-third-party-guardrails/?k=repo) | Third-party guardrails in Amazon Bedrock AgentCore policy are generally available with five providers: Check Point, Netskope, Rubrik, SentinelOne, and Zscaler. | [Amazon Web Services, AgentCore third-party guardrails](https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/) |
 | 2026-12-23 | [Atlan connector for AWS Glue](https://deployedbyai.com/log/89b320282768/atlan-connector-for-aws-glue/?k=repo) | The Atlan connector for AWS Glue imports Data Catalog business context and reference links on every crawl and writes glossary, term, and description edits back. | [Amazon Web Services, Atlan connector for AWS Glue](https://aws.amazon.com/blogs/big-data/keep-business-context-and-reference-links-in-sync-across-the-aws-glue-data-catalog-and-atlan/) |

@@ -1,6 +1,6 @@
 # Gemini 4 Neon
 
-9 rows in The Deploy Log from 8 companies name Gemini 4 Neon. Every one carries a publisher's date, from November 18, 2026 to November 25, 2026.
+10 rows in The Deploy Log from 9 companies name Gemini 4 Neon. Every one carries a publisher's date, from November 18, 2026 to December 11, 2026.
 
 The same rows are on [the Gemini 4 Neon page of the record](https://deployedbyai.com/log/model/4d688e3a3ec1/gemini-4-neon/?k=repo).
 
@@ -18,6 +18,13 @@ A company is listed when one of its rows names the model, and each row says what
 | [Google Cloud](../companies/google-cloud.md) | 2026-11-19 | 2 |
 | [Databricks](../companies/databricks.md) | 2026-11-25 | 1 |
 | [GitLab](../companies/gitlab.md) | 2026-11-25 | 1 |
+| [Krea](../companies/krea.md) | 2026-12-11 | 1 |
+
+## December 2026
+
+| Date | Company | Row | What shipped | Source |
+|---|---|---|---|---|
+| 2026-12-11 | [Krea](../companies/krea.md) | [Gemini 4 Neon in Krea](https://deployedbyai.com/log/3ee918821cdc/gemini-4-neon-in-krea/?k=repo) | Gemini 4 Neon is now available in the Agent, Krea Bots and the LLM node in Nodes, alongside Grok Imagine 1.5 Lite and LTX 2.5 Shot Edit. | [Krea, Gemini 4 Neon in Krea](https://www.krea.ai/docs/changelog#december-11-2026) |
 
 ## November 2026
 

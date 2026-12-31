@@ -1,8 +1,14 @@
 # Diffusers in The Deploy Log
 
-3 rows in The Deploy Log are filed under Diffusers. Every one carries a publisher's date, from October 6, 2026 to November 12, 2026.
+4 rows in The Deploy Log are filed under Diffusers. Every one carries a publisher's date, from October 6, 2026 to December 29, 2026.
 
 The same rows are on [the Diffusers page of the record](https://deployedbyai.com/log/company/be06e6d88d80/diffusers/?k=repo).
+
+## December 2026
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2026-12-29 | [Diffusers 0.44.0](https://deployedbyai.com/log/9910603d42ce/diffusers-0-44-0/?k=repo) | Diffusers 0.44.0 adds Ideogram 4.6 dev image editing, an experimental diffusers serve HTTP command, Comfy and EntroPack quantization, and combined tensor and context parallelism. | [Diffusers, Diffusers 0.44.0](https://github.com/huggingface/diffusers/releases/tag/v0.44.0) |
 
 ## November 2026
 

@@ -1,6 +1,6 @@
 # HeyGen in The Deploy Log
 
-72 rows in The Deploy Log are filed under HeyGen. Every one carries a publisher's date, from December 1, 2026 to December 29, 2026.
+75 rows in The Deploy Log are filed under HeyGen. Every one carries a publisher's date, from December 1, 2026 to December 30, 2026.
 
 The same rows are on [the HeyGen page of the record](https://deployedbyai.com/log/company/a6c983111408/heygen/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the HeyGen page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-30 | [HyperFrames v0.10.83](https://deployedbyai.com/log/f42191d15f69/hyperframes-v0-10-83/?k=repo) | v0.10.83 keeps source files intact across renders and snapshots, fixes clip placement on long timelines, and plays preview audio continuously across video splits. | [HeyGen, HyperFrames v0.10.83](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.83) |
+| 2026-12-30 | [HyperFrames v0.10.84](https://deployedbyai.com/log/e44331456240/hyperframes-v0-10-84/?k=repo) | HyperFrames v0.10.84 is released. Its release page is on GitHub. | [HeyGen, HyperFrames v0.10.84](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.84) |
 | 2026-12-29 | [HyperFrames v0.10.82](https://deployedbyai.com/log/563638ec036d/hyperframes-v0-10-82/?k=repo) | HyperFrames v0.10.82 is released. Its release page is on GitHub. | [HeyGen, HyperFrames v0.10.82](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.82) |
 | 2026-12-28 | [HyperFrames v0.10.80](https://deployedbyai.com/log/9cf69e055b0b/hyperframes-v0-10-80/?k=repo) | HyperFrames v0.10.80 released on 2026-12-28, with default render filenames now carrying a random suffix so simultaneous renders get separate files. | [HeyGen, HyperFrames v0.10.80](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.80) |
 | 2026-12-28 | [HyperFrames v0.10.81](https://deployedbyai.com/log/3752fb7186cd/hyperframes-v0-10-81/?k=repo) | HyperFrames v0.10.81 fixes Studio picture retention, PNG and HLS export filename handling, keyframe and volume edits, and font embedding. | [HeyGen, HyperFrames v0.10.81](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.81) |
@@ -23,6 +25,7 @@ The same rows are on [the HeyGen page of the record](https://deployedbyai.com/lo
 | 2026-12-24 | [HyperFrames v0.10.68](https://deployedbyai.com/log/b94fc6c78d73/hyperframes-v0-10-68/?k=repo) | HyperFrames v0.10.68 is released. Its release page is on GitHub. | [HeyGen, HyperFrames v0.10.68](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.68) |
 | 2026-12-24 | [HyperFrames v0.10.69](https://deployedbyai.com/log/0dbe0bdca155/hyperframes-v0-10-69/?k=repo) | HyperFrames v0.10.69 fixes iPhone player black flashes on cuts, silent-clip renders, WebM Opus frames, and HDR colour consistency. | [HeyGen, HyperFrames v0.10.69](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.69) |
 | 2026-12-24 | [HyperFrames v0.10.70](https://deployedbyai.com/log/82556ca1da8e/hyperframes-v0-10-70/?k=repo) | HyperFrames v0.10.70 adds background CLI rendering with process id and log output, faster Chrome clip loading, and player and Studio fixes. | [HeyGen, HyperFrames v0.10.70](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.70) |
+| 2026-12-23 | [HyperFrames v0.10.64](https://deployedbyai.com/log/adcd48477979/hyperframes-v0-10-64/?k=repo) | HyperFrames v0.10.64 removes the black frame between clips, keeps loudness on splits inside fades, and turns usage data off by default in the EU, EEA, UK and Switzerland. | [HeyGen, HyperFrames v0.10.64](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.64) |
 | 2026-12-23 | [HyperFrames v0.10.65](https://deployedbyai.com/log/1d940e72c90a/hyperframes-v0-10-65/?k=repo) | HyperFrames v0.10.65 fixes scene files with no composition id showing empty and shader transition snapshots showing black scenes. | [HeyGen, HyperFrames v0.10.65](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.65) |
 | 2026-12-23 | [HyperFrames v0.10.66](https://deployedbyai.com/log/0874e9f860cb/hyperframes-v0-10-66/?k=repo) | HyperFrames v0.10.66 fixes a black frame where a scene ends over a video and keeps Studio panels open across projects. | [HeyGen, HyperFrames v0.10.66](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.66) |
 | 2026-12-23 | [HyperFrames v0.10.67](https://deployedbyai.com/log/ccec8c4a70f8/hyperframes-v0-10-67/?k=repo) | HyperFrames v0.10.67 is released. Its release page is on GitHub. | [HeyGen, HyperFrames v0.10.67](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.67) |
