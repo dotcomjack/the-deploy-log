@@ -1,6 +1,6 @@
 # HeyGen in The Deploy Log
 
-75 rows in The Deploy Log are filed under HeyGen. Every one carries a publisher's date, from December 1, 2026 to December 30, 2026.
+76 rows in The Deploy Log are filed under HeyGen. Every one carries a publisher's date, from December 1, 2026 to December 31, 2026.
 
 The same rows are on [the HeyGen page of the record](https://deployedbyai.com/log/company/a6c983111408/heygen/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the HeyGen page of the record](https://deployedbyai.com/lo
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-31 | [HyperFrames v0.10.85](https://deployedbyai.com/log/87e5e9025598/hyperframes-v0-10-85/?k=repo) | HyperFrames v0.10.85 fixes Windows preview missing saves, and installing every skill with npx skills add copies about 5 MB instead of about 140 MB. | [HeyGen, HyperFrames v0.10.85](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.85) |
 | 2026-12-30 | [HyperFrames v0.10.83](https://deployedbyai.com/log/f42191d15f69/hyperframes-v0-10-83/?k=repo) | v0.10.83 keeps source files intact across renders and snapshots, fixes clip placement on long timelines, and plays preview audio continuously across video splits. | [HeyGen, HyperFrames v0.10.83](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.83) |
 | 2026-12-30 | [HyperFrames v0.10.84](https://deployedbyai.com/log/e44331456240/hyperframes-v0-10-84/?k=repo) | HyperFrames v0.10.84 is released. Its release page is on GitHub. | [HeyGen, HyperFrames v0.10.84](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.84) |
 | 2026-12-29 | [HyperFrames v0.10.82](https://deployedbyai.com/log/563638ec036d/hyperframes-v0-10-82/?k=repo) | HyperFrames v0.10.82 is released. Its release page is on GitHub. | [HeyGen, HyperFrames v0.10.82](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.82) |

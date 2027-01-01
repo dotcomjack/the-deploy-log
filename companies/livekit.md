@@ -1,6 +1,6 @@
 # LiveKit in The Deploy Log
 
-15 rows in The Deploy Log are filed under LiveKit. Every one carries a publisher's date, from October 1, 2026 to December 22, 2026.
+16 rows in The Deploy Log are filed under LiveKit. Every one carries a publisher's date, from October 1, 2026 to December 31, 2026.
 
 The same rows are on [the LiveKit page of the record](https://deployedbyai.com/log/company/1586f3da8be9/livekit/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the LiveKit page of the record](https://deployedbyai.com/l
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-31 | [livekit-agents 1.9.8](https://deployedbyai.com/log/f68238362f65/livekit-agents-1-9-8/?k=repo) | livekit-agents 1.9.8 adds Breeze TTS 2.6, Mistral Voxtral 3.1 TTS and OpenAI Realtime TTS with gpt-realtime-2.1-mini, and removes AWS Nova Sonic 1 support. | [LiveKit, livekit-agents 1.9.8](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.8) |
 | 2026-12-22 | [livekit-agents 1.9.7](https://deployedbyai.com/log/7056781d0088/livekit-agents-1-9-7/?k=repo) | livekit-agents 1.9.7 adds PolyAI Dialog-RSN-1, VLM Run realtime vision, and Gradium full-duplex TTS, with breaking changes to vlmrun.LLM and worker permissions. | [LiveKit, livekit-agents 1.9.7](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7) |
 | 2026-12-18 | [livekit-agents 1.9.6](https://deployedbyai.com/log/348df2ad3b70/livekit-agents-1-9-6/?k=repo) | livekit-agents 1.9.6 adds GPT-6.3 Astra and Gemini Helium through the OpenAI and Google plugins and LiveKit Inference, and fixes empty MCP allowed\_tools exposing every tool. | [LiveKit, livekit-agents 1.9.6](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.6) |
 | 2026-12-17 | [livekit-agents 1.9.5](https://deployedbyai.com/log/dd1aa671e281/livekit-agents-1-9-5/?k=repo) | livekit-agents 1.9.5 adds Gemini Decision 2 and Meta Muse Realtime Voice providers, defaults google.DecisionModel() to gemini-decision-2, and redacts nested PII keys in telemetry. | [LiveKit, livekit-agents 1.9.5](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.5) |

@@ -1,6 +1,6 @@
 # Ultralytics in The Deploy Log
 
-80 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 30, 2026.
+83 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 31, 2026.
 
 The same rows are on [the Ultralytics page of the record](https://deployedbyai.com/log/company/cc7ab7c8cefb/ultralytics/?k=repo).
 
@@ -8,6 +8,9 @@ The same rows are on [the Ultralytics page of the record](https://deployedbyai.c
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-31 | [Ultralytics 8.4.270](https://deployedbyai.com/log/47572d612918/ultralytics-8-4-270/?k=repo) | Ultralytics 8.4.270 adds cached hybrid PDF OCR, form flattening, opt-out headers/footers, and larger default TensorRT INT8 calibration sets, with tested models gaining up to 1.2 mAP. | [Ultralytics, Ultralytics 8.4.270](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.270) |
+| 2026-12-31 | [Ultralytics OCRPredictor fix](https://deployedbyai.com/log/c2f521d7842c/ultralytics-ocrpredictor-fix/?k=repo) | Ultralytics 8.4.271 repairs cross-byte PDF ToUnicode bfranges in OCRPredictor and falls back to image-based OCR when extracted text is corrupted. | [Ultralytics, Ultralytics OCRPredictor fix](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.271) |
+| 2026-12-31 | [Ultralytics YOLO26-OCR parsing](https://deployedbyai.com/log/c17d74526c61/ultralytics-yolo26-ocr-parsing/?k=repo) | Ultralytics 8.4.269 adds optional full-document parsing to YOLO26-OCR, returning ordered headings, paragraphs, tables, LaTeX formulas and Markdown via result.to\_markdown(), at roughly 41-54 ms per page. | [Ultralytics, Ultralytics YOLO26-OCR parsing](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.269) |
 | 2026-12-30 | [Ultralytics 8.4.267](https://deployedbyai.com/log/84a2ca6c25d6/ultralytics-8-4-267/?k=repo) | Ultralytics 8.4.267 makes EMA weight averaging length-aware so short and medium training runs benefit sooner, with INT8 RKNN and OpenVINO export fixes. | [Ultralytics, Ultralytics 8.4.267](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.267) |
 | 2026-12-30 | [Ultralytics 8.4.268](https://deployedbyai.com/log/debfc94bdbf7/ultralytics-8-4-268/?k=repo) | Ultralytics 8.4.268 improves INT8 export accuracy for ONNX, ST Edge AI, LiteRT, NXP and Edge TPU, and fixes mask, stream and depth handling. | [Ultralytics, Ultralytics 8.4.268](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.268) |
 | 2026-12-29 | [Ultralytics 8.4.266](https://deployedbyai.com/log/319b7134dde4/ultralytics-8-4-266/?k=repo) | Ultralytics 8.4.266 lets BoT-SORT, Deep OC-SORT and TrackTrack use detector appearance features with with\_reid: True, removing the separate ReID model download. | [Ultralytics, Ultralytics 8.4.266](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.266) |

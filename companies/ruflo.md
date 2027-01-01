@@ -1,6 +1,6 @@
 # Ruflo in The Deploy Log
 
-26 rows in The Deploy Log are filed under Ruflo. Every one carries a publisher's date, from November 17, 2026 to December 31, 2026.
+31 rows in The Deploy Log are filed under Ruflo. Every one carries a publisher's date, from November 17, 2026 to December 31, 2026.
 
 The same rows are on [the Ruflo page of the record](https://deployedbyai.com/log/company/38bd0c8b2841/ruflo/?k=repo).
 
@@ -8,7 +8,12 @@ The same rows are on [the Ruflo page of the record](https://deployedbyai.com/log
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-31 | [Ruflo v3.88.10](https://deployedbyai.com/log/1beec7056fe9/ruflo-v3-88-10/?k=repo) | Ruflo v3.88.10 fixes FORCE\_COLOR=0, expired memory stats, :: key collisions and symlink startup, published as @claude-flow/cli-core 3.7.10. | [Ruflo, Ruflo v3.88.10](https://github.com/ruvnet/ruflo/releases/tag/v3.88.10) |
+| 2026-12-31 | [Ruflo v3.88.11](https://deployedbyai.com/log/0ebbacbf1a38/ruflo-v3-88-11/?k=repo) | Ruflo v3.88.11 fixes opt-out failure reporting, inline config comments, hash-fallback embedding labels, and embeddings chunk --file, published with SLSA provenance. | [Ruflo, Ruflo v3.88.11](https://github.com/ruvnet/ruflo/releases/tag/v3.88.11) |
+| 2026-12-31 | [Ruflo v3.88.12](https://deployedbyai.com/log/5bbece43b0e3/ruflo-v3-88-12/?k=repo) | Ruflo v3.88.12 adds a Command Code host, fixes vector-size mismatches in memory search, and cuts policy-gated tool calls from about 116 to 95 ms at 2,000 receipts. | [Ruflo, Ruflo v3.88.12](https://github.com/ruvnet/ruflo/releases/tag/v3.88.12) |
+| 2026-12-31 | [Ruflo v3.88.13](https://deployedbyai.com/log/5b77d28bbb8a/ruflo-v3-88-13/?k=repo) | Ruflo v3.88.13 fixes memory search vector-size scoring, speeds memory list from 0.46 s to 0.17 s, and saves task outcomes to the project's .claude-flow folder. | [Ruflo, Ruflo v3.88.13](https://github.com/ruvnet/ruflo/releases/tag/v3.88.13) |
 | 2026-12-31 | [Ruflo v3.88.8](https://deployedbyai.com/log/bdee86cb34b1/ruflo-v3-88-8/?k=repo) | Ruflo v3.88.8 makes stale policy lock reclaim fail-closed and fixes the --no-ruvector, --pid-file and --log-file flags. | [Ruflo, Ruflo v3.88.8](https://github.com/ruvnet/ruflo/releases/tag/v3.88.8) |
+| 2026-12-31 | [Ruflo v3.88.9](https://deployedbyai.com/log/bcafaf7188dc/ruflo-v3-88-9/?k=repo) | Ruflo 3.88.9 stops init from installing nonexistent ruv-swarm commands, fixes AIDefence flagging subsystem: as an attack, and bumps semver to 7.8.6. | [Ruflo, Ruflo v3.88.9](https://github.com/ruvnet/ruflo/releases/tag/v3.88.9) |
 | 2026-12-30 | [Ruflo v3.88.5](https://deployedbyai.com/log/e2ad155b28f5/ruflo-v3-88-5/?k=repo) | Ruflo 3.88.5 fixes AutoMemory under global installs, aligns memory distill DB paths, and stops stdio MCP replies to notifications. | [Ruflo, Ruflo v3.88.5](https://github.com/ruvnet/ruflo/releases/tag/v3.88.5) |
 | 2026-12-30 | [Ruflo v3.88.6](https://deployedbyai.com/log/13627263fba0/ruflo-v3-88-6/?k=repo) | Ruflo 3.88.6 fixes policy ledger recovery for re-created projects and moves the encrypted-database check to the background, cutting hook pause from about 12 ms to under 1 ms. | [Ruflo, Ruflo v3.88.6](https://github.com/ruvnet/ruflo/releases/tag/v3.88.6) |
 | 2026-12-30 | [Ruflo v3.88.7](https://deployedbyai.com/log/f206852c0574/ruflo-v3-88-7/?k=repo) | Ruflo v3.88.7 is released. Its release page is on GitHub. | [Ruflo, Ruflo v3.88.7](https://github.com/ruvnet/ruflo/releases/tag/v3.88.7) |

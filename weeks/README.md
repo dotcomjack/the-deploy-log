@@ -4,24 +4,24 @@ Of the 95 ISO weeks that hold a row in the record, 67 have a page there, and eac
 
 | Week | Monday to Sunday | Rows | With a publisher's date | In the record |
 |---|---|---:|---:|---|
-| [2026-W53](2026-W53.md) (in progress) | 2026-12-28 to 2027-01-03 | 101 | 101 | [page](https://deployedbyai.com/log/week/2026-W53/?k=repo) |
-| [2026-W52](2026-W52.md) | 2026-12-21 to 2026-12-27 | 357 | 357 | [page](https://deployedbyai.com/log/week/2026-W52/?k=repo) |
-| [2026-W51](2026-W51.md) | 2026-12-14 to 2026-12-20 | 686 | 686 | [page](https://deployedbyai.com/log/week/2026-W51/?k=repo) |
-| [2026-W50](2026-W50.md) | 2026-12-07 to 2026-12-13 | 562 | 562 | [page](https://deployedbyai.com/log/week/2026-W50/?k=repo) |
-| [2026-W49](2026-W49.md) | 2026-11-30 to 2026-12-06 | 474 | 474 | [page](https://deployedbyai.com/log/week/2026-W49/?k=repo) |
-| [2026-W48](2026-W48.md) | 2026-11-23 to 2026-11-29 | 287 | 287 | [page](https://deployedbyai.com/log/week/2026-W48/?k=repo) |
-| [2026-W47](2026-W47.md) | 2026-11-16 to 2026-11-22 | 492 | 492 | [page](https://deployedbyai.com/log/week/2026-W47/?k=repo) |
-| [2026-W46](2026-W46.md) | 2026-11-09 to 2026-11-15 | 363 | 363 | [page](https://deployedbyai.com/log/week/2026-W46/?k=repo) |
-| [2026-W45](2026-W45.md) | 2026-11-02 to 2026-11-08 | 268 | 268 | [page](https://deployedbyai.com/log/week/2026-W45/?k=repo) |
-| [2026-W44](2026-W44.md) | 2026-10-26 to 2026-11-01 | 251 | 251 | [page](https://deployedbyai.com/log/week/2026-W44/?k=repo) |
-| [2026-W43](2026-W43.md) | 2026-10-19 to 2026-10-25 | 307 | 307 | [page](https://deployedbyai.com/log/week/2026-W43/?k=repo) |
-| [2026-W42](2026-W42.md) | 2026-10-12 to 2026-10-18 | 294 | 294 | [page](https://deployedbyai.com/log/week/2026-W42/?k=repo) |
-| [2026-W41](2026-W41.md) | 2026-10-05 to 2026-10-11 | 266 | 266 | [page](https://deployedbyai.com/log/week/2026-W41/?k=repo) |
+| [2026-W53](2026-W53.md) (in progress) | 2026-12-28 to 2027-01-03 | 127 | 127 | [page](https://deployedbyai.com/log/week/2026-W53/?k=repo) |
+| [2026-W52](2026-W52.md) | 2026-12-21 to 2026-12-27 | 362 | 362 | [page](https://deployedbyai.com/log/week/2026-W52/?k=repo) |
+| [2026-W51](2026-W51.md) | 2026-12-14 to 2026-12-20 | 694 | 694 | [page](https://deployedbyai.com/log/week/2026-W51/?k=repo) |
+| [2026-W50](2026-W50.md) | 2026-12-07 to 2026-12-13 | 568 | 568 | [page](https://deployedbyai.com/log/week/2026-W50/?k=repo) |
+| [2026-W49](2026-W49.md) | 2026-11-30 to 2026-12-06 | 486 | 486 | [page](https://deployedbyai.com/log/week/2026-W49/?k=repo) |
+| [2026-W48](2026-W48.md) | 2026-11-23 to 2026-11-29 | 293 | 293 | [page](https://deployedbyai.com/log/week/2026-W48/?k=repo) |
+| [2026-W47](2026-W47.md) | 2026-11-16 to 2026-11-22 | 500 | 500 | [page](https://deployedbyai.com/log/week/2026-W47/?k=repo) |
+| [2026-W46](2026-W46.md) | 2026-11-09 to 2026-11-15 | 365 | 365 | [page](https://deployedbyai.com/log/week/2026-W46/?k=repo) |
+| [2026-W45](2026-W45.md) | 2026-11-02 to 2026-11-08 | 276 | 276 | [page](https://deployedbyai.com/log/week/2026-W45/?k=repo) |
+| [2026-W44](2026-W44.md) | 2026-10-26 to 2026-11-01 | 262 | 262 | [page](https://deployedbyai.com/log/week/2026-W44/?k=repo) |
+| [2026-W43](2026-W43.md) | 2026-10-19 to 2026-10-25 | 310 | 310 | [page](https://deployedbyai.com/log/week/2026-W43/?k=repo) |
+| [2026-W42](2026-W42.md) | 2026-10-12 to 2026-10-18 | 298 | 298 | [page](https://deployedbyai.com/log/week/2026-W42/?k=repo) |
+| [2026-W41](2026-W41.md) | 2026-10-05 to 2026-10-11 | 267 | 267 | [page](https://deployedbyai.com/log/week/2026-W41/?k=repo) |
 | [2026-W40](2026-W40.md) | 2026-09-28 to 2026-10-04 | 301 | 300 | [page](https://deployedbyai.com/log/week/2026-W40/?k=repo) |
-| [2026-W39](2026-W39.md) | 2026-09-21 to 2026-09-27 | 134 | 134 | [page](https://deployedbyai.com/log/week/2026-W39/?k=repo) |
+| [2026-W39](2026-W39.md) | 2026-09-21 to 2026-09-27 | 133 | 133 | [page](https://deployedbyai.com/log/week/2026-W39/?k=repo) |
 | [2026-W38](2026-W38.md) | 2026-09-14 to 2026-09-20 | 43 | 43 | [page](https://deployedbyai.com/log/week/2026-W38/?k=repo) |
-| [2026-W37](2026-W37.md) | 2026-09-07 to 2026-09-13 | 7 | 4 | [page](https://deployedbyai.com/log/week/2026-W37/?k=repo) |
-| [2026-W36](2026-W36.md) | 2026-08-31 to 2026-09-06 | 18 | 18 | [page](https://deployedbyai.com/log/week/2026-W36/?k=repo) |
+| [2026-W37](2026-W37.md) | 2026-09-07 to 2026-09-13 | 8 | 5 | [page](https://deployedbyai.com/log/week/2026-W37/?k=repo) |
+| [2026-W36](2026-W36.md) | 2026-08-31 to 2026-09-06 | 19 | 19 | [page](https://deployedbyai.com/log/week/2026-W36/?k=repo) |
 | [2026-W35](2026-W35.md) | 2026-08-24 to 2026-08-30 | 17 | 17 | [page](https://deployedbyai.com/log/week/2026-W35/?k=repo) |
 | [2026-W34](2026-W34.md) | 2026-08-17 to 2026-08-23 | 13 | 13 | [page](https://deployedbyai.com/log/week/2026-W34/?k=repo) |
 | [2026-W33](2026-W33.md) | 2026-08-10 to 2026-08-16 | 17 | 17 | [page](https://deployedbyai.com/log/week/2026-W33/?k=repo) |

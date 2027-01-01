@@ -1,6 +1,6 @@
 # Claude Opus 5.6
 
-15 rows in The Deploy Log from 12 companies name Claude Opus 5.6. Every one carries a publisher's date, from December 21, 2026 to December 23, 2026.
+16 rows in The Deploy Log from 13 companies name Claude Opus 5.6. Every one carries a publisher's date, from December 21, 2026 to December 23, 2026.
 
 The same rows are on [the Claude Opus 5.6 page of the record](https://deployedbyai.com/log/model/a38518052a08/claude-opus-5-6/?k=repo).
 
@@ -16,6 +16,7 @@ A company is listed when one of its rows names the model, and each row says what
 | [Databricks](../companies/databricks.md) | 2026-12-21 | 1 |
 | [DigitalOcean](../companies/digitalocean.md) | 2026-12-21 | 1 |
 | [GitHub](../companies/github.md) | 2026-12-21 | 1 |
+| [Google Cloud](../companies/google-cloud.md) | 2026-12-21 | 1 |
 | [Netlify](../companies/netlify.md) | 2026-12-21 | 1 |
 | [OpenRouter](../companies/openrouter.md) | 2026-12-21 | 1 |
 | [Vercel](../companies/vercel.md) | 2026-12-21 | 1 |
@@ -39,6 +40,7 @@ A company is listed when one of its rows names the model, and each row says what
 | 2026-12-21 | [Databricks](../companies/databricks.md) | [Claude Opus 5.6 on Unity Gateway](https://deployedbyai.com/log/f5322c56ceda/claude-opus-5-6-on-unity-gateway/?k=repo) | Anthropic Claude Opus 5.6 is available on Unity Gateway, accessible through Foundation Model APIs. | [Databricks, Claude Opus 5.6 on Unity Gateway](https://docs.databricks.com/aws/en/release-notes/product/2026/december#anthropic-claude-opus-56-is-now-available-on-unity-gateway) |
 | 2026-12-21 | [DigitalOcean](../companies/digitalocean.md) | [Claude Opus 5.6 on DigitalOcean](https://deployedbyai.com/log/0108db129f8e/claude-opus-5-6-on-digitalocean/?k=repo) | Anthropic's Claude Opus 5.6 is now available on DigitalOcean Inference for serverless inference. | [DigitalOcean, Claude Opus 5.6 on DigitalOcean](https://docs.digitalocean.com/notes/2026/inference-claude-opus-5-6-model/) |
 | 2026-12-21 | [GitHub](../companies/github.md) | [Claude 5.6 in Copilot](https://deployedbyai.com/log/4fd4f05d3963/claude-5-6-in-copilot/?k=repo) | Claude Opus 5.6 and Claude Sonnet 5.6 are generally available in GitHub Copilot, billed at provider list pricing under usage-based billing. | [GitHub, Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot](https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/) |
+| 2026-12-21 | [Google Cloud](../companies/google-cloud.md) | [Claude Opus 5.6 in Model Garden](https://deployedbyai.com/log/768fb29a3d63/claude-opus-5-6-in-model-garden/?k=repo) | Claude Opus 5.6 is generally available in Model Garden with fast mode support, and Claude Sonnet 5.6 is available in Model Garden. | [Google Cloud, Claude Opus 5.6 in Model Garden](https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_21_2026) |
 | 2026-12-21 | [Netlify](../companies/netlify.md) | [Claude 5.6 on Netlify AI Gateway](https://deployedbyai.com/log/b75ad5552b37/claude-5-6-on-netlify-ai-gateway/?k=repo) | Claude Sonnet 5.6 and Claude Opus 5.6 are available in Netlify AI Gateway and Agent Runners with zero configuration, across Scheduled, Background and Edge Functions. | [Netlify, Claude 5.6 on Netlify AI Gateway](https://www.netlify.com/changelog/claude-sonnet-5-6-opus-5-6-ai-gateway-agent-runners/) |
 | 2026-12-21 | [OpenRouter](../companies/openrouter.md) | [Claude Opus 5.6 on OpenRouter](https://deployedbyai.com/log/6aa4c0cd4900/claude-opus-5-6-on-openrouter/?k=repo) | Claude Opus 5.6 is available on OpenRouter at <span>$</span>4 input and <span>$</span>20 output per 1M tokens with a 1.0M context window. | [OpenRouter, Claude Opus 5.6 on OpenRouter](https://openrouter.ai/anthropic/claude-opus-5.6) |
 | 2026-12-21 | [Vercel](../companies/vercel.md) | [Claude 5.6 on AI Gateway](https://deployedbyai.com/log/f3b7a615540c/claude-5-6-on-ai-gateway/?k=repo) | Claude Opus 5.6 and Claude Sonnet 5.6 are available on AI Gateway at the same per-token pricing as 5.5, with batch processing support at launch. | [Vercel, Claude 5.6 on AI Gateway](https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway) |

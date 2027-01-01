@@ -1,6 +1,6 @@
 # Roboflow in The Deploy Log
 
-33 rows in The Deploy Log are filed under Roboflow. Every one carries a publisher's date, from October 2, 2026 to December 30, 2026.
+34 rows in The Deploy Log are filed under Roboflow. Every one carries a publisher's date, from October 2, 2026 to December 31, 2026.
 
 The same rows are on [the Roboflow page of the record](https://deployedbyai.com/log/company/80d681b2d1d5/roboflow/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Roboflow page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-31 | [Roboflow inference v1.13.0](https://deployedbyai.com/log/0e56d31ae268/roboflow-inference-v1-13-0/?k=repo) | Roboflow inference v1.13.0 makes trackers, measurement and consensus blocks work on oriented boxes, adds CloudStreamingClient for camera streaming over WebSocket, and adds cumulative Data Aggregator counts. | [Roboflow, Roboflow inference v1.13.0](https://github.com/roboflow/inference/releases/tag/v1.13.0) |
 | 2026-12-30 | [Roboflow Inference v1.12.1](https://deployedbyai.com/log/38ce6a4c11a5/roboflow-inference-v1-12-1/?k=repo) | Inference v1.12.1 adds Mistral 5 Nano and Flash to the Workflow VLM block, opt-in WebRTC worker sessions, and fixes for oriented boxes, grayscale video and Jetson CPU cores. | [Roboflow, Roboflow Inference v1.12.1](https://github.com/roboflow/inference/releases/tag/v1.12.1) |
 | 2026-12-30 | [supervision 0.34.4](https://deployedbyai.com/log/ae680746b478/supervision-0-34-4/?k=repo) | supervision 0.34.4 decodes SAM 3 RLE masks, keeps single-object and cut-off Qwen VLM detections, fixes frame seeking and reversed-box drawing, and adds Azure class names. | [Roboflow, supervision 0.34.4](https://github.com/roboflow/supervision/releases/tag/0.34.4) |
 | 2026-12-26 | [supervision 0.34.3](https://deployedbyai.com/log/9e56773551de/supervision-0-34-3/?k=repo) | Patch release 0.34.3 of supervision fixes JSONSink date serialization, alpha preservation in plots, masked-array merge behavior and overflow-safe geometry. | [Roboflow, supervision 0.34.3](https://github.com/roboflow/supervision/releases/tag/0.34.3) |

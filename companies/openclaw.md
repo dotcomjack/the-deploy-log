@@ -1,6 +1,6 @@
 # OpenClaw in The Deploy Log
 
-29 rows in The Deploy Log are filed under OpenClaw. Every one carries a publisher's date, from November 30, 2026 to December 30, 2026.
+31 rows in The Deploy Log are filed under OpenClaw. Every one carries a publisher's date, from November 30, 2026 to December 31, 2026.
 
 The same rows are on [the OpenClaw page of the record](https://deployedbyai.com/log/company/ddf26f42fed7/openclaw/?k=repo).
 
@@ -8,6 +8,8 @@ The same rows are on [the OpenClaw page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-31 | [OpenClaw 2026.11.36](https://deployedbyai.com/log/7309a47a2cb1/openclaw-2026-11-36/?k=repo) | OpenClaw 2026.11.36 is a gateway-only extended-stable release with critical security updates, reliability and performance fixes, and new model support. | [OpenClaw, OpenClaw 2026.11.36](https://github.com/openclaw/openclaw/releases/tag/v2026.11.36) |
+| 2026-12-31 | [openclaw 2026.12.25](https://deployedbyai.com/log/754cb0d08ebb/openclaw-2026-12-25/?k=repo) | openclaw 2026.12.25 fixes completed answers surviving a Gateway restart, Codex summary waits, sandbox overwrites, and scheduled run limits and retries. | [OpenClaw, openclaw 2026.12.25](https://github.com/openclaw/openclaw/releases/tag/v2026.12.25) |
 | 2026-12-30 | [OpenClaw 2026.12.24](https://deployedbyai.com/log/1382795ec537/openclaw-2026-12-24/?k=repo) | OpenClaw 2026.12.24 adds rollback that keeps chats, knowledge page version restore, a plugin install review card, Telegram bot linking, and hosted web search on Anthropic Messages routes. | [OpenClaw, OpenClaw 2026.12.24](https://github.com/openclaw/openclaw/releases/tag/v2026.12.24) |
 | 2026-12-29 | [OpenClaw 2026.12.23](https://deployedbyai.com/log/d5aa05ae178f/openclaw-2026-12-23/?k=repo) | OpenClaw v2026.12.23 is published to npm with 209 commits, 183 pull requests and 69 contributors since the last release. | [OpenClaw, OpenClaw 2026.12.23](https://github.com/openclaw/openclaw/releases/tag/v2026.12.23) |
 | 2026-12-28 | [openclaw 2026.11.35](https://deployedbyai.com/log/dbf58f8c8ec1/openclaw-2026-11-35/?k=repo) | openclaw 2026.11.35 extended-stable adds Claude Opus and Sonnet 5.6 as default, Kimi Code K3.2 Flash support, and Gemini streaming of tool-call arguments. | [OpenClaw, openclaw 2026.11.35](https://github.com/openclaw/openclaw/releases/tag/v2026.11.35) |

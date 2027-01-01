@@ -1,6 +1,6 @@
 # Langfuse in The Deploy Log
 
-60 rows in The Deploy Log are filed under Langfuse. Every one carries a publisher's date, from September 25, 2026 to December 29, 2026.
+61 rows in The Deploy Log are filed under Langfuse. Every one carries a publisher's date, from September 25, 2026 to December 31, 2026.
 
 The same rows are on [the Langfuse page of the record](https://deployedbyai.com/log/company/52628f607201/langfuse/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the Langfuse page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-31 | [Langfuse v4.108.0](https://deployedbyai.com/log/fc109274117b/langfuse-v4-108-0/?k=repo) | Langfuse v4.108.0 shows per-turn token counts and costs on session turn dividers, adds API key search and service-account key tables, and patches node-fetch and ws dependencies. | [Langfuse, Langfuse v4.108.0](https://github.com/langfuse/langfuse/releases/tag/v4.108.0) |
 | 2026-12-29 | [Langfuse v4.107.0](https://deployedbyai.com/log/c5ad09b9c875/langfuse-v4-107-0/?k=repo) | Langfuse v4.107.0 adds copying a single trace as JSON, fixed dashboard widget time buckets with a saved default range, and dashboard filters shared in the URL. | [Langfuse, Langfuse v4.107.0](https://github.com/langfuse/langfuse/releases/tag/v4.107.0) |
 | 2026-12-29 | [langfuse-python v5.4.0](https://deployedbyai.com/log/aca1152f3b72/langfuse-python-v5-4-0/?k=repo) | langfuse-python v5.4.0 adds a cursor-paginated v3 prompts list to the API client and fixes Anthropic cache creation token double counting. | [Langfuse, langfuse-python v5.4.0](https://github.com/langfuse/langfuse-python/releases/tag/v5.4.0) |
 | 2026-12-27 | [Langfuse v3.227.3](https://deployedbyai.com/log/32cb2cab1ae3/langfuse-v3-227-3/?k=repo) | Langfuse v3.227.3 retires idle S3 connections on v3, updates field mapping, and cuts v3 releases through the release GitHub App. | [Langfuse, Langfuse v3.227.3](https://github.com/langfuse/langfuse/releases/tag/v3.227.3) |

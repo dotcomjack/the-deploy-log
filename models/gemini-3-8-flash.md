@@ -1,6 +1,6 @@
 # Gemini 3.8 Flash
 
-4 rows in The Deploy Log from 2 companies name Gemini 3.8 Flash. Every one carries a publisher's date, from September 2, 2026 to November 12, 2026.
+6 rows in The Deploy Log from 2 companies name Gemini 3.8 Flash. Every one carries a publisher's date, from September 2, 2026 to November 20, 2026.
 
 The same rows are on [the Gemini 3.8 Flash page of the record](https://deployedbyai.com/log/model/1e7b51ddb44a/gemini-3-8-flash/?k=repo).
 
@@ -11,13 +11,15 @@ A company is listed when one of its rows names the model, and each row says what
 | Company | First listed | Rows |
 |---|---|---:|
 | [Google](../companies/google.md) | 2026-09-02 | 1 |
-| [Google Cloud](../companies/google-cloud.md) | 2026-09-29 | 3 |
+| [Google Cloud](../companies/google-cloud.md) | 2026-09-29 | 5 |
 
 ## November 2026
 
 | Date | Company | Row | What shipped | Source |
 |---|---|---|---|---|
+| 2026-11-20 | [Google Cloud](../companies/google-cloud.md) | [Gemini 3.8 Flash fine-tuning GA](https://deployedbyai.com/log/d084f22267e8/gemini-3-8-flash-fine-tuning-ga/?k=repo) | Supervised fine-tuning, continuous tuning and tuning checkpoints for gemini-3.8-flash are generally available, with tuning jobs on us and eu multi-region endpoints and tuned models servable on us, eu or global. | [Google Cloud, Gemini 3.8 Flash fine-tuning GA](https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#November_20_2026) |
 | 2026-11-12 | [Google Cloud](../companies/google-cloud.md) | [Gemini 3.8 Flash in Canada and Japan](https://deployedbyai.com/log/5e614ad4af1f/gemini-3-8-flash-in-canada-and-japan/?k=repo) | Gemini 3.8 Flash is generally available in Canada and Japan with in-region data residency and ML processing. | [Google Cloud, Gemini 3.8 Flash in Canada and Japan](https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#November_12_2026) |
+| 2026-11-09 | [Google Cloud](../companies/google-cloud.md) | [Gemini 3.8 Flash Canada, Japan](https://deployedbyai.com/log/dfda1db66fe7/gemini-3-8-flash-canada-japan/?k=repo) | Gemini 3.8 Flash is generally available in Canada (northamerica-northeast1) and Japan (asia-northeast1) with regional endpoints and Provisioned Throughput. | [Google Cloud, Gemini 3.8 Flash Canada, Japan](https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#November_09_2026) |
 
 ## October 2026
 
