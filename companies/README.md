@@ -33,8 +33,8 @@ Of the 234 companies the record files a row under, 163 have a page there, and ea
 | [Lovable](lovable.md) | 41 | 41 | 2026-09-25 | 2026-12-23 | [page](https://deployedbyai.com/log/company/00260c69b4d7/lovable/?k=repo) |
 | [Netlify](netlify.md) | 40 | 40 | 2026-09-28 | 2026-12-30 | [page](https://deployedbyai.com/log/company/7adffd5ee2c8/netlify/?k=repo) |
 | [Cline](cline.md) | 39 | 39 | 2026-09-25 | 2026-12-16 | [page](https://deployedbyai.com/log/company/eb2499072dab/cline/?k=repo) |
+| [Ruflo](ruflo.md) | 39 | 39 | 2026-11-17 | 2027-01-01 | [page](https://deployedbyai.com/log/company/38bd0c8b2841/ruflo/?k=repo) |
 | [Pydantic](pydantic.md) | 38 | 38 | 2026-09-25 | 2026-12-28 | [page](https://deployedbyai.com/log/company/49425b50f21d/pydantic/?k=repo) |
-| [Ruflo](ruflo.md) | 38 | 38 | 2026-11-17 | 2027-01-01 | [page](https://deployedbyai.com/log/company/38bd0c8b2841/ruflo/?k=repo) |
 | [RunPod](runpod.md) | 36 | 36 | 2022-12-07 | 2026-12-09 | [page](https://deployedbyai.com/log/company/3cc5d9cb66ef/runpod/?k=repo) |
 | [FastMCP](fastmcp.md) | 35 | 35 | 2026-09-25 | 2026-12-31 | [page](https://deployedbyai.com/log/company/11b827318913/fastmcp/?k=repo) |
 | [Google Research](google-research.md) | 35 | 35 | 2025-10-16 | 2026-12-03 | [page](https://deployedbyai.com/log/company/de1f4bdca32b/google-research/?k=repo) |

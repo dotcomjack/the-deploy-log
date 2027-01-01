@@ -1,6 +1,6 @@
 # Ruflo in The Deploy Log
 
-38 rows in The Deploy Log are filed under Ruflo. Every one carries a publisher's date, from November 17, 2026 to January 1, 2027.
+39 rows in The Deploy Log are filed under Ruflo. Every one carries a publisher's date, from November 17, 2026 to January 1, 2027.
 
 The same rows are on [the Ruflo page of the record](https://deployedbyai.com/log/company/38bd0c8b2841/ruflo/?k=repo).
 
@@ -9,6 +9,7 @@ The same rows are on [the Ruflo page of the record](https://deployedbyai.com/log
 | Date | Row | What shipped | Source |
 |---|---|---|---|
 | 2027-01-01 | [Ruflo v3.88.20](https://deployedbyai.com/log/c91992959edf/ruflo-v3-88-20/?k=repo) | Ruflo 3.88.20 fixes cost-tracker session recording, learning-loop test detection, aidefence rule speed (660 ms to 0.1 ms on 40,000-character input), and swarm Raft log matching. | [Ruflo, Ruflo v3.88.20](https://github.com/ruvnet/ruflo/releases/tag/v3.88.20) |
+| 2027-01-01 | [Ruflo v3.88.21](https://deployedbyai.com/log/46a574805fde/ruflo-v3-88-21/?k=repo) | Ruflo 3.88.21 adds a configurable console dock width (40 to 400 columns), a ruflo-federation serve command that keeps a node listening, and an optional statusline energy estimate. | [Ruflo, Ruflo v3.88.21](https://github.com/ruvnet/ruflo/releases/tag/v3.88.21) |
 | 2027-01-01 | [ruflo 3.88.17](https://deployedbyai.com/log/1430d5453024/ruflo-3-88-17/?k=repo) | ruflo 3.88.17 fixes Windows npm updates and optional MCP package auto-install, and warns when memory search runs on the mock embedder. | [Ruflo, ruflo 3.88.17](https://github.com/ruvnet/ruflo/releases/tag/v3.88.17) |
 | 2027-01-01 | [ruflo v3.88.18](https://deployedbyai.com/log/6079e608f27c/ruflo-v3-88-18/?k=repo) | ruflo v3.88.18 pins the flywheel MCP tool to the active project, hardens Cognitum token handling, and fixes auto-memory folder naming in @claude-flow/memory 3.4.5. | [Ruflo, ruflo v3.88.18](https://github.com/ruvnet/ruflo/releases/tag/v3.88.18) |
 | 2027-01-01 | [ruflo v3.88.19](https://deployedbyai.com/log/88eb9c0323d0/ruflo-v3-88-19/?k=repo) | ruflo 3.88.19 makes allowNetwork: false refuse direct-call tools, screens nested tool-result text under strict guardrail, names claude-sonnet-5-5 in cost advice, and writes hook timeouts in seconds. | [Ruflo, ruflo v3.88.19](https://github.com/ruvnet/ruflo/releases/tag/v3.88.19) |
