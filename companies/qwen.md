@@ -1,8 +1,15 @@
 # Qwen in The Deploy Log
 
-116 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to December 30, 2026.
+118 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to January 1, 2027.
 
 The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/company/abb905e81511/qwen/?k=repo).
+
+## January 2027
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2027-01-01 | [Qwen SDK TypeScript v0.1.67](https://deployedbyai.com/log/b5b819d82c18/qwen-sdk-typescript-v0-1-67/?k=repo) | Qwen SDK TypeScript v0.1.67 is released. Its release page is on GitHub. | [Qwen, Qwen SDK TypeScript v0.1.67](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.67) |
+| 2027-01-01 | [qwen-code v0.36.0](https://deployedbyai.com/log/345f0ac730b3/qwen-code-v0-36-0/?k=repo) | qwen-code v0.36.0 adds reasoning effort controls in managed sessions, workspace settings reload for ACP sessions, and background Shells and Monitors on by default for External Workers. | [Qwen, qwen-code v0.36.0](https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0) |
 
 ## December 2026
 

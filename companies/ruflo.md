@@ -1,17 +1,29 @@
 # Ruflo in The Deploy Log
 
-31 rows in The Deploy Log are filed under Ruflo. Every one carries a publisher's date, from November 17, 2026 to December 31, 2026.
+38 rows in The Deploy Log are filed under Ruflo. Every one carries a publisher's date, from November 17, 2026 to January 1, 2027.
 
 The same rows are on [the Ruflo page of the record](https://deployedbyai.com/log/company/38bd0c8b2841/ruflo/?k=repo).
+
+## January 2027
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2027-01-01 | [Ruflo v3.88.20](https://deployedbyai.com/log/c91992959edf/ruflo-v3-88-20/?k=repo) | Ruflo 3.88.20 fixes cost-tracker session recording, learning-loop test detection, aidefence rule speed (660 ms to 0.1 ms on 40,000-character input), and swarm Raft log matching. | [Ruflo, Ruflo v3.88.20](https://github.com/ruvnet/ruflo/releases/tag/v3.88.20) |
+| 2027-01-01 | [ruflo 3.88.17](https://deployedbyai.com/log/1430d5453024/ruflo-3-88-17/?k=repo) | ruflo 3.88.17 fixes Windows npm updates and optional MCP package auto-install, and warns when memory search runs on the mock embedder. | [Ruflo, ruflo 3.88.17](https://github.com/ruvnet/ruflo/releases/tag/v3.88.17) |
+| 2027-01-01 | [ruflo v3.88.18](https://deployedbyai.com/log/6079e608f27c/ruflo-v3-88-18/?k=repo) | ruflo v3.88.18 pins the flywheel MCP tool to the active project, hardens Cognitum token handling, and fixes auto-memory folder naming in @claude-flow/memory 3.4.5. | [Ruflo, ruflo v3.88.18](https://github.com/ruvnet/ruflo/releases/tag/v3.88.18) |
+| 2027-01-01 | [ruflo v3.88.19](https://deployedbyai.com/log/88eb9c0323d0/ruflo-v3-88-19/?k=repo) | ruflo 3.88.19 makes allowNetwork: false refuse direct-call tools, screens nested tool-result text under strict guardrail, names claude-sonnet-5-5 in cost advice, and writes hook timeouts in seconds. | [Ruflo, ruflo v3.88.19](https://github.com/ruvnet/ruflo/releases/tag/v3.88.19) |
 
 ## December 2026
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2026-12-31 | [Ruflo memory\_store MCP warning](https://deployedbyai.com/log/38c658ec8845/ruflo-memory-store-mcp-warning/?k=repo) | Ruflo v3.88.15 makes the memory\_store MCP tool return the same persistWarning the CLI prints when better-sqlite3 is missing and sql.js cannot guarantee a saved write. | [Ruflo, Ruflo memory\_store MCP warning](https://github.com/ruvnet/ruflo/releases/tag/v3.88.15) |
 | 2026-12-31 | [Ruflo v3.88.10](https://deployedbyai.com/log/1beec7056fe9/ruflo-v3-88-10/?k=repo) | Ruflo v3.88.10 fixes FORCE\_COLOR=0, expired memory stats, :: key collisions and symlink startup, published as @claude-flow/cli-core 3.7.10. | [Ruflo, Ruflo v3.88.10](https://github.com/ruvnet/ruflo/releases/tag/v3.88.10) |
 | 2026-12-31 | [Ruflo v3.88.11](https://deployedbyai.com/log/0ebbacbf1a38/ruflo-v3-88-11/?k=repo) | Ruflo v3.88.11 fixes opt-out failure reporting, inline config comments, hash-fallback embedding labels, and embeddings chunk --file, published with SLSA provenance. | [Ruflo, Ruflo v3.88.11](https://github.com/ruvnet/ruflo/releases/tag/v3.88.11) |
 | 2026-12-31 | [Ruflo v3.88.12](https://deployedbyai.com/log/5bbece43b0e3/ruflo-v3-88-12/?k=repo) | Ruflo v3.88.12 adds a Command Code host, fixes vector-size mismatches in memory search, and cuts policy-gated tool calls from about 116 to 95 ms at 2,000 receipts. | [Ruflo, Ruflo v3.88.12](https://github.com/ruvnet/ruflo/releases/tag/v3.88.12) |
 | 2026-12-31 | [Ruflo v3.88.13](https://deployedbyai.com/log/5b77d28bbb8a/ruflo-v3-88-13/?k=repo) | Ruflo v3.88.13 fixes memory search vector-size scoring, speeds memory list from 0.46 s to 0.17 s, and saves task outcomes to the project's .claude-flow folder. | [Ruflo, Ruflo v3.88.13](https://github.com/ruvnet/ruflo/releases/tag/v3.88.13) |
+| 2026-12-31 | [Ruflo v3.88.14](https://deployedbyai.com/log/7fb3408bb4ba/ruflo-v3-88-14/?k=repo) | Ruflo v3.88.14 cuts memory retrieve from 0.49 s to 0.17 s by reading the row directly, and fixes env overrides resetting each other. | [Ruflo, Ruflo v3.88.14](https://github.com/ruvnet/ruflo/releases/tag/v3.88.14) |
+| 2026-12-31 | [Ruflo v3.88.16](https://deployedbyai.com/log/3f90bf37a685/ruflo-v3-88-16/?k=repo) | Ruflo 3.88.16 fixes claims grant expiry and scope flags, named backup rollback, unsigned patch rejection, and Codex worktree paths on Windows. | [Ruflo, Ruflo v3.88.16](https://github.com/ruvnet/ruflo/releases/tag/v3.88.16) |
 | 2026-12-31 | [Ruflo v3.88.8](https://deployedbyai.com/log/bdee86cb34b1/ruflo-v3-88-8/?k=repo) | Ruflo v3.88.8 makes stale policy lock reclaim fail-closed and fixes the --no-ruvector, --pid-file and --log-file flags. | [Ruflo, Ruflo v3.88.8](https://github.com/ruvnet/ruflo/releases/tag/v3.88.8) |
 | 2026-12-31 | [Ruflo v3.88.9](https://deployedbyai.com/log/bcafaf7188dc/ruflo-v3-88-9/?k=repo) | Ruflo 3.88.9 stops init from installing nonexistent ruv-swarm commands, fixes AIDefence flagging subsystem: as an attack, and bumps semver to 7.8.6. | [Ruflo, Ruflo v3.88.9](https://github.com/ruvnet/ruflo/releases/tag/v3.88.9) |
 | 2026-12-30 | [Ruflo v3.88.5](https://deployedbyai.com/log/e2ad155b28f5/ruflo-v3-88-5/?k=repo) | Ruflo 3.88.5 fixes AutoMemory under global installs, aligns memory distill DB paths, and stops stdio MCP replies to notifications. | [Ruflo, Ruflo v3.88.5](https://github.com/ruvnet/ruflo/releases/tag/v3.88.5) |

@@ -1,10 +1,11 @@
 # The Deploy Log, month by month
 
-Each of the 34 calendar months that hold a row in the record has a page here, newest first.
+Each of the 35 calendar months that hold a row in the record has a page here, newest first.
 
 | Month | Rows | Companies |
 |---|---:|---:|
-| [2026-12](2026-12.md) (in progress) | 2,175 | 191 |
+| [2027-01](2027-01.md) (in progress) | 7 | 3 |
+| [2026-12](2026-12.md) | 2,180 | 191 |
 | [2026-11](2026-11.md) | 1,504 | 134 |
 | [2026-10](2026-10.md) | 1,259 | 127 |
 | [2026-09](2026-09.md) | 374 | 74 |
