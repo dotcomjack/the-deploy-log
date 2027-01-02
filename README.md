@@ -4,12 +4,14 @@ Every deployment deployedbyai has carried. Every item sourced to the publisher's
 
 ## [What shipped in AI, week of December 28, 2026](https://deployedbyai.com/log/week/2026-W53/)
 
-166 rows are listed for December 28, 2026 to January 3, 2027 in The Deploy Log, from 52 companies. Ruflo shipped the most, 28 rows, then Qwen with 11. 166 carry a publisher's date and 0 are placed by their edition. The week runs to Sunday, January 3, 2027, and was still in progress when this file was built on January 2, 2027 (ET).
+169 rows are listed for December 28, 2026 to January 3, 2027 in The Deploy Log, from 52 companies. Ruflo shipped the most, 28 rows, then Qwen with 11. 169 carry a publisher's date and 0 are placed by their edition. The week runs to Sunday, January 3, 2027, and was still in progress when this file was built on January 2, 2027 (ET).
 
-The 12 newest of the week's 25 rows that are not GitHub releases, by the time each entered the record:
+The 12 newest of the week's 28 rows that are not GitHub releases, by the time each entered the record:
 
+- Amazon Web Services: [EBS Adaptive Volumes](https://deployedbyai.com/log/57c4fe7c54cd/ebs-adaptive-volumes/?k=repo). Amazon EBS Adaptive Volumes, gp3a and io2a, bill storage on the data you store rather than the provisioned size; in an AWS Transform Storage Assessment of 992 volumes, monthly cost fell from <span>$</span>52,610 to <span>$</span>29,622, a saving of <span>$</span>22,988 per month or <span>$</span>275,854 per year. Published December 31, 2026. Source: [aws.amazon.com](https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/)
+- Amazon Web Services: [Bedrock Managed Agents for OpenAI](https://deployedbyai.com/log/45b665e6b66e/bedrock-managed-agents-for-openai/?k=repo). Amazon Bedrock Managed Agents for OpenAI runs OpenAI's Codex harness as a managed offering on Amazon Bedrock, with inference and session state on Bedrock and tool execution on compute you control. Sessions are durable across turns, hours or days, and requests are authorized with IAM and signed with SigV4 instead of an API key. Published December 28, 2026. Source: [aws.amazon.com](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/)
 - NVIDIA: [GR00T 2 RoboDojo checkpoint](https://deployedbyai.com/log/4e9fb5001d12/gr00t-2-robodojo-checkpoint/?k=repo). NVIDIA posted the GR00T 2 RoboDojo checkpoint, 11B params in BF16, EMA weights of step 60,000, scoring 39.0% success on RoboDojo. Published January 1, 2027. Source: [huggingface.co](https://huggingface.co/nvidia/gr00t2-robodojo)
-- Vercel: [River-1-Base on AI Gateway](https://deployedbyai.com/log/314ca4b8825b/river-1-base-on-ai-gateway/?k=repo). River-1-Base, a 2.66T-parameter open-weight base model with a 1M-token context, is on AI Gateway at 50% off through January 8, 2027. Published January 1, 2027. Source: [vercel.com](https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway)
+- Vercel: [River-1-Base](https://deployedbyai.com/log/314ca4b8825b/river-1-base/?k=repo). River-1-Base from River AI is on AI Gateway at 50% off through January 8, 2027. It is an open-weight pretrained base model with 2.66T total parameters, 52.8B active per token, and a native 1M-token context window, released on Hugging Face. Published January 1, 2027. Source: [vercel.com](https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway)
 - OpenRouter: [River-1 Base](https://deployedbyai.com/log/8dbd60c1fcfe/river-1-base/?k=repo). River-1 Base, a 2.66T-parameter MoE with 52.8B active parameters and 1M context, is on OpenRouter at <span>$</span>1/<span>$</span>5 per 1M tokens. Published January 1, 2027. Source: [openrouter.ai](https://openrouter.ai/river/river-1-base)
 - Amazon Web Services: [Kimi K3.2 Flash on Bedrock](https://deployedbyai.com/log/0775ccf68ad9/kimi-k3-2-flash-on-bedrock/?k=repo). Kimi K3.2 Flash, Moonshot AI's open-weight multimodal model with a 1-million-token context window, is available on Amazon Bedrock in all commercial Regions via cross-Region inference. Published December 30, 2026. Source: [aws.amazon.com](https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/)
 - DigitalOcean: [Kimi K3.2 Flash on DigitalOcean](https://deployedbyai.com/log/2dcf7e200adb/kimi-k3-2-flash-on-digitalocean/?k=repo). Moonshot AI's Kimi K3.2 Flash is now available on DigitalOcean Inference for serverless inference. Published December 31, 2026. Source: [docs.digitalocean.com](https://docs.digitalocean.com/notes/2026/inference-kimi-k3-2-flash-model/)
@@ -17,9 +19,7 @@ The 12 newest of the week's 25 rows that are not GitHub releases, by the time ea
 - Fireworks AI: [Kimi K3 Flex and Spot tiers](https://deployedbyai.com/log/f696e36697a2/kimi-k3-flex-and-spot-tiers/?k=repo). Flex is now available for Kimi K3.1 Pro and K3.2 Flash, and Spot for K3.2 Flash, at 50% off Standard: <span>$</span>0.15 input / <span>$</span>0.60 output per 1M tokens for Flash. Published December 31, 2026. Source: [docs.fireworks.ai](https://docs.fireworks.ai/updates/changelog#2026-12-31)
 - inclusionAI: [SingGuard-RSI-4B](https://deployedbyai.com/log/8203b3e6b440/singguard-rsi-4b/?k=repo). SingGuard-RSI-4B, a 4.21B Qwen3.5-4B-based safety guardrail checkpoint with an inference wrapper, released on Hugging Face for agent and content safety gating. Published December 29, 2026. Source: [huggingface.co](https://huggingface.co/inclusionAI/SingGuard-RSI-4B)
 - Cognition: [Devin streamer mode](https://deployedbyai.com/log/7d96f2b3578e/devin-streamer-mode/?k=repo). Streamer mode now enlarges conversation text, closes the sidebar, covers your name and picture, and adds a hold-to-talk dictation option. Published December 30, 2026. Source: [docs.devin.ai](https://docs.devin.ai/release-notes/overview#december-30-2026)
-- Vercel: [Kimi K3.2 Flash on Audited ZDR](https://deployedbyai.com/log/3b9e057d8d84/kimi-k3-2-flash-on-audited-zdr/?k=repo). Kimi K3.2 Flash from Moonshot AI is available on AI Gateway's Audited ZDR tier at <span>$</span>0.30 per 1M input and <span>$</span>1.20 per 1M output tokens. Published December 30, 2026. Source: [vercel.com](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway)
-- Amazon Web Services: [SageMaker inference recommendations](https://deployedbyai.com/log/0e05bd49c846/sagemaker-inference-recommendations/?k=repo). Inference recommendations for LLMs on SageMaker HyperPod clusters orchestrated by Amazon EKS, including model optimization, are available starting today. Published December 30, 2026. Source: [aws.amazon.com](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/)
-- Exa: [Exa Admin API](https://deployedbyai.com/log/b728c109468b/exa-admin-api/?k=repo). A beta Admin API at api.exa.ai/admin to create, list, rotate and delete API keys and read daily usage, costs and prepaid credit. Published December 30, 2026. Source: [exa.ai](https://exa.ai/docs/changelog#december-30-2026)
+- Vercel: [Kimi K3.2 Flash](https://deployedbyai.com/log/3b9e057d8d84/kimi-k3-2-flash/?k=repo). Kimi K3.2 Flash from Moonshot AI is on AI Gateway's Audited ZDR tier at <span>$</span>0.30 per 1M input tokens, <span>$</span>1.20 per 1M output tokens and <span>$</span>0.006 per 1M cached input tokens, with no fallback to non-ZDR endpoints. Published December 30, 2026. Source: [vercel.com](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway)
 
 Every row of this week, with its source: [weeks/2026-W53.md](weeks/2026-W53.md). The record [week by week](weeks/README.md), [month by month](months/README.md), [company by company](companies/README.md) and [model by model](models/README.md).
 
@@ -46,7 +46,7 @@ Two GET endpoints return the whole record, every row in one response. A row's fi
 | Method | URL | Content-Type | Returns |
 |---|---|---|---|
 | GET | https://deployedbyai.com/log/data.json | `application/json; charset=utf-8` | One JSON object, with the keys below |
-| GET | https://deployedbyai.com/log/data.csv | `text/csv; charset=utf-8` | The 5,989 rows as CSV, under a header line of the field names |
+| GET | https://deployedbyai.com/log/data.csv | `text/csv; charset=utf-8` | The 5,991 rows as CSV, under a header line of the field names |
 
 - Auth: none. A GET that carries no key, token or cookie answers 200.
 - HTTPS: yes.
@@ -64,8 +64,8 @@ Two GET endpoints return the whole record, every row in one response. A row's fi
 | `license` | object | Keys `name`, `url`, `attribution` |
 | `fields` | array | The 17 field names, in the order of `data.csv`'s header |
 | `dictionary` | array | 17 objects, a `name` and a `description` per field: the [Data dictionary](#data-dictionary) |
-| `count` | number | 5,989, the number of objects in `rows` |
-| `rows` | array | 5,989 objects, one per row, each keyed by the names in `fields`, in that order |
+| `count` | number | 5,991, the number of objects in `rows` |
+| `rows` | array | 5,991 objects, one per row, each keyed by the names in `fields`, in that order |
 
 Example: the first object in `rows`, as `data.json` served it when this file was built on January 2, 2027 (ET):
 
@@ -186,7 +186,7 @@ Each address here answered, with no key, when this file was built:
 
 ## The record
 
-The record holds 5,989 rows, 5,983 with a publisher's date, 6 placed by their edition, from 234 companies. Rows are listed from December 7, 2022 to January 2, 2027, each by the date of the edition that carried it or, where no edition did, its publisher's date. The newest row entered the record on January 2, 2027 (ET). Every row carries `source_url`, the publisher's own page, and `record_url`, its page in the record at https://deployedbyai.com/log/
+The record holds 5,991 rows, 5,985 with a publisher's date, 6 placed by their edition, from 234 companies. Rows are listed from December 7, 2022 to January 2, 2027, each by the date of the edition that carried it or, where no edition did, its publisher's date. The newest row entered the record on January 2, 2027 (ET). Every row carries `source_url`, the publisher's own page, and `record_url`, its page in the record at https://deployedbyai.com/log/
 
 ## Indexes
 
@@ -219,13 +219,13 @@ Each row is filed in one of 5 lanes, except an edition's lead, which is filed in
 
 | Lane | Rows | With a publisher's date | Placed by their edition |
 |---|---:|---:|---:|
-| [Tools and products](https://deployedbyai.com/log/lane/tools_products/) | 4,900 | 4,899 | 1 |
-| [Models and APIs](https://deployedbyai.com/log/lane/models_apis/) | 783 | 779 | 4 |
+| [Tools and products](https://deployedbyai.com/log/lane/tools_products/) | 4,898 | 4,897 | 1 |
+| [Models and APIs](https://deployedbyai.com/log/lane/models_apis/) | 784 | 780 | 4 |
 | [Robotics, hardware and chips](https://deployedbyai.com/log/lane/robotics_hardware_chips/) | 61 | 61 | 0 |
 | [Breakthroughs](https://deployedbyai.com/log/lane/breakthroughs/) | 50 | 50 | 0 |
 | [Funding and acquisitions](https://deployedbyai.com/log/lane/funding_acquisitions/) | 45 | 45 | 0 |
-| Leads (filed in no lane) | 150 | 149 | 1 |
-| Total | 5,989 | 5,983 | 6 |
+| Leads (filed in no lane) | 153 | 152 | 1 |
+| Total | 5,991 | 5,985 | 6 |
 
 ## The 15 companies with the most rows
 
@@ -235,7 +235,7 @@ Ordered by rows, then by name. First and latest are the earliest and newest publ
 |---|---:|---:|---|---|
 | [OpenAI](https://deployedbyai.com/log/company/8e31fcb84155/openai/) | 544 | 544 | 2025-09-15 | 2026-12-30 |
 | [Anthropic](https://deployedbyai.com/log/company/38efbad8cd2a/anthropic/) | 479 | 478 | 2025-09-15 | 2026-12-23 |
-| [Amazon Web Services](https://deployedbyai.com/log/company/7bfc964582ce/amazon-web-services/) | 447 | 447 | 2026-09-16 | 2026-12-31 |
+| [Amazon Web Services](https://deployedbyai.com/log/company/7bfc964582ce/amazon-web-services/) | 449 | 449 | 2026-09-16 | 2026-12-31 |
 | [Vercel](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/) | 410 | 410 | 2025-09-15 | 2027-01-01 |
 | [LangChain](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/) | 289 | 289 | 2025-04-22 | 2026-12-31 |
 | [GitHub](https://deployedbyai.com/log/company/057e2e5f0d0b/github/) | 179 | 179 | 2026-09-17 | 2026-12-22 |
@@ -255,8 +255,8 @@ A row counts in the Monday to Sunday week of its listed date: the date of the ed
 
 | Week | Monday to Sunday | Rows | With a publisher's date | Placed by their edition |
 |---|---|---:|---:|---:|
-| [2026-W53](https://deployedbyai.com/log/week/2026-W53/) (in progress) | 2026-12-28 to 2027-01-03 | 166 | 166 | 0 |
-| [2026-W52](https://deployedbyai.com/log/week/2026-W52/) | 2026-12-21 to 2026-12-27 | 362 | 362 | 0 |
+| [2026-W53](https://deployedbyai.com/log/week/2026-W53/) (in progress) | 2026-12-28 to 2027-01-03 | 169 | 169 | 0 |
+| [2026-W52](https://deployedbyai.com/log/week/2026-W52/) | 2026-12-21 to 2026-12-27 | 361 | 361 | 0 |
 | [2026-W51](https://deployedbyai.com/log/week/2026-W51/) | 2026-12-14 to 2026-12-20 | 694 | 694 | 0 |
 | [2026-W50](https://deployedbyai.com/log/week/2026-W50/) | 2026-12-07 to 2026-12-13 | 568 | 568 | 0 |
 | [2026-W49](https://deployedbyai.com/log/week/2026-W49/) | 2026-11-30 to 2026-12-06 | 486 | 486 | 0 |
@@ -270,8 +270,8 @@ A row counts in the month of its listed date, as above.
 
 | Month | Rows | With a publisher's date | Placed by their edition |
 |---|---:|---:|---:|
-| [January 2027](https://deployedbyai.com/log/month/2027-01/) | 34 | 34 | 0 |
-| [December 2026](https://deployedbyai.com/log/month/2026-12/) | 2,180 | 2,180 | 0 |
+| [January 2027](https://deployedbyai.com/log/month/2027-01/) | 38 | 38 | 0 |
+| [December 2026](https://deployedbyai.com/log/month/2026-12/) | 2,178 | 2,178 | 0 |
 | [November 2026](https://deployedbyai.com/log/month/2026-11/) | 1,504 | 1,504 | 0 |
 | [October 2026](https://deployedbyai.com/log/month/2026-10/) | 1,259 | 1,258 | 1 |
 | [September 2026](https://deployedbyai.com/log/month/2026-09/) | 374 | 371 | 3 |
@@ -305,7 +305,7 @@ A row counts in the month of its listed date, as above.
 | March 2023 | 1 | 1 | 0 |
 | February 2023 | 1 | 1 | 0 |
 | December 2022 | 1 | 1 | 0 |
-| Total | 5,989 | 5,983 | 6 |
+| Total | 5,991 | 5,985 | 6 |
 
 ## The 10 rows added most recently
 
@@ -313,6 +313,8 @@ Added is the day the row entered the record, on Eastern Time, not the day the th
 
 | Added (ET) | Company | Row | Source |
 |---|---|---|---|
+| 2027-01-02 | [Amazon Web Services](https://deployedbyai.com/log/company/7bfc964582ce/amazon-web-services/) | [EBS Adaptive Volumes](https://deployedbyai.com/log/57c4fe7c54cd/ebs-adaptive-volumes/?k=data) | [Amazon Web Services, Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform](https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/) |
+| 2027-01-02 | [Amazon Web Services](https://deployedbyai.com/log/company/7bfc964582ce/amazon-web-services/) | [Bedrock Managed Agents for OpenAI](https://deployedbyai.com/log/45b665e6b66e/bedrock-managed-agents-for-openai/?k=data) | [Amazon Web Services, Introducing Amazon Bedrock Managed Agents for OpenAI (preview)](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/) |
 | 2027-01-02 | [Stably AI](https://deployedbyai.com/log/company/bcb4dbd62573/stably-ai/) | [Orca v1.4.330](https://deployedbyai.com/log/4ee1ec735ccb/orca-v1-4-330/?k=data) | [Stably AI, Orca v1.4.330](https://github.com/stablyai/orca/releases/tag/v1.4.330) |
 | 2027-01-02 | [Qwen](https://deployedbyai.com/log/company/abb905e81511/qwen/) | [qwen-code TypeScript SDK v0.1.68](https://deployedbyai.com/log/798914bddae7/qwen-code-typescript-sdk-v0-1-68/?k=data) | [Qwen, qwen-code TypeScript SDK v0.1.68](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.68) |
 | 2027-01-02 | [Qwen](https://deployedbyai.com/log/company/abb905e81511/qwen/) | [qwen-code v0.36.1](https://deployedbyai.com/log/54a279bb1812/qwen-code-v0-36-1/?k=data) | [Qwen, qwen-code v0.36.1](https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1) |
@@ -321,8 +323,6 @@ Added is the day the row entered the record, on Eastern Time, not the day the th
 | 2027-01-01 | [vLLM](https://deployedbyai.com/log/company/c69431b9c427/vllm/) | [vLLM Ascend v0.34.0](https://deployedbyai.com/log/c57300aaf779/vllm-ascend-v0-34-0/?k=data) | [vLLM, vLLM Ascend v0.34.0](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.34.0) |
 | 2027-01-01 | [Ruflo](https://deployedbyai.com/log/company/38bd0c8b2841/ruflo/) | [Ruflo v3.88.29](https://deployedbyai.com/log/7e3e128c7d43/ruflo-v3-88-29/?k=data) | [Ruflo, Ruflo v3.88.29](https://github.com/ruvnet/ruflo/releases/tag/v3.88.29) |
 | 2027-01-01 | [Model Context Protocol](https://deployedbyai.com/log/company/088b60189c15/model-context-protocol/) | [MCP Inspector 2.22.0](https://deployedbyai.com/log/4bd99a4d95a4/mcp-inspector-2-22-0/?k=data) | [Model Context Protocol, MCP Inspector 2.22.0](https://github.com/modelcontextprotocol/inspector/releases/tag/2.22.0) |
-| 2027-01-01 | [Ruflo](https://deployedbyai.com/log/company/38bd0c8b2841/ruflo/) | [Ruflo v3.88.28](https://deployedbyai.com/log/dd1cf252db3e/ruflo-v3-88-28/?k=data) | [Ruflo, Ruflo v3.88.28](https://github.com/ruvnet/ruflo/releases/tag/v3.88.28) |
-| 2027-01-01 | [Model Context Protocol](https://deployedbyai.com/log/company/088b60189c15/model-context-protocol/) | [MCP Inspector 1.0.11](https://deployedbyai.com/log/a7fb4d4299ba/mcp-inspector-1-0-11/?k=data) | [Model Context Protocol, MCP Inspector 1.0.11](https://github.com/modelcontextprotocol/inspector/releases/tag/1.0.11) |
 
 ## Files
 
@@ -342,23 +342,23 @@ Each field, in the order of `data.csv`'s header, with the number of rows where i
 
 | Field | Rows with a value | What it holds |
 |---|---:|---|
-| `row_key` | 5,989 | The row's key: 12 lowercase hexadecimal characters, drawn at random when the row enters the record and kept for the life of the row. |
-| `company` | 5,989 | The name of the company the row is filed under, as its company page names it. |
-| `subject` | 5,989 | What the row is about, in a few words: the heading of the row's own page. |
-| `what_shipped` | 5,989 | The row's one sentence on what shipped, as its own page prints it. |
-| `lane` | 5,839 | The lane the row is filed in: Models and APIs; Tools and products; Robotics, hardware and chips; Breakthroughs; Funding and acquisitions. Null for an edition's lead, which is filed in no lane. |
-| `edition_n` | 675 | The number of the edition that carried the row. Null for a row no edition has carried. |
-| `edition_date` | 675 | The date of the edition that carried the row, as YYYY-MM-DD. Null for a row no edition has carried. |
-| `published_date` | 5,983 | The date the publisher's own page gives, as YYYY-MM-DD, kept when an edition later carries the row. Null where the record holds none for the row. A row that entered the record with an edition is dated by its edition either way. |
-| `date_label` | 5,989 | The row's date in words: Published and the publisher's date on a row no edition has carried; otherwise Edition, the edition's number, a comma and the edition's date. A row whose publisher's date has not yet come in New York carries, in place of that date, the words its own page prints for it until that day. |
-| `source` | 5,989 | The source the row cites, in words: the publisher and its page, as the row's source line prints it. |
-| `source_url` | 5,989 | The URL of the publisher's own page the row is sourced to. |
-| `record_url` | 5,989 | The row's own page on The Deploy Log, with ?k=data, the key that marks a visit as coming from this file. |
-| `added_at` | 5,989 | When the row entered the record, an ISO 8601 timestamp in UTC. It is not the day the thing shipped. |
+| `row_key` | 5,991 | The row's key: 12 lowercase hexadecimal characters, drawn at random when the row enters the record and kept for the life of the row. |
+| `company` | 5,991 | The name of the company the row is filed under, as its company page names it. |
+| `subject` | 5,991 | What the row is about, in a few words: the heading of the row's own page. |
+| `what_shipped` | 5,991 | The row's one sentence on what shipped, as its own page prints it. |
+| `lane` | 5,838 | The lane the row is filed in: Models and APIs; Tools and products; Robotics, hardware and chips; Breakthroughs; Funding and acquisitions. Null for an edition's lead, which is filed in no lane. |
+| `edition_n` | 680 | The number of the edition that carried the row. Null for a row no edition has carried. |
+| `edition_date` | 680 | The date of the edition that carried the row, as YYYY-MM-DD. Null for a row no edition has carried. |
+| `published_date` | 5,985 | The date the publisher's own page gives, as YYYY-MM-DD, kept when an edition later carries the row. Null where the record holds none for the row. A row that entered the record with an edition is dated by its edition either way. |
+| `date_label` | 5,991 | The row's date in words: Published and the publisher's date on a row no edition has carried; otherwise Edition, the edition's number, a comma and the edition's date. A row whose publisher's date has not yet come in New York carries, in place of that date, the words its own page prints for it until that day. |
+| `source` | 5,991 | The source the row cites, in words: the publisher and its page, as the row's source line prints it. |
+| `source_url` | 5,991 | The URL of the publisher's own page the row is sourced to. |
+| `record_url` | 5,991 | The row's own page on The Deploy Log, with ?k=data, the key that marks a visit as coming from this file. |
+| `added_at` | 5,991 | When the row entered the record, an ISO 8601 timestamp in UTC. It is not the day the thing shipped. |
 | `models` | 510 | The ids of the AI models the row's subject names and, where the subject opens with a Claude version and no model, the two or more its what_shipped lists at that version, read by the matcher the model pages use, in the order the row names them: each is the 12 lowercase hexadecimal characters of the model's page, the page at /log/model/ followed by that id. A model has a page only when rows from 2 or more companies name it; one below that still carries its id here, and the week and month pages count it among the models seen for the first time. Empty when the row names none. In the CSV, the ids joined by semicolons. |
-| `platforms` | 844 | The ids of the platforms the row's subject or what_shipped names (the subject alone for MCP servers), or whose own source is a model's page on the platform whose file list held weight files when last read (read when the row is admitted and again every day), read by the matcher the platform pages use, in the order of the record's list of platforms: each is the 12 lowercase hexadecimal characters of the platform's page, the page at /log/platform/ followed by that id. A platform has a page only when 10 or more rows from 2 or more companies name it, 10 or more of them from companies other than its owners, except Google AI Studio, Microsoft Foundry and Google Antigravity, where their owners' rows count too; one below that still carries its id here. A row that names a platform did not necessarily ship on it. Empty when the row names none. In the CSV, the ids joined by semicolons. |
-| `updated` | 5,989 | When the row was last written, an ISO 8601 timestamp in UTC: the instant it entered the record, or the instant it was last written again, as when an edition that carries it enters the record. Null where the record holds only a day for it. Each page that lists rows gives, as the day it last changed, New York's day of the newest of these among its rows; a row's own page gives that day or the day the row is dated, whichever is later. It is not the day the thing shipped. |
-| `kind` | 5,989 | How the row entered the record: backfill, a release read from the publisher's own page and dated by the publisher's date; edition_lead or edition_row, an item a Saturday edition carried, dated by the edition, including a publisher's row an edition later carried, which keeps its published_date. |
+| `platforms` | 846 | The ids of the platforms the row's subject or what_shipped names (the subject alone for MCP servers), or whose own source is a model's page on the platform whose file list held weight files when last read (read when the row is admitted and again every day), read by the matcher the platform pages use, in the order of the record's list of platforms: each is the 12 lowercase hexadecimal characters of the platform's page, the page at /log/platform/ followed by that id. A platform has a page only when 10 or more rows from 2 or more companies name it, 10 or more of them from companies other than its owners, except Google AI Studio, Microsoft Foundry and Google Antigravity, where their owners' rows count too; one below that still carries its id here. A row that names a platform did not necessarily ship on it. Empty when the row names none. In the CSV, the ids joined by semicolons. |
+| `updated` | 5,991 | When the row was last written, an ISO 8601 timestamp in UTC: the instant it entered the record, or the instant it was last written again, as when an edition that carries it enters the record. Null where the record holds only a day for it. Each page that lists rows gives, as the day it last changed, New York's day of the newest of these among its rows; a row's own page gives that day or the day the row is dated, whichever is later. It is not the day the thing shipped. |
+| `kind` | 5,991 | How the row entered the record: backfill, a release read from the publisher's own page and dated by the publisher's date; edition_lead or edition_row, an item a Saturday edition carried, dated by the edition, including a publisher's row an edition later carried, which keeps its published_date. |
 
 ## Cite this
 

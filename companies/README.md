@@ -6,7 +6,7 @@ Of the 234 companies the record files a row under, 164 have a page there, and ea
 |---|---:|---:|---|---|---|
 | [OpenAI](openai.md) | 544 | 544 | 2025-09-15 | 2026-12-30 | [page](https://deployedbyai.com/log/company/8e31fcb84155/openai/?k=repo) |
 | [Anthropic](anthropic.md) | 479 | 478 | 2025-09-15 | 2026-12-23 | [page](https://deployedbyai.com/log/company/38efbad8cd2a/anthropic/?k=repo) |
-| [Amazon Web Services](amazon-web-services.md) | 447 | 447 | 2026-09-16 | 2026-12-31 | [page](https://deployedbyai.com/log/company/7bfc964582ce/amazon-web-services/?k=repo) |
+| [Amazon Web Services](amazon-web-services.md) | 449 | 449 | 2026-09-16 | 2026-12-31 | [page](https://deployedbyai.com/log/company/7bfc964582ce/amazon-web-services/?k=repo) |
 | [Vercel](vercel.md) | 410 | 410 | 2025-09-15 | 2027-01-01 | [page](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/?k=repo) |
 | [LangChain](langchain.md) | 289 | 289 | 2025-04-22 | 2026-12-31 | [page](https://deployedbyai.com/log/company/2de245dc5d3a/langchain/?k=repo) |
 | [GitHub](github.md) | 179 | 179 | 2026-09-17 | 2026-12-22 | [page](https://deployedbyai.com/log/company/057e2e5f0d0b/github/?k=repo) |
