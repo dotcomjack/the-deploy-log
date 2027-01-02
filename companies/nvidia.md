@@ -1,8 +1,14 @@
 # NVIDIA in The Deploy Log
 
-78 rows in The Deploy Log are filed under NVIDIA. Every one carries a publisher's date, from August 20, 2026 to December 19, 2026.
+79 rows in The Deploy Log are filed under NVIDIA. Every one carries a publisher's date, from August 20, 2026 to January 1, 2027.
 
 The same rows are on [the NVIDIA page of the record](https://deployedbyai.com/log/company/c0c1c2efa10a/nvidia/?k=repo).
+
+## January 2027
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2027-01-01 | [GR00T 2 RoboDojo checkpoint](https://deployedbyai.com/log/4e9fb5001d12/gr00t-2-robodojo-checkpoint/?k=repo) | NVIDIA posted the GR00T 2 RoboDojo checkpoint, 11B params in BF16, EMA weights of step 60,000, scoring 39.0% success on RoboDojo. | [NVIDIA, GR00T 2 RoboDojo checkpoint](https://huggingface.co/nvidia/gr00t2-robodojo) |
 
 ## December 2026
 

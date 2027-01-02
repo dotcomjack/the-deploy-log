@@ -1,8 +1,15 @@
 # HeyGen in The Deploy Log
 
-76 rows in The Deploy Log are filed under HeyGen. Every one carries a publisher's date, from December 1, 2026 to December 31, 2026.
+78 rows in The Deploy Log are filed under HeyGen. Every one carries a publisher's date, from December 1, 2026 to January 1, 2027.
 
 The same rows are on [the HeyGen page of the record](https://deployedbyai.com/log/company/a6c983111408/heygen/?k=repo).
+
+## January 2027
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2027-01-01 | [HyperFrames v0.10.86](https://deployedbyai.com/log/d4c337b67563/hyperframes-v0-10-86/?k=repo) | HyperFrames v0.10.86 fixes export cropping, Studio grouping and gradients, Figma import fidelity, and SDK undo placement. | [HeyGen, HyperFrames v0.10.86](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.86) |
+| 2027-01-01 | [HyperFrames v0.10.87](https://deployedbyai.com/log/3bc06b2da0d5/hyperframes-v0-10-87/?k=repo) | HyperFrames v0.10.87 fixes Chrome crashes on Intel Macs, check and snapshot hangs, shader accent colors, transcribe language codes, and seven retired skill names. | [HeyGen, HyperFrames v0.10.87](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.87) |
 
 ## December 2026
 

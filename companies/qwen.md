@@ -1,6 +1,6 @@
 # Qwen in The Deploy Log
 
-118 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to January 1, 2027.
+120 rows in The Deploy Log are filed under Qwen. Every one carries a publisher's date, from September 29, 2026 to January 2, 2027.
 
 The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/company/abb905e81511/qwen/?k=repo).
 
@@ -8,8 +8,10 @@ The same rows are on [the Qwen page of the record](https://deployedbyai.com/log/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2027-01-02 | [qwen-code TypeScript SDK v0.1.68](https://deployedbyai.com/log/798914bddae7/qwen-code-typescript-sdk-v0-1-68/?k=repo) | SDK TypeScript release v0.1.68, bundling CLI version 0.36.1 built from source on the same branch. | [Qwen, qwen-code TypeScript SDK v0.1.68](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.68) |
 | 2027-01-01 | [Qwen SDK TypeScript v0.1.67](https://deployedbyai.com/log/b5b819d82c18/qwen-sdk-typescript-v0-1-67/?k=repo) | Qwen SDK TypeScript v0.1.67 is released. Its release page is on GitHub. | [Qwen, Qwen SDK TypeScript v0.1.67](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.67) |
 | 2027-01-01 | [qwen-code v0.36.0](https://deployedbyai.com/log/345f0ac730b3/qwen-code-v0-36-0/?k=repo) | qwen-code v0.36.0 adds reasoning effort controls in managed sessions, workspace settings reload for ACP sessions, and background Shells and Monitors on by default for External Workers. | [Qwen, qwen-code v0.36.0](https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0) |
+| 2027-01-01 | [qwen-code v0.36.1](https://deployedbyai.com/log/54a279bb1812/qwen-code-v0-36-1/?k=repo) | qwen-code v0.36.1 adds a worker:preflight JSON readiness report, backup prune retention rules via --keep-daily, --keep-weekly and --keep-monthly, and managed workspace reordering. | [Qwen, qwen-code v0.36.1](https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1) |
 
 ## December 2026
 

@@ -1,8 +1,14 @@
 # Agenta in The Deploy Log
 
-17 rows in The Deploy Log are filed under Agenta. Every one carries a publisher's date, from November 18, 2026 to December 29, 2026.
+18 rows in The Deploy Log are filed under Agenta. Every one carries a publisher's date, from November 18, 2026 to January 1, 2027.
 
 The same rows are on [the Agenta page of the record](https://deployedbyai.com/log/company/98739d9246ae/agenta/?k=repo).
+
+## January 2027
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2027-01-01 | [Agenta v0.133.11](https://deployedbyai.com/log/ef42baa1b8ad/agenta-v0-133-11/?k=repo) | Agenta v0.133.11 ships secret-token signing, per-organization Composio projects, a Linear channel turned on for every agent, and retried failed runs. | [Agenta, Agenta v0.133.11](https://github.com/Agenta-AI/agenta/releases/tag/v0.133.11) |
 
 ## December 2026
 

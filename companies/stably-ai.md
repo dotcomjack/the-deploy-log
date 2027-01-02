@@ -1,8 +1,14 @@
 # Stably AI in The Deploy Log
 
-43 rows in The Deploy Log are filed under Stably AI. Every one carries a publisher's date, from December 1, 2026 to December 31, 2026.
+44 rows in The Deploy Log are filed under Stably AI. Every one carries a publisher's date, from December 1, 2026 to January 2, 2027.
 
 The same rows are on [the Stably AI page of the record](https://deployedbyai.com/log/company/bcb4dbd62573/stably-ai/?k=repo).
+
+## January 2027
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2027-01-02 | [Orca v1.4.330](https://deployedbyai.com/log/4ee1ec735ccb/orca-v1-4-330/?k=repo) | Orca v1.4.330 adds chat history search, custom Codex providers, Grok 2.x, custom agent handoffs, full-page plugins, and OTA mobile updates. | [Stably AI, Orca v1.4.330](https://github.com/stablyai/orca/releases/tag/v1.4.330) |
 
 ## December 2026
 

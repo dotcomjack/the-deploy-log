@@ -1,8 +1,14 @@
 # OpenRouter in The Deploy Log
 
-76 rows in The Deploy Log are filed under OpenRouter. Every one carries a publisher's date, from August 6, 2026 to December 24, 2026.
+77 rows in The Deploy Log are filed under OpenRouter. Every one carries a publisher's date, from August 6, 2026 to January 1, 2027.
 
 The same rows are on [the OpenRouter page of the record](https://deployedbyai.com/log/company/2cc19bb941af/openrouter/?k=repo).
+
+## January 2027
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2027-01-01 | [River-1 Base](https://deployedbyai.com/log/8dbd60c1fcfe/river-1-base/?k=repo) | River-1 Base, a 2.66T-parameter MoE with 52.8B active parameters and 1M context, is on OpenRouter at <span>$</span>1/<span>$</span>5 per 1M tokens. | [OpenRouter, River-1 Base](https://openrouter.ai/river/river-1-base) |
 
 ## December 2026
 

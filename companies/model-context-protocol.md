@@ -1,8 +1,15 @@
 # Model Context Protocol in The Deploy Log
 
-56 rows in The Deploy Log are filed under Model Context Protocol. Every one carries a publisher's date, from August 12, 2026 to December 26, 2026.
+58 rows in The Deploy Log are filed under Model Context Protocol. Every one carries a publisher's date, from August 12, 2026 to January 1, 2027.
 
 The same rows are on [the Model Context Protocol page of the record](https://deployedbyai.com/log/company/088b60189c15/model-context-protocol/?k=repo).
+
+## January 2027
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2027-01-01 | [MCP Inspector 1.0.11](https://deployedbyai.com/log/a7fb4d4299ba/mcp-inspector-1-0-11/?k=repo) | MCP Inspector 1.0.11 is the final v1 release, with v1 end of life on 2027-01-01 and response body limits of 16 MiB and 5 MiB. | [Model Context Protocol, MCP Inspector 1.0.11](https://github.com/modelcontextprotocol/inspector/releases/tag/1.0.11) |
+| 2027-01-01 | [MCP Inspector 2.22.0](https://deployedbyai.com/log/4bd99a4d95a4/mcp-inspector-2-22-0/?k=repo) | Inspector 2.22.0 caps HTTP responses at 16 MB by default (4 MB for errors and Server Card), configurable via --max-response-size 1 to 256 MB, and bounds JSON formatting depth. | [Model Context Protocol, MCP Inspector 2.22.0](https://github.com/modelcontextprotocol/inspector/releases/tag/2.22.0) |
 
 ## December 2026
 

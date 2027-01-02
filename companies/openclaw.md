@@ -1,6 +1,6 @@
 # OpenClaw in The Deploy Log
 
-32 rows in The Deploy Log are filed under OpenClaw. Every one carries a publisher's date, from November 30, 2026 to January 1, 2027.
+33 rows in The Deploy Log are filed under OpenClaw. Every one carries a publisher's date, from November 30, 2026 to January 1, 2027.
 
 The same rows are on [the OpenClaw page of the record](https://deployedbyai.com/log/company/ddf26f42fed7/openclaw/?k=repo).
 
@@ -8,6 +8,7 @@ The same rows are on [the OpenClaw page of the record](https://deployedbyai.com/
 
 | Date | Row | What shipped | Source |
 |---|---|---|---|
+| 2027-01-01 | [OpenClaw 2026.12.27](https://deployedbyai.com/log/43ccab2e3c3c/openclaw-2026-12-27/?k=repo) | OpenClaw 2026.12.27 adds free-model sign-in via OpenRouter, 16 more voices on the Codex GPT-Live route, and A2A 1.0 outbound messages. | [OpenClaw, OpenClaw 2026.12.27](https://github.com/openclaw/openclaw/releases/tag/v2026.12.27) |
 | 2027-01-01 | [openclaw 2026.12.26](https://deployedbyai.com/log/bf2a8ba3896c/openclaw-2026-12-26/?k=repo) | openclaw 2026.12.26 preserves session settings on chat resets, keeps queued follow-ups across Claude CLI turns, and keeps other providers available when one hits its spending limit. | [OpenClaw, openclaw 2026.12.26](https://github.com/openclaw/openclaw/releases/tag/v2026.12.26) |
 
 ## December 2026

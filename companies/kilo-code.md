@@ -1,8 +1,14 @@
 # Kilo Code in The Deploy Log
 
-16 rows in The Deploy Log are filed under Kilo Code. Every one carries a publisher's date, from September 25, 2026 to December 28, 2026.
+17 rows in The Deploy Log are filed under Kilo Code. Every one carries a publisher's date, from September 25, 2026 to January 1, 2027.
 
 The same rows are on [the Kilo Code page of the record](https://deployedbyai.com/log/company/37f4d5aefb1a/kilo-code/?k=repo).
+
+## January 2027
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2027-01-01 | [Kilo Code v7.11.5](https://deployedbyai.com/log/9890ebbedd03/kilo-code-v7-11-5/?k=repo) | Kilo Code v7.11.5 ships VS Code and CLI fixes, including organization shell policy for sh, dash and ksh and managed cost visibility in Cloud session history. | [Kilo Code, Kilo Code v7.11.5](https://github.com/Kilo-Org/kilocode/releases/tag/v7.11.5) |
 
 ## December 2026
 

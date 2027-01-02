@@ -1,8 +1,14 @@
 # Graphify in The Deploy Log
 
-15 rows in The Deploy Log are filed under Graphify. Every one carries a publisher's date, from December 2, 2026 to December 30, 2026.
+16 rows in The Deploy Log are filed under Graphify. Every one carries a publisher's date, from December 2, 2026 to January 1, 2027.
 
 The same rows are on [the Graphify page of the record](https://deployedbyai.com/log/company/8db75ed712cf/graphify/?k=repo).
+
+## January 2027
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2027-01-01 | [graphify 0.9.140](https://deployedbyai.com/log/2df90f0631cb/graphify-0-9-140/?k=repo) | graphify 0.9.140 fixes Python, Swift and Java call binding, Lua assignment functions and .zsh extraction, and bumps the AST cache schema from 74 to 75. | [Graphify, graphify 0.9.140](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.140) |
 
 ## December 2026
 

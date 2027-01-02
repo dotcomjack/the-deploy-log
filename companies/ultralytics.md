@@ -1,8 +1,14 @@
 # Ultralytics in The Deploy Log
 
-83 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to December 31, 2026.
+84 rows in The Deploy Log are filed under Ultralytics. Every one carries a publisher's date, from October 1, 2026 to January 1, 2027.
 
 The same rows are on [the Ultralytics page of the record](https://deployedbyai.com/log/company/cc7ab7c8cefb/ultralytics/?k=repo).
+
+## January 2027
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2027-01-01 | [Ultralytics 8.4.272](https://deployedbyai.com/log/6a75b1aa6737/ultralytics-8-4-272/?k=repo) | Ultralytics 8.4.272 keeps one in four training images unscaled and unrotated when the scale range includes 1.0, and decodes FP16 boxes in FP32. | [Ultralytics, Ultralytics 8.4.272](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.272) |
 
 ## December 2026
 

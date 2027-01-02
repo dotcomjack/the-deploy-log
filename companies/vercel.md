@@ -1,8 +1,14 @@
 # Vercel in The Deploy Log
 
-409 rows in The Deploy Log are filed under Vercel. Every one carries a publisher's date, from September 15, 2025 to December 30, 2026.
+410 rows in The Deploy Log are filed under Vercel. Every one carries a publisher's date, from September 15, 2025 to January 1, 2027.
 
 The same rows are on [the Vercel page of the record](https://deployedbyai.com/log/company/0e58b1e76c99/vercel/?k=repo).
+
+## January 2027
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2027-01-01 | [River-1-Base on AI Gateway](https://deployedbyai.com/log/314ca4b8825b/river-1-base-on-ai-gateway/?k=repo) | River-1-Base, a 2.66T-parameter open-weight base model with a 1M-token context, is on AI Gateway at 50% off through January 8, 2027. | [Vercel, River-1-Base on AI Gateway](https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway) |
 
 ## December 2026
 

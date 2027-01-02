@@ -1,8 +1,14 @@
 # vLLM in The Deploy Log
 
-13 rows in The Deploy Log are filed under vLLM. 12 carry a publisher's date, from September 18, 2026 to December 31, 2026, and 1 is placed by its edition.
+14 rows in The Deploy Log are filed under vLLM. 13 carry a publisher's date, from September 18, 2026 to January 1, 2027, and 1 is placed by its edition.
 
 The same rows are on [the vLLM page of the record](https://deployedbyai.com/log/company/c69431b9c427/vllm/?k=repo).
+
+## January 2027
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2027-01-01 | [vLLM Ascend v0.34.0](https://deployedbyai.com/log/c57300aaf779/vllm-ascend-v0-34-0/?k=repo) | Official stable release of vLLM Ascend v0.34.0 aligned with upstream vLLM v0.34.0, adding eight flagship models and making Model Runner V2 the sole runner. | [vLLM, vLLM Ascend v0.34.0](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.34.0) |
 
 ## December 2026
 

@@ -1,8 +1,14 @@
 # Nous Research in The Deploy Log
 
-14 rows in The Deploy Log are filed under Nous Research. Every one carries a publisher's date, from November 6, 2026 to December 27, 2026.
+15 rows in The Deploy Log are filed under Nous Research. Every one carries a publisher's date, from November 6, 2026 to January 1, 2027.
 
 The same rows are on [the Nous Research page of the record](https://deployedbyai.com/log/company/6feca10b3a2c/nous-research/?k=repo).
+
+## January 2027
+
+| Date | Row | What shipped | Source |
+|---|---|---|---|
+| 2027-01-01 | [Hermes Agent v1.1.3](https://deployedbyai.com/log/df2782ceb50e/hermes-agent-v1-1-3/?k=repo) | Hermes Agent v1.1.3 rolls up 1,691 PRs into a stable release, adding a 13-agent Marketplace tab and TinyASR speech-to-text on-device covering 75 languages with a 35 MB model. | [Nous Research, Hermes Agent v1.1.3](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3) |
 
 ## December 2026
 
