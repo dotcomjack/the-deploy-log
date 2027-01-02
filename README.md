@@ -37,7 +37,7 @@ import pandas as pd
 rows = pd.read_csv("https://raw.githubusercontent.com/dotcomjack/the-deploy-log/main/data.csv")
 ```
 
-The newest dated release, [2027-01-01](https://github.com/dotcomjack/the-deploy-log/releases/tag/2027-01-01), carries `data.csv` and `data.json` as files; every release is at https://github.com/dotcomjack/the-deploy-log/releases
+The newest dated release, [2027-01-02](https://github.com/dotcomjack/the-deploy-log/releases/tag/2027-01-02), carries `data.csv` and `data.json` as files; every release is at https://github.com/dotcomjack/the-deploy-log/releases
 
 ## API
 
